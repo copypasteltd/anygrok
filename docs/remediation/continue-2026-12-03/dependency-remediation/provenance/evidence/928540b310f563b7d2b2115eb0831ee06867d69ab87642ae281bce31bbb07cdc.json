@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:47.955Z",
+  "sourceUrl": "https://registry.npmjs.org/tinybench/2.9.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:48 GMT",
+  "responseSha256": "26121da049293a6bdae4dcd8e72d2d20a0b4609d577a0aa87099eb119f18c644",
+  "responseBytes": 1912,
+  "lockIdentity": {
+    "id": "tinybench@2.9.0",
+    "name": "tinybench",
+    "version": "2.9.0",
+    "integrity": "sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tinybench",
+    "version": "2.9.0",
+    "dist": {
+      "integrity": "sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==",
+      "tarball": "https://registry.npmjs.org/tinybench/-/tinybench-2.9.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tinylibs/tinybench.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

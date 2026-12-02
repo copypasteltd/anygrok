@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:05.825Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-darwin-arm64/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:06 GMT",
+  "responseSha256": "e4ff1e69fe2be80b8248542ee39c3bfe00c7acadded43429846a95e632854bdf",
+  "responseBytes": 1974,
+  "lockIdentity": {
+    "id": "@rollup/rollup-darwin-arm64@4.69.2",
+    "name": "@rollup/rollup-darwin-arm64",
+    "version": "4.69.2",
+    "integrity": "sha512-FkeYu4VRtLUJulZOetHxl6/Oe08zH7zfDnNyvVhkedsHIAFgzjvObl+jSYiSBvuEgITwlRdMNA6X/0WpELGgkw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-darwin-arm64",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-FkeYu4VRtLUJulZOetHxl6/Oe08zH7zfDnNyvVhkedsHIAFgzjvObl+jSYiSBvuEgITwlRdMNA6X/0WpELGgkw==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

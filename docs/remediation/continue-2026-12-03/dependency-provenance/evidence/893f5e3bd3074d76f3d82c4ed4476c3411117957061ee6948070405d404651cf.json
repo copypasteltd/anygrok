@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:43.035Z",
+  "sourceUrl": "https://registry.npmjs.org/stackback/0.0.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:43 GMT",
+  "responseSha256": "b165861241d958f5111d25594d60d3be317f38e4f09271bc5a757dc66d409f4c",
+  "responseBytes": 1006,
+  "lockIdentity": {
+    "id": "stackback@0.0.2",
+    "name": "stackback",
+    "version": "0.0.2",
+    "integrity": "sha512-1XMJE5fQo1jGH6Y/7ebnwPOBEkIEnT4QF32d5R1+VXdXveM0IBMJt8zfaxX1P3QhVwrYe+576+jkANtSS2mBbw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "stackback",
+    "version": "0.0.2",
+    "dist": {
+      "integrity": "sha512-1XMJE5fQo1jGH6Y/7ebnwPOBEkIEnT4QF32d5R1+VXdXveM0IBMJt8zfaxX1P3QhVwrYe+576+jkANtSS2mBbw==",
+      "tarball": "https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/shtylman/node-stackback.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

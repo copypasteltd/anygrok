@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:12.398Z",
+  "sourceUrl": "https://registry.npmjs.org/%40nestjs%2Fplatform-fastify/11.2.12",
+  "responseDate": "Wed, 02 Dec 2026 22:08:13 GMT",
+  "responseSha256": "89eb1f66aff0576e8a8161bea3dd417f44f96db9b71dc9952f99ee1859981a32",
+  "responseBytes": 2259,
+  "lockIdentity": {
+    "id": "@nestjs/platform-fastify@11.2.12",
+    "name": "@nestjs/platform-fastify",
+    "version": "11.2.12",
+    "integrity": "sha512-sf4Mol89uyitF2EQccoJtmxkAUotV5yg7A+YsmL1eBZejjy1MUDJwufuQXgEOw/HGfwtKP68tKF2VibuJBOm8A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@nestjs/platform-fastify",
+    "version": "11.2.12",
+    "dist": {
+      "integrity": "sha512-sf4Mol89uyitF2EQccoJtmxkAUotV5yg7A+YsmL1eBZejjy1MUDJwufuQXgEOw/HGfwtKP68tKF2VibuJBOm8A==",
+      "tarball": "https://registry.npmjs.org/@nestjs/platform-fastify/-/platform-fastify-11.2.12.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/nestjs/nest.git",
+      "directory": "packages/platform-fastify"
+    },
+    "deprecated": null
+  }
+}

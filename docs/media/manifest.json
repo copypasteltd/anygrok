@@ -1,0 +1,175 @@
+{
+  "schema_version": "anygrok.media-publication.v1",
+  "captured_at": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "scope": "Actual local in-memory DEMO ONLY; no real funds or upstream resources",
+  "video": "Actual silent BrowserSkill recordings",
+  "gif": "Ordered actual PNG screenshots, not continuous video",
+  "secrets": "Credentials/headers excluded; no plaintext key created or shown; no raw HAR published",
+  "binary_scan": "Hashes and manual visual review, not text-scanned",
+  "source": [
+    {
+      "path": "apps/console/src/App.tsx",
+      "sha256": "ab77f8a0cff53e9ec85bc3dda2326f5bc9a8d1935795f36d4be3af3369647c6f"
+    },
+    {
+      "path": "apps/console/src/consumer.tsx",
+      "sha256": "bdd71576f9084d874f839fdc9e28b32a65fc1a18ca8cd16920ce164ae681ef55"
+    },
+    {
+      "path": "apps/console/src/ops.tsx",
+      "sha256": "da9cf6e896ee339c30a593b6977b96f1cdd7a69f6d4900785cb474d64804cf92"
+    },
+    {
+      "path": "apps/site/src/main.tsx",
+      "sha256": "8d8bf09ebf4466d01873f3baf6547627b4fa2ad4b39cf0d9c30e5a6370681119"
+    },
+    {
+      "path": "packages/contracts/src/extended.ts",
+      "sha256": "b5b84a30f0309cdab441a2576abd595b31c2b7720e9316e6e8e4e6806cebeee1"
+    },
+    {
+      "path": "packages/domain/src/query-projections.ts",
+      "sha256": "229e1b249be84cfd39bc2c49f79245d7b81833a3a7b3dd74a450ad80b9b143eb"
+    },
+    {
+      "path": "scripts/publication-demo.mjs",
+      "sha256": "80544360eca011f120ee7c7243c9bce83c3337b104259be03583604dc44080d0"
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/media/gif/admin-flow.gif",
+      "bytes": 135320,
+      "sha256": "03979b56cd031b21fad304600c3623d1bbe73ebfebd3398aca096d7ce08c6d09",
+      "kind": "actual_screenshot_sequence"
+    },
+    {
+      "path": "docs/media/gif/app-flow.gif",
+      "bytes": 260276,
+      "sha256": "b12306ee58304c23eaa6fe8420ac756910c49d669d5f6b80a2025364b3b7c4d7",
+      "kind": "actual_screenshot_sequence"
+    },
+    {
+      "path": "docs/media/gif/integrations-flow.gif",
+      "bytes": 111385,
+      "sha256": "410f26fb3a4dd09bc9acffce88c08bb399ea69a8b2a6276822bd25fe495f5587",
+      "kind": "actual_screenshot_sequence"
+    },
+    {
+      "path": "docs/media/responses/admin-audit.json",
+      "bytes": 1067,
+      "sha256": "cd97e131f767af00fe64daccb5eee6316862db59f14235d78e3bbcf2876cd5f7",
+      "kind": "redacted_actual_http_response"
+    },
+    {
+      "path": "docs/media/responses/admin-config.json",
+      "bytes": 938,
+      "sha256": "fab02dff3e9e7aa549291fab7d14dddd7fe2f4baf1c0a216a0b5f970dd9aeec0",
+      "kind": "redacted_actual_http_response"
+    },
+    {
+      "path": "docs/media/responses/app-balance.json",
+      "bytes": 1271,
+      "sha256": "05245f6ae883c2ab91dc8b2d1189d360e16278f3c66b03f9df009df2dae01c78",
+      "kind": "redacted_actual_http_response"
+    },
+    {
+      "path": "docs/media/responses/app-keys.json",
+      "bytes": 516,
+      "sha256": "ab70e68ba9e24db0a606b8cfbacca731cb9824114f37f3f26b0c31a25eb18bda",
+      "kind": "redacted_actual_http_response"
+    },
+    {
+      "path": "docs/media/responses/app-usage.json",
+      "bytes": 1047,
+      "sha256": "9e3ec199aac7bf3dfa8e5318f74fe7586d93b7ac2bef09a7fa74e7f2a726bb4d",
+      "kind": "redacted_actual_http_response"
+    },
+    {
+      "path": "docs/media/screenshots/admin-audit.png",
+      "bytes": 65191,
+      "sha256": "396031d7c2e80bc68da10506671031e500dcf1fd65488ff3acb3d162289c4669",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/admin-config.png",
+      "bytes": 76061,
+      "sha256": "d234454383f58b6d5da4e83de48ded71d2f4faf739c364ad7fd09420071e318a",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/admin-overview.png",
+      "bytes": 82351,
+      "sha256": "201b015397f33b2a46d951ded27c6e2391b9d254677f7c9b6f8dd576f00ee4eb",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/app-key-policy.png",
+      "bytes": 109294,
+      "sha256": "7c1c5418676db29b3d47b88270d1ef7dfca3edc3c4155b1adfbe425beed0935f",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/app-overview.png",
+      "bytes": 97556,
+      "sha256": "cb5389d224f341d0cd063f05a0593d5e0db009d76928c965fa79773b1b1a81a7",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/app-usage.png",
+      "bytes": 74561,
+      "sha256": "90069c8da2004c4be6d53d73fbf36993c0f7ba1e87e1df6773dee5ef7866c550",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/integrations-copy.png",
+      "bytes": 70480,
+      "sha256": "88abfd7654456ef092e8ed427b5893305bb5892ee6c20cba19a57deb1282f127",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/screenshots/integrations.png",
+      "bytes": 70044,
+      "sha256": "0ff5b5843c14d81c98e4d1cb67a4aa8c738eae91e93bd7f7488815ed5487ff1c",
+      "kind": "actual_browser_screenshot"
+    },
+    {
+      "path": "docs/media/video/admin-audit-verified.mp4",
+      "bytes": 383592,
+      "sha256": "b1d4f666aef161584194e360d307b5607952cc51578b5211397c0288795c1f50",
+      "kind": "actual_screen_recording"
+    },
+    {
+      "path": "docs/media/video/admin-flow.mp4",
+      "bytes": 1548766,
+      "sha256": "f4415b60de3394c78e6a3350aeae1bb1cea713f91b292d44e589ef7d38a54c00",
+      "kind": "actual_screen_recording"
+    },
+    {
+      "path": "docs/media/video/admin-login.mp4",
+      "bytes": 2340175,
+      "sha256": "9163b16893bed1a2f3c622ea1d24699c513c905ee3cafd4a39066dc0ef69cda4",
+      "kind": "actual_screen_recording"
+    },
+    {
+      "path": "docs/media/video/app-flow.mp4",
+      "bytes": 1660440,
+      "sha256": "103e995b1ad2a8eeab9901a944d50776779867160e78360bee96ab43129700d9",
+      "kind": "actual_screen_recording"
+    },
+    {
+      "path": "docs/media/video/app-walkthrough-full.mp4",
+      "bytes": 5082416,
+      "sha256": "03f2d4e0a6de3da7d4109c9532c2282f39b0986ae50fc778c136eff6e7fdef9e",
+      "kind": "actual_screen_recording"
+    },
+    {
+      "path": "docs/media/video/integrations-flow.mp4",
+      "bytes": 745423,
+      "sha256": "5e6c634ac2372f30239847da1135cd270e992db96c78073dd4abef70d48c6c81",
+      "kind": "actual_screen_recording"
+    }
+  ],
+  "acceptance": "Not production, legal, PG, upstream, payment or native capability approval"
+}

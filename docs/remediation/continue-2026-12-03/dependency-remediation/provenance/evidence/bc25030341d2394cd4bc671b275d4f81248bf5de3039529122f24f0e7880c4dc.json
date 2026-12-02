@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:31.322Z",
+  "sourceUrl": "https://registry.npmjs.org/fastify-plugin/5.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:32 GMT",
+  "responseSha256": "286fc8ffff54722b4eb5d6956bd49d58fe2e33a1e69a2cb03e23679f15807ab4",
+  "responseBytes": 2786,
+  "lockIdentity": {
+    "id": "fastify-plugin@5.1.0",
+    "name": "fastify-plugin",
+    "version": "5.1.0",
+    "integrity": "sha512-FAIDA8eovSt5qcDgcBvDuX/v0Cjz0ohGhENZ/wpc3y+oZCY2afZ9Baqql3g/lC+OHRnciQol4ww7tuthOb9idw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fastify-plugin",
+    "version": "5.1.0",
+    "dist": {
+      "integrity": "sha512-FAIDA8eovSt5qcDgcBvDuX/v0Cjz0ohGhENZ/wpc3y+oZCY2afZ9Baqql3g/lC+OHRnciQol4ww7tuthOb9idw==",
+      "tarball": "https://registry.npmjs.org/fastify-plugin/-/fastify-plugin-5.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/fastify-plugin.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

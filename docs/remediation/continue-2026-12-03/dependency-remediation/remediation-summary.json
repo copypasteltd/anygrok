@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "anygrok.dependency-remediation.v1",
+  "capturedAt": "2026-12-02T23:01:00.329Z",
+  "status": "REMEDIATION_LOCALLY_TESTED_CURRENT_ADVISORY_SCAN_COMPLETE_NOT_SECURITY_APPROVED",
+  "sourceFreeze": true,
+  "install": {
+    "registry": "https://registry.npmjs.org",
+    "ignoreScripts": true,
+    "commands": [
+      "node scripts/pnpm.mjs add -Dw --save-exact --ignore-scripts --registry=https://registry.npmjs.org vitest@4.1.12 @vitest/coverage-v8@4.1.12",
+      "node scripts/pnpm.mjs install --ignore-scripts --registry=https://registry.npmjs.org"
+    ],
+    "automaticAuditFix": false,
+    "lifecycleExecuted": false
+  },
+  "pins": {
+    "vitest": "4.1.12",
+    "@vitest/coverage-v8": "4.1.12",
+    "vite": "7.3.8",
+    "prisma": "6.19.3",
+    "@prisma/client": "6.19.3",
+    "overrides": {
+      "@prisma/config@6.19.3>effect": "3.22.1",
+      "@prisma/config@6.19.3>deepmerge-ts": "8.0.0"
+    }
+  },
+  "before": {
+    "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+    "packageSha256": "6b1281a346555e01c07d01dfdae1728b0f39bd14969212c464c93349950b7005",
+    "lockedPackages": 533,
+    "registryVerified": 533,
+    "advisoryUnique": 9,
+    "advisoryPairs": 12
+  },
+  "after": {
+    "lockSha256": "2db88c8d3eb1bc7bb4a5e673a3b0920fb4c338563c27887d85146e04be73aab4",
+    "packageSha256": "3cc9827842688cd75b859cd7899de9a0a1e117f8d655a803d9c1c259891b00b1",
+    "lockedPackages": 494,
+    "registryVerified": 494,
+    "registryUnknown": 0,
+    "unknownLicenseDeclarations": 0,
+    "graphUnresolved": 0,
+    "advisoryStatus": "NO_KNOWN_MATCH_RETURNED_NOT_SECURITY_APPROVED",
+    "packagesQueried": 494,
+    "advisoryUnique": 0,
+    "advisoryPairs": 0,
+    "advisoryFailures": 0,
+    "metadataLoaderStatus": "VERIFIED_REGISTRY_DECLARATIONS_NOT_LEGAL_APPROVAL",
+    "metadataLoaderPackages": 494,
+    "metadataLoaderMissing": []
+  },
+  "checks": [
+    {
+      "name": "vitest-help",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "node-regression",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "focused-vitest",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "prisma-validate",
+      "exitCode": 0,
+      "status": "PASS"
+    }
+  ],
+  "dependencyChanges": {
+    "removed": [
+      "@ampproject/remapping@2.3.0",
+      "@isaacs/cliui@8.0.2",
+      "@istanbuljs/schema@0.1.6",
+      "@pkgjs/parseargs@0.11.0",
+      "@vitest/coverage-v8@3.2.7",
+      "@vitest/expect@3.2.7",
+      "@vitest/mocker@3.2.7",
+      "@vitest/pretty-format@3.2.7",
+      "@vitest/runner@3.2.7",
+      "@vitest/snapshot@3.2.7",
+      "@vitest/spy@3.2.7",
+      "@vitest/utils@3.2.7",
+      "ansi-regex@5.0.1",
+      "ansi-regex@6.6.0",
+      "ansi-styles@6.2.3",
+      "ast-v8-to-istanbul@0.3.12",
+      "brace-expansion@2.1.8",
+      "cac@6.7.14",
+      "chai@5.3.3",
+      "check-error@2.1.3",
+      "deep-eql@5.0.2",
+      "deepmerge-ts@7.1.5",
+      "eastasianwidth@0.2.0",
+      "effect@3.21.0",
+      "emoji-regex@8.0.0",
+      "emoji-regex@9.2.2",
+      "es-module-lexer@1.7.0",
+      "foreground-child@3.3.1",
+      "glob@10.5.0",
+      "is-fullwidth-code-point@3.0.0",
+      "istanbul-lib-source-maps@5.0.6",
+      "jackspeak@3.4.3",
+      "js-tokens@9.0.1",
+      "loupe@3.2.1",
+      "lru-cache@10.4.3",
+      "minimatch@10.2.6",
+      "minimatch@9.0.9",
+      "minipass@7.1.3",
+      "package-json-from-dist@1.0.1",
+      "path-scurry@1.11.1",
+      "pathval@2.0.1",
+      "signal-exit@4.1.0",
+      "std-env@3.10.0",
+      "string-width@4.2.3",
+      "string-width@5.1.2",
+      "strip-ansi@6.0.1",
+      "strip-ansi@7.2.0",
+      "strip-literal@3.1.0",
+      "test-exclude@7.0.2",
+      "tinyexec@0.3.2",
+      "tinypool@1.1.1",
+      "tinyrainbow@2.0.0",
+      "tinyspy@4.0.6",
+      "vite-node@3.2.4",
+      "vitest@3.2.7",
+      "wrap-ansi@7.0.0",
+      "wrap-ansi@8.1.0"
+    ],
+    "added": [
+      "@vitest/coverage-v8@4.1.12",
+      "@vitest/expect@4.1.12",
+      "@vitest/mocker@4.1.12",
+      "@vitest/pretty-format@4.1.12",
+      "@vitest/runner@4.1.12",
+      "@vitest/snapshot@4.1.12",
+      "@vitest/spy@4.1.12",
+      "@vitest/utils@4.1.12",
+      "ast-v8-to-istanbul@1.0.8",
+      "chai@6.3.0",
+      "deepmerge-ts@8.0.0",
+      "effect@3.22.1",
+      "es-module-lexer@2.3.2",
+      "magicast@0.5.5",
+      "obug@2.2.1",
+      "std-env@4.3.0",
+      "tinyrainbow@3.2.0",
+      "vitest@4.1.12"
+    ],
+    "changedIntegrity": []
+  },
+  "priorFindingDisposition": [
+    {
+      "advisoryId": "GHSA-82fw-gwwq-j7x9",
+      "packageId": "@vitest/mocker@3.2.7",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-qxg6-89mg-rqv8",
+      "packageId": "@vitest/mocker@3.2.7",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-ggr8-5vv4-36mx",
+      "packageId": "deepmerge-ts@7.1.5",
+      "severity": "HIGH",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-7589-6fvf-x4pw",
+      "packageId": "effect@3.21.0",
+      "severity": "HIGH",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-3g3m-2fjr-6pw4",
+      "packageId": "glob@10.5.0",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-c859-jr93-m5j4",
+      "packageId": "minimatch@10.2.6",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-g3hv-75wg-m249",
+      "packageId": "minimatch@10.2.6",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-c859-jr93-m5j4",
+      "packageId": "minimatch@9.0.9",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-g3hv-75wg-m249",
+      "packageId": "minimatch@9.0.9",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-5gmw-xhrv-c9v3",
+      "packageId": "tinypool@1.1.1",
+      "severity": "CRITICAL",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-85c8-ppgw-ccpr",
+      "packageId": "tinypool@1.1.1",
+      "severity": "CRITICAL",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    },
+    {
+      "advisoryId": "GHSA-82fw-gwwq-j7x9",
+      "packageId": "vitest@3.2.7",
+      "severity": "MODERATE",
+      "currentLockContainsExactAffectedPair": false,
+      "status": "EXACT_OLD_AFFECTED_PIN_ABSENT_AFTER_BOUNDED_CHANGE"
+    }
+  ],
+  "remainingFindings": [],
+  "hashes": [
+    {
+      "file": "package.json",
+      "sha256": "3cc9827842688cd75b859cd7899de9a0a1e117f8d655a803d9c1c259891b00b1"
+    },
+    {
+      "file": "pnpm-lock.yaml",
+      "sha256": "2db88c8d3eb1bc7bb4a5e673a3b0920fb4c338563c27887d85146e04be73aab4"
+    },
+    {
+      "file": "scripts/tests/ci-gate.mjs",
+      "sha256": "0d42e9c72f5d5af91533ffe9579e7d7d90f71db27a9ea37e9f1034d2fb1d776f"
+    },
+    {
+      "file": "scripts/tests/dependency-remediation.test.mjs",
+      "sha256": "74b705cc1ece4bd56fd45a2d22c3e51add4a2e24c57ae7d976b0e9deb7b0c2cb"
+    },
+    {
+      "file": "scripts/dependency-provenance.mjs",
+      "sha256": "cd507edd56e5594c9186697e1b0ffbfa3afcb280f735951ee434f6d78f2fba9b"
+    },
+    {
+      "file": "vitest.config.ts",
+      "sha256": "4bd51f6f1456dab05ff1774614ad33d1d85a5a81418f750a9d92be9394586176"
+    }
+  ],
+  "unchangedOldEvidence": {
+    "statusSha256": "8f40f593a6c8d219da5e6ff774e08950712b210f6a41b782de35493af4ddaa56",
+    "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc"
+  },
+  "legalApproval": "HUMAN_EXTERNAL_APPROVAL_REQUIRED_NOT_GRANTED",
+  "remoteExecution": "NOT_RUN_BY_THIS_WORKER",
+  "limits": [
+    "Actual local toolchain/config checks only, not public endpoint reachability or exploitability proof.",
+    "Current OSV exact npm package/version query result is not a security guarantee or publisher authentication.",
+    "All 494 official registry declarations are exact name/version/integrity matches, not independent tarball verification.",
+    "No full repository build/suite, generated client, lifecycle, migration, VM, Docker, WSL, browser, database query or cash activity executed by this worker.",
+    "First direct OSV attempt failed all five batches; retained as attempt-1 reports. Tested Node24 native existing proxy then made fresh OSV observation; no hidden retry or fabricated PASS."
+  ]
+}

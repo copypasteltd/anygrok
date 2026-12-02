@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:43.314Z",
+  "sourceUrl": "https://registry.npmjs.org/strtok3/10.8.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:44 GMT",
+  "responseSha256": "cb4c95fa96653d6d93abb60509600ff36f4a5672d6147703937f1cc02865baaa",
+  "responseBytes": 3236,
+  "lockIdentity": {
+    "id": "strtok3@10.8.0",
+    "name": "strtok3",
+    "version": "10.8.0",
+    "integrity": "sha512-e6bW3fD6V01DPmcbLfNtn0cjsiHvTKS/hivgbzqYMfHb/nLes4QQ0H5QBxlkPQayF4xv08AvlSgptGwN86Eemw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "strtok3",
+    "version": "10.8.0",
+    "dist": {
+      "integrity": "sha512-e6bW3fD6V01DPmcbLfNtn0cjsiHvTKS/hivgbzqYMfHb/nLes4QQ0H5QBxlkPQayF4xv08AvlSgptGwN86Eemw==",
+      "tarball": "https://registry.npmjs.org/strtok3/-/strtok3-10.8.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Borewit/strtok3.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

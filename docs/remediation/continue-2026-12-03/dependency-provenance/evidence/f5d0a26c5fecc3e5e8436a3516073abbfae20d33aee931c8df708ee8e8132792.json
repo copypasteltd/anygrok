@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.866Z",
+  "sourceUrl": "https://registry.npmjs.org/helmet/8.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "fa2e331fc42b053d26835f6521792f46e2dc5f38402875fe0497f2533ceb5d7d",
+  "responseBytes": 2184,
+  "lockIdentity": {
+    "id": "helmet@8.3.0",
+    "name": "helmet",
+    "version": "8.3.0",
+    "integrity": "sha512-Qgpiaws3Sm30Av8Eah6sjMCZZwjlBu+E68rhpCWBshY1lb09HtLwj5GviX0OyQIn+ulUS0iX0AxN5n3tLZzz1w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "helmet",
+    "version": "8.3.0",
+    "dist": {
+      "integrity": "sha512-Qgpiaws3Sm30Av8Eah6sjMCZZwjlBu+E68rhpCWBshY1lb09HtLwj5GviX0OyQIn+ulUS0iX0AxN5n3tLZzz1w==",
+      "tarball": "https://registry.npmjs.org/helmet/-/helmet-8.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/helmetjs/helmet.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

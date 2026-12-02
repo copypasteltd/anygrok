@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:48.620Z",
+  "sourceUrl": "https://registry.npmjs.org/tslib/1.14.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:49 GMT",
+  "responseSha256": "aeb9d90ce593b3625c09924d91bdad0b035078a1edacf097accdba4af166ac51",
+  "responseBytes": 2879,
+  "lockIdentity": {
+    "id": "tslib@1.14.1",
+    "name": "tslib",
+    "version": "1.14.1",
+    "integrity": "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tslib",
+    "version": "1.14.1",
+    "dist": {
+      "integrity": "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==",
+      "tarball": "https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz"
+    },
+    "license": "0BSD",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Microsoft/tslib.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

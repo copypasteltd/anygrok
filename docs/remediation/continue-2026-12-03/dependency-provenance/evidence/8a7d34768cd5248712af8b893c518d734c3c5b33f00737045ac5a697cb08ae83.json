@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:22.780Z",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fpretty-format/3.2.7",
+  "responseDate": "Wed, 02 Dec 2026 22:08:23 GMT",
+  "responseSha256": "e7d30a5b54df2f95ff589701bf405291867f8f998d460a18591ebfe8b7560b96",
+  "responseBytes": 2248,
+  "lockIdentity": {
+    "id": "@vitest/pretty-format@3.2.7",
+    "name": "@vitest/pretty-format",
+    "version": "3.2.7",
+    "integrity": "sha512-KUHlwqVu0sRlhCdyPdQ/wBoTfRahjUky1MubOmYw9fWfIZy1gNoHpuaaQBPAaMaVYdQYHJLurzj8ECCj5OwTqA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@vitest/pretty-format",
+    "version": "3.2.7",
+    "dist": {
+      "integrity": "sha512-KUHlwqVu0sRlhCdyPdQ/wBoTfRahjUky1MubOmYw9fWfIZy1gNoHpuaaQBPAaMaVYdQYHJLurzj8ECCj5OwTqA==",
+      "tarball": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.2.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "directory": "packages/pretty-format"
+    },
+    "deprecated": null
+  }
+}

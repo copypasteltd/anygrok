@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:24.053Z",
+  "sourceUrl": "https://registry.npmjs.org/brace-expansion/5.1.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:25 GMT",
+  "responseSha256": "e0df6ce2ae996d7078b510ddc1c3798202827897bb5d8fc52b86535b230a222b",
+  "responseBytes": 2509,
+  "lockIdentity": {
+    "id": "brace-expansion@5.1.2",
+    "name": "brace-expansion",
+    "version": "5.1.2",
+    "integrity": "sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "brace-expansion",
+    "version": "5.1.2",
+    "dist": {
+      "integrity": "sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==",
+      "tarball": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/juliangruber/brace-expansion.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

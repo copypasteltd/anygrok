@@ -1,0 +1,9 @@
+import {z} from 'zod';
+import {assertUsageScanPolicy,type UsageScanPolicy} from '@anygrok/domain';
+const word=z.string().min(1).max(200).refine(v=>v.trim()===v&&!/[\u0000-\u001f\u007f]/.test(v));
+const namespace=z.object({environment:word,instance:word,epoch:z.string().regex(/^[1-9][0-9]{0,18}$/),native_commit:z.string().regex(/^[a-f0-9]{40}$/),native_artifact_sha256:z.string().regex(/^[a-f0-9]{64}$/),adapter_version:z.literal('anygrok-sub2api-v0.5'),schema_version:z.literal('native-http-v1'),contract_digest:z.string().regex(/^sha256:[a-f0-9]{64}$/)}).strict();
+const schema=z.object({schema_version:z.literal('anygrok.usage-scan-source.v1'),policy:z.object({namespace,pageSize:z.number().int().min(1).max(1000),overlapMs:z.number().int().min(0).max(90*86400000),matureDays:z.number().int().min(1).max(90),leaseMs:z.number().int().min(1000).max(300000),minIntervalMs:z.number().int().min(0).max(86400000)}).strict(),source:z.object({base_url:z.string().url().max(2048),read_credential_env:z.string().regex(/^[A-Z][A-Z0-9_]{0,127}$/)}).strict()}).strict();
+/** Only composition-owned config can select the source; command proposals cannot supply endpoints or credentials. */
+export function parseUsageScanRuntimeConfig(value:unknown,environment:string,credentialEnv:'NORMALIZED_USAGE_READ_KEY'|'NATIVE_USAGE_SCAN_SOURCE_READ_KEY'):{policy:UsageScanPolicy;source:{base_url:string;read_credential_env:string}}|undefined{
+ if(value===undefined)return undefined;const parsed=schema.parse(value),url=new URL(parsed.source.base_url);if(parsed.policy.namespace.environment!==environment||parsed.source.read_credential_env!==credentialEnv||url.protocol!=='https:'||url.username||url.password||url.pathname!=='/'||url.search||url.hash)throw Error('USAGE_SCAN_SOURCE_CONFIG_SCOPE_REJECTED');assertUsageScanPolicy(parsed.policy);return structuredClone({policy:parsed.policy,source:parsed.source});
+}

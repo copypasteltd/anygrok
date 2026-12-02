@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:24.902Z",
+  "sourceUrl": "https://registry.npmjs.org/color-name/1.1.4",
+  "responseDate": "Wed, 02 Dec 2026 22:53:25 GMT",
+  "responseSha256": "a5bc9b7c2db4aeeab8081ac61aa8c29b156d57fca7b83d606f8d13fe6232874a",
+  "responseBytes": 2270,
+  "lockIdentity": {
+    "id": "color-name@1.1.4",
+    "name": "color-name",
+    "version": "1.1.4",
+    "integrity": "sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "color-name",
+    "version": "1.1.4",
+    "dist": {
+      "integrity": "sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==",
+      "tarball": "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/colorjs/color-name.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

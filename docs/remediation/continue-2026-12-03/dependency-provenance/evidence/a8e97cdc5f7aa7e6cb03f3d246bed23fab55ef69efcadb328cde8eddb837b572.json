@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:23.517Z",
+  "sourceUrl": "https://registry.npmjs.org/argparse/2.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:24 GMT",
+  "responseSha256": "e3da8bcaa628e257bac982670c57088d054beb6dedbabf00612ea8c20f8a6a7b",
+  "responseBytes": 2455,
+  "lockIdentity": {
+    "id": "argparse@2.0.1",
+    "name": "argparse",
+    "version": "2.0.1",
+    "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "argparse",
+    "version": "2.0.1",
+    "dist": {
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "tarball": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz"
+    },
+    "license": "Python-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/nodeca/argparse.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

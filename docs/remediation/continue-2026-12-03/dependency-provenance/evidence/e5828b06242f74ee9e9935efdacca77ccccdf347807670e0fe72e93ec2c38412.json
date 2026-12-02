@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/%40prisma%2Fconfig/6.19.3",
+  "fetchedAt": "2026-12-02T22:23:59.663Z",
+  "responseDate": "Wed, 02 Dec 2026 22:24:00 GMT",
+  "responseSha256": "a18b0edf5d3776aa5689bf6ecd94b590dead9fc7bd1b69071d8f64b587e29e33",
+  "responseBytes": 2460,
+  "record": {
+    "name": "@prisma/config",
+    "version": "6.19.3",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/@prisma/config/-/config-6.19.3.tgz",
+      "integrity": "sha512-CBPT44BjlQxEt8kiMEauji2WHTDoVBOKl7UlewXmUgBPnr/oPRZC3psci5chJnYmH0ivEIog2OU9PGWoki3DLQ=="
+    },
+    "dependencies": {
+      "c12": "3.1.0",
+      "effect": "3.21.0",
+      "empathic": "2.0.0",
+      "deepmerge-ts": "7.1.5"
+    },
+    "peerDependencies": {},
+    "peerDependenciesMeta": {},
+    "optionalDependencies": {},
+    "engines": {},
+    "exports": null,
+    "license": "Apache-2.0",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

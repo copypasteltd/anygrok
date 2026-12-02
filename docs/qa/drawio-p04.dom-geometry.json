@@ -1,0 +1,229 @@
+{
+  "page": "p04",
+  "path_segments": [
+    {
+      "d": "M 1140 220 L 1280 290 L 1140 360 L 1000 290 Z",
+      "stroke": "#d6b656",
+      "fill": "#fff2cc",
+      "transform": null
+    },
+    {
+      "d": "M 360 290 L 430 290 Q 440 290 440 295 L 440 297.5 Q 440 300 450 300 L 510.61 300",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 360 290 L 430 290 Q 440 290 440 295 L 440 297.5 Q 440 300 450 300 L 510.61 300",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 518.21 300 L 510.61 302.53 L 510.61 297.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 820 300 L 900 300 Q 910 300 910 295 L 910 292.5 Q 910 290 920 290 L 990.61 290",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 820 300 L 900 300 Q 910 300 910 295 L 910 292.5 Q 910 290 920 290 L 990.61 290",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 998.21 290 L 990.61 292.53 L 990.61 287.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1280 290 L 1470.61 290",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1280 290 L 1470.61 290",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1478.21 290 L 1470.61 292.53 L 1470.61 287.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1140 360 L 1140 420 Q 1140 430 1145 430 L 1147.5 430 Q 1150 430 1150 440 L 1150 490.61",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1140 360 L 1140 420 Q 1140 430 1145 430 L 1147.5 430 Q 1150 430 1150 440 L 1150 490.61",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1150 498.21 L 1147.47 490.61 L 1152.53 490.61 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1620 340 L 1620 490.61",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1620 340 L 1620 490.61",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1620 498.21 L 1617.47 490.61 L 1622.53 490.61 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1620 620 L 1620 790.61",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1620 620 L 1620 790.61",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1620 798.21 L 1617.47 790.61 L 1622.53 790.61 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1760 290 L 1820 290 Q 1830 290 1830 300 L 1830 845 Q 1830 855 1820 855 L 1769.39 855",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1760 290 L 1820 290 Q 1830 290 1830 300 L 1830 845 Q 1830 855 1820 855 L 1769.39 855",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1761.79 855 L 1769.39 852.47 L 1769.39 857.53 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1480 855 L 1309.39 855",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1480 855 L 1309.39 855",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1301.79 855 L 1309.39 852.47 L 1309.39 857.53 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1040 855 L 869.39 855",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1040 855 L 869.39 855",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 861.79 855 L 869.39 852.47 L 869.39 857.53 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 600 855 L 429.39 855",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 600 855 L 429.39 855",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 421.79 855 L 429.39 852.47 L 429.39 857.53 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 290 800 L 290 715 Q 290 705 295 705 L 297.5 705 Q 300 705 300 695 L 300 619.39",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 290 800 L 290 715 Q 290 705 295 705 L 297.5 705 Q 300 705 300 695 L 300 619.39",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 300 611.79 L 302.53 619.39 L 297.47 619.39 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 160 855 L 90 855 Q 80 855 80 845 L 80 740 Q 80 730 90 730 L 530 730 Q 540 730 540 720 L 540 570 Q 540 560 550 560 L 590.61 560",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 160 855 L 90 855 Q 80 855 80 845 L 80 740 Q 80 730 90 730 L 530 730 Q 540 730 540 720 L 540 570 Q 540 560 550 560 L 590.61 560",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 598.21 560 L 590.61 562.53 L 590.61 557.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    }
+  ],
+  "label_anchors": [],
+  "coverage": "actual viewer SVG paths and foreignObject anchors retained; geometric matching to XML reported separately"
+}

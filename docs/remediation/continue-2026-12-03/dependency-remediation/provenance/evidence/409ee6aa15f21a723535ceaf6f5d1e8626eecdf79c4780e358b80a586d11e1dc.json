@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:21.622Z",
+  "sourceUrl": "https://registry.npmjs.org/acorn/8.19.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:22 GMT",
+  "responseSha256": "458e6883dec9155aba1fbbe3c7d9da2cf83b9ce0cc1e5342c880d19b0e81215e",
+  "responseBytes": 1758,
+  "lockIdentity": {
+    "id": "acorn@8.19.0",
+    "name": "acorn",
+    "version": "8.19.0",
+    "integrity": "sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "acorn",
+    "version": "8.19.0",
+    "dist": {
+      "integrity": "sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==",
+      "tarball": "https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/acornjs/acorn.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

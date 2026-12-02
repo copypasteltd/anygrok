@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:37.458Z",
+  "sourceUrl": "https://registry.npmjs.org/lru-cache/5.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:38 GMT",
+  "responseSha256": "e8e483f6965e2fffe12c42709c33d1f0843e2b798f2b2b3e882ae9fc4dc3c78e",
+  "responseBytes": 2590,
+  "lockIdentity": {
+    "id": "lru-cache@5.1.1",
+    "name": "lru-cache",
+    "version": "5.1.1",
+    "integrity": "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lru-cache",
+    "version": "5.1.1",
+    "dist": {
+      "integrity": "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==",
+      "tarball": "https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/isaacs/node-lru-cache.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "extends": "../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "incremental": false,
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": false,
+    "types": [
+      "node"
+    ],
+    "baseUrl": "../../../..",
+    "paths": {
+      "@anygrok/domain": [
+        "packages/domain/src/index.ts"
+      ],
+      "@anygrok/contracts": [
+        "packages/contracts/src/index.ts"
+      ],
+      "@anygrok/db": [
+        "packages/db/src/index.ts"
+      ],
+      "@anygrok/sub2api-adapter": [
+        "packages/sub2api-adapter/src/index.ts"
+      ],
+      "@anygrok/payment-adapters": [
+        "packages/payment-adapters/src/index.ts"
+      ],
+      "@anygrok/testkit": [
+        "packages/testkit/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "../revenue.ts",
+    "../receipt-enrichment.test.ts",
+    "receipt-enrichment.ts",
+    "revenue-outcome.ts"
+  ]
+}

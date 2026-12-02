@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.500Z",
+  "sourceUrl": "https://registry.npmjs.org/effect/3.21.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:29 GMT",
+  "responseSha256": "71529db2f0207c407169a3387205165a45a0d4a493db32fd3139baecc61114c1",
+  "responseBytes": 31504,
+  "lockIdentity": {
+    "id": "effect@3.21.0",
+    "name": "effect",
+    "version": "3.21.0",
+    "integrity": "sha512-PPN80qRokCd1f015IANNhrwOnLO7GrrMQfk4/lnZRE/8j7UPWrNNjPV0uBrZutI/nHzernbW+J0hdqQysHiSnQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "effect",
+    "version": "3.21.0",
+    "dist": {
+      "integrity": "sha512-PPN80qRokCd1f015IANNhrwOnLO7GrrMQfk4/lnZRE/8j7UPWrNNjPV0uBrZutI/nHzernbW+J0hdqQysHiSnQ==",
+      "tarball": "https://registry.npmjs.org/effect/-/effect-3.21.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Effect-TS/effect.git",
+      "directory": "packages/effect"
+    },
+    "deprecated": null
+  }
+}

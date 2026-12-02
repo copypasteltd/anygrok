@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:13.894Z",
+  "sourceUrl": "https://registry.npmjs.org/%40pkgjs%2Fparseargs/0.11.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:14 GMT",
+  "responseSha256": "64401e7551c6f1d40561cea54f995b92d1ca171179869ddd317ddf326c289d0f",
+  "responseBytes": 2611,
+  "lockIdentity": {
+    "id": "@pkgjs/parseargs@0.11.0",
+    "name": "@pkgjs/parseargs",
+    "version": "0.11.0",
+    "integrity": "sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@pkgjs/parseargs",
+    "version": "0.11.0",
+    "dist": {
+      "integrity": "sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==",
+      "tarball": "https://registry.npmjs.org/@pkgjs/parseargs/-/parseargs-0.11.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/pkgjs/parseargs.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

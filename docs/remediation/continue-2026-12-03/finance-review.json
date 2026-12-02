@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "review-repair-finance",
+  "parent": "lead",
+  "startedAt": "2026-12-03T03:09:10+08:00",
+  "completedAt": "2026-12-02T19:16:10.307Z",
+  "timeBudgetMinutes": 10,
+  "mode": "independent_read_only_source_review",
+  "revision": {
+    "kind": "uncommitted_worktree",
+    "headAvailable": false,
+    "concurrentRootEdits": true,
+    "lineNumbers": "pre-fix observed source"
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "title": "Excluded or known-failed zero earning reactivated by partial consumed refund",
+      "classification": "confirmed_source_level_logical_availability_defect",
+      "status": "pre_fix_root_accepted_for_repair",
+      "primaryEvidence": [
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "lines": [
+            161,
+            168
+          ]
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "lines": [
+            260,
+            285
+          ]
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "lines": [
+            299,
+            310
+          ]
+        },
+        {
+          "path": "packages/db/src/normalized-source-validation.ts",
+          "lines": [
+            90,
+            95
+          ]
+        }
+      ],
+      "conditions": [
+        "Posted paid allocation 6; sharing_fraction 0.5, weight 1, deductions 0",
+        "Real complete failed/excluded earning has amount 0",
+        "Valid consumed-service refund 2 with original sources, reviewed parts, authorized policy and dual approvers"
+      ],
+      "trace": "approveConsumedRefund -> reverseConsumedAllocationEarnings -> applyLinkedEarningDelta -> validateFinancialSources -> VerifierPersistencePort.persist",
+      "proof": "remaining=6-2=4; corrected=4*0.5=2; old/current=0; signed_delta=+2. Consumed source branch rejects delta>=0 before prepared SQL.",
+      "impact": "Legitimate consumed refund transition is rejected by persistence. In-memory producer also invents a positive excluded earning adjustment.",
+      "counterEvidence": [
+        "Persistence fail-closed blocks the positive adjustment; no proven cash exploit",
+        "Outcome builder correctly distinguishes failed/excluded 0 from unknown null",
+        "Existing consumed tests omit excluded/failed-zero crossover"
+      ],
+      "suggestedRegression": "Actual failed attempt -> excluded 0 -> consumed refund2 approve -> persist accepted; original earning 0; no positive adjustment journal.",
+      "executed": false
+    },
+    {
+      "id": "F2",
+      "title": "First late earning after consumed reversal uses original paid base without effective correction",
+      "classification": "confirmed_source_level_accounting_sequence_defect",
+      "status": "pre_fix_root_accepted_for_repair",
+      "primaryEvidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "lines": [
+            307,
+            310
+          ]
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "lines": [
+            282,
+            285
+          ]
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "lines": [
+            150,
+            169
+          ]
+        },
+        {
+          "path": "packages/domain/src/trusted-receipt.ts",
+          "lines": [
+            25,
+            26
+          ]
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "lines": [
+            68,
+            68
+          ]
+        },
+        {
+          "path": "packages/db/src/normalized-source-validation.ts",
+          "lines": [
+            53,
+            56
+          ]
+        },
+        {
+          "path": "packages/db/src/normalized-finance-mapper.ts",
+          "lines": [
+            26,
+            26
+          ]
+        }
+      ],
+      "conditions": [
+        "Posted paid allocation 6, no known earnings yet or amount=null",
+        "Valid consumed refund2 approved and same original cash refund confirmed",
+        "Later valid succeeded attempt and revenue_basis arrives before source proofs expire"
+      ],
+      "trace": "approveConsumedRefund -> reverseConsumedAllocationEarnings (no earning to adjust) -> later receipt/replay -> buildRevenue -> successful-attempt source gate -> earning mapper",
+      "proof": "Prior consumed_paid_reversal=2; later buildRevenue takes mirror.eligible_paid=6 and posts 6*0.5=3 instead of effective (6-2)*0.5=2, with no additive -1.",
+      "impact": "New late accrual lacks existing consumed-refund responsibility; visible TS source gate and mapper do not repair it.",
+      "counterEvidence": [
+        "If earning already exists before refund, existing producer adds linked negative delta",
+        "Fresh-send snapshot protects changes before first dispatch, so counterexample puts late earning after refund confirmation",
+        "Real PostgreSQL stored-procedure acceptance and cash effect not validated"
+      ],
+      "suggestedRegression": "None/pending earning -> consumed refund2 confirmed -> late complete success+basis -> effective 2, immutable historical paid source, idempotent replay, no duplicate correction.",
+      "executed": false
+    }
+  ],
+  "sourceOnlyLimits": {
+    "executedTargetCode": false,
+    "ranIndependentTests": false,
+    "ranBuild": false,
+    "usedNetwork": false,
+    "usedPostgres": false,
+    "usedCash": false,
+    "usedVirtualization": false,
+    "installedDependencies": false,
+    "sourceOrTestEdits": false,
+    "rootReportedTestPassesAreIndependentCertification": false,
+    "notReviewed": "Root changes after the reported pre-fix observations; final real PostgreSQL and cash behavior"
+  },
+  "scope": [
+    "outcome/metering predicates",
+    "consumed refund producer and claim",
+    "consumed_refund_control and financial_adjustment source branches",
+    "payment_claim independent source hook",
+    "VerifierPersistencePort gate",
+    "actual new tests and true-producer fixtures"
+  ],
+  "preservedInvariants": [
+    "Consumed service refund does not native-subtract unrelated remaining credit",
+    "Exact original payment, parts, money and two independent approvers",
+    "Paid earnings/settlement/payout history immutable; adjustments additive",
+    "Unknown retains same original query/fence and is not success",
+    "Fresh payment claim reloads independent registry authority; sent recovery is query-only",
+    "Failed/excluded zero remains zero; unknown stays null",
+    "No newly inferred gross absolute refund cap or new financial policy"
+  ],
+  "handoff": {
+    "rootAcceptedBoth": true,
+    "rootResponsibleForRepairsAndRetest": true,
+    "reviewStatus": "complete_pre_fix_findings_only"
+  },
+  "artifacts": [
+    "docs/remediation/continue-2026-12-03/finance-review.md",
+    "docs/remediation/continue-2026-12-03/finance-review.json"
+  ]
+}

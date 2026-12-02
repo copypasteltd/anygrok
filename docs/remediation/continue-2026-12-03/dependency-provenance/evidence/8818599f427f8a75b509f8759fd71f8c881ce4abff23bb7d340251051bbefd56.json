@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:45.266Z",
+  "sourceUrl": "https://registry.npmjs.org/type-check/0.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:46 GMT",
+  "responseSha256": "5676142c4c054a67408c1f9316de96f973003c9e79d51d005d0ca24037785a30",
+  "responseBytes": 2452,
+  "lockIdentity": {
+    "id": "type-check@0.4.0",
+    "name": "type-check",
+    "version": "0.4.0",
+    "integrity": "sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "type-check",
+    "version": "0.4.0",
+    "dist": {
+      "integrity": "sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==",
+      "tarball": "https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/gkz/type-check.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

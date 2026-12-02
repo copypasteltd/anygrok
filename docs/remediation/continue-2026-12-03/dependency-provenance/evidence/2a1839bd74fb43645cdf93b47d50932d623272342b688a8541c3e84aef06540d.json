@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:19.057Z",
+  "sourceUrl": "https://registry.npmjs.org/%40simplewebauthn%2Fbrowser/13.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:19 GMT",
+  "responseSha256": "7a72c1798a539680c825739c1e9bbb80eea19483d5941c7bc1f3c8106ef226a6",
+  "responseBytes": 2024,
+  "lockIdentity": {
+    "id": "@simplewebauthn/browser@13.3.0",
+    "name": "@simplewebauthn/browser",
+    "version": "13.3.0",
+    "integrity": "sha512-BE/UWv6FOToAdVk0EokzkqQQDOWtNydYlY6+OrmiZ5SCNmb41VehttboTetUM3T/fr6EAFYVXjz4My2wg230rQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@simplewebauthn/browser",
+    "version": "13.3.0",
+    "dist": {
+      "integrity": "sha512-BE/UWv6FOToAdVk0EokzkqQQDOWtNydYlY6+OrmiZ5SCNmb41VehttboTetUM3T/fr6EAFYVXjz4My2wg230rQ==",
+      "tarball": "https://registry.npmjs.org/@simplewebauthn/browser/-/browser-13.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/MasterKale/SimpleWebAuthn.git",
+      "directory": "packages/browser"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:32.538Z",
+  "sourceUrl": "https://registry.npmjs.org/import-fresh/3.3.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:33 GMT",
+  "responseSha256": "366ee44119b7f50ea7cabf323f5cc7cef73debc8782c3b3f0e550bbac1a787ab",
+  "responseBytes": 1831,
+  "lockIdentity": {
+    "id": "import-fresh@3.3.1",
+    "name": "import-fresh",
+    "version": "3.3.1",
+    "integrity": "sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "import-fresh",
+    "version": "3.3.1",
+    "dist": {
+      "integrity": "sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==",
+      "tarball": "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/import-fresh.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

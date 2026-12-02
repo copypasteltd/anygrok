@@ -1,0 +1,351 @@
+{
+  "page": "p02",
+  "status": "verified-renderer-paths",
+  "expected_edges": 7,
+  "matched_edges": 7,
+  "matches": [
+    {
+      "edge": "p02_e1",
+      "source": "p02_identity",
+      "target": "p02_user",
+      "path": "M 460 315 L 730 315",
+      "endpoint_distance_sum": 0.0
+    },
+    {
+      "edge": "p02_e2",
+      "source": "p02_user",
+      "target": "p02_consumer",
+      "path": "M 805 370 L 805 430 Q 805 440 795 440 L 420 440 Q 410 440 410 450 L 410 510.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p02_e3",
+      "source": "p02_user",
+      "target": "p02_supplier",
+      "path": "M 955 370 L 955 430 Q 955 440 965 440 L 1290 440 Q 1300 440 1300 450 L 1300 510.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p02_e4",
+      "source": "p02_consumer",
+      "target": "p02_downuser",
+      "path": "M 410 630 L 410 770.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p02_e5",
+      "source": "p02_downuser",
+      "target": "p02_key",
+      "path": "M 410 890 L 410 1020",
+      "endpoint_distance_sum": 0.0
+    },
+    {
+      "edge": "p02_e6",
+      "source": "p02_supplier",
+      "target": "p02_supply",
+      "path": "M 1300 630 L 1300 780",
+      "endpoint_distance_sum": 0.0
+    },
+    {
+      "edge": "p02_e7",
+      "source": "p02_supply",
+      "target": "p02_upaccount",
+      "path": "M 1300 890 L 1300 1010.61",
+      "endpoint_distance_sum": 9.39
+    }
+  ],
+  "unmatched": [],
+  "axis_aligned_through_unrelated_vertex": [],
+  "svg_text_anchors": [
+    {
+      "text": "X Identity",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(310,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "provider + stable subject",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(310,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "平台 User",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(880,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "一个人可同时消费 + 供给",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(880,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "Consumer 主体",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(410,552.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "MVP 个人 / 后续组织",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(410,552.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "Supplier Profile",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1300,552.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "合同 / 受益人 / 身份核验",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1300,552.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "Sub2API user",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(410,812.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "下游消费余额 / Key 归属",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(410,812.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "Supply Account",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1300,812.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "稳定资源身份 / 归属版本",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1300,812.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "API Key 引用",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(410,1052.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "1 个 user 可有多个 Key",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(410,1052.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "Sub2API account",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1300,1052.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "上游凭证 / 调度状态",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1300,1052.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    }
+  ],
+  "foreignObject_anchors": [],
+  "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+}

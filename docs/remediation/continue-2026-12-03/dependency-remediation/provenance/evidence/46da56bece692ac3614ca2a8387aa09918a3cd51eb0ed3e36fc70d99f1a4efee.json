@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:45.260Z",
+  "sourceUrl": "https://registry.npmjs.org/secure-json-parse/4.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:46 GMT",
+  "responseSha256": "c0a937220a5b12e20fbc46d437a03e6cd52473345daf6c56b0c46516ec30de07",
+  "responseBytes": 3059,
+  "lockIdentity": {
+    "id": "secure-json-parse@4.1.1",
+    "name": "secure-json-parse",
+    "version": "4.1.1",
+    "integrity": "sha512-lnd81MQEZKjhW/Gd2TQqdd4XP6QYNdDW/EP+I7nTrFHP9y2LmaGPIHk9xsnzcOiEr1c39c/e84xFgGviQKBTRw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "secure-json-parse",
+    "version": "4.1.1",
+    "dist": {
+      "integrity": "sha512-lnd81MQEZKjhW/Gd2TQqdd4XP6QYNdDW/EP+I7nTrFHP9y2LmaGPIHk9xsnzcOiEr1c39c/e84xFgGviQKBTRw==",
+      "tarball": "https://registry.npmjs.org/secure-json-parse/-/secure-json-parse-4.1.1.tgz"
+    },
+    "license": "BSD-3-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/secure-json-parse.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

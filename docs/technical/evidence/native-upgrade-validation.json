@@ -1,0 +1,26 @@
+{
+  "version": "draft v0.3",
+  "file": "technical/09-deployment-upgrade-and-runbooks.md",
+  "staticChecks": {
+    "lines": 360,
+    "jsonExamples": 1,
+    "runbooks": 10,
+    "upgradeAcceptance": 12,
+    "nativeRules": 5,
+    "uniqueIds": true,
+    "fencesComplete": true,
+    "issues": []
+  },
+  "sourceCount": 12,
+  "runtimeTests": "NOT_RUN",
+  "localDockerWslUsed": false,
+  "browserUsed": false,
+  "deploymentExecuted": false,
+  "limitations": [
+    "Production host/candidate digest/version/assets not selected or tested",
+    "Native API precision and billing/usage completeness verified by sibling audit, integration tests not run",
+    "No signing/authenticity proof inferred from SHA alone"
+  ],
+  "installerAudit": "native-upgrade-installer-audit.md",
+  "installerSummary": "Default upgrade resolves latest; explicit tag install exists; checksum comparison attempted but checksum acquisition failure is warning, not forced authentication."
+}

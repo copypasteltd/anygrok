@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:44.407Z",
+  "sourceUrl": "https://registry.npmjs.org/redis-errors/1.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:45 GMT",
+  "responseSha256": "7ef3160f55f21c2b79d0e8fb64b6a411298aa082f53e27d232fddf0f611dfdcc",
+  "responseBytes": 1781,
+  "lockIdentity": {
+    "id": "redis-errors@1.2.0",
+    "name": "redis-errors",
+    "version": "1.2.0",
+    "integrity": "sha512-1qny3OExCf0UvUV/5wpYKf2YwPcOqXzkwKKSmKHiE6ZMQs5heeE/c8eXK+PNllPvmjgAbfnsbpkGZWy8cBpn9w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "redis-errors",
+    "version": "1.2.0",
+    "dist": {
+      "integrity": "sha512-1qny3OExCf0UvUV/5wpYKf2YwPcOqXzkwKKSmKHiE6ZMQs5heeE/c8eXK+PNllPvmjgAbfnsbpkGZWy8cBpn9w==",
+      "tarball": "https://registry.npmjs.org/redis-errors/-/redis-errors-1.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/NodeRedis/redis-errors.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

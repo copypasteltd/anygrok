@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "AnyGrok 总体职责与调用通路 · 拟建 v0.2",
+    "locale": "zh-CN",
+    "output": "docs/diagrams/archify/architecture-20261202-042029/anygrok-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    {
+      "id": "portal",
+      "type": "frontend",
+      "label": "官网与控制台",
+      "sublabel": "React + Vite",
+      "pos": [
+        40,
+        40
+      ],
+      "size": [
+        170,
+        76
+      ]
+    },
+    {
+      "id": "control",
+      "type": "backend",
+      "label": "业务控制面",
+      "sublabel": "NestJS · 身份 / 资金 / 供给",
+      "pos": [
+        370,
+        40
+      ],
+      "size": [
+        200,
+        90
+      ]
+    },
+    {
+      "id": "adapter",
+      "type": "backend",
+      "label": "中台适配层",
+      "sublabel": "受限管理 / 契约隔离",
+      "pos": [
+        720,
+        40
+      ],
+      "size": [
+        180,
+        76
+      ]
+    },
+    {
+      "id": "identity",
+      "type": "external",
+      "label": "X 身份服务",
+      "sublabel": "仅确认平台身份",
+      "pos": [
+        40,
+        230
+      ],
+      "size": [
+        170,
+        76
+      ]
+    },
+    {
+      "id": "businessdb",
+      "type": "database",
+      "label": "业务账本与归属",
+      "sublabel": "PostgreSQL · 不可变分录",
+      "pos": [
+        370,
+        230
+      ],
+      "size": [
+        200,
+        76
+      ]
+    },
+    {
+      "id": "client",
+      "type": "external",
+      "label": "消费者应用",
+      "sublabel": "独立 API Key",
+      "pos": [
+        40,
+        450
+      ],
+      "size": [
+        170,
+        76
+      ]
+    },
+    {
+      "id": "edge",
+      "type": "cloud",
+      "label": "公开 API 入口",
+      "sublabel": "TLS / 基础限流 / 反代",
+      "pos": [
+        370,
+        450
+      ],
+      "size": [
+        200,
+        76
+      ]
+    },
+    {
+      "id": "gateway",
+      "type": "backend",
+      "label": "Sub2API 内核",
+      "sublabel": "鉴权 / 路由 / 计量 / 扣费",
+      "pos": [
+        720,
+        450
+      ],
+      "size": [
+        180,
+        90
+      ]
+    },
+    {
+      "id": "upstream",
+      "type": "external",
+      "label": "Grok 合格资源",
+      "sublabel": "许可与权益核验后入池",
+      "pos": [
+        1050,
+        450
+      ],
+      "size": [
+        180,
+        90
+      ]
+    },
+    {
+      "id": "gatewaydb",
+      "type": "database",
+      "label": "内核数据与缓存",
+      "sublabel": "独立权限 / 保护凭证",
+      "pos": [
+        720,
+        650
+      ],
+      "size": [
+        180,
+        76
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "portal-control",
+      "from": "portal",
+      "to": "control",
+      "label": "会话 API",
+      "variant": "emphasis"
+    },
+    {
+      "id": "x-control",
+      "from": "identity",
+      "to": "control",
+      "label": "OAuth",
+      "variant": "security"
+    },
+    {
+      "id": "control-ledger",
+      "from": "control",
+      "to": "businessdb",
+      "label": "事务",
+      "variant": "default"
+    },
+    {
+      "id": "control-adapter",
+      "from": "control",
+      "to": "adapter",
+      "label": "业务指令"
+    },
+    {
+      "id": "adapter-gateway",
+      "from": "adapter",
+      "to": "gateway",
+      "label": "管理 API",
+      "variant": "security"
+    },
+    {
+      "id": "client-edge",
+      "from": "client",
+      "to": "edge",
+      "label": "推理 API",
+      "variant": "emphasis"
+    },
+    {
+      "id": "edge-gateway",
+      "from": "edge",
+      "to": "gateway",
+      "label": "请求",
+      "variant": "emphasis"
+    },
+    {
+      "id": "gateway-grok",
+      "from": "gateway",
+      "to": "upstream",
+      "label": "获准调用",
+      "variant": "emphasis"
+    },
+    {
+      "id": "gateway-db",
+      "from": "gateway",
+      "to": "gatewaydb",
+      "label": "计量与状态"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "拟建系统，不是部署现状",
+      "items": [
+        "面向需求评审，React / TS 业务层与 Go 内核独立。",
+        "支付回调、异步摄取及结算分支详见资金流图与可编辑图册。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "只有一个运行时扣款者",
+      "items": [
+        "Sub2API 执行调用扣费；AnyGrok 镜像凭证并管理现金、收益与出款。",
+        "平台 user、下游 user 与上游 account 显式映射，不能混用。"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "上线前置条件",
+      "items": [
+        "X 登录不等于 Grok 授权；供给池化和商业转售许可待确认。",
+        "上游历史隐私、额度来源和硬余额语义必须验证；本地不调度虚拟化环境。"
+      ]
+    }
+  ]
+}

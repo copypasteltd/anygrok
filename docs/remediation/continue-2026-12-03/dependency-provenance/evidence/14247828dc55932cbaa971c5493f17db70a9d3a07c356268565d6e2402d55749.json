@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:03.549Z",
+  "sourceUrl": "https://registry.npmjs.org/%40ampproject%2Fremapping/2.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:04 GMT",
+  "responseSha256": "855871cfaff5625a0550038148e8b9e3192fcb6f3083e762abfb4cda58809b4d",
+  "responseBytes": 2936,
+  "lockIdentity": {
+    "id": "@ampproject/remapping@2.3.0",
+    "name": "@ampproject/remapping",
+    "version": "2.3.0",
+    "integrity": "sha512-30iZtAPgz+LTIYoeivqYo853f02jBYSd5uGnGpkFV0M3xOt9aN73erkgYAmZU43x4VfqcnLxW9Kpg3R5LC4YYw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@ampproject/remapping",
+    "version": "2.3.0",
+    "dist": {
+      "integrity": "sha512-30iZtAPgz+LTIYoeivqYo853f02jBYSd5uGnGpkFV0M3xOt9aN73erkgYAmZU43x4VfqcnLxW9Kpg3R5LC4YYw==",
+      "tarball": "https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.3.0.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/ampproject/remapping.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,16 @@
+✔ exact patched toolchain pins, Prisma 6 and bounded CLI remain aligned (17.3577ms)
+✔ Prisma-resolved deepmerge named export preserves normal nested merges without mutation (3.9546ms)
+✔ patched deepmerge and deepmergeInto handle recursive pairs without stack exhaustion (1.9449ms)
+✔ installed Prisma loadConfigFromFile uses c12 merge and preserves schema/migration config (3439.111ms)
+✔ installed Prisma rejects malformed config and retains experimental feature guards (1177.3388ms)
+✔ patched Effect TemplateLiteral validates normal inputs and bounded ambiguous negative input (2.5601ms)
+✔ existing hookform Zod resolver accepts decimal strings and rejects unsupported amount forms (73.3116ms)
+✔ provenance outputDir rejects arbitrary output before any write or fetch (1.7377ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5014.7296

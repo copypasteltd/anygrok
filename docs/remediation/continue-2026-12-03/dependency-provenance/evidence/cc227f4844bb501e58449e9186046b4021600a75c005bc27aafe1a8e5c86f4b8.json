@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:32.038Z",
+  "sourceUrl": "https://registry.npmjs.org/globals/14.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "60d33329bd138ecb384370a5c5c81ccac1acf298bec5badf9c233790ac87102f",
+  "responseBytes": 2158,
+  "lockIdentity": {
+    "id": "globals@14.0.0",
+    "name": "globals",
+    "version": "14.0.0",
+    "integrity": "sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "globals",
+    "version": "14.0.0",
+    "dist": {
+      "integrity": "sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==",
+      "tarball": "https://registry.npmjs.org/globals/-/globals-14.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/globals.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

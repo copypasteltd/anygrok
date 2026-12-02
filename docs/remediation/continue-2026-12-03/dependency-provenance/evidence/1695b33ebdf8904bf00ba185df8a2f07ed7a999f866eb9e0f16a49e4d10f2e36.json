@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:47.039Z",
+  "sourceUrl": "https://registry.npmjs.org/wrap-ansi/8.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:47 GMT",
+  "responseSha256": "8ad58bc42f12fee84dbe05e4eda8f0f440d566de528940a0e4083c3c025e35cb",
+  "responseBytes": 2987,
+  "lockIdentity": {
+    "id": "wrap-ansi@8.1.0",
+    "name": "wrap-ansi",
+    "version": "8.1.0",
+    "integrity": "sha512-si7QWI6zUMq56bESFvagtmzMdGOtoxfR+Sez11Mobfc7tm+VkUckk9bW2UeffTGVUbOksxmSw0AA2gs8g71NCQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "wrap-ansi",
+    "version": "8.1.0",
+    "dist": {
+      "integrity": "sha512-si7QWI6zUMq56bESFvagtmzMdGOtoxfR+Sez11Mobfc7tm+VkUckk9bW2UeffTGVUbOksxmSw0AA2gs8g71NCQ==",
+      "tarball": "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-8.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/chalk/wrap-ansi.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

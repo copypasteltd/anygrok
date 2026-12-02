@@ -1,0 +1,554 @@
+{
+  "atlas": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\drawio\\anygrok-logic-atlas.drawio",
+  "assertions": [
+    {
+      "check": "Page p01 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p01 draft status explicit",
+      "passed": true,
+      "evidence": "p01_status"
+    },
+    {
+      "check": "Concept ER explicit non-physical",
+      "passed": true,
+      "evidence": "p02_disclaimer"
+    },
+    {
+      "check": "ER consumer -> downuser",
+      "passed": true,
+      "evidence": [
+        "p02_consumer",
+        "p02_downuser"
+      ]
+    },
+    {
+      "check": "ER downuser -> key",
+      "passed": true,
+      "evidence": [
+        "p02_downuser",
+        "p02_key"
+      ]
+    },
+    {
+      "check": "ER supplier -> supply",
+      "passed": true,
+      "evidence": [
+        "p02_supplier",
+        "p02_supply"
+      ]
+    },
+    {
+      "check": "ER supply -> upaccount",
+      "passed": true,
+      "evidence": [
+        "p02_supply",
+        "p02_upaccount"
+      ]
+    },
+    {
+      "check": "Page p02 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p02 draft status explicit",
+      "passed": true,
+      "evidence": "p02_status"
+    },
+    {
+      "check": "OAuth qualification gate before application",
+      "passed": true,
+      "evidence": "p03_gate"
+    },
+    {
+      "check": "Quarantined before review",
+      "passed": true,
+      "evidence": "p03_isolated"
+    },
+    {
+      "check": "Page p03 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p03 draft status explicit",
+      "passed": true,
+      "evidence": "p03_status"
+    },
+    {
+      "check": "Supply lifecycle approval -> active",
+      "passed": true,
+      "evidence": [
+        "p04_approval",
+        "p04_active"
+      ]
+    },
+    {
+      "check": "Supply lifecycle approval -> denied",
+      "passed": true,
+      "evidence": [
+        "p04_approval",
+        "p04_denied"
+      ]
+    },
+    {
+      "check": "Supply lifecycle halt -> drain",
+      "passed": true,
+      "evidence": [
+        "p04_halt",
+        "p04_drain"
+      ]
+    },
+    {
+      "check": "Supply lifecycle drain -> revoke",
+      "passed": true,
+      "evidence": [
+        "p04_drain",
+        "p04_revoke"
+      ]
+    },
+    {
+      "check": "Supply lifecycle revoke -> done",
+      "passed": true,
+      "evidence": [
+        "p04_revoke",
+        "p04_done"
+      ]
+    },
+    {
+      "check": "Supply lifecycle revoke -> unknown",
+      "passed": true,
+      "evidence": [
+        "p04_revoke",
+        "p04_unknown"
+      ]
+    },
+    {
+      "check": "Quarantined account non-schedulable",
+      "passed": true,
+      "evidence": "p04_isolated"
+    },
+    {
+      "check": "Page p04 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p04 draft status explicit",
+      "passed": true,
+      "evidence": "p04_status"
+    },
+    {
+      "check": "Payment has 12 ordered messages",
+      "passed": true,
+      "evidence": [
+        "p05_m0",
+        "p05_m1",
+        "p05_m2",
+        "p05_m3",
+        "p05_m4",
+        "p05_m5",
+        "p05_m6",
+        "p05_m7",
+        "p05_m8",
+        "p05_m9",
+        "p05_m10",
+        "p05_m11"
+      ]
+    },
+    {
+      "check": "Payment credit uses fixed idempotency key",
+      "passed": true,
+      "evidence": "p05_m8"
+    },
+    {
+      "check": "Page p05 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p05 draft status explicit",
+      "passed": true,
+      "evidence": "p05_status"
+    },
+    {
+      "check": "Only final debit executor is Sub2API",
+      "passed": true,
+      "evidence": "p06_debit"
+    },
+    {
+      "check": "Actual attempts distinguish A and B",
+      "passed": true,
+      "evidence": [
+        "p06_a",
+        "p06_b",
+        "p06_request"
+      ]
+    },
+    {
+      "check": "Page p06 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p06 draft status explicit",
+      "passed": true,
+      "evidence": "p06_status"
+    },
+    {
+      "check": "Earning gate has excluded and qualified branches",
+      "passed": true,
+      "evidence": "p07_gate"
+    },
+    {
+      "check": "Page p07 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p07 draft status explicit",
+      "passed": true,
+      "evidence": "p07_status"
+    },
+    {
+      "check": "Weekly settlement separates reserve and release",
+      "passed": true,
+      "evidence": "p08_risk"
+    },
+    {
+      "check": "Page p08 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p08 draft status explicit",
+      "passed": true,
+      "evidence": "p08_status"
+    },
+    {
+      "check": "result_unknown queries original payout",
+      "passed": true,
+      "evidence": "p09_unknown"
+    },
+    {
+      "check": "unknown does not directly release/pay",
+      "passed": true,
+      "evidence": "p09_unknown"
+    },
+    {
+      "check": "still unknown keeps reservation",
+      "passed": true,
+      "evidence": "p09_decision"
+    },
+    {
+      "check": "recharge principal excluded from withdrawable",
+      "passed": true,
+      "evidence": "p09_available"
+    },
+    {
+      "check": "Page p09 references and owners valid",
+      "passed": true,
+      "evidence": "all parents, endpoints, objects and source ranges resolve"
+    },
+    {
+      "check": "Page p09 draft status explicit",
+      "passed": true,
+      "evidence": "p09_status"
+    }
+  ],
+  "assertions_passed": 42,
+  "assertions_total": 42,
+  "issues": [],
+  "pages": [
+    {
+      "page": "p01",
+      "nodes": 11,
+      "edges": 11,
+      "cells": 33,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p02",
+      "nodes": 8,
+      "edges": 7,
+      "cells": 23,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p03",
+      "nodes": 8,
+      "edges": 8,
+      "cells": 23,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p04",
+      "nodes": 12,
+      "edges": 12,
+      "cells": 31,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p05",
+      "nodes": 5,
+      "edges": 12,
+      "cells": 23,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p06",
+      "nodes": 9,
+      "edges": 9,
+      "cells": 25,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p07",
+      "nodes": 8,
+      "edges": 7,
+      "cells": 22,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p08",
+      "nodes": 8,
+      "edges": 9,
+      "cells": 24,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    },
+    {
+      "page": "p09",
+      "nodes": 11,
+      "edges": 11,
+      "cells": 29,
+      "reference_defects": [],
+      "business_nodes_below_15_or_automatic": true
+    }
+  ],
+  "structural_exit": 0,
+  "structure_score_output": [
+    "0 error(s), 0 warning(s)",
+    "score: 0 (0 through-vertex, 0 crossings, 0 overlaps)"
+  ],
+  "renderer": [
+    {
+      "page": "p01",
+      "source_sha256": "f1487826bcb7d327d987f45d30fd65908acd9894c3363d32e49046ed314a9124",
+      "exit_code": 0,
+      "duration_s": 59.7,
+      "dom_bytes": 60136,
+      "dom_svg_count": 1,
+      "dom_path_count": 53,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 184277,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 53,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p02",
+      "source_sha256": "8f11330ece9c6809e11d920f2fa111daf471db1eff31b746fc6c0a2294eeef29",
+      "exit_code": 0,
+      "duration_s": 10.6,
+      "dom_bytes": 47348,
+      "dom_svg_count": 1,
+      "dom_path_count": 30,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 320223,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 30,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p03",
+      "source_sha256": "0ab57f216ed38776720fa7c6adf44bd83885cbb41180c60539f732bdc5c85bb6",
+      "exit_code": 1,
+      "duration_s": 98.5,
+      "dom_bytes": 45751,
+      "dom_svg_count": 1,
+      "dom_path_count": 25,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 247692,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "owned PID tree terminated after bounded rendering window",
+      "automatic_visual_repairs": 1,
+      "viewer_paths": 25,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p04",
+      "source_sha256": "cfcde54d0f4ae3cd30e35c4c66ebb221e194ef5ab986eaea1370ad4e6867f15c",
+      "exit_code": 0,
+      "duration_s": 14.4,
+      "dom_bytes": 55173,
+      "dom_svg_count": 1,
+      "dom_path_count": 37,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 356547,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 37,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p05",
+      "source_sha256": "e4e4730f4d2a1cc023fc6ed6a5af6db206815b5b34952859bbc74e857f167bc6",
+      "exit_code": 0,
+      "duration_s": 12.8,
+      "dom_bytes": 52924,
+      "dom_svg_count": 1,
+      "dom_path_count": 52,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 38468,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 52,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p06",
+      "source_sha256": "b7beb4e89ccfde3a166b863dd719bb52674b6f94069772bc7a0e6f5900b7fce4",
+      "exit_code": 0,
+      "duration_s": 14.0,
+      "dom_bytes": 48097,
+      "dom_svg_count": 1,
+      "dom_path_count": 27,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 283180,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 27,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p07",
+      "source_sha256": "47172c6ea7fa248596ae8ec1d07b3f5c72c7e08f3a69c7034fef654a56d89d6d",
+      "exit_code": 0,
+      "duration_s": 11.3,
+      "dom_bytes": 44483,
+      "dom_svg_count": 1,
+      "dom_path_count": 22,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 319104,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 22,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p08",
+      "source_sha256": "83f70c37483339cde3c314bd958dbd0e17c44695405c84ab74e9d78d8a9024bf",
+      "exit_code": 0,
+      "duration_s": 13.5,
+      "dom_bytes": 47934,
+      "dom_svg_count": 1,
+      "dom_path_count": 28,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 336447,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 28,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    },
+    {
+      "page": "p09",
+      "source_sha256": "69ba41a186d0cf32c3b0490db5965da26aed9053487ce48cd70352aa9bd7bf45",
+      "exit_code": 0,
+      "duration_s": 63.1,
+      "dom_bytes": 53209,
+      "dom_svg_count": 1,
+      "dom_path_count": 35,
+      "png_exists": true,
+      "dimensions": [
+        2200,
+        1600
+      ],
+      "palette_pixels": 344638,
+      "render_gate_passed": true,
+      "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+      "cleanup": "natural exit",
+      "automatic_visual_repairs": 0,
+      "viewer_paths": 35,
+      "viewer_labels": 0,
+      "png_embedded_xml": false,
+      "png_format": "PNG"
+    }
+  ],
+  "authority": "declared draft semantic checks, not deployment or security proof"
+}

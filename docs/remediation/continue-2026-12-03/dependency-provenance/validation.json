@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "anygrok.provenance-validation.v1",
+  "capturedAt": "2026-12-02T22:14:37.272Z",
+  "hostTimeZone": "Asia/Taipei",
+  "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+  "commands": [
+    {
+      "command": "node --test scripts/tests/dependency-provenance.test.mjs",
+      "exitCode": 0,
+      "stdout": "✔ actual lock parser plus graph retain exact package/version/integrity and direct/transitive edges (10.474ms)\n✔ registry accepts only exact scoped/unscoped identity, canonical resolved tarball and lock SRI (1.0121ms)\n✔ restart reuses good evidence and retries only failed registry records (61.2603ms)\n✔ restart rejects corrupt or digest-valid wrong-identity evidence and preserves other good records (78.8598ms)\n✔ SBOM hook is offline, exact-lock-bound and never creates installed metadata (268.3158ms)\n✔ bounded concurrency and sanitized metadata failures leave rejected records unknown (46.3529ms)\n✔ offline cache absence remains unknown without invoking request function (175.5145ms)\n✔ integrity-rejected evidence exposes no license and only the rejected record is resumed (19.1408ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 914.2191\n",
+      "stderr": ""
+    }
+  ],
+  "sbomApi": {
+    "export": "loadVerifiedMetadata(root,outputDir)",
+    "status": "VERIFIED_REGISTRY_DECLARATIONS_NOT_LEGAL_APPROVAL",
+    "verifiedMetadata": 533,
+    "missingMetadata": []
+  },
+  "files": [
+    {
+      "path": "scripts/dependency-provenance.mjs",
+      "sha256": "687dc101f0ebb9bd829b24802f5cbaa23ccf3cfc11423fe7b845fd52b928191d"
+    },
+    {
+      "path": "scripts/tests/dependency-provenance.test.mjs",
+      "sha256": "5335d77c4ad82d2b419c69ac5bd50f5b67551d73206e132f407b82b35e2d2f75"
+    }
+  ],
+  "networkCollection": {
+    "command": "node scripts/dependency-provenance.mjs",
+    "jobId": "bash-cf196983648e438c",
+    "exitCode": 0,
+    "startedAt": "2026-12-02T22:08:02.322Z",
+    "completedAt": "2026-12-02T22:08:51.736Z",
+    "registryRequests": 533,
+    "osvBatchRequests": 6,
+    "osvCurrentAdvisoryRequests": 9,
+    "registryFailures": 0,
+    "advisoryFailures": 0,
+    "allJobsCollected": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:05.712Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Fandroid-x64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:06 GMT",
+  "responseSha256": "5996def04ce9f7fba8da118f8bfabb718b41b0bd463b4805ca28fcd188806344",
+  "responseBytes": 1771,
+  "lockIdentity": {
+    "id": "@esbuild/android-x64@0.28.2",
+    "name": "@esbuild/android-x64",
+    "version": "0.28.2",
+    "integrity": "sha512-O387ite7SzUyCcy3JQX4P4bLtEA7bLLkx+esve5JHnyYfNTxcVpXZo9jhdB0lTKN44gztELTdU7nS8Nr16Fs1Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/android-x64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-O387ite7SzUyCcy3JQX4P4bLtEA7bLLkx+esve5JHnyYfNTxcVpXZo9jhdB0lTKN44gztELTdU7nS8Nr16Fs1Q==",
+      "tarball": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:22.725Z",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Frunner/3.2.7",
+  "responseDate": "Wed, 02 Dec 2026 22:08:23 GMT",
+  "responseSha256": "ccf6f40886d785c492fe7a11578c66a0fcbffdeb71a047347e99d1cf51cd9c16",
+  "responseBytes": 2251,
+  "lockIdentity": {
+    "id": "@vitest/runner@3.2.7",
+    "name": "@vitest/runner",
+    "version": "3.2.7",
+    "integrity": "sha512-sB9y4ovltoQP+WaUPwmSxO9WIg9Ig694Di5PalVPsYHklAdE027mehpWF2SQSVq+k6sFgaivbTjTJwZLSHbedA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@vitest/runner",
+    "version": "3.2.7",
+    "dist": {
+      "integrity": "sha512-sB9y4ovltoQP+WaUPwmSxO9WIg9Ig694Di5PalVPsYHklAdE027mehpWF2SQSVq+k6sFgaivbTjTJwZLSHbedA==",
+      "tarball": "https://registry.npmjs.org/@vitest/runner/-/runner-3.2.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "directory": "packages/runner"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:15.153Z",
+  "sourceUrl": "https://registry.npmjs.org/%40radix-ui%2Fprimitive/1.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:16 GMT",
+  "responseSha256": "085ad5b6a32012bd562f7713d059a41cc08df0cea4a4d2372395147cb84dda7c",
+  "responseBytes": 3023,
+  "lockIdentity": {
+    "id": "@radix-ui/primitive@1.2.0",
+    "name": "@radix-ui/primitive",
+    "version": "1.2.0",
+    "integrity": "sha512-KABY+VMIRPJL+Vyzv/335FEhXXD/xDv8BMb1kl48/aXJZMH0LtHCTx5ga5RnxaEP3nZHtmTLf1P9vanmFX46bw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@radix-ui/primitive",
+    "version": "1.2.0",
+    "dist": {
+      "integrity": "sha512-KABY+VMIRPJL+Vyzv/335FEhXXD/xDv8BMb1kl48/aXJZMH0LtHCTx5ga5RnxaEP3nZHtmTLf1P9vanmFX46bw==",
+      "tarball": "https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/radix-ui/primitives.git",
+      "directory": "packages/core/primitive"
+    },
+    "deprecated": null
+  }
+}

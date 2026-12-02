@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "anygrok.remote-ci-evidence.v1",
+  "capturedAt": "2026-12-02T22:08:48.710Z",
+  "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+  "status": "NOT_CONFIGURED",
+  "head": {
+    "exitCode": 128,
+    "commit": null,
+    "diagnostic": "fatal: Needed a single revision"
+  },
+  "remotes": {
+    "exitCode": 0,
+    "count": 0,
+    "names": []
+  },
+  "remoteCi": "NOT_RUN; no local commit and/or remote is configured. No remote write, push or CI action attempted."
+}

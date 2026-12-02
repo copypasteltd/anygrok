@@ -1,0 +1,32 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/contracts"
+    },
+    {
+      "path": "./packages/domain"
+    },
+    {
+      "path": "./packages/db"
+    },
+    {
+      "path": "./packages/sub2api-adapter"
+    },
+    {
+      "path": "./packages/payment-adapters"
+    },
+    {
+      "path": "./packages/ui"
+    },
+    {
+      "path": "./packages/testkit"
+    },
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./apps/worker"
+    }
+  ]
+}

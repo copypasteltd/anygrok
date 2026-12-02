@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:38.402Z",
+  "sourceUrl": "https://registry.npmjs.org/make-dir/4.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:39 GMT",
+  "responseSha256": "e9105701857fa2205f5875aa84c9545f8ad1baa1bb67c1fcb8c4a3d154da893c",
+  "responseBytes": 1951,
+  "lockIdentity": {
+    "id": "make-dir@4.0.0",
+    "name": "make-dir",
+    "version": "4.0.0",
+    "integrity": "sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "make-dir",
+    "version": "4.0.0",
+    "dist": {
+      "integrity": "sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw==",
+      "tarball": "https://registry.npmjs.org/make-dir/-/make-dir-4.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/make-dir.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

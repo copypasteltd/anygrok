@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:42.170Z",
+  "sourceUrl": "https://registry.npmjs.org/set-cookie-parser/2.7.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:43 GMT",
+  "responseSha256": "3e2f5973c1e30fc59ab801a388e888602f4dc12c7f9e3922241ac60251b1b54a",
+  "responseBytes": 2305,
+  "lockIdentity": {
+    "id": "set-cookie-parser@2.7.3",
+    "name": "set-cookie-parser",
+    "version": "2.7.3",
+    "integrity": "sha512-irZHtTqurLna57KQG/s+fzOwv/J6XSH4cs8M/vsrY3uCaQ3S6+QJguAH0WdN47SXlk82voMZ4naWMQf8fdEoIg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "set-cookie-parser",
+    "version": "2.7.3",
+    "dist": {
+      "integrity": "sha512-irZHtTqurLna57KQG/s+fzOwv/J6XSH4cs8M/vsrY3uCaQ3S6+QJguAH0WdN47SXlk82voMZ4naWMQf8fdEoIg==",
+      "tarball": "https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/nfriedly/set-cookie-parser.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

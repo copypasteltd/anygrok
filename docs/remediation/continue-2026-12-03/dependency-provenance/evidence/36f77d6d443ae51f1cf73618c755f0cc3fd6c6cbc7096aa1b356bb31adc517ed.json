@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:32.550Z",
+  "sourceUrl": "https://registry.npmjs.org/imurmurhash/0.1.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:33 GMT",
+  "responseSha256": "607afc2d3b38969d94532f32df526cb44a2f1715eb726a9963bfeb7334488297",
+  "responseBytes": 6206,
+  "lockIdentity": {
+    "id": "imurmurhash@0.1.4",
+    "name": "imurmurhash",
+    "version": "0.1.4",
+    "integrity": "sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "imurmurhash",
+    "version": "0.1.4",
+    "dist": {
+      "integrity": "sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==",
+      "tarball": "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jensyt/imurmurhash-js",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

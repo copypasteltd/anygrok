@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:02.271Z",
+  "sourceUrl": "https://registry.npmjs.org/%40prisma%2Fdebug/6.19.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:03 GMT",
+  "responseSha256": "0bcd85ab0078c035ca90e058998226556b346e5fd39f76060a1c2179ffe5ef83",
+  "responseBytes": 2280,
+  "lockIdentity": {
+    "id": "@prisma/debug@6.19.3",
+    "name": "@prisma/debug",
+    "version": "6.19.3",
+    "integrity": "sha512-ljkJ+SgpXNktLG0Q/n4JGYCkKf0f8oYLyjImS2I8e2q2WCfdRRtWER062ZV/ixaNP2M2VKlWXVJiGzZaUgbKZw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@prisma/debug",
+    "version": "6.19.3",
+    "dist": {
+      "integrity": "sha512-ljkJ+SgpXNktLG0Q/n4JGYCkKf0f8oYLyjImS2I8e2q2WCfdRRtWER062ZV/ixaNP2M2VKlWXVJiGzZaUgbKZw==",
+      "tarball": "https://registry.npmjs.org/@prisma/debug/-/debug-6.19.3.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/prisma/prisma.git",
+      "directory": "packages/debug"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "page": "p07",
+  "status": "verified-renderer-paths",
+  "expected_edges": 7,
+  "matched_edges": 7,
+  "matches": [
+    {
+      "edge": "p07_e1",
+      "source": "p07_evidence",
+      "target": "p07_join",
+      "path": "M 380 315 L 540.61 315",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p07_e2",
+      "source": "p07_join",
+      "target": "p07_gate",
+      "path": "M 850 315 L 1030.61 315",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p07_e3",
+      "source": "p07_gate",
+      "target": "p07_hold",
+      "path": "M 1340 315 L 1405 315 Q 1415 315 1415 322.5 L 1415 326.25 Q 1415 330 1425 330 L 1480.61 330",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p07_e4",
+      "source": "p07_gate",
+      "target": "p07_basis",
+      "path": "M 1190 390 L 1190 570.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p07_e5",
+      "source": "p07_basis",
+      "target": "p07_earning",
+      "path": "M 1040 640 L 965 640 Q 955 640 955 645 L 955 647.5 Q 955 650 945 650 L 879.39 650",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p07_e6",
+      "source": "p07_earning",
+      "target": "p07_settle",
+      "path": "M 550 650 L 389.39 650",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p07_e7",
+      "source": "p07_earning",
+      "target": "p07_views",
+      "path": "M 710 720 L 710 840.61",
+      "endpoint_distance_sum": 9.39
+    }
+  ],
+  "unmatched": [],
+  "axis_aligned_through_unrelated_vertex": [],
+  "svg_text_anchors": [
+    {
+      "text": "已核实扣费证据",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(230,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "稳定事件 ID / 请求 / 账号",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(230,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "关联历史归属 + 规则快照",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(700,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "请求发生时的受益人 / 费率",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(700,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "合格收益门禁",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1190,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "实付 / 归因 / 非关联 / 有证据？",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1190,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "排除 / 待核实",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1640,295.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "赠金、关联自消费、缺失证据",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1640,295.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "平台整响应缓存：无本次供给",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(1640,295.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "合格净额（金额未定）",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1190,617.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "实付核销 - 已公示费用/调整",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1190,617.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "收益 = 净额 × 分成 × 权重",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(710,615.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "分成费率未定 / 权重和 ≤ 1",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(710,615.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "总收益 ≤ 合格净额",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(710,615.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "待结算收益条目",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(230,615.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "唯一键 / 原交易关联",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(230,615.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "不是即时可提现余额",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(230,615.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "双视图隔离",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(710,875.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "客户：自己的消费账单",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(710,875.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "供给者：匿名资源用量 + 收益",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(710,875.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    }
+  ],
+  "foreignObject_anchors": [],
+  "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+}

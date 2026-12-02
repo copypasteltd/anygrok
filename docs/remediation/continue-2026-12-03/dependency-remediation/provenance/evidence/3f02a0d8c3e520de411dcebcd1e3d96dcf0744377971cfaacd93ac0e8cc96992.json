@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:33.391Z",
+  "sourceUrl": "https://registry.npmjs.org/ignore/7.0.17",
+  "responseDate": "Wed, 02 Dec 2026 22:53:34 GMT",
+  "responseSha256": "cf56d05a86e4f80927b1ad810f706d86e67cd1427615df47edaa6d9223d4eb45",
+  "responseBytes": 3908,
+  "lockIdentity": {
+    "id": "ignore@7.0.17",
+    "name": "ignore",
+    "version": "7.0.17",
+    "integrity": "sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ignore",
+    "version": "7.0.17",
+    "dist": {
+      "integrity": "sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==",
+      "tarball": "https://registry.npmjs.org/ignore/-/ignore-7.0.17.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/kaelzhang/node-ignore.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

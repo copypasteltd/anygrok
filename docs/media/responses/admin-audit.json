@@ -1,0 +1,35 @@
+{
+  "schema_version": "anygrok.public-media-response.v1",
+  "scope": "Actual restarted local memory DEMO ONLY",
+  "captured_at": "2026-12-02T23:22:44.289Z",
+  "method": "GET",
+  "path": "/api/v1/ops/audit",
+  "status": 200,
+  "source": "BrowserSkill observed completed response; headers and credentials excluded",
+  "body": {
+    "items": [
+      {
+        "audit_id": "587d0cde-8fe4-41ed-ba2b-f8aed5653204",
+        "actor_ref": "f88af5c9-9511-4a1b-a6cb-9d6a059bb2df",
+        "actor_kind": "unknown",
+        "actor_roles": [],
+        "actor_audience": "unknown",
+        "request_id": null,
+        "action": "session.issued",
+        "target_type": "identity",
+        "target_id": "20f8ad40-7864-4552-85ce-015f8dd3037b",
+        "occurred_at": "2026-12-02T23:22:43.888Z",
+        "outcome": "accepted",
+        "before_digest": null,
+        "after_digest": null,
+        "evidence_refs": [],
+        "simulation": true
+      }
+    ],
+    "page": {
+      "next_cursor": null,
+      "has_more": false,
+      "snapshot_at": "2026-12-02T23:22:44.287Z"
+    }
+  }
+}

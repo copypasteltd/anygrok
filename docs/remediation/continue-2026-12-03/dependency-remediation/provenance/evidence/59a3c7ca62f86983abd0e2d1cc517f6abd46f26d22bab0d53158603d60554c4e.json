@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:07.870Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-linux-loong64-gnu/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:08 GMT",
+  "responseSha256": "c463285a1e6a4df5aabcad047a7cdebac1b7f4204e4c448dabdb9edc070fb20d",
+  "responseBytes": 2027,
+  "lockIdentity": {
+    "id": "@rollup/rollup-linux-loong64-gnu@4.69.2",
+    "name": "@rollup/rollup-linux-loong64-gnu",
+    "version": "4.69.2",
+    "integrity": "sha512-AFV+MEeYk4RX5wEjdDG9ZaNHfvZmMycMJyoFeO8XgbobB3rR7a7IqYcVxNpC3YGIECH7DihUQB4MG8RyWtYibA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-linux-loong64-gnu",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-AFV+MEeYk4RX5wEjdDG9ZaNHfvZmMycMJyoFeO8XgbobB3rR7a7IqYcVxNpC3YGIECH7DihUQB4MG8RyWtYibA==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:18.264Z",
+  "sourceUrl": "https://registry.npmjs.org/%40tanstack%2Freact-query/5.108.4",
+  "responseDate": "Wed, 02 Dec 2026 22:53:19 GMT",
+  "responseSha256": "6f26e00d9942fba9cf0f648c0a624183a668521a3a1d4b971538b7e494d86686",
+  "responseBytes": 4459,
+  "lockIdentity": {
+    "id": "@tanstack/react-query@5.108.4",
+    "name": "@tanstack/react-query",
+    "version": "5.108.4",
+    "integrity": "sha512-GlTa94kfEKTVsbzXe58rFA3GZ0ZE7N1aFtbZAfOS3XxMv8YNn4C+8rsz40LorHLazdm5PsqCroWaYAR+ZkMXMQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@tanstack/react-query",
+    "version": "5.108.4",
+    "dist": {
+      "integrity": "sha512-GlTa94kfEKTVsbzXe58rFA3GZ0ZE7N1aFtbZAfOS3XxMv8YNn4C+8rsz40LorHLazdm5PsqCroWaYAR+ZkMXMQ==",
+      "tarball": "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.108.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/TanStack/query.git",
+      "directory": "packages/react-query"
+    },
+    "deprecated": null
+  }
+}

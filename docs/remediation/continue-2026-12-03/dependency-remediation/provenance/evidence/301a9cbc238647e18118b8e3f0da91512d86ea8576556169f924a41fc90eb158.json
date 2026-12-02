@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:48.014Z",
+  "sourceUrl": "https://registry.npmjs.org/tinyrainbow/3.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:48 GMT",
+  "responseSha256": "054751f5bc5320f8fca315d03b4cbcf8e502542b49d08c31acd3eb99c1dd8046",
+  "responseBytes": 2106,
+  "lockIdentity": {
+    "id": "tinyrainbow@3.2.0",
+    "name": "tinyrainbow",
+    "version": "3.2.0",
+    "integrity": "sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tinyrainbow",
+    "version": "3.2.0",
+    "dist": {
+      "integrity": "sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==",
+      "tarball": "https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-3.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tinylibs/tinyrainbow.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

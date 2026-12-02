@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.414Z",
+  "sourceUrl": "https://registry.npmjs.org/lightningcss-win32-x64-msvc/1.33.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "951f0087de5fafeecb794b3abbf521f3e3125345ab094a71307c05ec155282ae",
+  "responseBytes": 1656,
+  "lockIdentity": {
+    "id": "lightningcss-win32-x64-msvc@1.33.0",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "integrity": "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "dist": {
+      "integrity": "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA==",
+      "tarball": "https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz"
+    },
+    "license": "MPL-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/parcel-bundler/lightningcss.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

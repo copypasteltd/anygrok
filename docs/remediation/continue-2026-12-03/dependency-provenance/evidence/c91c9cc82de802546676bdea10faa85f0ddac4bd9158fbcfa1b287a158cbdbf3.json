@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:39.997Z",
+  "sourceUrl": "https://registry.npmjs.org/pure-rand/8.4.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "56f99cfefb8895ceec111035be85f79fe44af1172ba417f77d168c50ddd48611",
+  "responseBytes": 4927,
+  "lockIdentity": {
+    "id": "pure-rand@8.4.2",
+    "name": "pure-rand",
+    "version": "8.4.2",
+    "integrity": "sha512-vvuOGgcuPJAirlHvuQw1TrOiw7ptaIXXmIbNuiNOY6lNGJJH49PQ1Kj4nd783nPdQhQdicgOjVI2yI/9BD6/Ng=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "pure-rand",
+    "version": "8.4.2",
+    "dist": {
+      "integrity": "sha512-vvuOGgcuPJAirlHvuQw1TrOiw7ptaIXXmIbNuiNOY6lNGJJH49PQ1Kj4nd783nPdQhQdicgOjVI2yI/9BD6/Ng==",
+      "tarball": "https://registry.npmjs.org/pure-rand/-/pure-rand-8.4.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/dubzzz/pure-rand.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

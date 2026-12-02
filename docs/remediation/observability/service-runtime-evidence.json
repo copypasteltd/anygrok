@@ -1,0 +1,34 @@
+{
+  "recordedAt": "2026-12-02T10:11:13.398Z",
+  "scope": "Actual createServiceRuntime production composition with temporary policy JSON, synthetic store, local Ed25519 signatures and injected fetch/source evidence ports. No real merchant/provider/credentials/resources/network",
+  "ownedSource": "apps/worker/src/service-runtime.test.ts only; no production modifications",
+  "tests": {
+    "command": "node node_modules/vitest/vitest.mjs run apps/worker/src/service-runtime.test.ts apps/worker/src/alert-delivery.test.ts apps/api/src/telemetry.test.ts --maxWorkers=1",
+    "exitCode": 0,
+    "status": "completed",
+    "stdout": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ apps/worker/src/service-runtime.test.ts (30 tests) 953ms\n ✓ apps/worker/src/alert-delivery.test.ts (30 tests) 888ms\n ✓ apps/api/src/telemetry.test.ts (33 tests) 1382ms\n   ✓ W59/W62 readonly recovery and layered evidence checks > restore preview computes actual artifact SHA/size and never writes or restores even when ready for an authorized drill  1015ms\n\n Test Files  3 passed (3)\n      Tests  93 passed (93)\n   Start at  18:10:44\n   Duration  9.91s (transform 1.07s, setup 0ms, collect 5.36s, tests 3.22s, environment 1ms, prepare 372ms)\n\n",
+    "stderr": "",
+    "truncated": false
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc -p apps/worker/tsconfig.json --noEmit --incremental false --composite false",
+    "exitCode": 2,
+    "status": "failed",
+    "stdout": "apps/worker/src/native-runtime.ts(3,115): error TS2305: Module '\"@anygrok/domain\"' has no exported member 'claimApprovedNativeDispatch'.\r\napps/worker/src/native-runtime.ts(73,46): error TS2322: Type '\"native_provision\"' is not assignable to type '\"native_debit_receipt\" | \"settlement_publish\" | \"receipt_ingress\" | \"rounding_accrual\" | \"rounding_release\" | \"allocation_proposal\" | \"allocation_apply\" | \"consumed_refund_propose\" | ... 13 more ... | \"refund_receipt\"'.\r\napps/worker/src/native-runtime.ts(78,326): error TS2322: Type '\"native_claim\"' is not assignable to type '\"native_debit_receipt\" | \"settlement_publish\" | \"receipt_ingress\" | \"rounding_accrual\" | \"rounding_release\" | \"allocation_proposal\" | \"allocation_apply\" | \"consumed_refund_propose\" | ... 13 more ... | \"refund_receipt\"'.\r\napps/worker/src/native-runtime.ts(78,552): error TS2345: Argument of type '{}' is not assignable to parameter of type 'DomainRecord'.\r\n  Index signature for type 'string' is missing in type '{}'.\r\napps/worker/src/supply-executor.ts(20,94): error TS2322: Type '\"supply_claim\"' is not assignable to type '\"native_debit_receipt\" | \"settlement_publish\" | \"receipt_ingress\" | \"rounding_accrual\" | \"rounding_release\" | \"allocation_proposal\" | \"allocation_apply\" | \"consumed_refund_propose\" | ... 13 more ... | \"refund_receipt\"'.\r\napps/worker/src/supply-executor.ts(187,45): error TS2322: Type '\"supply_stage\"' is not assignable to type '\"native_debit_receipt\" | \"settlement_publish\" | \"receipt_ingress\" | \"rounding_accrual\" | \"rounding_release\" | \"allocation_proposal\" | \"allocation_apply\" | \"consumed_refund_propose\" | ... 13 more ... | \"refund_receipt\"'.\r\n",
+    "stderr": "",
+    "truncated": false
+  },
+  "priorFailure": {
+    "run": "2026-12-02 18:09:26 Asia/Taipei",
+    "cases": 30,
+    "pass": 28,
+    "fail": 2,
+    "cause": "SOURCE_EVIDENCE_SERVICE_TOKEN crossed non-payment worker credentials; actual local and observability constructors accepted it",
+    "reportedToRoot": true,
+    "productionFixByRoot": "profile != payment now rejects SOURCE_EVIDENCE_SERVICE_TOKEN or SOURCE_EVIDENCE_ENDPOINT",
+    "testNotWeakened": true
+  },
+  "compositionTests": 30,
+  "sourceFrozen": true,
+  "externalValidation": "NOT_RUN_NOT_AUTHORIZED"
+}

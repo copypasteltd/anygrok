@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.037Z",
+  "sourceUrl": "https://registry.npmjs.org/destr/2.0.5",
+  "responseDate": "Wed, 02 Dec 2026 22:08:28 GMT",
+  "responseSha256": "ce33330c8e05e881d4df7353547566a722e1e0e465bdc6987c88bdf9d55cddd7",
+  "responseBytes": 2061,
+  "lockIdentity": {
+    "id": "destr@2.0.5",
+    "name": "destr",
+    "version": "2.0.5",
+    "integrity": "sha512-ugFTXCtDZunbzasqBxrK93Ik/DRYsO6S/fedkWEMKqt04xZ4csmnmwGDBAb07QWNaGMAmnTIemsYZCksjATwsA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "destr",
+    "version": "2.0.5",
+    "dist": {
+      "integrity": "sha512-ugFTXCtDZunbzasqBxrK93Ik/DRYsO6S/fedkWEMKqt04xZ4csmnmwGDBAb07QWNaGMAmnTIemsYZCksjATwsA==",
+      "tarball": "https://registry.npmjs.org/destr/-/destr-2.0.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/destr.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

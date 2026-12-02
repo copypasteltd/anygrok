@@ -1,0 +1,183 @@
+{
+  "format": "anygrok-independent-source-review/v1",
+  "reviewer": "key-normalization-review",
+  "objective": "Bounded independent review of round2 pendingKey normalization",
+  "environment": "source-only / noPG",
+  "result": "No high-confidence authorization bypass or concrete P1 identified; one conditional producer/SQL parity hardening item reported to root",
+  "rootRemediationNotice": "Root reports checkedPolicy namespace contract fail-fast plus mapper boundInstance environment/instance/generation/contract equality added; SQL unchanged. Post-fix verification belongs to root and was not independently rerun by this reviewer. Evidence below describes the pre-fix source read.",
+  "execution": {
+    "postgresql": "NOT RUN",
+    "network": "NOT USED",
+    "docker": "NOT USED",
+    "wsl": "NOT USED",
+    "installation": "NONE",
+    "targetTests": "NOT RUN by this reviewer",
+    "productionOrTestEdits": "NONE",
+    "permittedOutputs": [
+      "docs/remediation/goal-round2-key-independent-review.json",
+      "docs/remediation/goal-round2-key-independent-review.md"
+    ]
+  },
+  "findings": [
+    {
+      "id": "R2-KEY-01",
+      "priority": "P2",
+      "status": "source-only-conditional-hardening-item-reported-to-root",
+      "title": "Native Key claim can use a policy contract different from the consumer namespace contract required by the SQL helper",
+      "scope": "latent availability / typed producer-to-SQL parity; no claim of exposed caller or unauthorized database access",
+      "preconditions": [
+        "A ready consumer retains native_namespace.contract_digest A.",
+        "An independently registered still-valid native_key_policy B uses the same environment/instance/epoch but writeIdentity.contractDigest B != A.",
+        "The producer/verifier is configured with policy B while the consumer namespace still names A."
+      ],
+      "evidence": [
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "lines": "111-128",
+          "reason": "checkedPolicy compares environment/instance/epoch to Mapping, but never contractDigest to consumer.native_namespace.contract_digest."
+        },
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "lines": "282-288",
+          "reason": "claim freezes policy B contract into intent/native_namespace and creates a pending unbound Key."
+        },
+        {
+          "path": "packages/db/src/normalized-key-mapper.ts",
+          "lines": "12-17",
+          "reason": "policyProof verifies the operation-internal frozen identity; operationRow/typedKeyRow call integration with consumer, not intent namespace."
+        },
+        {
+          "path": "packages/db/src/normalized-finance-mapper.ts",
+          "lines": "5-9",
+          "reason": "integration resolves contract_digest from consumer namespace before global config/financial policy fallback."
+        },
+        {
+          "path": "packages/db/src/normalized-mapper.ts",
+          "lines": "32-35",
+          "reason": "integration_instances row carries resolved A contract."
+        },
+        {
+          "path": "packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql",
+          "lines": "136-150",
+          "reason": "line 142 requires intent.native_contract_digest = sha256:ns.contract_digest and raises NATIVE_KEY_ORIGINAL_INTENT_SCOPE on B vs A."
+        }
+      ],
+      "minimalReproducer": {
+        "type": "source-only proposed local fixture; NOT EXECUTED",
+        "steps": [
+          "const f = nativeKeyNormalizedFixture(); keep f.state.consumers[f.ids.consumer].native_namespace.contract_digest as A.",
+          "Construct policyB = {...f.policy, evidenceRef: new UUID, writeIdentity: {...f.policy.writeIdentity, contractDigest: normalizedDigest(\"contract-B\")}}. Keep environment/instance/epoch/approvedAt unchanged.",
+          "Construct the exact policy snapshot from policyB; use existing f.signSource/f.register to register a genuine synthetic independent native_key_policy B. Do not alter consumer/global namespace A.",
+          "const t = f.claim({...f.request(), ...policyB}); const u = f.unit(t). Source checks permit the contract drift: their equality tests stay operation-internal.",
+          "Inspect u native_operations payload_redacted.native_contract_digest = B and integration_instances contract_digest = A. On the SQL013 source branch, line 142 evaluates true and the entire claim unit would be rejected before Key insert."
+        ],
+        "expected": "Reject the configuration mismatch before producing/approving a pending claim, or explicitly migrate to a compatible namespace/generation first.",
+        "actualSourceConsequence": "A producer-valid-looking pending claim is incompatible with the SQL helper. SQL rollback is protective; it is not an identity-binding exploit."
+      },
+      "minimalFix": [
+        "Do not relax SQL013 line 142.",
+        "At typed claim admission, require the independently approved write contract to match the immutable consumer namespace contract; use an explicit new namespace generation for a contract change.",
+        "Alternatively, introduce a narrowly scoped shared namespace resolver and validate the same resolved contract in typed mapper and admission; do not silently replace the frozen contract with whichever global config is currently active.",
+        "Add one existing-fixture unit case with valid policy B and unchanged namespace A; assert early rejection, then a same-contract positive case. A real PG execution remains future authorized validation."
+      ],
+      "limitations": [
+        "No runtime or PostgreSQL execution; SQL consequence is obtained by direct comparison of producer fields to the explicit SQL predicate.",
+        "Deployment exposure was not investigated. The root reports Key factory remains held. This is a latent correctness/availability issue, not a demonstrated reachable security vulnerability."
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "area": "new pending NULL -> original one-time bind",
+      "evidence": [
+        "packages/db/src/native-key-source-validation.ts:17-30",
+        "packages/db/src/normalized-key-mapper.ts:15-17",
+        "packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql:176-225"
+      ],
+      "result": "No specific current bypass found in scoped review."
+    },
+    {
+      "area": "mapping-only nonterminal / hold old policy / immutable policy history",
+      "evidence": [
+        "packages/domain/src/native-key-transitions.ts:293-300,389-406",
+        "packages/db/src/normalized-key-mapper.ts:13-19",
+        "packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql:31-56,164-175,227-240",
+        "packages/db/prisma/migrations/202612020007_prepared_normalized_units/migration.sql:34-40"
+      ],
+      "result": "Draft per-operation snapshot is not an approval; exact policy re-emission is a root no-op, not a forbidden history UPDATE."
+    },
+    {
+      "area": "original native ID cannot be rebound / namespace reverse uniqueness",
+      "evidence": [
+        "packages/domain/src/native-key-transitions.ts:330-339,367-370",
+        "packages/db/src/normalized-key-mapper.ts:16",
+        "packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql:65-71,120-123,209-225"
+      ],
+      "result": "Immutable native identity and serialized reverse-collision checks are explicit; no concrete scoped bypass found."
+    },
+    {
+      "area": "SQL invoker / exact root owner / fixed table order / current unit",
+      "evidence": [
+        "packages/db/prisma/migrations/202612020007_prepared_normalized_units/migration.sql:14-25",
+        "packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql:62-64,81-108,130-155,253-286",
+        "packages/db/prisma/migrations/202612020014_current_owner_dispatch_guard/migration.sql:5-19"
+      ],
+      "result": "Invoker helper reads current unit operation because api_key_refs precedes native_operations; it does not write operation success itself. No role-membership generic finding reported."
+    },
+    {
+      "area": "raw digest / source validation / no arbitrary after-state",
+      "evidence": [
+        "packages/db/src/native-key-replay.ts:7-9",
+        "packages/db/src/native-key-source-validation.ts:10-36",
+        "packages/db/src/normalized-unit.ts:35-53",
+        "packages/db/src/normalized-verifier-service.ts:20-32,61,70"
+      ],
+      "result": "Persistence calls typed source validator even with empty economic journals; original readback raw digest and policy raw digest are checked there. Service reconstructs after from authoritative snapshot/proposal and final whole-state digest, then remaps it. Injected context in tests is not production snapshot authority."
+    }
+  ],
+  "testsRead": [
+    {
+      "path": "packages/db/tests/native-key-normalized-producer.test.ts",
+      "coverage": "Real claim/hold/full apply/mapping-only/update/revoke transitions; numeric NULL shape and exact source refs; fixture independent signed receipt authority."
+    },
+    {
+      "path": "packages/db/tests/native-key-persistence.test.ts",
+      "coverage": "Signed prepared-unit persistence and rejection checks; injected transaction does not execute SQL."
+    },
+    {
+      "path": "packages/db/tests/native-key-complete-replay.test.ts",
+      "coverage": "Authenticated proposal replay + complete remapping + independent verifier persistence with real producer fixtures; injected fake SQL transaction, not PostgreSQL semantics."
+    },
+    {
+      "path": "packages/db/tests/native-key-pending-sql.test.ts",
+      "coverage": "Migration literal/source and adapter tests expressly no SQL execution."
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "candidate": "controlled revoke hold creates two held controllers",
+      "verdict": "FALSE POSITIVE / withdrawn",
+      "reason": "When the key is already result_unknown, hold does not change the key. nativeKeyMappings uses changed(keys), so neither typedKeyRow unique-held-controller nor SQL key helper runs for that unchanged key."
+    },
+    {
+      "candidate": "immutable policy snapshot rejects every ordinary re-emission",
+      "verdict": "FALSE POSITIVE",
+      "reason": "007 policy_versions branch issues no UPDATE when prior row equals re-emitted snapshot. The 013 trigger only fires on actual row operations."
+    },
+    {
+      "candidate": "requireNativeKeyPolicy lacks its own rawDigest test, therefore persistence bypass",
+      "verdict": "NOT A CONFIRMED BYPASS",
+      "reason": "VerifierPersistencePort runs validateNativeKeySources, which separately requires original signed policy rawDigest for changed typed operations; claim replay alone is not persistence authorization."
+    },
+    {
+      "candidate": "tests use fake SQL, so all snapshots are forgeable in production",
+      "verdict": "NOT A FINDING",
+      "reason": "Production authoritative replay reads its snapshot through options.readSnapshot and reconstructs after; fake transaction results describe test coverage only."
+    }
+  ],
+  "limits": [
+    "Source-only analysis; no claim of PostgreSQL migration syntax/trigger/transaction/concurrency validation or deployment security certification.",
+    "Bounded scope only; did not expand audit to the full repository.",
+    "No safe target-code sandbox was established, so no target-controlled test code was executed."
+  ]
+}

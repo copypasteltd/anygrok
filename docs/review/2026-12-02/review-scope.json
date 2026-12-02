@@ -1,0 +1,42 @@
+{
+  "reviewDate": "2026-12-02",
+  "objective": "Requirement and implementation conformance; no remediation during review",
+  "baseline": [
+    "50 functional FR",
+    "12 integration IR",
+    "21 NFR",
+    "62 financial AC",
+    "47 TC",
+    "14 ND",
+    "Native-first/latest direct constraints"
+  ],
+  "sourceSnapshot": {
+    "workspace": "D:/dev/copypaste/anygrok",
+    "archive": "releases/AnyGrok-source-v0.4.0.zip",
+    "sha256": "4821c3505450a4d006d5c19a2267eab5d220df6bdd8515dfc6277415b841c5ac",
+    "sourceManifestFiles": 476,
+    "changedDeliveredFilesAtReviewStart": 0
+  },
+  "method": {
+    "scope": "read-only source and historical evidence",
+    "independentReview": "8 bounded family-specific reviewers plus independent refutation; grouped per requirement family, not the unavailable slash-plugin workflow",
+    "execution": "No application builds/tests/browsers/services or live integrations executed in this review",
+    "security": "source-based requirement check, not a penetration test or complete vulnerability audit",
+    "coverage": "Every baseline ID will be assigned a row; unknown evidence is not a pass",
+    "exclusions": [
+      "G4 enterprise/media/multiregion beyond approved first-version scope",
+      "unapproved numeric fee/currency/SLA values are decisions, not invented implementations",
+      "no local virtualization",
+      "no reading real credentials/runtime state"
+    ]
+  },
+  "reportPolicy": {
+    "implemented": "the full scoped requirement is supported by source and matching evidence",
+    "partial": "parts exist but production behavior or required branches are missing",
+    "contradicted": "a reachable source path conflicts with the specified behavior",
+    "absent": "the required implementation path was not found after documented searches",
+    "undecidable": "insufficient evidence or unresolved approved policy",
+    "nativeLimitation": "no-fork/native facts prevent a promised hard guarantee; must retain gap or approved alternative"
+  },
+  "workflowStatus": "in_review"
+}

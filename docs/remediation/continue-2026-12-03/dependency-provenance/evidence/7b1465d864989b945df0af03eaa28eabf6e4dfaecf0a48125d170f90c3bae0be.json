@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:37.571Z",
+  "sourceUrl": "https://registry.npmjs.org/node-fetch-native/1.6.7",
+  "responseDate": "Wed, 02 Dec 2026 22:08:38 GMT",
+  "responseSha256": "34fae03c7de6ae225bb2c604a9b22565127879e64494c6bad415730df7fbef30",
+  "responseBytes": 3706,
+  "lockIdentity": {
+    "id": "node-fetch-native@1.6.7",
+    "name": "node-fetch-native",
+    "version": "1.6.7",
+    "integrity": "sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "node-fetch-native",
+    "version": "1.6.7",
+    "dist": {
+      "integrity": "sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q==",
+      "tarball": "https://registry.npmjs.org/node-fetch-native/-/node-fetch-native-1.6.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/node-fetch-native.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extends": "../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "noEmit": true,
+    "declaration": false,
+    "declarationMap": false,
+    "baseUrl": "../../../..",
+    "paths": {
+      "@anygrok/domain": [
+        "packages/domain/src/index.ts"
+      ],
+      "@anygrok/db": [
+        "packages/db/src/index.ts"
+      ],
+      "@anygrok/contracts": [
+        "packages/contracts/src/index.ts"
+      ],
+      "@anygrok/sub2api-adapter": [
+        "packages/sub2api-adapter/src/index.ts"
+      ],
+      "@anygrok/payment-adapters": [
+        "packages/payment-adapters/src/index.ts"
+      ]
+    }
+  },
+  "files": [
+    "../../../domain/src/key-delivery.ts",
+    "../../src/key-delivery-replay.ts",
+    "../../src/normalized-key-mapper.ts",
+    "../../src/native-key-source-validation.ts",
+    "../../../../apps/api/src/key-delivery-coordinator.ts",
+    "../../../domain/src/key-delivery.test.ts",
+    "../key-delivery-replay.test.ts",
+    "../../../../apps/api/src/key-delivery-coordinator.test.ts"
+  ],
+  "include": []
+}

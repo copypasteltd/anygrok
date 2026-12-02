@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:30.312Z",
+  "sourceUrl": "https://registry.npmjs.org/fast-safe-stringify/2.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:31 GMT",
+  "responseSha256": "cf02c4a23ee78758c82c7359f411a5c9f2c9cd4c27386fed47d4394639932b7a",
+  "responseBytes": 2955,
+  "lockIdentity": {
+    "id": "fast-safe-stringify@2.1.1",
+    "name": "fast-safe-stringify",
+    "version": "2.1.1",
+    "integrity": "sha512-W+KJc2dmILlPplD/H4K9l9LcAHAfPtP6BY84uVLXQ6Evcz9Lcg33Y2z1IVblT6xdY54PXYVHEv+0Wpq8Io6zkA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fast-safe-stringify",
+    "version": "2.1.1",
+    "dist": {
+      "integrity": "sha512-W+KJc2dmILlPplD/H4K9l9LcAHAfPtP6BY84uVLXQ6Evcz9Lcg33Y2z1IVblT6xdY54PXYVHEv+0Wpq8Io6zkA==",
+      "tarball": "https://registry.npmjs.org/fast-safe-stringify/-/fast-safe-stringify-2.1.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/davidmarkclements/fast-safe-stringify.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

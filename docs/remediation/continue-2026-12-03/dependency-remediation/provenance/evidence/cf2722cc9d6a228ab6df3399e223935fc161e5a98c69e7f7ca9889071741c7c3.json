@@ -1,0 +1,7472 @@
+{
+  "schemaVersion": "anygrok.installed-pnpm-graph.v1",
+  "command": "node scripts/pnpm.mjs list --recursive --json --depth Infinity",
+  "capturedAt": "2026-12-02T22:53:58.104Z",
+  "exitCode": 0,
+  "nodes": [
+    {
+      "id": "anygrok@0.5.0",
+      "name": "anygrok",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/domain@link:packages/domain",
+      "name": "@anygrok/domain",
+      "version": "link:packages/domain"
+    },
+    {
+      "id": "@anygrok/testkit@link:packages/testkit",
+      "name": "@anygrok/testkit",
+      "version": "link:packages/testkit"
+    },
+    {
+      "id": "@simplewebauthn/browser@13.3.0",
+      "name": "@simplewebauthn/browser",
+      "version": "13.3.0"
+    },
+    {
+      "id": "@types/node@24.19.4",
+      "name": "@types/node",
+      "version": "24.19.4"
+    },
+    {
+      "id": "@types/react@19.3.3",
+      "name": "@types/react",
+      "version": "19.3.3"
+    },
+    {
+      "id": "@types/react-dom@19.3.0",
+      "name": "@types/react-dom",
+      "version": "19.3.0"
+    },
+    {
+      "id": "decimal.js@10.6.0",
+      "name": "decimal.js",
+      "version": "10.6.0"
+    },
+    {
+      "id": "fastify@5.12.8",
+      "name": "fastify",
+      "version": "5.12.8"
+    },
+    {
+      "id": "ioredis@5.11.1",
+      "name": "ioredis",
+      "version": "5.11.1"
+    },
+    {
+      "id": "jose@6.2.19",
+      "name": "jose",
+      "version": "6.2.19"
+    },
+    {
+      "id": "lossless-json@4.3.4",
+      "name": "lossless-json",
+      "version": "4.3.4"
+    },
+    {
+      "id": "pino@10.4.0",
+      "name": "pino",
+      "version": "10.4.0"
+    },
+    {
+      "id": "react@19.3.1",
+      "name": "react",
+      "version": "19.3.1"
+    },
+    {
+      "id": "react-dom@19.3.1",
+      "name": "react-dom",
+      "version": "19.3.1"
+    },
+    {
+      "id": "react-hook-form@7.92.0",
+      "name": "react-hook-form",
+      "version": "7.92.0"
+    },
+    {
+      "id": "reflect-metadata@0.2.2",
+      "name": "reflect-metadata",
+      "version": "0.2.2"
+    },
+    {
+      "id": "rxjs@7.8.2",
+      "name": "rxjs",
+      "version": "7.8.2"
+    },
+    {
+      "id": "tailwindcss@4.3.5",
+      "name": "tailwindcss",
+      "version": "4.3.5"
+    },
+    {
+      "id": "tsx@4.23.15",
+      "name": "tsx",
+      "version": "4.23.15"
+    },
+    {
+      "id": "typescript@5.9.3",
+      "name": "typescript",
+      "version": "5.9.3"
+    },
+    {
+      "id": "vite@7.3.8",
+      "name": "vite",
+      "version": "7.3.8"
+    },
+    {
+      "id": "vitest@4.1.12",
+      "name": "vitest",
+      "version": "4.1.12"
+    },
+    {
+      "id": "zod@4.6.7",
+      "name": "zod",
+      "version": "4.6.7"
+    },
+    {
+      "id": "@anygrok/contracts@link:packages/contracts",
+      "name": "@anygrok/contracts",
+      "version": "link:packages/contracts"
+    },
+    {
+      "id": "@anygrok/payment-adapters@link:packages/payment-adapters",
+      "name": "@anygrok/payment-adapters",
+      "version": "link:packages/payment-adapters"
+    },
+    {
+      "id": "@anygrok/sub2api-adapter@link:packages/sub2api-adapter",
+      "name": "@anygrok/sub2api-adapter",
+      "version": "link:packages/sub2api-adapter"
+    },
+    {
+      "id": "@fastify/cookie@11.1.5",
+      "name": "@fastify/cookie",
+      "version": "11.1.5"
+    },
+    {
+      "id": "cookie@2.0.2",
+      "name": "cookie",
+      "version": "2.0.2"
+    },
+    {
+      "id": "fastify-plugin@6.0.1",
+      "name": "fastify-plugin",
+      "version": "6.0.1"
+    },
+    {
+      "id": "@fastify/helmet@13.2.0",
+      "name": "@fastify/helmet",
+      "version": "13.2.0"
+    },
+    {
+      "id": "helmet@8.3.0",
+      "name": "helmet",
+      "version": "8.3.0"
+    },
+    {
+      "id": "@fastify/rate-limit@10.3.0",
+      "name": "@fastify/rate-limit",
+      "version": "10.3.0"
+    },
+    {
+      "id": "@lukeed/ms@2.0.2",
+      "name": "@lukeed/ms",
+      "version": "2.0.2"
+    },
+    {
+      "id": "fastify-plugin@5.1.0",
+      "name": "fastify-plugin",
+      "version": "5.1.0"
+    },
+    {
+      "id": "toad-cache@3.7.4",
+      "name": "toad-cache",
+      "version": "3.7.4"
+    },
+    {
+      "id": "@nestjs/core@11.2.12",
+      "name": "@nestjs/core",
+      "version": "11.2.12"
+    },
+    {
+      "id": "@nestjs/common@11.2.12",
+      "name": "@nestjs/common",
+      "version": "11.2.12"
+    },
+    {
+      "id": "fast-safe-stringify@2.1.1",
+      "name": "fast-safe-stringify",
+      "version": "2.1.1"
+    },
+    {
+      "id": "iterare@1.2.1",
+      "name": "iterare",
+      "version": "1.2.1"
+    },
+    {
+      "id": "path-to-regexp@8.4.2",
+      "name": "path-to-regexp",
+      "version": "8.4.2"
+    },
+    {
+      "id": "tslib@2.8.1",
+      "name": "tslib",
+      "version": "2.8.1"
+    },
+    {
+      "id": "uid@2.0.2",
+      "name": "uid",
+      "version": "2.0.2"
+    },
+    {
+      "id": "@tanstack/react-query@5.108.4",
+      "name": "@tanstack/react-query",
+      "version": "5.108.4"
+    },
+    {
+      "id": "@tanstack/query-core@5.108.4",
+      "name": "@tanstack/query-core",
+      "version": "5.108.4"
+    },
+    {
+      "id": "fast-check@4.11.0",
+      "name": "fast-check",
+      "version": "4.11.0"
+    },
+    {
+      "id": "pure-rand@8.4.2",
+      "name": "pure-rand",
+      "version": "8.4.2"
+    },
+    {
+      "id": "lucide-react@0.577.0",
+      "name": "lucide-react",
+      "version": "0.577.0"
+    },
+    {
+      "id": "@playwright/test@1.65.2",
+      "name": "@playwright/test",
+      "version": "1.65.2"
+    },
+    {
+      "id": "playwright@1.65.2",
+      "name": "playwright",
+      "version": "1.65.2"
+    },
+    {
+      "id": "playwright-core@1.65.2",
+      "name": "playwright-core",
+      "version": "1.65.2"
+    },
+    {
+      "id": "react-router-dom@7.18.7",
+      "name": "react-router-dom",
+      "version": "7.18.7"
+    },
+    {
+      "id": "react-router@7.18.7",
+      "name": "react-router",
+      "version": "7.18.7"
+    },
+    {
+      "id": "cookie@1.1.1",
+      "name": "cookie",
+      "version": "1.1.1"
+    },
+    {
+      "id": "set-cookie-parser@2.7.3",
+      "name": "set-cookie-parser",
+      "version": "2.7.3"
+    },
+    {
+      "id": "@hookform/resolvers@5.9.2",
+      "name": "@hookform/resolvers",
+      "version": "5.9.2"
+    },
+    {
+      "id": "@standard-schema/spec@1.1.0",
+      "name": "@standard-schema/spec",
+      "version": "1.1.0"
+    },
+    {
+      "id": "@standard-schema/utils@0.3.0",
+      "name": "@standard-schema/utils",
+      "version": "0.3.0"
+    },
+    {
+      "id": "effect@3.22.1",
+      "name": "effect",
+      "version": "3.22.1"
+    },
+    {
+      "id": "ajv@8.20.0",
+      "name": "ajv",
+      "version": "8.20.0"
+    },
+    {
+      "id": "fast-deep-equal@3.1.3",
+      "name": "fast-deep-equal",
+      "version": "3.1.3"
+    },
+    {
+      "id": "fast-uri@3.1.9",
+      "name": "fast-uri",
+      "version": "3.1.9"
+    },
+    {
+      "id": "json-schema-traverse@1.0.0",
+      "name": "json-schema-traverse",
+      "version": "1.0.0"
+    },
+    {
+      "id": "require-from-string@2.0.2",
+      "name": "require-from-string",
+      "version": "2.0.2"
+    },
+    {
+      "id": "csstype@3.2.4",
+      "name": "csstype",
+      "version": "3.2.4"
+    },
+    {
+      "id": "load-esm@1.0.3",
+      "name": "load-esm",
+      "version": "1.0.3"
+    },
+    {
+      "id": "tslib@2.9.1",
+      "name": "tslib",
+      "version": "2.9.1"
+    },
+    {
+      "id": "@lukeed/csprng@1.1.0",
+      "name": "@lukeed/csprng",
+      "version": "1.1.0"
+    },
+    {
+      "id": "file-type@21.3.4",
+      "name": "file-type",
+      "version": "21.3.4"
+    },
+    {
+      "id": "token-types@6.2.0",
+      "name": "token-types",
+      "version": "6.2.0"
+    },
+    {
+      "id": "uint8array-extras@1.6.0",
+      "name": "uint8array-extras",
+      "version": "1.6.0"
+    },
+    {
+      "id": "strtok3@10.8.0",
+      "name": "strtok3",
+      "version": "10.8.0"
+    },
+    {
+      "id": "@tokenizer/token@0.3.0",
+      "name": "@tokenizer/token",
+      "version": "0.3.0"
+    },
+    {
+      "id": "@tokenizer/inflate@0.4.1",
+      "name": "@tokenizer/inflate",
+      "version": "0.4.1"
+    },
+    {
+      "id": "debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3"
+    },
+    {
+      "id": "ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3"
+    },
+    {
+      "id": "@borewit/text-codec@0.2.3",
+      "name": "@borewit/text-codec",
+      "version": "0.2.3"
+    },
+    {
+      "id": "ieee754@1.2.1",
+      "name": "ieee754",
+      "version": "1.2.1"
+    },
+    {
+      "id": "@radix-ui/react-dialog@1.3.1",
+      "name": "@radix-ui/react-dialog",
+      "version": "1.3.1"
+    },
+    {
+      "id": "@radix-ui/primitive@1.2.0",
+      "name": "@radix-ui/primitive",
+      "version": "1.2.0"
+    },
+    {
+      "id": "@radix-ui/react-primitive@2.2.0",
+      "name": "@radix-ui/react-primitive",
+      "version": "2.2.0"
+    },
+    {
+      "id": "@radix-ui/react-slot@1.5.0",
+      "name": "@radix-ui/react-slot",
+      "version": "1.5.0"
+    },
+    {
+      "id": "@radix-ui/react-use-layout-effect@1.1.4",
+      "name": "@radix-ui/react-use-layout-effect",
+      "version": "1.1.4"
+    },
+    {
+      "id": "@radix-ui/react-compose-refs@1.1.5",
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.5"
+    },
+    {
+      "id": "@radix-ui/react-context@1.3.0",
+      "name": "@radix-ui/react-context",
+      "version": "1.3.0"
+    },
+    {
+      "id": "@radix-ui/react-focus-guards@1.2.0",
+      "name": "@radix-ui/react-focus-guards",
+      "version": "1.2.0"
+    },
+    {
+      "id": "@radix-ui/react-focus-scope@1.3.1",
+      "name": "@radix-ui/react-focus-scope",
+      "version": "1.3.1"
+    },
+    {
+      "id": "@radix-ui/react-use-callback-ref@1.1.5",
+      "name": "@radix-ui/react-use-callback-ref",
+      "version": "1.1.5"
+    },
+    {
+      "id": "@radix-ui/react-id@1.1.4",
+      "name": "@radix-ui/react-id",
+      "version": "1.1.4"
+    },
+    {
+      "id": "@radix-ui/react-portal@1.2.0",
+      "name": "@radix-ui/react-portal",
+      "version": "1.2.0"
+    },
+    {
+      "id": "@radix-ui/react-presence@1.1.11",
+      "name": "@radix-ui/react-presence",
+      "version": "1.1.11"
+    },
+    {
+      "id": "@radix-ui/react-use-controllable-state@1.3.0",
+      "name": "@radix-ui/react-use-controllable-state",
+      "version": "1.3.0"
+    },
+    {
+      "id": "@radix-ui/react-use-effect-event@0.0.5",
+      "name": "@radix-ui/react-use-effect-event",
+      "version": "0.0.5"
+    },
+    {
+      "id": "aria-hidden@1.2.6",
+      "name": "aria-hidden",
+      "version": "1.2.6"
+    },
+    {
+      "id": "@radix-ui/react-dismissable-layer@1.2.1",
+      "name": "@radix-ui/react-dismissable-layer",
+      "version": "1.2.1"
+    },
+    {
+      "id": "scheduler@0.28.0",
+      "name": "scheduler",
+      "version": "0.28.0"
+    },
+    {
+      "id": "react-remove-scroll@2.7.2",
+      "name": "react-remove-scroll",
+      "version": "2.7.2"
+    },
+    {
+      "id": "react-style-singleton@2.2.3",
+      "name": "react-style-singleton",
+      "version": "2.2.3"
+    },
+    {
+      "id": "use-callback-ref@1.3.3",
+      "name": "use-callback-ref",
+      "version": "1.3.3"
+    },
+    {
+      "id": "use-sidecar@1.1.3",
+      "name": "use-sidecar",
+      "version": "1.1.3"
+    },
+    {
+      "id": "detect-node-es@1.1.0",
+      "name": "detect-node-es",
+      "version": "1.1.0"
+    },
+    {
+      "id": "react-remove-scroll-bar@2.3.8",
+      "name": "react-remove-scroll-bar",
+      "version": "2.3.8"
+    },
+    {
+      "id": "get-nonce@1.0.1",
+      "name": "get-nonce",
+      "version": "1.0.1"
+    },
+    {
+      "id": "@vitest/coverage-v8@4.1.12",
+      "name": "@vitest/coverage-v8",
+      "version": "4.1.12"
+    },
+    {
+      "id": "@bcoe/v8-coverage@1.0.2",
+      "name": "@bcoe/v8-coverage",
+      "version": "1.0.2"
+    },
+    {
+      "id": "istanbul-lib-coverage@3.2.2",
+      "name": "istanbul-lib-coverage",
+      "version": "3.2.2"
+    },
+    {
+      "id": "obug@2.2.1",
+      "name": "obug",
+      "version": "2.2.1"
+    },
+    {
+      "id": "std-env@4.3.0",
+      "name": "std-env",
+      "version": "4.3.0"
+    },
+    {
+      "id": "tinyrainbow@3.2.0",
+      "name": "tinyrainbow",
+      "version": "3.2.0"
+    },
+    {
+      "id": "istanbul-reports@3.2.0",
+      "name": "istanbul-reports",
+      "version": "3.2.0"
+    },
+    {
+      "id": "html-escaper@2.0.2",
+      "name": "html-escaper",
+      "version": "2.0.2"
+    },
+    {
+      "id": "istanbul-lib-report@3.0.1",
+      "name": "istanbul-lib-report",
+      "version": "3.0.1"
+    },
+    {
+      "id": "magicast@0.5.5",
+      "name": "magicast",
+      "version": "0.5.5"
+    },
+    {
+      "id": "@babel/parser@7.29.15",
+      "name": "@babel/parser",
+      "version": "7.29.15"
+    },
+    {
+      "id": "@babel/types@7.29.15",
+      "name": "@babel/types",
+      "version": "7.29.15"
+    },
+    {
+      "id": "source-map-js@1.3.0",
+      "name": "source-map-js",
+      "version": "1.3.0"
+    },
+    {
+      "id": "@vitest/utils@4.1.12",
+      "name": "@vitest/utils",
+      "version": "4.1.12"
+    },
+    {
+      "id": "convert-source-map@2.0.0",
+      "name": "convert-source-map",
+      "version": "2.0.0"
+    },
+    {
+      "id": "@vitest/pretty-format@4.1.12",
+      "name": "@vitest/pretty-format",
+      "version": "4.1.12"
+    },
+    {
+      "id": "ast-v8-to-istanbul@1.0.8",
+      "name": "ast-v8-to-istanbul",
+      "version": "1.0.8"
+    },
+    {
+      "id": "@jridgewell/trace-mapping@0.3.31",
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31"
+    },
+    {
+      "id": "js-tokens@10.0.2",
+      "name": "js-tokens",
+      "version": "10.0.2"
+    },
+    {
+      "id": "estree-walker@3.0.3",
+      "name": "estree-walker",
+      "version": "3.0.3"
+    },
+    {
+      "id": "@types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11"
+    },
+    {
+      "id": "make-dir@4.0.0",
+      "name": "make-dir",
+      "version": "4.0.0"
+    },
+    {
+      "id": "semver@7.8.6",
+      "name": "semver",
+      "version": "7.8.6"
+    },
+    {
+      "id": "supports-color@7.2.0",
+      "name": "supports-color",
+      "version": "7.2.0"
+    },
+    {
+      "id": "has-flag@4.0.0",
+      "name": "has-flag",
+      "version": "4.0.0"
+    },
+    {
+      "id": "@vitest/spy@4.1.12",
+      "name": "@vitest/spy",
+      "version": "4.1.12"
+    },
+    {
+      "id": "es-module-lexer@2.3.2",
+      "name": "es-module-lexer",
+      "version": "2.3.2"
+    },
+    {
+      "id": "expect-type@1.4.0",
+      "name": "expect-type",
+      "version": "1.4.0"
+    },
+    {
+      "id": "magic-string@0.30.21",
+      "name": "magic-string",
+      "version": "0.30.21"
+    },
+    {
+      "id": "pathe@2.0.3",
+      "name": "pathe",
+      "version": "2.0.3"
+    },
+    {
+      "id": "picomatch@4.0.7",
+      "name": "picomatch",
+      "version": "4.0.7"
+    },
+    {
+      "id": "tinybench@2.9.0",
+      "name": "tinybench",
+      "version": "2.9.0"
+    },
+    {
+      "id": "tinyexec@1.4.0",
+      "name": "tinyexec",
+      "version": "1.4.0"
+    },
+    {
+      "id": "tinyglobby@0.2.17",
+      "name": "tinyglobby",
+      "version": "0.2.17"
+    },
+    {
+      "id": "@vitest/runner@4.1.12",
+      "name": "@vitest/runner",
+      "version": "4.1.12"
+    },
+    {
+      "id": "@vitest/snapshot@4.1.12",
+      "name": "@vitest/snapshot",
+      "version": "4.1.12"
+    },
+    {
+      "id": "why-is-node-running@2.3.0",
+      "name": "why-is-node-running",
+      "version": "2.3.0"
+    },
+    {
+      "id": "siginfo@2.0.0",
+      "name": "siginfo",
+      "version": "2.0.0"
+    },
+    {
+      "id": "stackback@0.0.2",
+      "name": "stackback",
+      "version": "0.0.2"
+    },
+    {
+      "id": "@vitest/expect@4.1.12",
+      "name": "@vitest/expect",
+      "version": "4.1.12"
+    },
+    {
+      "id": "chai@6.3.0",
+      "name": "chai",
+      "version": "6.3.0"
+    },
+    {
+      "id": "@types/chai@5.2.3",
+      "name": "@types/chai",
+      "version": "5.2.3"
+    },
+    {
+      "id": "@types/deep-eql@4.0.2",
+      "name": "@types/deep-eql",
+      "version": "4.0.2"
+    },
+    {
+      "id": "assertion-error@2.0.1",
+      "name": "assertion-error",
+      "version": "2.0.1"
+    },
+    {
+      "id": "@vitest/mocker@4.1.12",
+      "name": "@vitest/mocker",
+      "version": "4.1.12"
+    },
+    {
+      "id": "@jridgewell/sourcemap-codec@1.6.0",
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0"
+    },
+    {
+      "id": "bullmq@5.81.6",
+      "name": "bullmq",
+      "version": "5.81.6"
+    },
+    {
+      "id": "node-abort-controller@3.1.1",
+      "name": "node-abort-controller",
+      "version": "3.1.1"
+    },
+    {
+      "id": "semver@7.8.5",
+      "name": "semver",
+      "version": "7.8.5"
+    },
+    {
+      "id": "cron-parser@4.9.0",
+      "name": "cron-parser",
+      "version": "4.9.0"
+    },
+    {
+      "id": "luxon@3.7.2",
+      "name": "luxon",
+      "version": "3.7.2"
+    },
+    {
+      "id": "@ioredis/commands@1.10.0",
+      "name": "@ioredis/commands",
+      "version": "1.10.0"
+    },
+    {
+      "id": "cluster-key-slot@1.1.1",
+      "name": "cluster-key-slot",
+      "version": "1.1.1"
+    },
+    {
+      "id": "denque@2.1.0",
+      "name": "denque",
+      "version": "2.1.0"
+    },
+    {
+      "id": "redis-errors@1.2.0",
+      "name": "redis-errors",
+      "version": "1.2.0"
+    },
+    {
+      "id": "standard-as-callback@2.1.0",
+      "name": "standard-as-callback",
+      "version": "2.1.0"
+    },
+    {
+      "id": "redis-parser@3.0.0",
+      "name": "redis-parser",
+      "version": "3.0.0"
+    },
+    {
+      "id": "msgpackr@2.0.5",
+      "name": "msgpackr",
+      "version": "2.0.5"
+    },
+    {
+      "id": "msgpackr-extract@3.0.7",
+      "name": "msgpackr-extract",
+      "version": "3.0.7"
+    },
+    {
+      "id": "@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.7",
+      "name": "@msgpackr-extract/msgpackr-extract-darwin-arm64",
+      "version": "3.0.7"
+    },
+    {
+      "id": "@msgpackr-extract/msgpackr-extract-darwin-x64@3.0.7",
+      "name": "@msgpackr-extract/msgpackr-extract-darwin-x64",
+      "version": "3.0.7"
+    },
+    {
+      "id": "@msgpackr-extract/msgpackr-extract-linux-arm@3.0.7",
+      "name": "@msgpackr-extract/msgpackr-extract-linux-arm",
+      "version": "3.0.7"
+    },
+    {
+      "id": "@msgpackr-extract/msgpackr-extract-linux-arm64@3.0.7",
+      "name": "@msgpackr-extract/msgpackr-extract-linux-arm64",
+      "version": "3.0.7"
+    },
+    {
+      "id": "@msgpackr-extract/msgpackr-extract-linux-x64@3.0.7",
+      "name": "@msgpackr-extract/msgpackr-extract-linux-x64",
+      "version": "3.0.7"
+    },
+    {
+      "id": "@msgpackr-extract/msgpackr-extract-win32-x64@3.0.7",
+      "name": "@msgpackr-extract/msgpackr-extract-win32-x64",
+      "version": "3.0.7"
+    },
+    {
+      "id": "node-gyp-build-optional-packages@5.2.2",
+      "name": "node-gyp-build-optional-packages",
+      "version": "5.2.2"
+    },
+    {
+      "id": "detect-libc@2.1.2",
+      "name": "detect-libc",
+      "version": "2.1.2"
+    },
+    {
+      "id": "@nestjs/platform-fastify@11.2.12",
+      "name": "@nestjs/platform-fastify",
+      "version": "11.2.12"
+    },
+    {
+      "id": "fast-querystring@1.1.2",
+      "name": "fast-querystring",
+      "version": "1.1.2"
+    },
+    {
+      "id": "find-my-way@9.10.0",
+      "name": "find-my-way",
+      "version": "9.10.0"
+    },
+    {
+      "id": "@fastify/cors@11.3.0",
+      "name": "@fastify/cors",
+      "version": "11.3.0"
+    },
+    {
+      "id": "light-my-request@6.6.0",
+      "name": "light-my-request",
+      "version": "6.6.0"
+    },
+    {
+      "id": "process-warning@4.0.1",
+      "name": "process-warning",
+      "version": "4.0.1"
+    },
+    {
+      "id": "@fastify/formbody@8.0.2",
+      "name": "@fastify/formbody",
+      "version": "8.0.2"
+    },
+    {
+      "id": "fast-decode-uri-component@1.0.1",
+      "name": "fast-decode-uri-component",
+      "version": "1.0.1"
+    },
+    {
+      "id": "@fastify/middie@9.3.9",
+      "name": "@fastify/middie",
+      "version": "9.3.9"
+    },
+    {
+      "id": "@fastify/error@4.3.0",
+      "name": "@fastify/error",
+      "version": "4.3.0"
+    },
+    {
+      "id": "path-to-regexp@9.0.0",
+      "name": "path-to-regexp",
+      "version": "9.0.0"
+    },
+    {
+      "id": "reusify@1.1.0",
+      "name": "reusify",
+      "version": "1.1.0"
+    },
+    {
+      "id": "safe-regex2@5.1.2",
+      "name": "safe-regex2",
+      "version": "5.1.2"
+    },
+    {
+      "id": "ret@0.5.1",
+      "name": "ret",
+      "version": "0.5.1"
+    },
+    {
+      "id": "abstract-logging@2.0.1",
+      "name": "abstract-logging",
+      "version": "2.0.1"
+    },
+    {
+      "id": "fast-json-stringify@7.3.11",
+      "name": "fast-json-stringify",
+      "version": "7.3.11"
+    },
+    {
+      "id": "process-warning@5.1.1",
+      "name": "process-warning",
+      "version": "5.1.1"
+    },
+    {
+      "id": "rfdc@1.4.1",
+      "name": "rfdc",
+      "version": "1.4.1"
+    },
+    {
+      "id": "secure-json-parse@4.1.1",
+      "name": "secure-json-parse",
+      "version": "4.1.1"
+    },
+    {
+      "id": "@fastify/proxy-addr@5.1.3",
+      "name": "@fastify/proxy-addr",
+      "version": "5.1.3"
+    },
+    {
+      "id": "@fastify/forwarded@3.1.2",
+      "name": "@fastify/forwarded",
+      "version": "3.1.2"
+    },
+    {
+      "id": "ipaddr.js@2.5.0",
+      "name": "ipaddr.js",
+      "version": "2.5.0"
+    },
+    {
+      "id": "find-my-way@9.10.2",
+      "name": "find-my-way",
+      "version": "9.10.2"
+    },
+    {
+      "id": "light-my-request@6.8.1",
+      "name": "light-my-request",
+      "version": "6.8.1"
+    },
+    {
+      "id": "@fastify/deepmerge@3.2.4",
+      "name": "@fastify/deepmerge",
+      "version": "3.2.4"
+    },
+    {
+      "id": "set-cookie-parser@3.2.3",
+      "name": "set-cookie-parser",
+      "version": "3.2.3"
+    },
+    {
+      "id": "@fastify/ajv-compiler@4.0.8",
+      "name": "@fastify/ajv-compiler",
+      "version": "4.0.8"
+    },
+    {
+      "id": "fast-uri@4.2.4",
+      "name": "fast-uri",
+      "version": "4.2.4"
+    },
+    {
+      "id": "ajv-formats@3.0.1",
+      "name": "ajv-formats",
+      "version": "3.0.1"
+    },
+    {
+      "id": "avvio@9.3.1",
+      "name": "avvio",
+      "version": "9.3.1"
+    },
+    {
+      "id": "fastq@1.20.3",
+      "name": "fastq",
+      "version": "1.20.3"
+    },
+    {
+      "id": "@pinojs/redact@0.4.0",
+      "name": "@pinojs/redact",
+      "version": "0.4.0"
+    },
+    {
+      "id": "atomic-sleep@1.0.0",
+      "name": "atomic-sleep",
+      "version": "1.0.0"
+    },
+    {
+      "id": "on-exit-leak-free@2.1.2",
+      "name": "on-exit-leak-free",
+      "version": "2.1.2"
+    },
+    {
+      "id": "pino-std-serializers@7.1.0",
+      "name": "pino-std-serializers",
+      "version": "7.1.0"
+    },
+    {
+      "id": "quick-format-unescaped@4.0.4",
+      "name": "quick-format-unescaped",
+      "version": "4.0.4"
+    },
+    {
+      "id": "real-require@1.0.0",
+      "name": "real-require",
+      "version": "1.0.0"
+    },
+    {
+      "id": "safe-stable-stringify@2.5.0",
+      "name": "safe-stable-stringify",
+      "version": "2.5.0"
+    },
+    {
+      "id": "pino-abstract-transport@3.0.0",
+      "name": "pino-abstract-transport",
+      "version": "3.0.0"
+    },
+    {
+      "id": "split2@4.2.0",
+      "name": "split2",
+      "version": "4.2.0"
+    },
+    {
+      "id": "sonic-boom@4.2.1",
+      "name": "sonic-boom",
+      "version": "4.2.1"
+    },
+    {
+      "id": "thread-stream@4.2.1",
+      "name": "thread-stream",
+      "version": "4.2.1"
+    },
+    {
+      "id": "@fastify/fast-json-stringify-compiler@5.2.0",
+      "name": "@fastify/fast-json-stringify-compiler",
+      "version": "5.2.0"
+    },
+    {
+      "id": "@fastify/merge-json-schemas@0.2.2",
+      "name": "@fastify/merge-json-schemas",
+      "version": "0.2.2"
+    },
+    {
+      "id": "dequal@2.0.3",
+      "name": "dequal",
+      "version": "2.0.3"
+    },
+    {
+      "id": "json-schema-ref-resolver@3.0.1",
+      "name": "json-schema-ref-resolver",
+      "version": "3.0.1"
+    },
+    {
+      "id": "@simplewebauthn/server@13.3.3",
+      "name": "@simplewebauthn/server",
+      "version": "13.3.3"
+    },
+    {
+      "id": "@hexagon/base64@1.1.28",
+      "name": "@hexagon/base64",
+      "version": "1.1.28"
+    },
+    {
+      "id": "@levischuck/tiny-cbor@0.2.13",
+      "name": "@levischuck/tiny-cbor",
+      "version": "0.2.13"
+    },
+    {
+      "id": "@peculiar/asn1-schema@2.11.1",
+      "name": "@peculiar/asn1-schema",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/asn1-x509@2.11.1",
+      "name": "@peculiar/asn1-x509",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/asn1-rsa@2.11.1",
+      "name": "@peculiar/asn1-rsa",
+      "version": "2.11.1"
+    },
+    {
+      "id": "asn1js@3.1.0",
+      "name": "asn1js",
+      "version": "3.1.0"
+    },
+    {
+      "id": "@peculiar/asn1-ecc@2.11.1",
+      "name": "@peculiar/asn1-ecc",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/utils@2.0.3",
+      "name": "@peculiar/utils",
+      "version": "2.0.3"
+    },
+    {
+      "id": "@peculiar/asn1-android@2.11.1",
+      "name": "@peculiar/asn1-android",
+      "version": "2.11.1"
+    },
+    {
+      "id": "pvutils@1.2.0",
+      "name": "pvutils",
+      "version": "1.2.0"
+    },
+    {
+      "id": "pvtsutils@1.3.6",
+      "name": "pvtsutils",
+      "version": "1.3.6"
+    },
+    {
+      "id": "@peculiar/x509@1.14.3",
+      "name": "@peculiar/x509",
+      "version": "1.14.3"
+    },
+    {
+      "id": "@peculiar/asn1-csr@2.11.1",
+      "name": "@peculiar/asn1-csr",
+      "version": "2.11.1"
+    },
+    {
+      "id": "tsyringe@4.10.0",
+      "name": "tsyringe",
+      "version": "4.10.0"
+    },
+    {
+      "id": "tslib@1.14.1",
+      "name": "tslib",
+      "version": "1.14.1"
+    },
+    {
+      "id": "@peculiar/asn1-cms@2.11.1",
+      "name": "@peculiar/asn1-cms",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/asn1-x509-attr@2.11.1",
+      "name": "@peculiar/asn1-x509-attr",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/asn1-pkcs9@2.11.1",
+      "name": "@peculiar/asn1-pkcs9",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/asn1-pkcs8@2.11.1",
+      "name": "@peculiar/asn1-pkcs8",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@peculiar/asn1-pfx@2.11.1",
+      "name": "@peculiar/asn1-pfx",
+      "version": "2.11.1"
+    },
+    {
+      "id": "@tailwindcss/vite@4.3.5",
+      "name": "@tailwindcss/vite",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide@4.3.5",
+      "name": "@tailwindcss/oxide",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-android-arm64@4.3.5",
+      "name": "@tailwindcss/oxide-android-arm64",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-darwin-arm64@4.3.5",
+      "name": "@tailwindcss/oxide-darwin-arm64",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-darwin-x64@4.3.5",
+      "name": "@tailwindcss/oxide-darwin-x64",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-freebsd-x64@4.3.5",
+      "name": "@tailwindcss/oxide-freebsd-x64",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-linux-arm-gnueabihf@4.3.5",
+      "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-linux-arm64-gnu@4.3.5",
+      "name": "@tailwindcss/oxide-linux-arm64-gnu",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-linux-arm64-musl@4.3.5",
+      "name": "@tailwindcss/oxide-linux-arm64-musl",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-linux-x64-gnu@4.3.5",
+      "name": "@tailwindcss/oxide-linux-x64-gnu",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-linux-x64-musl@4.3.5",
+      "name": "@tailwindcss/oxide-linux-x64-musl",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-wasm32-wasi@4.3.5",
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-win32-arm64-msvc@4.3.5",
+      "name": "@tailwindcss/oxide-win32-arm64-msvc",
+      "version": "4.3.5"
+    },
+    {
+      "id": "@tailwindcss/oxide-win32-x64-msvc@4.3.5",
+      "name": "@tailwindcss/oxide-win32-x64-msvc",
+      "version": "4.3.5"
+    },
+    {
+      "id": "fsevents@2.3.3",
+      "name": "fsevents",
+      "version": "2.3.3"
+    },
+    {
+      "id": "jiti@2.7.0",
+      "name": "jiti",
+      "version": "2.7.0"
+    },
+    {
+      "id": "lightningcss@1.33.0",
+      "name": "lightningcss",
+      "version": "1.33.0"
+    },
+    {
+      "id": "undici-types@7.24.6",
+      "name": "undici-types",
+      "version": "7.24.6"
+    },
+    {
+      "id": "esbuild@0.28.2",
+      "name": "esbuild",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/aix-ppc64@0.28.2",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/android-arm@0.28.2",
+      "name": "@esbuild/android-arm",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/android-arm64@0.28.2",
+      "name": "@esbuild/android-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/android-x64@0.28.2",
+      "name": "@esbuild/android-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/darwin-arm64@0.28.2",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/darwin-x64@0.28.2",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/freebsd-arm64@0.28.2",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/freebsd-x64@0.28.2",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-arm@0.28.2",
+      "name": "@esbuild/linux-arm",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-arm64@0.28.2",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-ia32@0.28.2",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-loong64@0.28.2",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-mips64el@0.28.2",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-ppc64@0.28.2",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-riscv64@0.28.2",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-s390x@0.28.2",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/linux-x64@0.28.2",
+      "name": "@esbuild/linux-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/netbsd-arm64@0.28.2",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/netbsd-x64@0.28.2",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/openbsd-arm64@0.28.2",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/openbsd-x64@0.28.2",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/openharmony-arm64@0.28.2",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/sunos-x64@0.28.2",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/win32-arm64@0.28.2",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/win32-ia32@0.28.2",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.28.2"
+    },
+    {
+      "id": "@esbuild/win32-x64@0.28.2",
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2"
+    },
+    {
+      "id": "fdir@6.5.0",
+      "name": "fdir",
+      "version": "6.5.0"
+    },
+    {
+      "id": "postcss@8.5.34",
+      "name": "postcss",
+      "version": "8.5.34"
+    },
+    {
+      "id": "nanoid@3.3.20",
+      "name": "nanoid",
+      "version": "3.3.20"
+    },
+    {
+      "id": "picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1"
+    },
+    {
+      "id": "rollup@4.69.2",
+      "name": "rollup",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-android-arm-eabi@4.69.2",
+      "name": "@rollup/rollup-android-arm-eabi",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-android-arm64@4.69.2",
+      "name": "@rollup/rollup-android-arm64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-android-x64@4.69.2",
+      "name": "@rollup/rollup-android-x64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-darwin-arm64@4.69.2",
+      "name": "@rollup/rollup-darwin-arm64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-darwin-x64@4.69.2",
+      "name": "@rollup/rollup-darwin-x64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-freebsd-arm64@4.69.2",
+      "name": "@rollup/rollup-freebsd-arm64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-freebsd-x64@4.69.2",
+      "name": "@rollup/rollup-freebsd-x64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-arm-gnueabihf@4.69.2",
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-arm-musleabihf@4.69.2",
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-arm64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-arm64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-loong64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-loong64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-ppc64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-ppc64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-riscv64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-riscv64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-s390x-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-x64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-linux-x64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-x64-musl",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-openbsd-x64@4.69.2",
+      "name": "@rollup/rollup-openbsd-x64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-openharmony-arm64@4.69.2",
+      "name": "@rollup/rollup-openharmony-arm64",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-win32-arm64-msvc@4.69.2",
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-win32-ia32-msvc@4.69.2",
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-win32-x64-gnu@4.69.2",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@rollup/rollup-win32-x64-msvc@4.69.2",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.69.2"
+    },
+    {
+      "id": "@tailwindcss/node@4.3.5",
+      "name": "@tailwindcss/node",
+      "version": "4.3.5"
+    },
+    {
+      "id": "enhanced-resolve@5.27.1",
+      "name": "enhanced-resolve",
+      "version": "5.27.1"
+    },
+    {
+      "id": "graceful-fs@4.2.12",
+      "name": "graceful-fs",
+      "version": "4.2.12"
+    },
+    {
+      "id": "tapable@2.3.4",
+      "name": "tapable",
+      "version": "2.3.4"
+    },
+    {
+      "id": "lightningcss-android-arm64@1.33.0",
+      "name": "lightningcss-android-arm64",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-darwin-arm64@1.33.0",
+      "name": "lightningcss-darwin-arm64",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-darwin-x64@1.33.0",
+      "name": "lightningcss-darwin-x64",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-freebsd-x64@1.33.0",
+      "name": "lightningcss-freebsd-x64",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-linux-arm-gnueabihf@1.33.0",
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-linux-arm64-gnu@1.33.0",
+      "name": "lightningcss-linux-arm64-gnu",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-linux-arm64-musl@1.33.0",
+      "name": "lightningcss-linux-arm64-musl",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-linux-x64-gnu@1.33.0",
+      "name": "lightningcss-linux-x64-gnu",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-linux-x64-musl@1.33.0",
+      "name": "lightningcss-linux-x64-musl",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-win32-arm64-msvc@1.33.0",
+      "name": "lightningcss-win32-arm64-msvc",
+      "version": "1.33.0"
+    },
+    {
+      "id": "lightningcss-win32-x64-msvc@1.33.0",
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.33.0"
+    },
+    {
+      "id": "magic-string@1.4.5",
+      "name": "magic-string",
+      "version": "1.4.5"
+    },
+    {
+      "id": "@jridgewell/remapping@2.3.5",
+      "name": "@jridgewell/remapping",
+      "version": "2.3.5"
+    },
+    {
+      "id": "@jridgewell/gen-mapping@0.3.13",
+      "name": "@jridgewell/gen-mapping",
+      "version": "0.3.13"
+    },
+    {
+      "id": "@jridgewell/resolve-uri@3.1.3",
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.3"
+    },
+    {
+      "id": "eslint@9.39.5",
+      "name": "eslint",
+      "version": "9.39.5"
+    },
+    {
+      "id": "@eslint-community/regexpp@4.12.4",
+      "name": "@eslint-community/regexpp",
+      "version": "4.12.4"
+    },
+    {
+      "id": "@eslint/core@0.17.0",
+      "name": "@eslint/core",
+      "version": "0.17.0"
+    },
+    {
+      "id": "@eslint/js@9.39.5",
+      "name": "@eslint/js",
+      "version": "9.39.5"
+    },
+    {
+      "id": "@humanwhocodes/module-importer@1.0.1",
+      "name": "@humanwhocodes/module-importer",
+      "version": "1.0.1"
+    },
+    {
+      "id": "@humanwhocodes/retry@0.4.3",
+      "name": "@humanwhocodes/retry",
+      "version": "0.4.3"
+    },
+    {
+      "id": "ajv@6.15.0",
+      "name": "ajv",
+      "version": "6.15.0"
+    },
+    {
+      "id": "escape-string-regexp@4.0.0",
+      "name": "escape-string-regexp",
+      "version": "4.0.0"
+    },
+    {
+      "id": "eslint-visitor-keys@4.2.1",
+      "name": "eslint-visitor-keys",
+      "version": "4.2.1"
+    },
+    {
+      "id": "espree@10.4.0",
+      "name": "espree",
+      "version": "10.4.0"
+    },
+    {
+      "id": "esutils@2.0.3",
+      "name": "esutils",
+      "version": "2.0.3"
+    },
+    {
+      "id": "ignore@5.3.2",
+      "name": "ignore",
+      "version": "5.3.2"
+    },
+    {
+      "id": "imurmurhash@0.1.4",
+      "name": "imurmurhash",
+      "version": "0.1.4"
+    },
+    {
+      "id": "is-glob@4.0.3",
+      "name": "is-glob",
+      "version": "4.0.3"
+    },
+    {
+      "id": "json-stable-stringify-without-jsonify@1.0.1",
+      "name": "json-stable-stringify-without-jsonify",
+      "version": "1.0.1"
+    },
+    {
+      "id": "lodash.merge@4.6.2",
+      "name": "lodash.merge",
+      "version": "4.6.2"
+    },
+    {
+      "id": "minimatch@3.1.5",
+      "name": "minimatch",
+      "version": "3.1.5"
+    },
+    {
+      "id": "natural-compare@1.4.0",
+      "name": "natural-compare",
+      "version": "1.4.0"
+    },
+    {
+      "id": "@eslint-community/eslint-utils@4.10.1",
+      "name": "@eslint-community/eslint-utils",
+      "version": "4.10.1"
+    },
+    {
+      "id": "eslint-visitor-keys@3.4.3",
+      "name": "eslint-visitor-keys",
+      "version": "3.4.3"
+    },
+    {
+      "id": "esquery@1.7.0",
+      "name": "esquery",
+      "version": "1.7.0"
+    },
+    {
+      "id": "estraverse@5.3.0",
+      "name": "estraverse",
+      "version": "5.3.0"
+    },
+    {
+      "id": "optionator@0.9.4",
+      "name": "optionator",
+      "version": "0.9.4"
+    },
+    {
+      "id": "deep-is@0.1.4",
+      "name": "deep-is",
+      "version": "0.1.4"
+    },
+    {
+      "id": "fast-levenshtein@2.0.6",
+      "name": "fast-levenshtein",
+      "version": "2.0.6"
+    },
+    {
+      "id": "levn@0.4.1",
+      "name": "levn",
+      "version": "0.4.1"
+    },
+    {
+      "id": "prelude-ls@1.2.1",
+      "name": "prelude-ls",
+      "version": "1.2.1"
+    },
+    {
+      "id": "type-check@0.4.0",
+      "name": "type-check",
+      "version": "0.4.0"
+    },
+    {
+      "id": "word-wrap@1.2.5",
+      "name": "word-wrap",
+      "version": "1.2.5"
+    },
+    {
+      "id": "@eslint/config-helpers@0.4.2",
+      "name": "@eslint/config-helpers",
+      "version": "0.4.2"
+    },
+    {
+      "id": "@types/json-schema@7.0.15",
+      "name": "@types/json-schema",
+      "version": "7.0.15"
+    },
+    {
+      "id": "@humanfs/node@0.16.8",
+      "name": "@humanfs/node",
+      "version": "0.16.8"
+    },
+    {
+      "id": "@humanfs/types@0.15.0",
+      "name": "@humanfs/types",
+      "version": "0.15.0"
+    },
+    {
+      "id": "@humanfs/core@0.19.2",
+      "name": "@humanfs/core",
+      "version": "0.19.2"
+    },
+    {
+      "id": "cross-spawn@7.1.2",
+      "name": "cross-spawn",
+      "version": "7.1.2"
+    },
+    {
+      "id": "path-key@3.1.1",
+      "name": "path-key",
+      "version": "3.1.1"
+    },
+    {
+      "id": "shebang-command@2.0.0",
+      "name": "shebang-command",
+      "version": "2.0.0"
+    },
+    {
+      "id": "shebang-regex@3.0.0",
+      "name": "shebang-regex",
+      "version": "3.0.0"
+    },
+    {
+      "id": "which@2.0.2",
+      "name": "which",
+      "version": "2.0.2"
+    },
+    {
+      "id": "isexe@2.0.0",
+      "name": "isexe",
+      "version": "2.0.0"
+    },
+    {
+      "id": "eslint-scope@8.4.0",
+      "name": "eslint-scope",
+      "version": "8.4.0"
+    },
+    {
+      "id": "esrecurse@4.3.0",
+      "name": "esrecurse",
+      "version": "4.3.0"
+    },
+    {
+      "id": "glob-parent@6.0.2",
+      "name": "glob-parent",
+      "version": "6.0.2"
+    },
+    {
+      "id": "is-extglob@2.1.1",
+      "name": "is-extglob",
+      "version": "2.1.1"
+    },
+    {
+      "id": "@eslint/config-array@0.21.2",
+      "name": "@eslint/config-array",
+      "version": "0.21.2"
+    },
+    {
+      "id": "@eslint/object-schema@2.1.7",
+      "name": "@eslint/object-schema",
+      "version": "2.1.7"
+    },
+    {
+      "id": "brace-expansion@1.1.22",
+      "name": "brace-expansion",
+      "version": "1.1.22"
+    },
+    {
+      "id": "balanced-match@1.0.2",
+      "name": "balanced-match",
+      "version": "1.0.2"
+    },
+    {
+      "id": "concat-map@0.0.1",
+      "name": "concat-map",
+      "version": "0.0.1"
+    },
+    {
+      "id": "@eslint/eslintrc@3.3.7",
+      "name": "@eslint/eslintrc",
+      "version": "3.3.7"
+    },
+    {
+      "id": "globals@14.0.0",
+      "name": "globals",
+      "version": "14.0.0"
+    },
+    {
+      "id": "strip-json-comments@3.1.1",
+      "name": "strip-json-comments",
+      "version": "3.1.1"
+    },
+    {
+      "id": "js-yaml@4.3.2",
+      "name": "js-yaml",
+      "version": "4.3.2"
+    },
+    {
+      "id": "argparse@2.0.1",
+      "name": "argparse",
+      "version": "2.0.1"
+    },
+    {
+      "id": "fast-json-stable-stringify@2.1.0",
+      "name": "fast-json-stable-stringify",
+      "version": "2.1.0"
+    },
+    {
+      "id": "json-schema-traverse@0.4.1",
+      "name": "json-schema-traverse",
+      "version": "0.4.1"
+    },
+    {
+      "id": "uri-js@4.4.1",
+      "name": "uri-js",
+      "version": "4.4.1"
+    },
+    {
+      "id": "punycode@2.3.1",
+      "name": "punycode",
+      "version": "2.3.1"
+    },
+    {
+      "id": "acorn@8.19.0",
+      "name": "acorn",
+      "version": "8.19.0"
+    },
+    {
+      "id": "acorn-jsx@5.3.2",
+      "name": "acorn-jsx",
+      "version": "5.3.2"
+    },
+    {
+      "id": "import-fresh@3.3.1",
+      "name": "import-fresh",
+      "version": "3.3.1"
+    },
+    {
+      "id": "resolve-from@4.0.0",
+      "name": "resolve-from",
+      "version": "4.0.0"
+    },
+    {
+      "id": "parent-module@1.0.1",
+      "name": "parent-module",
+      "version": "1.0.1"
+    },
+    {
+      "id": "callsites@3.1.0",
+      "name": "callsites",
+      "version": "3.1.0"
+    },
+    {
+      "id": "@eslint/plugin-kit@0.4.1",
+      "name": "@eslint/plugin-kit",
+      "version": "0.4.1"
+    },
+    {
+      "id": "chalk@4.1.2",
+      "name": "chalk",
+      "version": "4.1.2"
+    },
+    {
+      "id": "ansi-styles@4.3.0",
+      "name": "ansi-styles",
+      "version": "4.3.0"
+    },
+    {
+      "id": "color-convert@2.0.1",
+      "name": "color-convert",
+      "version": "2.0.1"
+    },
+    {
+      "id": "color-name@1.1.4",
+      "name": "color-name",
+      "version": "1.1.4"
+    },
+    {
+      "id": "file-entry-cache@8.0.0",
+      "name": "file-entry-cache",
+      "version": "8.0.0"
+    },
+    {
+      "id": "flat-cache@4.0.1",
+      "name": "flat-cache",
+      "version": "4.0.1"
+    },
+    {
+      "id": "flatted@3.5.1",
+      "name": "flatted",
+      "version": "3.5.1"
+    },
+    {
+      "id": "keyv@4.5.4",
+      "name": "keyv",
+      "version": "4.5.4"
+    },
+    {
+      "id": "json-buffer@3.0.1",
+      "name": "json-buffer",
+      "version": "3.0.1"
+    },
+    {
+      "id": "find-up@5.0.0",
+      "name": "find-up",
+      "version": "5.0.0"
+    },
+    {
+      "id": "path-exists@4.0.0",
+      "name": "path-exists",
+      "version": "4.0.0"
+    },
+    {
+      "id": "locate-path@6.0.0",
+      "name": "locate-path",
+      "version": "6.0.0"
+    },
+    {
+      "id": "p-locate@5.0.0",
+      "name": "p-locate",
+      "version": "5.0.0"
+    },
+    {
+      "id": "p-limit@3.1.0",
+      "name": "p-limit",
+      "version": "3.1.0"
+    },
+    {
+      "id": "yocto-queue@0.1.0",
+      "name": "yocto-queue",
+      "version": "0.1.0"
+    },
+    {
+      "id": "@vitejs/plugin-react@5.2.0",
+      "name": "@vitejs/plugin-react",
+      "version": "5.2.0"
+    },
+    {
+      "id": "@rolldown/pluginutils@1.0.0-rc.3",
+      "name": "@rolldown/pluginutils",
+      "version": "1.0.0-rc.3"
+    },
+    {
+      "id": "react-refresh@0.18.0",
+      "name": "react-refresh",
+      "version": "0.18.0"
+    },
+    {
+      "id": "@babel/plugin-transform-react-jsx-self@7.29.7",
+      "name": "@babel/plugin-transform-react-jsx-self",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@babel/core@7.29.16",
+      "name": "@babel/core",
+      "version": "7.29.16"
+    },
+    {
+      "id": "@babel/helper-plugin-utils@7.29.7",
+      "name": "@babel/helper-plugin-utils",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@babel/plugin-transform-react-jsx-source@7.29.7",
+      "name": "@babel/plugin-transform-react-jsx-source",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@types/babel__core@7.20.5",
+      "name": "@types/babel__core",
+      "version": "7.20.5"
+    },
+    {
+      "id": "@types/babel__generator@7.27.0",
+      "name": "@types/babel__generator",
+      "version": "7.27.0"
+    },
+    {
+      "id": "@types/babel__template@7.4.4",
+      "name": "@types/babel__template",
+      "version": "7.4.4"
+    },
+    {
+      "id": "@types/babel__traverse@7.28.0",
+      "name": "@types/babel__traverse",
+      "version": "7.28.0"
+    },
+    {
+      "id": "@babel/template@7.29.7",
+      "name": "@babel/template",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@babel/traverse@7.29.16",
+      "name": "@babel/traverse",
+      "version": "7.29.16"
+    },
+    {
+      "id": "gensync@1.0.0-beta.2",
+      "name": "gensync",
+      "version": "1.0.0-beta.2"
+    },
+    {
+      "id": "json5@2.2.3",
+      "name": "json5",
+      "version": "2.2.3"
+    },
+    {
+      "id": "semver@6.3.2",
+      "name": "semver",
+      "version": "6.3.2"
+    },
+    {
+      "id": "@babel/code-frame@7.29.7",
+      "name": "@babel/code-frame",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@babel/helper-validator-identifier@7.29.7",
+      "name": "@babel/helper-validator-identifier",
+      "version": "7.29.7"
+    },
+    {
+      "id": "js-tokens@4.0.0",
+      "name": "js-tokens",
+      "version": "4.0.0"
+    },
+    {
+      "id": "@babel/generator@7.29.16",
+      "name": "@babel/generator",
+      "version": "7.29.16"
+    },
+    {
+      "id": "jsesc@3.1.0",
+      "name": "jsesc",
+      "version": "3.1.0"
+    },
+    {
+      "id": "@babel/helpers@7.29.16",
+      "name": "@babel/helpers",
+      "version": "7.29.16"
+    },
+    {
+      "id": "@babel/helper-compilation-targets@7.29.13",
+      "name": "@babel/helper-compilation-targets",
+      "version": "7.29.13"
+    },
+    {
+      "id": "@babel/compat-data@7.29.7",
+      "name": "@babel/compat-data",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@babel/helper-validator-option@7.29.7",
+      "name": "@babel/helper-validator-option",
+      "version": "7.29.7"
+    },
+    {
+      "id": "lru-cache@5.1.1",
+      "name": "lru-cache",
+      "version": "5.1.1"
+    },
+    {
+      "id": "yallist@3.1.1",
+      "name": "yallist",
+      "version": "3.1.1"
+    },
+    {
+      "id": "browserslist@4.29.6",
+      "name": "browserslist",
+      "version": "4.29.6"
+    },
+    {
+      "id": "baseline-browser-mapping@2.11.41",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.41"
+    },
+    {
+      "id": "caniuse-lite@1.0.30001829",
+      "name": "caniuse-lite",
+      "version": "1.0.30001829"
+    },
+    {
+      "id": "electron-to-chromium@1.5.496",
+      "name": "electron-to-chromium",
+      "version": "1.5.496"
+    },
+    {
+      "id": "node-releases@2.0.67",
+      "name": "node-releases",
+      "version": "2.0.67"
+    },
+    {
+      "id": "update-browserslist-db@1.4.0",
+      "name": "update-browserslist-db",
+      "version": "1.4.0"
+    },
+    {
+      "id": "escalade@3.2.0",
+      "name": "escalade",
+      "version": "3.2.0"
+    },
+    {
+      "id": "@babel/helper-module-transforms@7.29.16",
+      "name": "@babel/helper-module-transforms",
+      "version": "7.29.16"
+    },
+    {
+      "id": "@babel/helper-module-imports@7.29.7",
+      "name": "@babel/helper-module-imports",
+      "version": "7.29.7"
+    },
+    {
+      "id": "@babel/helper-globals@7.29.7",
+      "name": "@babel/helper-globals",
+      "version": "7.29.7"
+    },
+    {
+      "id": "typescript-eslint@8.73.0",
+      "name": "typescript-eslint",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/parser@8.73.0",
+      "name": "@typescript-eslint/parser",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/typescript-estree@8.73.0",
+      "name": "@typescript-eslint/typescript-estree",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/utils@8.73.0",
+      "name": "@typescript-eslint/utils",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/eslint-plugin@8.73.0",
+      "name": "@typescript-eslint/eslint-plugin",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/scope-manager@8.73.0",
+      "name": "@typescript-eslint/scope-manager",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/visitor-keys@8.73.0",
+      "name": "@typescript-eslint/visitor-keys",
+      "version": "8.73.0"
+    },
+    {
+      "id": "ignore@7.0.17",
+      "name": "ignore",
+      "version": "7.0.17"
+    },
+    {
+      "id": "ts-api-utils@2.5.0",
+      "name": "ts-api-utils",
+      "version": "2.5.0"
+    },
+    {
+      "id": "@typescript-eslint/type-utils@8.73.0",
+      "name": "@typescript-eslint/type-utils",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/types@8.73.0",
+      "name": "@typescript-eslint/types",
+      "version": "8.73.0"
+    },
+    {
+      "id": "eslint-visitor-keys@5.0.1",
+      "name": "eslint-visitor-keys",
+      "version": "5.0.1"
+    },
+    {
+      "id": "@typescript-eslint/tsconfig-utils@8.73.0",
+      "name": "@typescript-eslint/tsconfig-utils",
+      "version": "8.73.0"
+    },
+    {
+      "id": "@typescript-eslint/project-service@8.73.0",
+      "name": "@typescript-eslint/project-service",
+      "version": "8.73.0"
+    },
+    {
+      "id": "minimatch@11.0.10",
+      "name": "minimatch",
+      "version": "11.0.10"
+    },
+    {
+      "id": "@isaacs/nonrecursive-glob-match@1.1.0",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0"
+    },
+    {
+      "id": "brace-expansion@5.1.2",
+      "name": "brace-expansion",
+      "version": "5.1.2"
+    },
+    {
+      "id": "balanced-match@4.0.4",
+      "name": "balanced-match",
+      "version": "4.0.4"
+    },
+    {
+      "id": "@anygrok/db@link:packages/db",
+      "name": "@anygrok/db",
+      "version": "link:packages/db"
+    },
+    {
+      "id": "prisma@6.19.3",
+      "name": "prisma",
+      "version": "6.19.3"
+    },
+    {
+      "id": "@prisma/client@6.19.3",
+      "name": "@prisma/client",
+      "version": "6.19.3"
+    },
+    {
+      "id": "@prisma/engines@6.19.3",
+      "name": "@prisma/engines",
+      "version": "6.19.3"
+    },
+    {
+      "id": "@prisma/debug@6.19.3",
+      "name": "@prisma/debug",
+      "version": "6.19.3"
+    },
+    {
+      "id": "@prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+      "name": "@prisma/engines-version",
+      "version": "7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7"
+    },
+    {
+      "id": "@prisma/get-platform@6.19.3",
+      "name": "@prisma/get-platform",
+      "version": "6.19.3"
+    },
+    {
+      "id": "@prisma/fetch-engine@6.19.3",
+      "name": "@prisma/fetch-engine",
+      "version": "6.19.3"
+    },
+    {
+      "id": "@prisma/config@6.19.3",
+      "name": "@prisma/config",
+      "version": "6.19.3"
+    },
+    {
+      "id": "deepmerge-ts@8.0.0",
+      "name": "deepmerge-ts",
+      "version": "8.0.0"
+    },
+    {
+      "id": "empathic@2.0.0",
+      "name": "empathic",
+      "version": "2.0.0"
+    },
+    {
+      "id": "fast-check@3.23.2",
+      "name": "fast-check",
+      "version": "3.23.2"
+    },
+    {
+      "id": "pure-rand@6.1.0",
+      "name": "pure-rand",
+      "version": "6.1.0"
+    },
+    {
+      "id": "c12@3.1.0",
+      "name": "c12",
+      "version": "3.1.0"
+    },
+    {
+      "id": "confbox@0.2.4",
+      "name": "confbox",
+      "version": "0.2.4"
+    },
+    {
+      "id": "defu@6.1.7",
+      "name": "defu",
+      "version": "6.1.7"
+    },
+    {
+      "id": "dotenv@16.6.1",
+      "name": "dotenv",
+      "version": "16.6.1"
+    },
+    {
+      "id": "exsolve@1.2.0",
+      "name": "exsolve",
+      "version": "1.2.0"
+    },
+    {
+      "id": "ohash@2.0.12",
+      "name": "ohash",
+      "version": "2.0.12"
+    },
+    {
+      "id": "perfect-debounce@1.0.0",
+      "name": "perfect-debounce",
+      "version": "1.0.0"
+    },
+    {
+      "id": "chokidar@4.0.3",
+      "name": "chokidar",
+      "version": "4.0.3"
+    },
+    {
+      "id": "readdirp@4.1.2",
+      "name": "readdirp",
+      "version": "4.1.2"
+    },
+    {
+      "id": "pkg-types@2.4.0",
+      "name": "pkg-types",
+      "version": "2.4.0"
+    },
+    {
+      "id": "confbox@0.3.2",
+      "name": "confbox",
+      "version": "0.3.2"
+    },
+    {
+      "id": "rc9@2.1.2",
+      "name": "rc9",
+      "version": "2.1.2"
+    },
+    {
+      "id": "destr@2.0.5",
+      "name": "destr",
+      "version": "2.0.5"
+    },
+    {
+      "id": "giget@2.0.0",
+      "name": "giget",
+      "version": "2.0.0"
+    },
+    {
+      "id": "consola@3.4.2",
+      "name": "consola",
+      "version": "3.4.2"
+    },
+    {
+      "id": "node-fetch-native@1.6.7",
+      "name": "node-fetch-native",
+      "version": "1.6.7"
+    },
+    {
+      "id": "citty@0.1.6",
+      "name": "citty",
+      "version": "0.1.6"
+    },
+    {
+      "id": "nypm@0.6.12",
+      "name": "nypm",
+      "version": "0.6.12"
+    },
+    {
+      "id": "citty@0.2.2",
+      "name": "citty",
+      "version": "0.2.2"
+    },
+    {
+      "id": "magicast@0.3.5",
+      "name": "magicast",
+      "version": "0.3.5"
+    },
+    {
+      "id": "@babel/helper-string-parser@7.29.15",
+      "name": "@babel/helper-string-parser",
+      "version": "7.29.15"
+    },
+    {
+      "id": "@anygrok/api@0.5.0",
+      "name": "@anygrok/api",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/contracts@link:../../packages/contracts",
+      "name": "@anygrok/contracts",
+      "version": "link:../../packages/contracts"
+    },
+    {
+      "id": "@anygrok/db@link:../../packages/db",
+      "name": "@anygrok/db",
+      "version": "link:../../packages/db"
+    },
+    {
+      "id": "@anygrok/domain@link:../../packages/domain",
+      "name": "@anygrok/domain",
+      "version": "link:../../packages/domain"
+    },
+    {
+      "id": "@anygrok/payment-adapters@link:../../packages/payment-adapters",
+      "name": "@anygrok/payment-adapters",
+      "version": "link:../../packages/payment-adapters"
+    },
+    {
+      "id": "@anygrok/sub2api-adapter@link:../../packages/sub2api-adapter",
+      "name": "@anygrok/sub2api-adapter",
+      "version": "link:../../packages/sub2api-adapter"
+    },
+    {
+      "id": "@anygrok/console@0.5.0",
+      "name": "@anygrok/console",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/ui@link:../../packages/ui",
+      "name": "@anygrok/ui",
+      "version": "link:../../packages/ui"
+    },
+    {
+      "id": "@anygrok/site@0.5.0",
+      "name": "@anygrok/site",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/worker@0.5.0",
+      "name": "@anygrok/worker",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/contracts@0.5.0",
+      "name": "@anygrok/contracts",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/db@0.5.0",
+      "name": "@anygrok/db",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/domain@link:../domain",
+      "name": "@anygrok/domain",
+      "version": "link:../domain"
+    },
+    {
+      "id": "@anygrok/domain@0.5.0",
+      "name": "@anygrok/domain",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/payment-adapters@0.5.0",
+      "name": "@anygrok/payment-adapters",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/sub2api-adapter@0.5.0",
+      "name": "@anygrok/sub2api-adapter",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/testkit@0.5.0",
+      "name": "@anygrok/testkit",
+      "version": "0.5.0"
+    },
+    {
+      "id": "@anygrok/ui@0.5.0",
+      "name": "@anygrok/ui",
+      "version": "0.5.0"
+    }
+  ],
+  "edges": [
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@anygrok/domain@link:packages/domain",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@anygrok/testkit@link:packages/testkit",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@simplewebauthn/browser@13.3.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@types/node@24.19.4",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@types/react@19.3.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "decimal.js@10.6.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "fastify@5.12.8",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "ioredis@5.11.1",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "jose@6.2.19",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "lossless-json@4.3.4",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "pino@10.4.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "react@19.3.1",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "react-dom@19.3.1",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "react-hook-form@7.92.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "reflect-metadata@0.2.2",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "rxjs@7.8.2",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "tailwindcss@4.3.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "tsx@4.23.15",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "typescript@5.9.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "vite@7.3.8",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "vitest@4.1.12",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@anygrok/contracts@link:packages/contracts",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/contracts@link:packages/contracts",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@anygrok/payment-adapters@link:packages/payment-adapters",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/payment-adapters@link:packages/payment-adapters",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@anygrok/sub2api-adapter@link:packages/sub2api-adapter",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/sub2api-adapter@link:packages/sub2api-adapter",
+      "to": "lossless-json@4.3.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/sub2api-adapter@link:packages/sub2api-adapter",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@fastify/cookie@11.1.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@fastify/cookie@11.1.5",
+      "to": "cookie@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/cookie@11.1.5",
+      "to": "fastify-plugin@6.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@fastify/helmet@13.2.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@fastify/helmet@13.2.0",
+      "to": "fastify-plugin@6.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/helmet@13.2.0",
+      "to": "helmet@8.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@fastify/rate-limit@10.3.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@fastify/rate-limit@10.3.0",
+      "to": "@lukeed/ms@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/rate-limit@10.3.0",
+      "to": "fastify-plugin@5.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/rate-limit@10.3.0",
+      "to": "toad-cache@3.7.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@nestjs/core@11.2.12",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "@nestjs/common@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "fast-safe-stringify@2.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "iterare@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "path-to-regexp@8.4.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "reflect-metadata@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "rxjs@7.8.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "tslib@2.8.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/core@11.2.12",
+      "to": "uid@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@tanstack/react-query@5.108.4",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@tanstack/react-query@5.108.4",
+      "to": "@tanstack/query-core@5.108.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tanstack/react-query@5.108.4",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tanstack/react-query@5.108.4",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "fast-check@4.11.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "fast-check@4.11.0",
+      "to": "pure-rand@8.4.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "lucide-react@0.577.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "lucide-react@0.577.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@playwright/test@1.65.2",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@playwright/test@1.65.2",
+      "to": "playwright@1.65.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "playwright@1.65.2",
+      "to": "playwright-core@1.65.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "react-router-dom@7.18.7",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "react-router-dom@7.18.7",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router-dom@7.18.7",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router-dom@7.18.7",
+      "to": "react-router@7.18.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router@7.18.7",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router@7.18.7",
+      "to": "cookie@1.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router@7.18.7",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router@7.18.7",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-router@7.18.7",
+      "to": "set-cookie-parser@2.7.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@hookform/resolvers@5.9.2",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@hookform/resolvers@5.9.2",
+      "to": "@standard-schema/spec@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@hookform/resolvers@5.9.2",
+      "to": "@standard-schema/utils@0.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@hookform/resolvers@5.9.2",
+      "to": "effect@3.22.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@hookform/resolvers@5.9.2",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@hookform/resolvers@5.9.2",
+      "to": "ajv@8.20.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@8.20.0",
+      "to": "fast-deep-equal@3.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@8.20.0",
+      "to": "fast-uri@3.1.9",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@8.20.0",
+      "to": "json-schema-traverse@1.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@8.20.0",
+      "to": "require-from-string@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@hookform/resolvers@5.9.2",
+      "to": "react-hook-form@7.92.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-hook-form@7.92.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-hook-form@7.92.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/react@19.3.3",
+      "to": "csstype@3.2.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@nestjs/common@11.2.12",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "iterare@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "load-esm@1.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "reflect-metadata@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "tslib@2.8.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "rxjs@7.8.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rxjs@7.8.2",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "uid@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "uid@2.0.2",
+      "to": "@lukeed/csprng@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/common@11.2.12",
+      "to": "file-type@21.3.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "file-type@21.3.4",
+      "to": "token-types@6.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "file-type@21.3.4",
+      "to": "uint8array-extras@1.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "file-type@21.3.4",
+      "to": "strtok3@10.8.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "strtok3@10.8.0",
+      "to": "@tokenizer/token@0.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "file-type@21.3.4",
+      "to": "@tokenizer/inflate@0.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tokenizer/inflate@0.4.1",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "debug@4.4.3",
+      "to": "ms@2.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tokenizer/inflate@0.4.1",
+      "to": "token-types@6.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "token-types@6.2.0",
+      "to": "@borewit/text-codec@0.2.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "token-types@6.2.0",
+      "to": "@tokenizer/token@0.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "token-types@6.2.0",
+      "to": "ieee754@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@radix-ui/react-dialog@1.3.1",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/primitive@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-primitive@2.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-slot@1.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-compose-refs@1.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-compose-refs@1.1.5",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-compose-refs@1.1.5",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-context@1.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-context@1.3.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-context@1.3.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-focus-guards@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-guards@1.2.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-guards@1.2.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-focus-scope@1.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "@radix-ui/react-compose-refs@1.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "@radix-ui/react-primitive@2.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "@radix-ui/react-use-callback-ref@1.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-focus-scope@1.3.1",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-id@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-id@1.1.4",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-id@1.1.4",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-id@1.1.4",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-portal@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-portal@1.2.0",
+      "to": "@radix-ui/react-primitive@2.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-portal@1.2.0",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-portal@1.2.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-portal@1.2.0",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-portal@1.2.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-portal@1.2.0",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-presence@1.1.11",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-presence@1.1.11",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-presence@1.1.11",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-presence@1.1.11",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-presence@1.1.11",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-presence@1.1.11",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-use-controllable-state@1.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-controllable-state@1.3.0",
+      "to": "@radix-ui/primitive@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-controllable-state@1.3.0",
+      "to": "@radix-ui/react-use-effect-event@0.0.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-controllable-state@1.3.0",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-controllable-state@1.3.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-controllable-state@1.3.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "aria-hidden@1.2.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "aria-hidden@1.2.6",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "@radix-ui/react-dismissable-layer@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@radix-ui/primitive@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@radix-ui/react-compose-refs@1.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@radix-ui/react-use-effect-event@0.0.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-effect-event@0.0.5",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-effect-event@0.0.5",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-effect-event@0.0.5",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@radix-ui/react-primitive@2.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-primitive@2.2.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-primitive@2.2.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-primitive@2.2.0",
+      "to": "@radix-ui/react-slot@1.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-slot@1.5.0",
+      "to": "@radix-ui/react-compose-refs@1.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-slot@1.5.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-slot@1.5.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-primitive@2.2.0",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/react-dom@19.3.0",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-primitive@2.2.0",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-dom@19.3.1",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-dom@19.3.1",
+      "to": "scheduler@0.28.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dismissable-layer@1.2.1",
+      "to": "@radix-ui/react-use-callback-ref@1.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-callback-ref@1.1.5",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-callback-ref@1.1.5",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-callback-ref@1.1.5",
+      "to": "@radix-ui/react-use-layout-effect@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-layout-effect@1.1.4",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-use-layout-effect@1.1.4",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@radix-ui/react-dialog@1.3.1",
+      "to": "react-remove-scroll@2.7.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "react-style-singleton@2.2.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "use-callback-ref@1.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-callback-ref@1.3.3",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-callback-ref@1.3.3",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-callback-ref@1.3.3",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "use-sidecar@1.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-sidecar@1.1.3",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-sidecar@1.1.3",
+      "to": "detect-node-es@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-sidecar@1.1.3",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "use-sidecar@1.1.3",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll@2.7.2",
+      "to": "react-remove-scroll-bar@2.3.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll-bar@2.3.8",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll-bar@2.3.8",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll-bar@2.3.8",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-remove-scroll-bar@2.3.8",
+      "to": "react-style-singleton@2.2.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-style-singleton@2.2.3",
+      "to": "@types/react@19.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-style-singleton@2.2.3",
+      "to": "get-nonce@1.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-style-singleton@2.2.3",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "react-style-singleton@2.2.3",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@vitest/coverage-v8@4.1.12",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "@bcoe/v8-coverage@1.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "istanbul-lib-coverage@3.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "obug@2.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "std-env@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "tinyrainbow@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "istanbul-reports@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "istanbul-reports@3.2.0",
+      "to": "html-escaper@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "istanbul-reports@3.2.0",
+      "to": "istanbul-lib-report@3.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "magicast@0.5.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magicast@0.5.5",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magicast@0.5.5",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magicast@0.5.5",
+      "to": "source-map-js@1.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "@vitest/utils@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/utils@4.1.12",
+      "to": "convert-source-map@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/utils@4.1.12",
+      "to": "tinyrainbow@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/utils@4.1.12",
+      "to": "@vitest/pretty-format@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/pretty-format@4.1.12",
+      "to": "tinyrainbow@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "ast-v8-to-istanbul@1.0.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ast-v8-to-istanbul@1.0.8",
+      "to": "@jridgewell/trace-mapping@0.3.31",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ast-v8-to-istanbul@1.0.8",
+      "to": "js-tokens@10.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ast-v8-to-istanbul@1.0.8",
+      "to": "estree-walker@3.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "estree-walker@3.0.3",
+      "to": "@types/estree@1.0.11",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "istanbul-lib-report@3.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "istanbul-lib-report@3.0.1",
+      "to": "istanbul-lib-coverage@3.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "istanbul-lib-report@3.0.1",
+      "to": "make-dir@4.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "make-dir@4.0.0",
+      "to": "semver@7.8.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "istanbul-lib-report@3.0.1",
+      "to": "supports-color@7.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "supports-color@7.2.0",
+      "to": "has-flag@4.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/coverage-v8@4.1.12",
+      "to": "vitest@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@types/node@24.19.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/coverage-v8@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/pretty-format@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/spy@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/utils@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "es-module-lexer@2.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "expect-type@1.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "magic-string@0.30.21",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "obug@2.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "picomatch@4.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "std-env@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "tinybench@2.9.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "tinyexec@1.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "tinyglobby@0.2.17",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "tinyrainbow@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "vite@7.3.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/runner@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/runner@4.1.12",
+      "to": "@vitest/utils@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/runner@4.1.12",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/snapshot@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/snapshot@4.1.12",
+      "to": "@vitest/pretty-format@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/snapshot@4.1.12",
+      "to": "@vitest/utils@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/snapshot@4.1.12",
+      "to": "magic-string@0.30.21",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/snapshot@4.1.12",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "why-is-node-running@2.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "why-is-node-running@2.3.0",
+      "to": "siginfo@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "why-is-node-running@2.3.0",
+      "to": "stackback@0.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/expect@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/expect@4.1.12",
+      "to": "@standard-schema/spec@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/expect@4.1.12",
+      "to": "@vitest/spy@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/expect@4.1.12",
+      "to": "@vitest/utils@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/expect@4.1.12",
+      "to": "chai@6.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/expect@4.1.12",
+      "to": "tinyrainbow@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/expect@4.1.12",
+      "to": "@types/chai@5.2.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/chai@5.2.3",
+      "to": "@types/deep-eql@4.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/chai@5.2.3",
+      "to": "assertion-error@2.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vitest@4.1.12",
+      "to": "@vitest/mocker@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/mocker@4.1.12",
+      "to": "@vitest/spy@4.1.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/mocker@4.1.12",
+      "to": "estree-walker@3.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/mocker@4.1.12",
+      "to": "vite@7.3.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitest/mocker@4.1.12",
+      "to": "magic-string@0.30.21",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magic-string@0.30.21",
+      "to": "@jridgewell/sourcemap-codec@1.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "bullmq@5.81.6",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "bullmq@5.81.6",
+      "to": "node-abort-controller@3.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "bullmq@5.81.6",
+      "to": "semver@7.8.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "bullmq@5.81.6",
+      "to": "tslib@2.8.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "bullmq@5.81.6",
+      "to": "cron-parser@4.9.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "cron-parser@4.9.0",
+      "to": "luxon@3.7.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "bullmq@5.81.6",
+      "to": "ioredis@5.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "@ioredis/commands@1.10.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "cluster-key-slot@1.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "denque@2.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "redis-errors@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "standard-as-callback@2.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ioredis@5.11.1",
+      "to": "redis-parser@3.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "redis-parser@3.0.0",
+      "to": "redis-errors@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "bullmq@5.81.6",
+      "to": "msgpackr@2.0.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr@2.0.5",
+      "to": "msgpackr-extract@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "@msgpackr-extract/msgpackr-extract-darwin-x64@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "@msgpackr-extract/msgpackr-extract-linux-arm@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "@msgpackr-extract/msgpackr-extract-linux-arm64@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "@msgpackr-extract/msgpackr-extract-linux-x64@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "@msgpackr-extract/msgpackr-extract-win32-x64@3.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "msgpackr-extract@3.0.7",
+      "to": "node-gyp-build-optional-packages@5.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "node-gyp-build-optional-packages@5.2.2",
+      "to": "detect-libc@2.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@nestjs/platform-fastify@11.2.12",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "@nestjs/common@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "@nestjs/core@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "fast-querystring@1.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "find-my-way@9.10.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "path-to-regexp@8.4.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "tslib@2.8.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "@fastify/cors@11.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/cors@11.3.0",
+      "to": "fastify-plugin@6.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/cors@11.3.0",
+      "to": "toad-cache@3.7.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "light-my-request@6.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.6.0",
+      "to": "cookie@1.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.6.0",
+      "to": "process-warning@4.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.6.0",
+      "to": "set-cookie-parser@2.7.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "@fastify/formbody@8.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/formbody@8.0.2",
+      "to": "fastify-plugin@5.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/formbody@8.0.2",
+      "to": "fast-querystring@1.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-querystring@1.1.2",
+      "to": "fast-decode-uri-component@1.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "@fastify/middie@9.3.9",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/middie@9.3.9",
+      "to": "@fastify/error@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/middie@9.3.9",
+      "to": "fastify-plugin@6.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/middie@9.3.9",
+      "to": "path-to-regexp@9.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/middie@9.3.9",
+      "to": "reusify@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/middie@9.3.9",
+      "to": "find-my-way@9.10.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-my-way@9.10.0",
+      "to": "fast-deep-equal@3.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-my-way@9.10.0",
+      "to": "fast-querystring@1.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-my-way@9.10.0",
+      "to": "safe-regex2@5.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "safe-regex2@5.1.2",
+      "to": "ret@0.5.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@nestjs/platform-fastify@11.2.12",
+      "to": "fastify@5.12.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "@fastify/error@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "abstract-logging@2.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "fast-json-stringify@7.3.11",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "process-warning@5.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "rfdc@1.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "secure-json-parse@4.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "semver@7.8.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "toad-cache@3.7.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "@fastify/proxy-addr@5.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/proxy-addr@5.1.3",
+      "to": "@fastify/forwarded@3.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/proxy-addr@5.1.3",
+      "to": "ipaddr.js@2.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "find-my-way@9.10.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-my-way@9.10.2",
+      "to": "fast-deep-equal@3.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-my-way@9.10.2",
+      "to": "fast-querystring@1.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-my-way@9.10.2",
+      "to": "safe-regex2@5.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "light-my-request@6.8.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.8.1",
+      "to": "@fastify/deepmerge@3.2.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.8.1",
+      "to": "cookie@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.8.1",
+      "to": "process-warning@5.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "light-my-request@6.8.1",
+      "to": "set-cookie-parser@3.2.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "@fastify/ajv-compiler@4.0.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/ajv-compiler@4.0.8",
+      "to": "ajv@8.20.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/ajv-compiler@4.0.8",
+      "to": "fast-uri@4.2.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/ajv-compiler@4.0.8",
+      "to": "ajv-formats@3.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv-formats@3.0.1",
+      "to": "ajv@8.20.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "avvio@9.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "avvio@9.3.1",
+      "to": "@fastify/error@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "avvio@9.3.1",
+      "to": "fastq@1.20.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastq@1.20.3",
+      "to": "reusify@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "pino@10.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "@pinojs/redact@0.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "atomic-sleep@1.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "on-exit-leak-free@2.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "pino-std-serializers@7.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "process-warning@5.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "quick-format-unescaped@4.0.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "real-require@1.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "safe-stable-stringify@2.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "pino-abstract-transport@3.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino-abstract-transport@3.0.0",
+      "to": "split2@4.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "sonic-boom@4.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "sonic-boom@4.2.1",
+      "to": "atomic-sleep@1.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pino@10.4.0",
+      "to": "thread-stream@4.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "thread-stream@4.2.1",
+      "to": "real-require@1.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fastify@5.12.8",
+      "to": "@fastify/fast-json-stringify-compiler@5.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/fast-json-stringify-compiler@5.2.0",
+      "to": "fast-json-stringify@7.3.11",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-json-stringify@7.3.11",
+      "to": "ajv@8.20.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-json-stringify@7.3.11",
+      "to": "ajv-formats@3.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-json-stringify@7.3.11",
+      "to": "fast-uri@4.2.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-json-stringify@7.3.11",
+      "to": "rfdc@1.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-json-stringify@7.3.11",
+      "to": "@fastify/merge-json-schemas@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@fastify/merge-json-schemas@0.2.2",
+      "to": "dequal@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-json-stringify@7.3.11",
+      "to": "json-schema-ref-resolver@3.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "json-schema-ref-resolver@3.0.1",
+      "to": "dequal@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@simplewebauthn/server@13.3.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@hexagon/base64@1.1.28",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@levischuck/tiny-cbor@0.2.13",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@peculiar/asn1-rsa@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-rsa@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-rsa@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-rsa@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-rsa@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@peculiar/asn1-ecc@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-ecc@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-ecc@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-ecc@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-ecc@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509@2.11.1",
+      "to": "@peculiar/utils@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@peculiar/asn1-android@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-android@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-android@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-android@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-schema@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-schema@2.11.1",
+      "to": "@peculiar/utils@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/utils@2.0.3",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-schema@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "asn1js@3.1.0",
+      "to": "pvutils@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "asn1js@3.1.0",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "asn1js@3.1.0",
+      "to": "pvtsutils@1.3.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pvtsutils@1.3.6",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@simplewebauthn/server@13.3.3",
+      "to": "@peculiar/x509@1.14.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-ecc@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-rsa@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "pvtsutils@1.3.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "reflect-metadata@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-csr@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-csr@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-csr@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-csr@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-csr@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "tsyringe@4.10.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "tsyringe@4.10.0",
+      "to": "tslib@1.14.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-cms@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-cms@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-cms@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-cms@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-cms@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-cms@2.11.1",
+      "to": "@peculiar/asn1-x509-attr@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509-attr@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509-attr@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509-attr@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-x509-attr@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/x509@1.14.3",
+      "to": "@peculiar/asn1-pkcs9@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "@peculiar/asn1-cms@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "@peculiar/asn1-pkcs8@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "@peculiar/asn1-x509-attr@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs9@2.11.1",
+      "to": "@peculiar/asn1-pfx@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pfx@2.11.1",
+      "to": "@peculiar/asn1-cms@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pfx@2.11.1",
+      "to": "@peculiar/asn1-rsa@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pfx@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pfx@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pfx@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pfx@2.11.1",
+      "to": "@peculiar/asn1-pkcs8@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs8@2.11.1",
+      "to": "@peculiar/asn1-schema@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs8@2.11.1",
+      "to": "@peculiar/asn1-x509@2.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs8@2.11.1",
+      "to": "asn1js@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@peculiar/asn1-pkcs8@2.11.1",
+      "to": "tslib@2.9.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@tailwindcss/vite@4.3.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@tailwindcss/vite@4.3.5",
+      "to": "tailwindcss@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/vite@4.3.5",
+      "to": "@tailwindcss/oxide@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-android-arm64@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-darwin-arm64@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-darwin-x64@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-freebsd-x64@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-linux-arm-gnueabihf@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-linux-arm64-gnu@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-linux-arm64-musl@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-linux-x64-gnu@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-linux-x64-musl@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-wasm32-wasi@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-win32-arm64-msvc@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/oxide@4.3.5",
+      "to": "@tailwindcss/oxide-win32-x64-msvc@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/vite@4.3.5",
+      "to": "vite@7.3.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "fsevents@2.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "jiti@2.7.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "lightningcss@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "picomatch@4.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "@types/node@24.19.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/node@24.19.4",
+      "to": "undici-types@7.24.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "esbuild@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/aix-ppc64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/android-arm@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/android-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/android-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/darwin-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/darwin-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/freebsd-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/freebsd-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-arm@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-ia32@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-loong64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-mips64el@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-ppc64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-riscv64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-s390x@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/linux-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/netbsd-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/netbsd-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/openbsd-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/openbsd-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/openharmony-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/sunos-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/win32-arm64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/win32-ia32@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esbuild@0.28.2",
+      "to": "@esbuild/win32-x64@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "fdir@6.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fdir@6.5.0",
+      "to": "picomatch@4.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "postcss@8.5.34",
+      "kind": "dependencies"
+    },
+    {
+      "from": "postcss@8.5.34",
+      "to": "nanoid@3.3.20",
+      "kind": "dependencies"
+    },
+    {
+      "from": "postcss@8.5.34",
+      "to": "picocolors@1.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "postcss@8.5.34",
+      "to": "source-map-js@1.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "rollup@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-android-arm-eabi@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-android-arm64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-android-x64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-darwin-arm64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-darwin-x64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-freebsd-arm64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-freebsd-x64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-arm-gnueabihf@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-arm-musleabihf@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-arm64-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-arm64-musl@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-loong64-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-loong64-musl@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-ppc64-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-ppc64-musl@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-riscv64-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-riscv64-musl@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-s390x-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-x64-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-linux-x64-musl@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-openbsd-x64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-openharmony-arm64@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-win32-arm64-msvc@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-win32-ia32-msvc@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-win32-x64-gnu@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@rollup/rollup-win32-x64-msvc@4.69.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "@types/estree@1.0.11",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rollup@4.69.2",
+      "to": "fsevents@2.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "tinyglobby@0.2.17",
+      "kind": "dependencies"
+    },
+    {
+      "from": "tinyglobby@0.2.17",
+      "to": "fdir@6.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "tinyglobby@0.2.17",
+      "to": "picomatch@4.0.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "vite@7.3.8",
+      "to": "tsx@4.23.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "tsx@4.23.15",
+      "to": "esbuild@0.28.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "tsx@4.23.15",
+      "to": "fsevents@2.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/vite@4.3.5",
+      "to": "@tailwindcss/node@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "jiti@2.7.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "source-map-js@1.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "tailwindcss@4.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "enhanced-resolve@5.27.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "enhanced-resolve@5.27.1",
+      "to": "graceful-fs@4.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "enhanced-resolve@5.27.1",
+      "to": "tapable@2.3.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "lightningcss@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "detect-libc@2.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-android-arm64@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-darwin-arm64@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-darwin-x64@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-freebsd-x64@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-linux-arm-gnueabihf@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-linux-arm64-gnu@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-linux-arm64-musl@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-linux-x64-gnu@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-linux-x64-musl@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-win32-arm64-msvc@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lightningcss@1.33.0",
+      "to": "lightningcss-win32-x64-msvc@1.33.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "magic-string@1.4.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magic-string@1.4.5",
+      "to": "@jridgewell/sourcemap-codec@1.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@tailwindcss/node@4.3.5",
+      "to": "@jridgewell/remapping@2.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@jridgewell/remapping@2.3.5",
+      "to": "@jridgewell/trace-mapping@0.3.31",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@jridgewell/remapping@2.3.5",
+      "to": "@jridgewell/gen-mapping@0.3.13",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@jridgewell/gen-mapping@0.3.13",
+      "to": "@jridgewell/sourcemap-codec@1.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@jridgewell/gen-mapping@0.3.13",
+      "to": "@jridgewell/trace-mapping@0.3.31",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@jridgewell/trace-mapping@0.3.31",
+      "to": "@jridgewell/resolve-uri@3.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@jridgewell/trace-mapping@0.3.31",
+      "to": "@jridgewell/sourcemap-codec@1.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "eslint@9.39.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint-community/regexpp@4.12.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint/core@0.17.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint/js@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@humanwhocodes/module-importer@1.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@humanwhocodes/retry@0.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@types/estree@1.0.11",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "ajv@6.15.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "escape-string-regexp@4.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "eslint-visitor-keys@4.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "espree@10.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "esutils@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "fast-deep-equal@3.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "ignore@5.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "imurmurhash@0.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "is-glob@4.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "jiti@2.7.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "json-stable-stringify-without-jsonify@1.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "lodash.merge@4.6.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "minimatch@3.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "natural-compare@1.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint-community/eslint-utils@4.10.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint-community/eslint-utils@4.10.1",
+      "to": "eslint@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint-community/eslint-utils@4.10.1",
+      "to": "eslint-visitor-keys@3.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "esquery@1.7.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esquery@1.7.0",
+      "to": "estraverse@5.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "optionator@0.9.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "optionator@0.9.4",
+      "to": "deep-is@0.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "optionator@0.9.4",
+      "to": "fast-levenshtein@2.0.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "optionator@0.9.4",
+      "to": "levn@0.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "optionator@0.9.4",
+      "to": "prelude-ls@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "optionator@0.9.4",
+      "to": "type-check@0.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "optionator@0.9.4",
+      "to": "word-wrap@1.2.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint/config-helpers@0.4.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/config-helpers@0.4.2",
+      "to": "@eslint/core@0.17.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/core@0.17.0",
+      "to": "@types/json-schema@7.0.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@humanfs/node@0.16.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@humanfs/node@0.16.8",
+      "to": "@humanfs/types@0.15.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@humanfs/node@0.16.8",
+      "to": "@humanwhocodes/retry@0.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@humanfs/node@0.16.8",
+      "to": "@humanfs/core@0.19.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@humanfs/core@0.19.2",
+      "to": "@humanfs/types@0.15.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "cross-spawn@7.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "cross-spawn@7.1.2",
+      "to": "path-key@3.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "cross-spawn@7.1.2",
+      "to": "shebang-command@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "shebang-command@2.0.0",
+      "to": "shebang-regex@3.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "cross-spawn@7.1.2",
+      "to": "which@2.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "which@2.0.2",
+      "to": "isexe@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "eslint-scope@8.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint-scope@8.4.0",
+      "to": "estraverse@5.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint-scope@8.4.0",
+      "to": "esrecurse@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "esrecurse@4.3.0",
+      "to": "estraverse@5.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "glob-parent@6.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "glob-parent@6.0.2",
+      "to": "is-glob@4.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "is-glob@4.0.3",
+      "to": "is-extglob@2.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint/config-array@0.21.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/config-array@0.21.2",
+      "to": "@eslint/object-schema@2.1.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/config-array@0.21.2",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/config-array@0.21.2",
+      "to": "minimatch@3.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "minimatch@3.1.5",
+      "to": "brace-expansion@1.1.22",
+      "kind": "dependencies"
+    },
+    {
+      "from": "brace-expansion@1.1.22",
+      "to": "balanced-match@1.0.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "brace-expansion@1.1.22",
+      "to": "concat-map@0.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint/eslintrc@3.3.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "globals@14.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "ignore@5.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "minimatch@3.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "strip-json-comments@3.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "js-yaml@4.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "js-yaml@4.3.2",
+      "to": "argparse@2.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "ajv@6.15.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@6.15.0",
+      "to": "fast-deep-equal@3.1.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@6.15.0",
+      "to": "fast-json-stable-stringify@2.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@6.15.0",
+      "to": "json-schema-traverse@0.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ajv@6.15.0",
+      "to": "uri-js@4.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "uri-js@4.4.1",
+      "to": "punycode@2.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "espree@10.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "espree@10.4.0",
+      "to": "acorn@8.19.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "espree@10.4.0",
+      "to": "eslint-visitor-keys@4.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "espree@10.4.0",
+      "to": "acorn-jsx@5.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "acorn-jsx@5.3.2",
+      "to": "acorn@8.19.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/eslintrc@3.3.7",
+      "to": "import-fresh@3.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "import-fresh@3.3.1",
+      "to": "resolve-from@4.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "import-fresh@3.3.1",
+      "to": "parent-module@1.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "parent-module@1.0.1",
+      "to": "callsites@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "@eslint/plugin-kit@0.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/plugin-kit@0.4.1",
+      "to": "@eslint/core@0.17.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@eslint/plugin-kit@0.4.1",
+      "to": "levn@0.4.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "levn@0.4.1",
+      "to": "prelude-ls@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "levn@0.4.1",
+      "to": "type-check@0.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "type-check@0.4.0",
+      "to": "prelude-ls@1.2.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "chalk@4.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "chalk@4.1.2",
+      "to": "supports-color@7.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "chalk@4.1.2",
+      "to": "ansi-styles@4.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ansi-styles@4.3.0",
+      "to": "color-convert@2.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "color-convert@2.0.1",
+      "to": "color-name@1.1.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "file-entry-cache@8.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "file-entry-cache@8.0.0",
+      "to": "flat-cache@4.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "flat-cache@4.0.1",
+      "to": "flatted@3.5.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "flat-cache@4.0.1",
+      "to": "keyv@4.5.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "keyv@4.5.4",
+      "to": "json-buffer@3.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "eslint@9.39.5",
+      "to": "find-up@5.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-up@5.0.0",
+      "to": "path-exists@4.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "find-up@5.0.0",
+      "to": "locate-path@6.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "locate-path@6.0.0",
+      "to": "p-locate@5.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "p-locate@5.0.0",
+      "to": "p-limit@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "p-limit@3.1.0",
+      "to": "yocto-queue@0.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@vitejs/plugin-react@5.2.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "@rolldown/pluginutils@1.0.0-rc.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "react-refresh@0.18.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "vite@7.3.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "@babel/plugin-transform-react-jsx-self@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/plugin-transform-react-jsx-self@7.29.7",
+      "to": "@babel/core@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/plugin-transform-react-jsx-self@7.29.7",
+      "to": "@babel/helper-plugin-utils@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "@babel/plugin-transform-react-jsx-source@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/plugin-transform-react-jsx-source@7.29.7",
+      "to": "@babel/core@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/plugin-transform-react-jsx-source@7.29.7",
+      "to": "@babel/helper-plugin-utils@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "@types/babel__core@7.20.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__core@7.20.5",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__core@7.20.5",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__core@7.20.5",
+      "to": "@types/babel__generator@7.27.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__generator@7.27.0",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__core@7.20.5",
+      "to": "@types/babel__template@7.4.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__template@7.4.4",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__template@7.4.4",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__core@7.20.5",
+      "to": "@types/babel__traverse@7.28.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@types/babel__traverse@7.28.0",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@vitejs/plugin-react@5.2.0",
+      "to": "@babel/core@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/template@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/traverse@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@jridgewell/remapping@2.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "convert-source-map@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "gensync@1.0.0-beta.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "json5@2.2.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "semver@6.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/code-frame@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/code-frame@7.29.7",
+      "to": "@babel/helper-validator-identifier@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/code-frame@7.29.7",
+      "to": "js-tokens@4.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/code-frame@7.29.7",
+      "to": "picocolors@1.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/generator@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/generator@7.29.16",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/generator@7.29.16",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/generator@7.29.16",
+      "to": "@jridgewell/gen-mapping@0.3.13",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/generator@7.29.16",
+      "to": "@jridgewell/trace-mapping@0.3.31",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/generator@7.29.16",
+      "to": "jsesc@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/helpers@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helpers@7.29.16",
+      "to": "@babel/template@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helpers@7.29.16",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/helper-compilation-targets@7.29.13",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-compilation-targets@7.29.13",
+      "to": "@babel/compat-data@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-compilation-targets@7.29.13",
+      "to": "@babel/helper-validator-option@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-compilation-targets@7.29.13",
+      "to": "semver@6.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-compilation-targets@7.29.13",
+      "to": "lru-cache@5.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "lru-cache@5.1.1",
+      "to": "yallist@3.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-compilation-targets@7.29.13",
+      "to": "browserslist@4.29.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "browserslist@4.29.6",
+      "to": "baseline-browser-mapping@2.11.41",
+      "kind": "dependencies"
+    },
+    {
+      "from": "browserslist@4.29.6",
+      "to": "caniuse-lite@1.0.30001829",
+      "kind": "dependencies"
+    },
+    {
+      "from": "browserslist@4.29.6",
+      "to": "electron-to-chromium@1.5.496",
+      "kind": "dependencies"
+    },
+    {
+      "from": "browserslist@4.29.6",
+      "to": "node-releases@2.0.67",
+      "kind": "dependencies"
+    },
+    {
+      "from": "browserslist@4.29.6",
+      "to": "update-browserslist-db@1.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "update-browserslist-db@1.4.0",
+      "to": "browserslist@4.29.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "update-browserslist-db@1.4.0",
+      "to": "escalade@3.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "update-browserslist-db@1.4.0",
+      "to": "picocolors@1.1.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/core@7.29.16",
+      "to": "@babel/helper-module-transforms@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-module-transforms@7.29.16",
+      "to": "@babel/core@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-module-transforms@7.29.16",
+      "to": "@babel/helper-validator-identifier@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-module-transforms@7.29.16",
+      "to": "@babel/traverse@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-module-transforms@7.29.16",
+      "to": "@babel/helper-module-imports@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-module-imports@7.29.7",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/helper-module-imports@7.29.7",
+      "to": "@babel/traverse@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "@babel/code-frame@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "@babel/generator@7.29.16",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "@babel/helper-globals@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/traverse@7.29.16",
+      "to": "@babel/template@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/template@7.29.7",
+      "to": "@babel/code-frame@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/template@7.29.7",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/template@7.29.7",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "typescript-eslint@8.73.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "typescript-eslint@8.73.0",
+      "to": "@typescript-eslint/parser@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "typescript-eslint@8.73.0",
+      "to": "@typescript-eslint/typescript-estree@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "typescript-eslint@8.73.0",
+      "to": "@typescript-eslint/utils@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "typescript-eslint@8.73.0",
+      "to": "eslint@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "typescript-eslint@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "typescript-eslint@8.73.0",
+      "to": "@typescript-eslint/eslint-plugin@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "@eslint-community/regexpp@4.12.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "@typescript-eslint/scope-manager@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "@typescript-eslint/utils@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "@typescript-eslint/visitor-keys@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "eslint@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "ignore@7.0.17",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "natural-compare@1.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "ts-api-utils@2.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "@typescript-eslint/type-utils@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "@typescript-eslint/typescript-estree@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "eslint@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "ts-api-utils@2.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/type-utils@8.73.0",
+      "to": "@typescript-eslint/utils@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/utils@8.73.0",
+      "to": "@eslint-community/eslint-utils@4.10.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/utils@8.73.0",
+      "to": "@typescript-eslint/scope-manager@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/utils@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/utils@8.73.0",
+      "to": "@typescript-eslint/typescript-estree@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/utils@8.73.0",
+      "to": "eslint@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/utils@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/eslint-plugin@8.73.0",
+      "to": "@typescript-eslint/parser@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "@typescript-eslint/visitor-keys@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "eslint@9.39.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "@typescript-eslint/scope-manager@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/scope-manager@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/scope-manager@8.73.0",
+      "to": "@typescript-eslint/visitor-keys@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/visitor-keys@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/visitor-keys@8.73.0",
+      "to": "eslint-visitor-keys@5.0.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/parser@8.73.0",
+      "to": "@typescript-eslint/typescript-estree@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "@typescript-eslint/tsconfig-utils@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "@typescript-eslint/visitor-keys@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "semver@7.8.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "tinyglobby@0.2.17",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "ts-api-utils@2.5.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "ts-api-utils@2.5.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "@typescript-eslint/project-service@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/project-service@8.73.0",
+      "to": "@typescript-eslint/types@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/project-service@8.73.0",
+      "to": "debug@4.4.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/project-service@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/project-service@8.73.0",
+      "to": "@typescript-eslint/tsconfig-utils@8.73.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/tsconfig-utils@8.73.0",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@typescript-eslint/typescript-estree@8.73.0",
+      "to": "minimatch@11.0.10",
+      "kind": "dependencies"
+    },
+    {
+      "from": "minimatch@11.0.10",
+      "to": "@isaacs/nonrecursive-glob-match@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "minimatch@11.0.10",
+      "to": "brace-expansion@5.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "brace-expansion@5.1.2",
+      "to": "balanced-match@4.0.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "anygrok@0.5.0",
+      "to": "@anygrok/db@link:packages/db",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/db@link:packages/db",
+      "to": "prisma@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@link:packages/db",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@link:packages/db",
+      "to": "@anygrok/domain@link:packages/domain",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/domain@link:packages/domain",
+      "to": "decimal.js@10.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@link:packages/db",
+      "to": "@prisma/client@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/client@6.19.3",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/client@6.19.3",
+      "to": "prisma@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "prisma@6.19.3",
+      "to": "typescript@5.9.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "prisma@6.19.3",
+      "to": "@prisma/engines@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/engines@6.19.3",
+      "to": "@prisma/debug@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/engines@6.19.3",
+      "to": "@prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/engines@6.19.3",
+      "to": "@prisma/get-platform@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/engines@6.19.3",
+      "to": "@prisma/fetch-engine@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/fetch-engine@6.19.3",
+      "to": "@prisma/debug@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/fetch-engine@6.19.3",
+      "to": "@prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/fetch-engine@6.19.3",
+      "to": "@prisma/get-platform@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/get-platform@6.19.3",
+      "to": "@prisma/debug@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "prisma@6.19.3",
+      "to": "@prisma/config@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/config@6.19.3",
+      "to": "deepmerge-ts@8.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/config@6.19.3",
+      "to": "empathic@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/config@6.19.3",
+      "to": "effect@3.22.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "effect@3.22.1",
+      "to": "@standard-schema/spec@1.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "effect@3.22.1",
+      "to": "fast-check@3.23.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "fast-check@3.23.2",
+      "to": "pure-rand@6.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@prisma/config@6.19.3",
+      "to": "c12@3.1.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "confbox@0.2.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "defu@6.1.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "dotenv@16.6.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "exsolve@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "jiti@2.7.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "ohash@2.0.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "perfect-debounce@1.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "chokidar@4.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "chokidar@4.0.3",
+      "to": "readdirp@4.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "pkg-types@2.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pkg-types@2.4.0",
+      "to": "confbox@0.3.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pkg-types@2.4.0",
+      "to": "exsolve@1.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "pkg-types@2.4.0",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "rc9@2.1.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rc9@2.1.2",
+      "to": "defu@6.1.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "rc9@2.1.2",
+      "to": "destr@2.0.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "giget@2.0.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "giget@2.0.0",
+      "to": "consola@3.4.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "giget@2.0.0",
+      "to": "defu@6.1.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "giget@2.0.0",
+      "to": "node-fetch-native@1.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "giget@2.0.0",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "giget@2.0.0",
+      "to": "citty@0.1.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "citty@0.1.6",
+      "to": "consola@3.4.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "giget@2.0.0",
+      "to": "nypm@0.6.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "nypm@0.6.12",
+      "to": "citty@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "nypm@0.6.12",
+      "to": "pathe@2.0.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "nypm@0.6.12",
+      "to": "tinyexec@1.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "c12@3.1.0",
+      "to": "magicast@0.3.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magicast@0.3.5",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magicast@0.3.5",
+      "to": "source-map-js@1.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "magicast@0.3.5",
+      "to": "@babel/parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/parser@7.29.15",
+      "to": "@babel/types@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/types@7.29.15",
+      "to": "@babel/helper-string-parser@7.29.15",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@babel/types@7.29.15",
+      "to": "@babel/helper-validator-identifier@7.29.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@anygrok/contracts@link:../../packages/contracts",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@anygrok/db@link:../../packages/db",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@anygrok/domain@link:../../packages/domain",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@anygrok/payment-adapters@link:../../packages/payment-adapters",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@anygrok/sub2api-adapter@link:../../packages/sub2api-adapter",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@fastify/cookie@11.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@fastify/helmet@13.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@fastify/rate-limit@10.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@nestjs/common@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@nestjs/core@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@nestjs/platform-fastify@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "@simplewebauthn/server@13.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "bullmq@5.81.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "fastify@5.12.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "ioredis@5.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "jose@6.2.19",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "pino@10.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "reflect-metadata@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "rxjs@7.8.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/api@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@anygrok/contracts@link:../../packages/contracts",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@hookform/resolvers@5.9.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@radix-ui/react-dialog@1.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@tanstack/react-query@5.108.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "lucide-react@0.577.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "react-hook-form@7.92.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "react-router-dom@7.18.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@anygrok/ui@link:../../packages/ui",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/ui@link:../../packages/ui",
+      "to": "@radix-ui/react-dialog@1.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/ui@link:../../packages/ui",
+      "to": "lucide-react@0.577.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/ui@link:../../packages/ui",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@tailwindcss/vite@4.3.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@types/react@19.3.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "@vitejs/plugin-react@5.2.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "tailwindcss@4.3.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "typescript@5.9.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/console@0.5.0",
+      "to": "vite@7.3.8",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "@anygrok/ui@link:../../packages/ui",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "@tanstack/react-query@5.108.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "lucide-react@0.577.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "react-dom@19.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "react-router-dom@7.18.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "@tailwindcss/vite@4.3.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "@types/react@19.3.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "@types/react-dom@19.3.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "@vitejs/plugin-react@5.2.0",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "tailwindcss@4.3.5",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "typescript@5.9.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/site@0.5.0",
+      "to": "vite@7.3.8",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@anygrok/contracts@link:../../packages/contracts",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@anygrok/db@link:../../packages/db",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@anygrok/domain@link:../../packages/domain",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@anygrok/payment-adapters@link:../../packages/payment-adapters",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@anygrok/sub2api-adapter@link:../../packages/sub2api-adapter",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@fastify/cookie@11.1.5",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@fastify/helmet@13.2.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@fastify/rate-limit@10.3.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@nestjs/common@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@nestjs/core@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@nestjs/platform-fastify@11.2.12",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "@simplewebauthn/server@13.3.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "bullmq@5.81.6",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "fastify@5.12.8",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "ioredis@5.11.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "jose@6.2.19",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "pino@10.4.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "reflect-metadata@0.2.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "rxjs@7.8.2",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/worker@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/contracts@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@0.5.0",
+      "to": "@anygrok/domain@link:../domain",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@0.5.0",
+      "to": "@prisma/client@6.19.3",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/db@0.5.0",
+      "to": "prisma@6.19.3",
+      "kind": "devDependencies"
+    },
+    {
+      "from": "@anygrok/domain@0.5.0",
+      "to": "decimal.js@10.6.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/payment-adapters@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/sub2api-adapter@0.5.0",
+      "to": "lossless-json@4.3.4",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/sub2api-adapter@0.5.0",
+      "to": "zod@4.6.7",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/ui@0.5.0",
+      "to": "@radix-ui/react-dialog@1.3.1",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/ui@0.5.0",
+      "to": "lucide-react@0.577.0",
+      "kind": "dependencies"
+    },
+    {
+      "from": "@anygrok/ui@0.5.0",
+      "to": "react@19.3.1",
+      "kind": "dependencies"
+    }
+  ],
+  "unknownNodes": 0,
+  "scope": "Actual local pnpm list; public package identities/edges only, paths and resolved URLs excluded. Not all-platform lock coverage."
+}

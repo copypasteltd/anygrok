@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:41.564Z",
+  "sourceUrl": "https://registry.npmjs.org/rxjs/7.8.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:42 GMT",
+  "responseSha256": "aee8f15b7696bc0504cac36f922b42a525ae704d328d926a916e0d855d836744",
+  "responseBytes": 7369,
+  "lockIdentity": {
+    "id": "rxjs@7.8.2",
+    "name": "rxjs",
+    "version": "7.8.2",
+    "integrity": "sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "rxjs",
+    "version": "7.8.2",
+    "dist": {
+      "integrity": "sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==",
+      "tarball": "https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/reactivex/rxjs.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

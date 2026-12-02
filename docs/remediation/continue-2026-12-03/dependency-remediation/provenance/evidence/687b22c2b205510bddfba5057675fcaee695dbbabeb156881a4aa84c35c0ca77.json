@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:39.487Z",
+  "sourceUrl": "https://registry.npmjs.org/obug/2.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:40 GMT",
+  "responseSha256": "ab7cdec6f69f631d6bd3344bd8f58c9c97396c984c1f349a98643f0d126aade3",
+  "responseBytes": 3027,
+  "lockIdentity": {
+    "id": "obug@2.2.1",
+    "name": "obug",
+    "version": "2.2.1",
+    "integrity": "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "obug",
+    "version": "2.2.1",
+    "dist": {
+      "integrity": "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q==",
+      "tarball": "https://registry.npmjs.org/obug/-/obug-2.2.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sxzz/obug.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

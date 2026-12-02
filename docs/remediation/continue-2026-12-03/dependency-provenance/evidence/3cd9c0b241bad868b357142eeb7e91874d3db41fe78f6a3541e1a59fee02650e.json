@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:29.230Z",
+  "sourceUrl": "https://registry.npmjs.org/eslint-visitor-keys/3.4.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:30 GMT",
+  "responseSha256": "702e946399ad1649a7d7c49dfb3b8d6fd3edc69a880d358bdb94b54c475428ea",
+  "responseBytes": 3132,
+  "lockIdentity": {
+    "id": "eslint-visitor-keys@3.4.3",
+    "name": "eslint-visitor-keys",
+    "version": "3.4.3",
+    "integrity": "sha512-wpc+LXeiyiisxPlEkUzU6svyS1frIO3Mgxj1fdy7Pm8Ygzguax2N3Fa/D/ag1WqbOprdI+uY6wMUl8/a2G+iag=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "eslint-visitor-keys",
+    "version": "3.4.3",
+    "dist": {
+      "integrity": "sha512-wpc+LXeiyiisxPlEkUzU6svyS1frIO3Mgxj1fdy7Pm8Ygzguax2N3Fa/D/ag1WqbOprdI+uY6wMUl8/a2G+iag==",
+      "tarball": "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/eslint-visitor-keys.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

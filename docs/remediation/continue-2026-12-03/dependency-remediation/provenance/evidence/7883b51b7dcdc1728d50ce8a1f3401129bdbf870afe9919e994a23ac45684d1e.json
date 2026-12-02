@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:58.688Z",
+  "sourceUrl": "https://registry.npmjs.org/%40levischuck%2Ftiny-cbor/0.2.13",
+  "responseDate": "Wed, 02 Dec 2026 22:52:59 GMT",
+  "responseSha256": "73fa5feac507d5f5b89f671102eb16380350a0e354f3dac6d9d21f0b99a72a46",
+  "responseBytes": 1900,
+  "lockIdentity": {
+    "id": "@levischuck/tiny-cbor@0.2.13",
+    "name": "@levischuck/tiny-cbor",
+    "version": "0.2.13",
+    "integrity": "sha512-cGi6gJbe8/gC11KLNeBSUlq6jyuPTO4xQWka+8xn3m3JROdW062nu/x156z/7N4TnhMMBKSNOOpNw7++prLr5Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@levischuck/tiny-cbor",
+    "version": "0.2.13",
+    "dist": {
+      "integrity": "sha512-cGi6gJbe8/gC11KLNeBSUlq6jyuPTO4xQWka+8xn3m3JROdW062nu/x156z/7N4TnhMMBKSNOOpNw7++prLr5Q==",
+      "tarball": "https://registry.npmjs.org/@levischuck/tiny-cbor/-/tiny-cbor-0.2.13.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/LeviSchuck/tiny-cbor.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

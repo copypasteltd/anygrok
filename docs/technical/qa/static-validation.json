@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "scope": "static documentation and contract integrity only",
+  "runtimeBusinessTests": "NOT_RUN",
+  "nativeAPIIntegration": "NOT_RUN",
+  "sqlExecution": "NOT_RUN",
+  "counts": {
+    "chapters": 11,
+    "characters": 226665,
+    "localMarkdownLinks": 214,
+    "jsonExamples": 4,
+    "apiPaths": 91,
+    "apiOperations": 100,
+    "apiSchemas": 121,
+    "sqlTables": 66,
+    "sqlForeignKeyTargetsChecked": 176,
+    "plannedBusinessTests": 47,
+    "ADR": 12,
+    "NG": 12,
+    "DEV": 24,
+    "ND": 14
+  },
+  "errors": [],
+  "warnings": [
+    "SQL checked for declarations/references only; no PostgreSQL execution, parser, role or migration test"
+  ]
+}

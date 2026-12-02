@@ -1,0 +1,3996 @@
+{
+  "schemaVersion": "anygrok.fix-candidate-observation.v1",
+  "capturedAt": "2026-12-02T22:24:01.259Z",
+  "originalLockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+  "scope": "Bounded official registry exact candidate metadata only; no package/lock edits, install, full rerun or security approval",
+  "network": {
+    "concurrency": 6,
+    "timeoutMs": 15000,
+    "requests": 30,
+    "automaticRetries": 0
+  },
+  "candidates": [
+    {
+      "name": "vitest",
+      "version": "3.2.7",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/vitest/3.2.7",
+      "fetchedAt": "2026-12-02T22:23:57.333Z",
+      "evidence": {
+        "file": "evidence/afdc706da65e39a47ade993700ee829415274bd116ef1c1b60edd2224d40f357.json",
+        "sha256": "afdc706da65e39a47ade993700ee829415274bd116ef1c1b60edd2224d40f357"
+      },
+      "record": {
+        "name": "vitest",
+        "version": "3.2.7",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/vitest/-/vitest-3.2.7.tgz",
+          "integrity": "sha512-KrxIJ62Fd89gfysR4WotlgZABiz2dqFPgqGzX7s+CwsqLFomRH7777ZcrOD6+WVAh7khPQP41A+BKbpcJFrdEg=="
+        },
+        "dependencies": {
+          "chai": "^5.2.0",
+          "vite": "^5.0.0 || ^6.0.0 || ^7.0.0-0",
+          "debug": "^4.4.1",
+          "pathe": "^2.0.3",
+          "std-env": "^3.9.0",
+          "tinyexec": "^0.3.2",
+          "tinypool": "^1.1.1",
+          "picomatch": "^4.0.2",
+          "tinybench": "^2.9.0",
+          "vite-node": "3.2.4",
+          "tinyglobby": "^0.2.14",
+          "@types/chai": "^5.2.2",
+          "@vitest/spy": "3.2.7",
+          "expect-type": "^1.2.1",
+          "tinyrainbow": "^2.0.0",
+          "magic-string": "^0.30.17",
+          "@vitest/utils": "3.2.7",
+          "@vitest/expect": "3.2.7",
+          "@vitest/mocker": "3.2.7",
+          "@vitest/runner": "3.2.7",
+          "@vitest/snapshot": "3.2.7",
+          "why-is-node-running": "^2.3.0",
+          "@vitest/pretty-format": "^3.2.7"
+        },
+        "peerDependencies": {
+          "jsdom": "*",
+          "happy-dom": "*",
+          "@vitest/ui": "3.2.7",
+          "@types/node": "^18.0.0 || ^20.0.0 || >=22.0.0",
+          "@types/debug": "^4.1.12",
+          "@vitest/browser": "3.2.7",
+          "@edge-runtime/vm": "*"
+        },
+        "peerDependenciesMeta": {
+          "jsdom": {
+            "optional": true
+          },
+          "happy-dom": {
+            "optional": true
+          },
+          "@vitest/ui": {
+            "optional": true
+          },
+          "@types/node": {
+            "optional": true
+          },
+          "@types/debug": {
+            "optional": true
+          },
+          "@vitest/browser": {
+            "optional": true
+          },
+          "@edge-runtime/vm": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {
+          "node": "^18.0.0 || ^20.0.0 || >=22.0.0"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/index.d.ts",
+              "default": "./dist/index.js"
+            },
+            "require": {
+              "types": "./index.d.cts",
+              "default": "./index.cjs"
+            }
+          },
+          "./*": "./*",
+          "./node": {
+            "types": "./dist/node.d.ts",
+            "default": "./dist/node.js"
+          },
+          "./jsdom": {
+            "types": "./jsdom.d.ts"
+          },
+          "./suite": {
+            "types": "./dist/suite.d.ts",
+            "default": "./dist/suite.js"
+          },
+          "./config": {
+            "types": "./config.d.ts",
+            "default": "./dist/config.js",
+            "require": "./dist/config.cjs"
+          },
+          "./mocker": {
+            "types": "./dist/mocker.d.ts",
+            "default": "./dist/mocker.js"
+          },
+          "./execute": {
+            "types": "./dist/execute.d.ts",
+            "default": "./dist/execute.js"
+          },
+          "./globals": {
+            "types": "./globals.d.ts"
+          },
+          "./runners": {
+            "types": "./dist/runners.d.ts",
+            "default": "./dist/runners.js"
+          },
+          "./workers": {
+            "types": "./dist/workers.d.ts",
+            "import": "./dist/workers.js"
+          },
+          "./coverage": {
+            "types": "./coverage.d.ts",
+            "default": "./dist/coverage.js"
+          },
+          "./snapshot": {
+            "types": "./dist/snapshot.d.ts",
+            "default": "./dist/snapshot.js"
+          },
+          "./reporters": {
+            "types": "./dist/reporters.d.ts",
+            "default": "./dist/reporters.js"
+          },
+          "./importMeta": {
+            "types": "./importMeta.d.ts"
+          },
+          "./import-meta": {
+            "types": "./import-meta.d.ts"
+          },
+          "./environments": {
+            "types": "./dist/environments.d.ts",
+            "default": "./dist/environments.js"
+          },
+          "./internal/browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "vitest",
+      "version": "3.2.8",
+      "sourceUrl": "https://registry.npmjs.org/vitest/3.2.8",
+      "status": "UNAVAILABLE_HTTP_404",
+      "fetchedAt": "2026-12-02T22:23:57.471Z"
+    },
+    {
+      "name": "vitest",
+      "version": "4.1.12",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/vitest/4.1.12",
+      "fetchedAt": "2026-12-02T22:23:57.286Z",
+      "evidence": {
+        "file": "evidence/87923ee19074dd9528ba31d1b5c14e60e4bc181fe0d25d7afc28ca1e7f16f7b4.json",
+        "sha256": "87923ee19074dd9528ba31d1b5c14e60e4bc181fe0d25d7afc28ca1e7f16f7b4"
+      },
+      "record": {
+        "name": "vitest",
+        "version": "4.1.12",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/vitest/-/vitest-4.1.12.tgz",
+          "integrity": "sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA=="
+        },
+        "dependencies": {
+          "obug": "^2.1.1",
+          "vite": "^6.0.0 || ^7.0.0 || ^8.0.0",
+          "pathe": "^2.0.3",
+          "std-env": "^4.0.0-rc.1",
+          "tinyexec": "^1.0.2",
+          "picomatch": "^4.0.3",
+          "tinybench": "^2.9.0",
+          "tinyglobby": "^0.2.15",
+          "@vitest/spy": "4.1.12",
+          "expect-type": "^1.3.0",
+          "tinyrainbow": "^3.1.0",
+          "magic-string": "^0.30.21",
+          "@vitest/utils": "4.1.12",
+          "@vitest/expect": "4.1.12",
+          "@vitest/mocker": "4.1.12",
+          "@vitest/runner": "4.1.12",
+          "es-module-lexer": "^2.0.0",
+          "@vitest/snapshot": "4.1.12",
+          "why-is-node-running": "^2.3.0",
+          "@vitest/pretty-format": "4.1.12"
+        },
+        "peerDependencies": {
+          "vite": "^6.0.0 || ^7.0.0 || ^8.0.0",
+          "jsdom": "*",
+          "happy-dom": "*",
+          "@vitest/ui": "4.1.12",
+          "@types/node": "^20.0.0 || ^22.0.0 || >=24.0.0",
+          "@edge-runtime/vm": "*",
+          "@opentelemetry/api": "^1.9.0",
+          "@vitest/coverage-v8": "4.1.12",
+          "@vitest/browser-preview": "4.1.12",
+          "@vitest/coverage-istanbul": "4.1.12",
+          "@vitest/browser-playwright": "4.1.12",
+          "@vitest/browser-webdriverio": "^4.1.11"
+        },
+        "peerDependenciesMeta": {
+          "vite": {
+            "optional": false
+          },
+          "jsdom": {
+            "optional": true
+          },
+          "happy-dom": {
+            "optional": true
+          },
+          "@vitest/ui": {
+            "optional": true
+          },
+          "@types/node": {
+            "optional": true
+          },
+          "@edge-runtime/vm": {
+            "optional": true
+          },
+          "@opentelemetry/api": {
+            "optional": true
+          },
+          "@vitest/coverage-v8": {
+            "optional": true
+          },
+          "@vitest/browser-preview": {
+            "optional": true
+          },
+          "@vitest/coverage-istanbul": {
+            "optional": true
+          },
+          "@vitest/browser-playwright": {
+            "optional": true
+          },
+          "@vitest/browser-webdriverio": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {
+          "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/index.d.ts",
+              "default": "./dist/index.js"
+            },
+            "require": {
+              "types": "./index.d.cts",
+              "default": "./index.cjs"
+            }
+          },
+          "./node": {
+            "types": "./dist/node.d.ts",
+            "default": "./dist/node.js"
+          },
+          "./jsdom": {
+            "types": "./jsdom.d.ts"
+          },
+          "./src/*": "./src/*",
+          "./suite": {
+            "types": "./dist/suite.d.ts",
+            "default": "./dist/suite.js"
+          },
+          "./config": {
+            "types": "./config.d.ts",
+            "default": "./dist/config.js",
+            "require": "./dist/config.cjs"
+          },
+          "./worker": {
+            "types": "./worker.d.ts",
+            "default": "./dist/worker.js"
+          },
+          "./browser": {
+            "types": "./browser/context.d.ts",
+            "default": "./browser/context.js"
+          },
+          "./globals": {
+            "types": "./globals.d.ts"
+          },
+          "./runners": {
+            "types": "./dist/runners.d.ts",
+            "default": "./dist/runners.js"
+          },
+          "./runtime": {
+            "types": "./dist/runtime.d.ts",
+            "default": "./dist/runtime.js"
+          },
+          "./coverage": {
+            "types": "./coverage.d.ts",
+            "default": "./dist/coverage.js"
+          },
+          "./snapshot": {
+            "types": "./dist/snapshot.d.ts",
+            "default": "./dist/snapshot.js"
+          },
+          "./reporters": {
+            "types": "./dist/reporters.d.ts",
+            "default": "./dist/reporters.js"
+          },
+          "./importMeta": {
+            "types": "./importMeta.d.ts"
+          },
+          "./import-meta": {
+            "types": "./import-meta.d.ts"
+          },
+          "./environments": {
+            "types": "./dist/environments.d.ts",
+            "default": "./dist/environments.js"
+          },
+          "./package.json": "./package.json",
+          "./internal/browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js"
+          },
+          "./optional-types.js": {
+            "types": "./optional-types.d.ts"
+          },
+          "./optional-runtime-types.js": {
+            "types": "./optional-runtime-types.d.ts"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "vitest",
+      "version": "5.0.3",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/vitest/5.0.3",
+      "fetchedAt": "2026-12-02T22:23:57.377Z",
+      "evidence": {
+        "file": "evidence/5bef6361e42ba716f511fa101577881947125fc23a547da2a13ba09d7829369f.json",
+        "sha256": "5bef6361e42ba716f511fa101577881947125fc23a547da2a13ba09d7829369f"
+      },
+      "record": {
+        "name": "vitest",
+        "version": "5.0.3",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/vitest/-/vitest-5.0.3.tgz",
+          "integrity": "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="
+        },
+        "dependencies": {
+          "chai": "^6.2.2",
+          "obug": "^2.1.4",
+          "std-env": "^4.2.0",
+          "tinyexec": "^1.3.0",
+          "picomatch": "^4.0.7",
+          "tinybench": "^6.1.4",
+          "tinyglobby": "^0.2.17",
+          "@types/chai": "^5.2.2",
+          "expect-type": "^1.4.0",
+          "magic-string": "^1.2.3",
+          "@vitest/mocker": "5.0.3",
+          "es-module-lexer": "^2.3.2",
+          "why-is-node-running": "3.2.1"
+        },
+        "peerDependencies": {
+          "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+          "jsdom": "*",
+          "happy-dom": "*",
+          "@vitest/ui": "5.0.3",
+          "@types/node": "^22.0.0 || >=24.0.0",
+          "@edge-runtime/vm": "*",
+          "@opentelemetry/api": "^1.9.0",
+          "@vitest/coverage-v8": "5.0.3",
+          "@vitest/browser-preview": "5.0.3",
+          "@vitest/coverage-istanbul": "5.0.3",
+          "@vitest/browser-playwright": "5.0.3",
+          "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0"
+        },
+        "peerDependenciesMeta": {
+          "vite": {
+            "optional": false
+          },
+          "jsdom": {
+            "optional": true
+          },
+          "happy-dom": {
+            "optional": true
+          },
+          "@vitest/ui": {
+            "optional": true
+          },
+          "@types/node": {
+            "optional": true
+          },
+          "@edge-runtime/vm": {
+            "optional": true
+          },
+          "@opentelemetry/api": {
+            "optional": true
+          },
+          "@vitest/coverage-v8": {
+            "optional": true
+          },
+          "@vitest/browser-preview": {
+            "optional": true
+          },
+          "@vitest/coverage-istanbul": {
+            "optional": true
+          },
+          "@vitest/browser-playwright": {
+            "optional": true
+          },
+          "@vitest/browser-webdriverio": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {
+          "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/index.d.ts",
+              "default": "./dist/index.js"
+            },
+            "require": {
+              "types": "./index.d.cts",
+              "default": "./index.cjs"
+            },
+            "__vitest_source__": "./src/public/index.ts"
+          },
+          "./node": {
+            "types": "./dist/node.d.ts",
+            "default": "./dist/node.js",
+            "__vitest_source__": "./src/public/node.ts"
+          },
+          "./jsdom": {
+            "types": "./jsdom.d.ts"
+          },
+          "./config": {
+            "types": "./config.d.ts",
+            "default": "./dist/config.js",
+            "require": "./dist/config.cjs",
+            "__vitest_source__": "./src/public/config.ts"
+          },
+          "./worker": {
+            "types": "./worker.d.ts",
+            "default": "./dist/worker.js",
+            "__vitest_source__": "./src/public/worker.ts"
+          },
+          "./browser": {
+            "types": "./browser/context.d.ts",
+            "default": "./browser/context.js"
+          },
+          "./globals": {
+            "types": "./globals.d.ts"
+          },
+          "./runtime": {
+            "types": "./dist/runtime.d.ts",
+            "default": "./dist/runtime.js",
+            "__vitest_source__": "./src/public/runtime.ts"
+          },
+          "./importMeta": {
+            "types": "./importMeta.d.ts"
+          },
+          "./import-meta": {
+            "types": "./import-meta.d.ts"
+          },
+          "./package.json": "./package.json",
+          "./internal/traces": {
+            "default": "./dist/traces.js",
+            "__vitest_source__": "./src/utils/traces.ts"
+          },
+          "./internal/browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js",
+            "__vitest_source__": "./src/public/browser.ts"
+          },
+          "./optional-types.js": {
+            "types": "./optional-types.d.ts"
+          },
+          "./optional-runtime-types.js": {
+            "types": "./optional-runtime-types.d.ts"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "@vitest/coverage-v8",
+      "version": "3.2.7",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/3.2.7",
+      "fetchedAt": "2026-12-02T22:23:57.377Z",
+      "evidence": {
+        "file": "evidence/7c03c5f58be7fd1bb3529a6240671ad84c3a97d0019b8b1ec7ec7eb531429315.json",
+        "sha256": "7c03c5f58be7fd1bb3529a6240671ad84c3a97d0019b8b1ec7ec7eb531429315"
+      },
+      "record": {
+        "name": "@vitest/coverage-v8",
+        "version": "3.2.7",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-3.2.7.tgz",
+          "integrity": "sha512-NEGWJS2XNu2PfRLQwOO3CTKj1tTETxNBdk454vDxVBhxJYhPaA/eS0nAI0c+1El1P7a60z8+i+ZrQoGESweGKg=="
+        },
+        "dependencies": {
+          "debug": "^4.4.1",
+          "std-env": "^3.9.0",
+          "magicast": "^0.3.5",
+          "tinyrainbow": "^2.0.0",
+          "magic-string": "^0.30.17",
+          "test-exclude": "^7.0.1",
+          "istanbul-reports": "^3.1.7",
+          "@bcoe/v8-coverage": "^1.0.2",
+          "ast-v8-to-istanbul": "^0.3.3",
+          "istanbul-lib-report": "^3.0.1",
+          "@ampproject/remapping": "^2.3.0",
+          "istanbul-lib-coverage": "^3.2.2",
+          "istanbul-lib-source-maps": "^5.0.6"
+        },
+        "peerDependencies": {
+          "vitest": "3.2.7",
+          "@vitest/browser": "3.2.7"
+        },
+        "peerDependenciesMeta": {
+          "@vitest/browser": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./*": "./*",
+          "./browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "@vitest/coverage-v8",
+      "version": "3.2.8",
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/3.2.8",
+      "status": "UNAVAILABLE_HTTP_404",
+      "fetchedAt": "2026-12-02T22:23:57.397Z"
+    },
+    {
+      "name": "@vitest/coverage-v8",
+      "version": "4.1.12",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/4.1.12",
+      "fetchedAt": "2026-12-02T22:23:57.966Z",
+      "evidence": {
+        "file": "evidence/84027da8987e267c52f52c98b8232e8a8f2cf26463d5ad352a25a60571c457fb.json",
+        "sha256": "84027da8987e267c52f52c98b8232e8a8f2cf26463d5ad352a25a60571c457fb"
+      },
+      "record": {
+        "name": "@vitest/coverage-v8",
+        "version": "4.1.12",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-4.1.12.tgz",
+          "integrity": "sha512-6S7/iVknKglLAxMFxQGNppBI0iqJS2NgM6FBxavitj7KaDq/vywOWGf6dGu7F2L1Qy0G6S3uTp7aGshHrzK8JA=="
+        },
+        "dependencies": {
+          "obug": "^2.1.1",
+          "std-env": "^4.0.0-rc.1",
+          "magicast": "^0.5.2",
+          "tinyrainbow": "^3.1.0",
+          "@vitest/utils": "4.1.12",
+          "istanbul-reports": "^3.2.0",
+          "@bcoe/v8-coverage": "^1.0.2",
+          "ast-v8-to-istanbul": "^1.0.0",
+          "istanbul-lib-report": "^3.0.1",
+          "istanbul-lib-coverage": "^3.2.2"
+        },
+        "peerDependencies": {
+          "vitest": "4.1.12",
+          "@vitest/browser": "4.1.12"
+        },
+        "peerDependenciesMeta": {
+          "@vitest/browser": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./*": "./*",
+          "./browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "@vitest/coverage-v8",
+      "version": "5.0.3",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/5.0.3",
+      "fetchedAt": "2026-12-02T22:23:57.860Z",
+      "evidence": {
+        "file": "evidence/4942f43258f9b4ecfadcd9fd38699301501d40fdecd202cdd0710997325d51ba.json",
+        "sha256": "4942f43258f9b4ecfadcd9fd38699301501d40fdecd202cdd0710997325d51ba"
+      },
+      "record": {
+        "name": "@vitest/coverage-v8",
+        "version": "5.0.3",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-5.0.3.tgz",
+          "integrity": "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="
+        },
+        "dependencies": {
+          "obug": "^2.1.4",
+          "std-env": "^4.2.0",
+          "magicast": "^0.5.4",
+          "tinyrainbow": "^3.1.1",
+          "@bcoe/v8-coverage": "^1.0.2",
+          "ast-v8-to-istanbul": "^1.0.5",
+          "@vitest/istanbul-lib-report": "^1.0.0",
+          "@vitest/istanbul-lib-coverage": "^1.0.0"
+        },
+        "peerDependencies": {
+          "vitest": "5.0.3",
+          "@vitest/browser": "5.0.3"
+        },
+        "peerDependenciesMeta": {
+          "@vitest/browser": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./*": "./*",
+          "./browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "@vitest/mocker",
+      "version": "4.1.12",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fmocker/4.1.12",
+      "fetchedAt": "2026-12-02T22:23:58.008Z",
+      "evidence": {
+        "file": "evidence/9f585f656c2c0b3c5cd109b976553656bfc0b9c42ac82d4829ae12f1cf04407d.json",
+        "sha256": "9f585f656c2c0b3c5cd109b976553656bfc0b9c42ac82d4829ae12f1cf04407d"
+      },
+      "record": {
+        "name": "@vitest/mocker",
+        "version": "4.1.12",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/mocker/-/mocker-4.1.12.tgz",
+          "integrity": "sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA=="
+        },
+        "dependencies": {
+          "@vitest/spy": "4.1.12",
+          "magic-string": "^0.30.21",
+          "estree-walker": "^3.0.3"
+        },
+        "peerDependencies": {
+          "msw": "^2.4.9",
+          "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"
+        },
+        "peerDependenciesMeta": {
+          "msw": {
+            "optional": true
+          },
+          "vite": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./node": {
+            "types": "./dist/node.d.ts",
+            "default": "./dist/node.js"
+          },
+          "./browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js"
+          },
+          "./automock": {
+            "types": "./dist/automock.d.ts",
+            "default": "./dist/automock.js"
+          },
+          "./redirect": {
+            "types": "./dist/redirect.d.ts",
+            "default": "./dist/redirect.js"
+          },
+          "./register": {
+            "types": "./dist/register.d.ts",
+            "default": "./dist/register.js"
+          },
+          "./transforms": {
+            "types": "./dist/transforms.d.ts",
+            "default": "./dist/transforms.js"
+          },
+          "./package.json": "./package.json",
+          "./auto-register": {
+            "types": "./dist/register.d.ts",
+            "default": "./dist/register.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "@vitest/mocker",
+      "version": "5.0.3",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fmocker/5.0.3",
+      "fetchedAt": "2026-12-02T22:23:57.883Z",
+      "evidence": {
+        "file": "evidence/bcd15bda26b671b71ad2d42b00a89f5e8d5cc0c28f760c7d5fd7edb57274b28c.json",
+        "sha256": "bcd15bda26b671b71ad2d42b00a89f5e8d5cc0c28f760c7d5fd7edb57274b28c"
+      },
+      "record": {
+        "name": "@vitest/mocker",
+        "version": "5.0.3",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/mocker/-/mocker-5.0.3.tgz",
+          "integrity": "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="
+        },
+        "dependencies": {
+          "@vitest/spy": "5.0.3",
+          "magic-string": "^1.2.3",
+          "estree-walker": "^3.0.3",
+          "@jridgewell/trace-mapping": "0.3.31"
+        },
+        "peerDependencies": {
+          "msw": "^2.4.9",
+          "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"
+        },
+        "peerDependenciesMeta": {
+          "msw": {
+            "optional": true
+          },
+          "vite": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js",
+            "__vitest_source__": "./src/index.ts"
+          },
+          "./node": {
+            "types": "./dist/node.d.ts",
+            "default": "./dist/node.js",
+            "__vitest_source__": "./src/node/index.ts"
+          },
+          "./browser": {
+            "types": "./dist/browser.d.ts",
+            "default": "./dist/browser.js",
+            "__vitest_source__": "./src/browser/index.ts"
+          },
+          "./automock": {
+            "types": "./dist/automock.d.ts",
+            "default": "./dist/automock.js",
+            "__vitest_source__": "./src/node/automock.ts"
+          },
+          "./redirect": {
+            "types": "./dist/redirect.d.ts",
+            "default": "./dist/redirect.js",
+            "__vitest_source__": "./src/node/redirect.ts"
+          },
+          "./register": {
+            "types": "./dist/register.d.ts",
+            "default": "./dist/register.js",
+            "__vitest_source__": "./src/browser/register.ts"
+          },
+          "./transforms": {
+            "types": "./dist/transforms.d.ts",
+            "default": "./dist/transforms.js",
+            "__vitest_source__": "./src/node/transforms.ts"
+          },
+          "./package.json": "./package.json",
+          "./auto-register": {
+            "types": "./dist/register.d.ts",
+            "default": "./dist/register.js",
+            "__vitest_source__": "./src/browser/auto-register.ts"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "tinypool",
+      "version": "1.1.2",
+      "sourceUrl": "https://registry.npmjs.org/tinypool/1.1.2",
+      "status": "UNAVAILABLE_HTTP_404",
+      "fetchedAt": "2026-12-02T22:23:57.960Z"
+    },
+    {
+      "name": "tinypool",
+      "version": "2.1.2",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/tinypool/2.1.2",
+      "fetchedAt": "2026-12-02T22:23:58.310Z",
+      "evidence": {
+        "file": "evidence/99ecc1ea2e701d2c79ab77eb09efb9abebacd7d001991b1768b23bf7230a3ce2.json",
+        "sha256": "99ecc1ea2e701d2c79ab77eb09efb9abebacd7d001991b1768b23bf7230a3ce2"
+      },
+      "record": {
+        "name": "tinypool",
+        "version": "2.1.2",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/tinypool/-/tinypool-2.1.2.tgz",
+          "integrity": "sha512-9YodfrxS9g9IbFr/KOjE5bAeJ0p61n3bW6mqvy0jtoeKd1kTW1Cxm0oulm6KX2lyM9Gl6WIe8nEbY7LWv5ZJww=="
+        },
+        "dependencies": {},
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": "^20.0.0 || >=22.0.0"
+        },
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./package.json": "./package.json"
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "effect",
+      "version": "3.22.1",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/effect/3.22.1",
+      "fetchedAt": "2026-12-02T22:23:59.173Z",
+      "evidence": {
+        "file": "evidence/8be70c3fbccb974d3c3d2023e0d83cd15a37de6ff95418f7e2a2973db4e03251.json",
+        "sha256": "8be70c3fbccb974d3c3d2023e0d83cd15a37de6ff95418f7e2a2973db4e03251"
+      },
+      "record": {
+        "name": "effect",
+        "version": "3.22.1",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/effect/-/effect-3.22.1.tgz",
+          "integrity": "sha512-TNoXushmPOBAjJlthF5d2QwnX2xBPEtcNJr5XKNKbRLbDvBcOYkXlYDfvGfSA0zriwLFuCll5MDtNMAdZL17PQ=="
+        },
+        "dependencies": {
+          "fast-check": "^3.23.1",
+          "@standard-schema/spec": "^1.0.0"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/dts/index.d.ts",
+            "import": "./dist/esm/index.js",
+            "default": "./dist/cjs/index.js"
+          },
+          "./HKT": {
+            "types": "./dist/dts/HKT.d.ts",
+            "import": "./dist/esm/HKT.js",
+            "default": "./dist/cjs/HKT.js"
+          },
+          "./Ref": {
+            "types": "./dist/dts/Ref.d.ts",
+            "import": "./dist/esm/Ref.js",
+            "default": "./dist/cjs/Ref.js"
+          },
+          "./STM": {
+            "types": "./dist/dts/STM.d.ts",
+            "import": "./dist/esm/STM.js",
+            "default": "./dist/cjs/STM.js"
+          },
+          "./Cron": {
+            "types": "./dist/dts/Cron.d.ts",
+            "import": "./dist/esm/Cron.js",
+            "default": "./dist/cjs/Cron.js"
+          },
+          "./Data": {
+            "types": "./dist/dts/Data.d.ts",
+            "import": "./dist/esm/Data.js",
+            "default": "./dist/cjs/Data.js"
+          },
+          "./Exit": {
+            "types": "./dist/dts/Exit.d.ts",
+            "import": "./dist/esm/Exit.js",
+            "default": "./dist/cjs/Exit.js"
+          },
+          "./Hash": {
+            "types": "./dist/dts/Hash.d.ts",
+            "import": "./dist/esm/Hash.js",
+            "default": "./dist/cjs/Hash.js"
+          },
+          "./List": {
+            "types": "./dist/dts/List.d.ts",
+            "import": "./dist/esm/List.js",
+            "default": "./dist/cjs/List.js"
+          },
+          "./Pool": {
+            "types": "./dist/dts/Pool.d.ts",
+            "import": "./dist/esm/Pool.js",
+            "default": "./dist/cjs/Pool.js"
+          },
+          "./Sink": {
+            "types": "./dist/dts/Sink.d.ts",
+            "import": "./dist/esm/Sink.js",
+            "default": "./dist/cjs/Sink.js"
+          },
+          "./TMap": {
+            "types": "./dist/dts/TMap.d.ts",
+            "import": "./dist/esm/TMap.js",
+            "default": "./dist/cjs/TMap.js"
+          },
+          "./TRef": {
+            "types": "./dist/dts/TRef.d.ts",
+            "import": "./dist/esm/TRef.js",
+            "default": "./dist/cjs/TRef.js"
+          },
+          "./TSet": {
+            "types": "./dist/dts/TSet.d.ts",
+            "import": "./dist/esm/TSet.js",
+            "default": "./dist/cjs/TSet.js"
+          },
+          "./Take": {
+            "types": "./dist/dts/Take.d.ts",
+            "import": "./dist/esm/Take.js",
+            "default": "./dist/cjs/Take.js"
+          },
+          "./Trie": {
+            "types": "./dist/dts/Trie.d.ts",
+            "import": "./dist/esm/Trie.js",
+            "default": "./dist/cjs/Trie.js"
+          },
+          "./Array": {
+            "types": "./dist/dts/Array.d.ts",
+            "import": "./dist/esm/Array.js",
+            "default": "./dist/cjs/Array.js"
+          },
+          "./Brand": {
+            "types": "./dist/dts/Brand.d.ts",
+            "import": "./dist/esm/Brand.js",
+            "default": "./dist/cjs/Brand.js"
+          },
+          "./Cache": {
+            "types": "./dist/dts/Cache.d.ts",
+            "import": "./dist/esm/Cache.js",
+            "default": "./dist/cjs/Cache.js"
+          },
+          "./Cause": {
+            "types": "./dist/dts/Cause.d.ts",
+            "import": "./dist/esm/Cause.js",
+            "default": "./dist/cjs/Cause.js"
+          },
+          "./Chunk": {
+            "types": "./dist/dts/Chunk.d.ts",
+            "import": "./dist/esm/Chunk.js",
+            "default": "./dist/cjs/Chunk.js"
+          },
+          "./Clock": {
+            "types": "./dist/dts/Clock.d.ts",
+            "import": "./dist/esm/Clock.js",
+            "default": "./dist/cjs/Clock.js"
+          },
+          "./Equal": {
+            "types": "./dist/dts/Equal.d.ts",
+            "import": "./dist/esm/Equal.js",
+            "default": "./dist/cjs/Equal.js"
+          },
+          "./Fiber": {
+            "types": "./dist/dts/Fiber.d.ts",
+            "import": "./dist/esm/Fiber.js",
+            "default": "./dist/cjs/Fiber.js"
+          },
+          "./Graph": {
+            "types": "./dist/dts/Graph.d.ts",
+            "import": "./dist/esm/Graph.js",
+            "default": "./dist/cjs/Graph.js"
+          },
+          "./Layer": {
+            "types": "./dist/dts/Layer.d.ts",
+            "import": "./dist/esm/Layer.js",
+            "default": "./dist/cjs/Layer.js"
+          },
+          "./Match": {
+            "types": "./dist/dts/Match.d.ts",
+            "import": "./dist/esm/Match.js",
+            "default": "./dist/cjs/Match.js"
+          },
+          "./Micro": {
+            "types": "./dist/dts/Micro.d.ts",
+            "import": "./dist/esm/Micro.js",
+            "default": "./dist/cjs/Micro.js"
+          },
+          "./Order": {
+            "types": "./dist/dts/Order.d.ts",
+            "import": "./dist/esm/Order.js",
+            "default": "./dist/cjs/Order.js"
+          },
+          "./Queue": {
+            "types": "./dist/dts/Queue.d.ts",
+            "import": "./dist/esm/Queue.js",
+            "default": "./dist/cjs/Queue.js"
+          },
+          "./RcMap": {
+            "types": "./dist/dts/RcMap.d.ts",
+            "import": "./dist/esm/RcMap.js",
+            "default": "./dist/cjs/RcMap.js"
+          },
+          "./RcRef": {
+            "types": "./dist/dts/RcRef.d.ts",
+            "import": "./dist/esm/RcRef.js",
+            "default": "./dist/cjs/RcRef.js"
+          },
+          "./Scope": {
+            "types": "./dist/dts/Scope.d.ts",
+            "import": "./dist/esm/Scope.js",
+            "default": "./dist/cjs/Scope.js"
+          },
+          "./Tuple": {
+            "types": "./dist/dts/Tuple.d.ts",
+            "import": "./dist/esm/Tuple.js",
+            "default": "./dist/cjs/Tuple.js"
+          },
+          "./Types": {
+            "types": "./dist/dts/Types.d.ts",
+            "import": "./dist/esm/Types.js",
+            "default": "./dist/cjs/Types.js"
+          },
+          "./Unify": {
+            "types": "./dist/dts/Unify.d.ts",
+            "import": "./dist/esm/Unify.js",
+            "default": "./dist/cjs/Unify.js"
+          },
+          "./Utils": {
+            "types": "./dist/dts/Utils.d.ts",
+            "import": "./dist/esm/Utils.js",
+            "default": "./dist/cjs/Utils.js"
+          },
+          "./index": {
+            "types": "./dist/dts/index.d.ts",
+            "import": "./dist/esm/index.js",
+            "default": "./dist/cjs/index.js"
+          },
+          "./.index": {
+            "types": "./dist/dts/.index.d.ts",
+            "import": "./dist/esm/.index.js",
+            "default": "./dist/cjs/.index.js"
+          },
+          "./BigInt": {
+            "types": "./dist/dts/BigInt.d.ts",
+            "import": "./dist/esm/BigInt.js",
+            "default": "./dist/cjs/BigInt.js"
+          },
+          "./Config": {
+            "types": "./dist/dts/Config.d.ts",
+            "import": "./dist/esm/Config.js",
+            "default": "./dist/cjs/Config.js"
+          },
+          "./Differ": {
+            "types": "./dist/dts/Differ.d.ts",
+            "import": "./dist/esm/Differ.js",
+            "default": "./dist/cjs/Differ.js"
+          },
+          "./Effect": {
+            "types": "./dist/dts/Effect.d.ts",
+            "import": "./dist/esm/Effect.js",
+            "default": "./dist/cjs/Effect.js"
+          },
+          "./Either": {
+            "types": "./dist/dts/Either.d.ts",
+            "import": "./dist/esm/Either.js",
+            "default": "./dist/cjs/Either.js"
+          },
+          "./Logger": {
+            "types": "./dist/dts/Logger.d.ts",
+            "import": "./dist/esm/Logger.js",
+            "default": "./dist/cjs/Logger.js"
+          },
+          "./Metric": {
+            "types": "./dist/dts/Metric.d.ts",
+            "import": "./dist/esm/Metric.js",
+            "default": "./dist/cjs/Metric.js"
+          },
+          "./Number": {
+            "types": "./dist/dts/Number.d.ts",
+            "import": "./dist/esm/Number.js",
+            "default": "./dist/cjs/Number.js"
+          },
+          "./Option": {
+            "types": "./dist/dts/Option.d.ts",
+            "import": "./dist/esm/Option.js",
+            "default": "./dist/cjs/Option.js"
+          },
+          "./Pretty": {
+            "types": "./dist/dts/Pretty.d.ts",
+            "import": "./dist/esm/Pretty.js",
+            "default": "./dist/cjs/Pretty.js"
+          },
+          "./PubSub": {
+            "types": "./dist/dts/PubSub.d.ts",
+            "import": "./dist/esm/PubSub.js",
+            "default": "./dist/cjs/PubSub.js"
+          },
+          "./Random": {
+            "types": "./dist/dts/Random.d.ts",
+            "import": "./dist/esm/Random.js",
+            "default": "./dist/cjs/Random.js"
+          },
+          "./Record": {
+            "types": "./dist/dts/Record.d.ts",
+            "import": "./dist/esm/Record.js",
+            "default": "./dist/cjs/Record.js"
+          },
+          "./RegExp": {
+            "types": "./dist/dts/RegExp.d.ts",
+            "import": "./dist/esm/RegExp.js",
+            "default": "./dist/cjs/RegExp.js"
+          },
+          "./Schema": {
+            "types": "./dist/dts/Schema.d.ts",
+            "import": "./dist/esm/Schema.js",
+            "default": "./dist/cjs/Schema.js"
+          },
+          "./Secret": {
+            "types": "./dist/dts/Secret.d.ts",
+            "import": "./dist/esm/Secret.js",
+            "default": "./dist/cjs/Secret.js"
+          },
+          "./Stream": {
+            "types": "./dist/dts/Stream.d.ts",
+            "import": "./dist/esm/Stream.js",
+            "default": "./dist/cjs/Stream.js"
+          },
+          "./String": {
+            "types": "./dist/dts/String.d.ts",
+            "import": "./dist/esm/String.js",
+            "default": "./dist/cjs/String.js"
+          },
+          "./Struct": {
+            "types": "./dist/dts/Struct.d.ts",
+            "import": "./dist/esm/Struct.js",
+            "default": "./dist/cjs/Struct.js"
+          },
+          "./Symbol": {
+            "types": "./dist/dts/Symbol.d.ts",
+            "import": "./dist/esm/Symbol.js",
+            "default": "./dist/cjs/Symbol.js"
+          },
+          "./TArray": {
+            "types": "./dist/dts/TArray.d.ts",
+            "import": "./dist/esm/TArray.js",
+            "default": "./dist/cjs/TArray.js"
+          },
+          "./TQueue": {
+            "types": "./dist/dts/TQueue.d.ts",
+            "import": "./dist/esm/TQueue.js",
+            "default": "./dist/cjs/TQueue.js"
+          },
+          "./Tracer": {
+            "types": "./dist/dts/Tracer.d.ts",
+            "import": "./dist/esm/Tracer.js",
+            "default": "./dist/cjs/Tracer.js"
+          },
+          "./Boolean": {
+            "types": "./dist/dts/Boolean.d.ts",
+            "import": "./dist/esm/Boolean.js",
+            "default": "./dist/cjs/Boolean.js"
+          },
+          "./Channel": {
+            "types": "./dist/dts/Channel.d.ts",
+            "import": "./dist/esm/Channel.js",
+            "default": "./dist/cjs/Channel.js"
+          },
+          "./Console": {
+            "types": "./dist/dts/Console.d.ts",
+            "import": "./dist/esm/Console.js",
+            "default": "./dist/cjs/Console.js"
+          },
+          "./Context": {
+            "types": "./dist/dts/Context.d.ts",
+            "import": "./dist/esm/Context.js",
+            "default": "./dist/cjs/Context.js"
+          },
+          "./FiberId": {
+            "types": "./dist/dts/FiberId.d.ts",
+            "import": "./dist/esm/FiberId.js",
+            "default": "./dist/cjs/FiberId.js"
+          },
+          "./GroupBy": {
+            "types": "./dist/dts/GroupBy.d.ts",
+            "import": "./dist/esm/GroupBy.js",
+            "default": "./dist/cjs/GroupBy.js"
+          },
+          "./HashMap": {
+            "types": "./dist/dts/HashMap.d.ts",
+            "import": "./dist/esm/HashMap.js",
+            "default": "./dist/cjs/HashMap.js"
+          },
+          "./HashSet": {
+            "types": "./dist/dts/HashSet.d.ts",
+            "import": "./dist/esm/HashSet.js",
+            "default": "./dist/cjs/HashSet.js"
+          },
+          "./LogSpan": {
+            "types": "./dist/dts/LogSpan.d.ts",
+            "import": "./dist/esm/LogSpan.js",
+            "default": "./dist/cjs/LogSpan.js"
+          },
+          "./Mailbox": {
+            "types": "./dist/dts/Mailbox.d.ts",
+            "import": "./dist/esm/Mailbox.js",
+            "default": "./dist/cjs/Mailbox.js"
+          },
+          "./Request": {
+            "types": "./dist/dts/Request.d.ts",
+            "import": "./dist/esm/Request.js",
+            "default": "./dist/cjs/Request.js"
+          },
+          "./Runtime": {
+            "types": "./dist/dts/Runtime.d.ts",
+            "import": "./dist/esm/Runtime.js",
+            "default": "./dist/cjs/Runtime.js"
+          },
+          "./TPubSub": {
+            "types": "./dist/dts/TPubSub.d.ts",
+            "import": "./dist/esm/TPubSub.js",
+            "default": "./dist/cjs/TPubSub.js"
+          },
+          "./TRandom": {
+            "types": "./dist/dts/TRandom.d.ts",
+            "import": "./dist/esm/TRandom.js",
+            "default": "./dist/cjs/TRandom.js"
+          },
+          "./DateTime": {
+            "types": "./dist/dts/DateTime.d.ts",
+            "import": "./dist/esm/DateTime.js",
+            "default": "./dist/cjs/DateTime.js"
+          },
+          "./Deferred": {
+            "types": "./dist/dts/Deferred.d.ts",
+            "import": "./dist/esm/Deferred.js",
+            "default": "./dist/cjs/Deferred.js"
+          },
+          "./Duration": {
+            "types": "./dist/dts/Duration.d.ts",
+            "import": "./dist/esm/Duration.js",
+            "default": "./dist/cjs/Duration.js"
+          },
+          "./Encoding": {
+            "types": "./dist/dts/Encoding.d.ts",
+            "import": "./dist/esm/Encoding.js",
+            "default": "./dist/cjs/Encoding.js"
+          },
+          "./FiberMap": {
+            "types": "./dist/dts/FiberMap.d.ts",
+            "import": "./dist/esm/FiberMap.js",
+            "default": "./dist/cjs/FiberMap.js"
+          },
+          "./FiberRef": {
+            "types": "./dist/dts/FiberRef.d.ts",
+            "import": "./dist/esm/FiberRef.js",
+            "default": "./dist/cjs/FiberRef.js"
+          },
+          "./FiberSet": {
+            "types": "./dist/dts/FiberSet.d.ts",
+            "import": "./dist/esm/FiberSet.js",
+            "default": "./dist/cjs/FiberSet.js"
+          },
+          "./Function": {
+            "types": "./dist/dts/Function.d.ts",
+            "import": "./dist/esm/Function.js",
+            "default": "./dist/cjs/Function.js"
+          },
+          "./HashRing": {
+            "types": "./dist/dts/HashRing.d.ts",
+            "import": "./dist/esm/HashRing.js",
+            "default": "./dist/cjs/HashRing.js"
+          },
+          "./Iterable": {
+            "types": "./dist/dts/Iterable.d.ts",
+            "import": "./dist/esm/Iterable.js",
+            "default": "./dist/cjs/Iterable.js"
+          },
+          "./LayerMap": {
+            "types": "./dist/dts/LayerMap.d.ts",
+            "import": "./dist/esm/LayerMap.js",
+            "default": "./dist/cjs/LayerMap.js"
+          },
+          "./LogLevel": {
+            "types": "./dist/dts/LogLevel.d.ts",
+            "import": "./dist/esm/LogLevel.js",
+            "default": "./dist/cjs/LogLevel.js"
+          },
+          "./Ordering": {
+            "types": "./dist/dts/Ordering.d.ts",
+            "import": "./dist/esm/Ordering.js",
+            "default": "./dist/cjs/Ordering.js"
+          },
+          "./Pipeable": {
+            "types": "./dist/dts/Pipeable.d.ts",
+            "import": "./dist/esm/Pipeable.js",
+            "default": "./dist/cjs/Pipeable.js"
+          },
+          "./Readable": {
+            "types": "./dist/dts/Readable.d.ts",
+            "import": "./dist/esm/Readable.js",
+            "default": "./dist/cjs/Readable.js"
+          },
+          "./Redacted": {
+            "types": "./dist/dts/Redacted.d.ts",
+            "import": "./dist/esm/Redacted.js",
+            "default": "./dist/cjs/Redacted.js"
+          },
+          "./Resource": {
+            "types": "./dist/dts/Resource.d.ts",
+            "import": "./dist/esm/Resource.js",
+            "default": "./dist/cjs/Resource.js"
+          },
+          "./Schedule": {
+            "types": "./dist/dts/Schedule.d.ts",
+            "import": "./dist/esm/Schedule.js",
+            "default": "./dist/cjs/Schedule.js"
+          },
+          "./TestLive": {
+            "types": "./dist/dts/TestLive.d.ts",
+            "import": "./dist/esm/TestLive.js",
+            "default": "./dist/cjs/TestLive.js"
+          },
+          "./Arbitrary": {
+            "types": "./dist/dts/Arbitrary.d.ts",
+            "import": "./dist/esm/Arbitrary.js",
+            "default": "./dist/cjs/Arbitrary.js"
+          },
+          "./FastCheck": {
+            "types": "./dist/dts/FastCheck.d.ts",
+            "import": "./dist/esm/FastCheck.js",
+            "default": "./dist/cjs/FastCheck.js"
+          },
+          "./FiberRefs": {
+            "types": "./dist/dts/FiberRefs.d.ts",
+            "import": "./dist/esm/FiberRefs.js",
+            "default": "./dist/cjs/FiberRefs.js"
+          },
+          "./KeyedPool": {
+            "types": "./dist/dts/KeyedPool.d.ts",
+            "import": "./dist/esm/KeyedPool.js",
+            "default": "./dist/cjs/KeyedPool.js"
+          },
+          "./MetricKey": {
+            "types": "./dist/dts/MetricKey.d.ts",
+            "import": "./dist/esm/MetricKey.js",
+            "default": "./dist/cjs/MetricKey.js"
+          },
+          "./Predicate": {
+            "types": "./dist/dts/Predicate.d.ts",
+            "import": "./dist/esm/Predicate.js",
+            "default": "./dist/cjs/Predicate.js"
+          },
+          "./Scheduler": {
+            "types": "./dist/dts/Scheduler.d.ts",
+            "import": "./dist/esm/Scheduler.js",
+            "default": "./dist/cjs/Scheduler.js"
+          },
+          "./SchemaAST": {
+            "types": "./dist/dts/SchemaAST.d.ts",
+            "import": "./dist/esm/SchemaAST.js",
+            "default": "./dist/cjs/SchemaAST.js"
+          },
+          "./ScopedRef": {
+            "types": "./dist/dts/ScopedRef.d.ts",
+            "import": "./dist/esm/ScopedRef.js",
+            "default": "./dist/cjs/ScopedRef.js"
+          },
+          "./SortedMap": {
+            "types": "./dist/dts/SortedMap.d.ts",
+            "import": "./dist/esm/SortedMap.js",
+            "default": "./dist/cjs/SortedMap.js"
+          },
+          "./SortedSet": {
+            "types": "./dist/dts/SortedSet.d.ts",
+            "import": "./dist/esm/SortedSet.js",
+            "default": "./dist/cjs/SortedSet.js"
+          },
+          "./TDeferred": {
+            "types": "./dist/dts/TDeferred.d.ts",
+            "import": "./dist/esm/TDeferred.js",
+            "default": "./dist/cjs/TDeferred.js"
+          },
+          "./TestClock": {
+            "types": "./dist/dts/TestClock.d.ts",
+            "import": "./dist/esm/TestClock.js",
+            "default": "./dist/cjs/TestClock.js"
+          },
+          "./TestSized": {
+            "types": "./dist/dts/TestSized.d.ts",
+            "import": "./dist/esm/TestSized.js",
+            "default": "./dist/cjs/TestSized.js"
+          },
+          "./BigDecimal": {
+            "types": "./dist/dts/BigDecimal.d.ts",
+            "import": "./dist/esm/BigDecimal.js",
+            "default": "./dist/cjs/BigDecimal.js"
+          },
+          "./Effectable": {
+            "types": "./dist/dts/Effectable.d.ts",
+            "import": "./dist/esm/Effectable.js",
+            "default": "./dist/cjs/Effectable.js"
+          },
+          "./JSONSchema": {
+            "types": "./dist/dts/JSONSchema.d.ts",
+            "import": "./dist/esm/JSONSchema.js",
+            "default": "./dist/cjs/JSONSchema.js"
+          },
+          "./MergeState": {
+            "types": "./dist/dts/MergeState.d.ts",
+            "import": "./dist/esm/MergeState.js",
+            "default": "./dist/cjs/MergeState.js"
+          },
+          "./MetricHook": {
+            "types": "./dist/dts/MetricHook.d.ts",
+            "import": "./dist/esm/MetricHook.js",
+            "default": "./dist/cjs/MetricHook.js"
+          },
+          "./MetricPair": {
+            "types": "./dist/dts/MetricPair.d.ts",
+            "import": "./dist/esm/MetricPair.js",
+            "default": "./dist/cjs/MetricPair.js"
+          },
+          "./MutableRef": {
+            "types": "./dist/dts/MutableRef.d.ts",
+            "import": "./dist/esm/MutableRef.js",
+            "default": "./dist/cjs/MutableRef.js"
+          },
+          "./PrimaryKey": {
+            "types": "./dist/dts/PrimaryKey.d.ts",
+            "import": "./dist/esm/PrimaryKey.js",
+            "default": "./dist/cjs/PrimaryKey.js"
+          },
+          "./Reloadable": {
+            "types": "./dist/dts/Reloadable.d.ts",
+            "import": "./dist/esm/Reloadable.js",
+            "default": "./dist/cjs/Reloadable.js"
+          },
+          "./StreamEmit": {
+            "types": "./dist/dts/StreamEmit.d.ts",
+            "import": "./dist/esm/StreamEmit.js",
+            "default": "./dist/cjs/StreamEmit.js"
+          },
+          "./Streamable": {
+            "types": "./dist/dts/Streamable.d.ts",
+            "import": "./dist/esm/Streamable.js",
+            "default": "./dist/cjs/Streamable.js"
+          },
+          "./Supervisor": {
+            "types": "./dist/dts/Supervisor.d.ts",
+            "import": "./dist/esm/Supervisor.js",
+            "default": "./dist/cjs/Supervisor.js"
+          },
+          "./TSemaphore": {
+            "types": "./dist/dts/TSemaphore.d.ts",
+            "import": "./dist/esm/TSemaphore.js",
+            "default": "./dist/cjs/TSemaphore.js"
+          },
+          "./TestConfig": {
+            "types": "./dist/dts/TestConfig.d.ts",
+            "import": "./dist/esm/TestConfig.js",
+            "default": "./dist/cjs/TestConfig.js"
+          },
+          "./ConfigError": {
+            "types": "./dist/dts/ConfigError.d.ts",
+            "import": "./dist/esm/ConfigError.js",
+            "default": "./dist/cjs/ConfigError.js"
+          },
+          "./Equivalence": {
+            "types": "./dist/dts/Equivalence.d.ts",
+            "import": "./dist/esm/Equivalence.js",
+            "default": "./dist/cjs/Equivalence.js"
+          },
+          "./FiberHandle": {
+            "types": "./dist/dts/FiberHandle.d.ts",
+            "import": "./dist/esm/FiberHandle.js",
+            "default": "./dist/cjs/FiberHandle.js"
+          },
+          "./FiberStatus": {
+            "types": "./dist/dts/FiberStatus.d.ts",
+            "import": "./dist/esm/FiberStatus.js",
+            "default": "./dist/cjs/FiberStatus.js"
+          },
+          "./GlobalValue": {
+            "types": "./dist/dts/GlobalValue.d.ts",
+            "import": "./dist/esm/GlobalValue.js",
+            "default": "./dist/cjs/GlobalValue.js"
+          },
+          "./Inspectable": {
+            "types": "./dist/dts/Inspectable.d.ts",
+            "import": "./dist/esm/Inspectable.js",
+            "default": "./dist/cjs/Inspectable.js"
+          },
+          "./MetricLabel": {
+            "types": "./dist/dts/MetricLabel.d.ts",
+            "import": "./dist/esm/MetricLabel.js",
+            "default": "./dist/cjs/MetricLabel.js"
+          },
+          "./MetricState": {
+            "types": "./dist/dts/MetricState.d.ts",
+            "import": "./dist/esm/MetricState.js",
+            "default": "./dist/cjs/MetricState.js"
+          },
+          "./MutableList": {
+            "types": "./dist/dts/MutableList.d.ts",
+            "import": "./dist/esm/MutableList.js",
+            "default": "./dist/cjs/MutableList.js"
+          },
+          "./ParseResult": {
+            "types": "./dist/dts/ParseResult.d.ts",
+            "import": "./dist/esm/ParseResult.js",
+            "default": "./dist/cjs/ParseResult.js"
+          },
+          "./RateLimiter": {
+            "types": "./dist/dts/RateLimiter.d.ts",
+            "import": "./dist/esm/RateLimiter.js",
+            "default": "./dist/cjs/RateLimiter.js"
+          },
+          "./ScopedCache": {
+            "types": "./dist/dts/ScopedCache.d.ts",
+            "import": "./dist/esm/ScopedCache.js",
+            "default": "./dist/cjs/ScopedCache.js"
+          },
+          "./TestContext": {
+            "types": "./dist/dts/TestContext.d.ts",
+            "import": "./dist/esm/TestContext.js",
+            "default": "./dist/cjs/TestContext.js"
+          },
+          "./MutableQueue": {
+            "types": "./dist/dts/MutableQueue.d.ts",
+            "import": "./dist/esm/MutableQueue.js",
+            "default": "./dist/cjs/MutableQueue.js"
+          },
+          "./RedBlackTree": {
+            "types": "./dist/dts/RedBlackTree.d.ts",
+            "import": "./dist/esm/RedBlackTree.js",
+            "default": "./dist/cjs/RedBlackTree.js"
+          },
+          "./RequestBlock": {
+            "types": "./dist/dts/RequestBlock.d.ts",
+            "import": "./dist/esm/RequestBlock.js",
+            "default": "./dist/cjs/RequestBlock.js"
+          },
+          "./RuntimeFlags": {
+            "types": "./dist/dts/RuntimeFlags.d.ts",
+            "import": "./dist/esm/RuntimeFlags.js",
+            "default": "./dist/cjs/RuntimeFlags.js"
+          },
+          "./Subscribable": {
+            "types": "./dist/dts/Subscribable.d.ts",
+            "import": "./dist/esm/Subscribable.js",
+            "default": "./dist/cjs/Subscribable.js"
+          },
+          "./TestServices": {
+            "types": "./dist/dts/TestServices.d.ts",
+            "import": "./dist/esm/TestServices.js",
+            "default": "./dist/cjs/TestServices.js"
+          },
+          "./package.json": "./package.json",
+          "./ExecutionPlan": {
+            "types": "./dist/dts/ExecutionPlan.d.ts",
+            "import": "./dist/esm/ExecutionPlan.js",
+            "default": "./dist/cjs/ExecutionPlan.js"
+          },
+          "./MergeDecision": {
+            "types": "./dist/dts/MergeDecision.d.ts",
+            "import": "./dist/esm/MergeDecision.js",
+            "default": "./dist/cjs/MergeDecision.js"
+          },
+          "./MergeStrategy": {
+            "types": "./dist/dts/MergeStrategy.d.ts",
+            "import": "./dist/esm/MergeStrategy.js",
+            "default": "./dist/cjs/MergeStrategy.js"
+          },
+          "./MetricKeyType": {
+            "types": "./dist/dts/MetricKeyType.d.ts",
+            "import": "./dist/esm/MetricKeyType.js",
+            "default": "./dist/cjs/MetricKeyType.js"
+          },
+          "./MetricPolling": {
+            "types": "./dist/dts/MetricPolling.d.ts",
+            "import": "./dist/esm/MetricPolling.js",
+            "default": "./dist/cjs/MetricPolling.js"
+          },
+          "./ModuleVersion": {
+            "types": "./dist/dts/ModuleVersion.d.ts",
+            "import": "./dist/esm/ModuleVersion.js",
+            "default": "./dist/cjs/ModuleVersion.js"
+          },
+          "./ConfigProvider": {
+            "types": "./dist/dts/ConfigProvider.d.ts",
+            "import": "./dist/esm/ConfigProvider.js",
+            "default": "./dist/cjs/ConfigProvider.js"
+          },
+          "./FiberRefsPatch": {
+            "types": "./dist/dts/FiberRefsPatch.d.ts",
+            "import": "./dist/esm/FiberRefsPatch.js",
+            "default": "./dist/cjs/FiberRefsPatch.js"
+          },
+          "./ManagedRuntime": {
+            "types": "./dist/dts/ManagedRuntime.d.ts",
+            "import": "./dist/esm/ManagedRuntime.js",
+            "default": "./dist/cjs/ManagedRuntime.js"
+          },
+          "./MetricRegistry": {
+            "types": "./dist/dts/MetricRegistry.d.ts",
+            "import": "./dist/esm/MetricRegistry.js",
+            "default": "./dist/cjs/MetricRegistry.js"
+          },
+          "./MutableHashMap": {
+            "types": "./dist/dts/MutableHashMap.d.ts",
+            "import": "./dist/esm/MutableHashMap.js",
+            "default": "./dist/cjs/MutableHashMap.js"
+          },
+          "./MutableHashSet": {
+            "types": "./dist/dts/MutableHashSet.d.ts",
+            "import": "./dist/esm/MutableHashSet.js",
+            "default": "./dist/cjs/MutableHashSet.js"
+          },
+          "./TPriorityQueue": {
+            "types": "./dist/dts/TPriorityQueue.d.ts",
+            "import": "./dist/esm/TPriorityQueue.js",
+            "default": "./dist/cjs/TPriorityQueue.js"
+          },
+          "./TReentrantLock": {
+            "types": "./dist/dts/TReentrantLock.d.ts",
+            "import": "./dist/esm/TReentrantLock.js",
+            "default": "./dist/cjs/TReentrantLock.js"
+          },
+          "./TestAnnotation": {
+            "types": "./dist/dts/TestAnnotation.d.ts",
+            "import": "./dist/esm/TestAnnotation.js",
+            "default": "./dist/cjs/TestAnnotation.js"
+          },
+          "./DefaultServices": {
+            "types": "./dist/dts/DefaultServices.d.ts",
+            "import": "./dist/esm/DefaultServices.js",
+            "default": "./dist/cjs/DefaultServices.js"
+          },
+          "./RequestResolver": {
+            "types": "./dist/dts/RequestResolver.d.ts",
+            "import": "./dist/esm/RequestResolver.js",
+            "default": "./dist/cjs/RequestResolver.js"
+          },
+          "./SubscriptionRef": {
+            "types": "./dist/dts/SubscriptionRef.d.ts",
+            "import": "./dist/esm/SubscriptionRef.js",
+            "default": "./dist/cjs/SubscriptionRef.js"
+          },
+          "./SynchronizedRef": {
+            "types": "./dist/dts/SynchronizedRef.d.ts",
+            "import": "./dist/esm/SynchronizedRef.js",
+            "default": "./dist/cjs/SynchronizedRef.js"
+          },
+          "./TestAnnotations": {
+            "types": "./dist/dts/TestAnnotations.d.ts",
+            "import": "./dist/esm/TestAnnotations.js",
+            "default": "./dist/cjs/TestAnnotations.js"
+          },
+          "./MetricBoundaries": {
+            "types": "./dist/dts/MetricBoundaries.d.ts",
+            "import": "./dist/esm/MetricBoundaries.js",
+            "default": "./dist/cjs/MetricBoundaries.js"
+          },
+          "./NonEmptyIterable": {
+            "types": "./dist/dts/NonEmptyIterable.d.ts",
+            "import": "./dist/esm/NonEmptyIterable.js",
+            "default": "./dist/cjs/NonEmptyIterable.js"
+          },
+          "./ScheduleDecision": {
+            "types": "./dist/dts/ScheduleDecision.d.ts",
+            "import": "./dist/esm/ScheduleDecision.js",
+            "default": "./dist/cjs/ScheduleDecision.js"
+          },
+          "./ScheduleInterval": {
+            "types": "./dist/dts/ScheduleInterval.d.ts",
+            "import": "./dist/esm/ScheduleInterval.js",
+            "default": "./dist/cjs/ScheduleInterval.js"
+          },
+          "./TSubscriptionRef": {
+            "types": "./dist/dts/TSubscriptionRef.d.ts",
+            "import": "./dist/esm/TSubscriptionRef.js",
+            "default": "./dist/cjs/TSubscriptionRef.js"
+          },
+          "./ExecutionStrategy": {
+            "types": "./dist/dts/ExecutionStrategy.d.ts",
+            "import": "./dist/esm/ExecutionStrategy.js",
+            "default": "./dist/cjs/ExecutionStrategy.js"
+          },
+          "./RuntimeFlagsPatch": {
+            "types": "./dist/dts/RuntimeFlagsPatch.d.ts",
+            "import": "./dist/esm/RuntimeFlagsPatch.js",
+            "default": "./dist/cjs/RuntimeFlagsPatch.js"
+          },
+          "./ScheduleIntervals": {
+            "types": "./dist/dts/ScheduleIntervals.d.ts",
+            "import": "./dist/esm/ScheduleIntervals.js",
+            "default": "./dist/cjs/ScheduleIntervals.js"
+          },
+          "./TestAnnotationMap": {
+            "types": "./dist/dts/TestAnnotationMap.d.ts",
+            "import": "./dist/esm/TestAnnotationMap.js",
+            "default": "./dist/cjs/TestAnnotationMap.js"
+          },
+          "./StreamHaltStrategy": {
+            "types": "./dist/dts/StreamHaltStrategy.d.ts",
+            "import": "./dist/esm/StreamHaltStrategy.js",
+            "default": "./dist/cjs/StreamHaltStrategy.js"
+          },
+          "./UpstreamPullRequest": {
+            "types": "./dist/dts/UpstreamPullRequest.d.ts",
+            "import": "./dist/esm/UpstreamPullRequest.js",
+            "default": "./dist/cjs/UpstreamPullRequest.js"
+          },
+          "./PartitionedSemaphore": {
+            "types": "./dist/dts/PartitionedSemaphore.d.ts",
+            "import": "./dist/esm/PartitionedSemaphore.js",
+            "default": "./dist/cjs/PartitionedSemaphore.js"
+          },
+          "./UpstreamPullStrategy": {
+            "types": "./dist/dts/UpstreamPullStrategy.d.ts",
+            "import": "./dist/esm/UpstreamPullStrategy.js",
+            "default": "./dist/cjs/UpstreamPullStrategy.js"
+          },
+          "./ChildExecutorDecision": {
+            "types": "./dist/dts/ChildExecutorDecision.d.ts",
+            "import": "./dist/esm/ChildExecutorDecision.js",
+            "default": "./dist/cjs/ChildExecutorDecision.js"
+          },
+          "./ConfigProviderPathPatch": {
+            "types": "./dist/dts/ConfigProviderPathPatch.d.ts",
+            "import": "./dist/esm/ConfigProviderPathPatch.js",
+            "default": "./dist/cjs/ConfigProviderPathPatch.js"
+          },
+          "./SingleProducerAsyncInput": {
+            "types": "./dist/dts/SingleProducerAsyncInput.d.ts",
+            "import": "./dist/esm/SingleProducerAsyncInput.js",
+            "default": "./dist/cjs/SingleProducerAsyncInput.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "deepmerge-ts",
+      "version": "8.0.0",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/deepmerge-ts/8.0.0",
+      "fetchedAt": "2026-12-02T22:23:58.738Z",
+      "evidence": {
+        "file": "evidence/008c0fedd2b6fe9f4637ba012f846d8a20ec4d122734cfc6e57c0dddfc23f5b8.json",
+        "sha256": "008c0fedd2b6fe9f4637ba012f846d8a20ec4d122734cfc6e57c0dddfc23f5b8"
+      },
+      "record": {
+        "name": "deepmerge-ts",
+        "version": "8.0.0",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-8.0.0.tgz",
+          "integrity": "sha512-ICNjaP0ML+eSdEpJYQC46XiAn/UjAdwbEl0dE8p85ZTeNDinN4Kd4+9jS4OSAuH7st6eC7rQhsqTF5zIDaUm2g=="
+        },
+        "dependencies": {},
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": ">=16.0.0"
+        },
+        "exports": {
+          "types": {
+            "import": "./dist/index.d.mts",
+            "require": "./dist/index.d.cts"
+          },
+          "import": "./dist/index.mjs",
+          "require": "./dist/index.cjs"
+        },
+        "license": "BSD-3-Clause",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "glob",
+      "version": "13.0.7",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/glob/13.0.7",
+      "fetchedAt": "2026-12-02T22:23:59.172Z",
+      "evidence": {
+        "file": "evidence/71e0931d496c6b15d00ad2f3ea0e227cbe04e9e7d4444258b186ba673fefba29.json",
+        "sha256": "71e0931d496c6b15d00ad2f3ea0e227cbe04e9e7d4444258b186ba673fefba29"
+      },
+      "record": {
+        "name": "glob",
+        "version": "13.0.7",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/glob/-/glob-13.0.7.tgz",
+          "integrity": "sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g=="
+        },
+        "dependencies": {
+          "minipass": "^7.1.3",
+          "minimatch": "^10.2.2",
+          "path-scurry": "^2.0.2"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": "18 || 20 || >=22"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/esm/index.d.ts",
+              "default": "./dist/esm/index.min.js"
+            },
+            "require": {
+              "types": "./dist/commonjs/index.d.ts",
+              "default": "./dist/commonjs/index.min.js"
+            }
+          },
+          "./raw": {
+            "import": {
+              "types": "./dist/esm/index.d.ts",
+              "default": "./dist/esm/index.js"
+            },
+            "require": {
+              "types": "./dist/commonjs/index.d.ts",
+              "default": "./dist/commonjs/index.js"
+            }
+          },
+          "./package.json": "./package.json"
+        },
+        "license": "BlueOak-1.0.0",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "glob",
+      "version": "14.0.2",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/glob/14.0.2",
+      "fetchedAt": "2026-12-02T22:23:58.563Z",
+      "evidence": {
+        "file": "evidence/b373b50261e9b2eb281ba46859bbdacf3942caa86bb53309beddb1cc0bc4d0c8.json",
+        "sha256": "b373b50261e9b2eb281ba46859bbdacf3942caa86bb53309beddb1cc0bc4d0c8"
+      },
+      "record": {
+        "name": "glob",
+        "version": "14.0.2",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/glob/-/glob-14.0.2.tgz",
+          "integrity": "sha512-vfMgTR2djMHPUchsJMLpZlYQvtjVL+mHpEr5wPpoCbQs2vr/FBNK+3Gnl9Ara1DSs4Aeg4eG9HiADb5/rkY/ZA=="
+        },
+        "dependencies": {
+          "minipass": "^7.1.3",
+          "minimatch": "^11.0.0",
+          "path-scurry": "^3.0.0"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": "18 || 20 || >=22"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/esm/index.d.ts",
+              "default": "./dist/esm/index.min.js"
+            },
+            "require": {
+              "types": "./dist/commonjs/index.d.ts",
+              "default": "./dist/commonjs/index.min.js"
+            }
+          },
+          "./raw": {
+            "import": {
+              "types": "./dist/esm/index.d.ts",
+              "default": "./dist/esm/index.js"
+            },
+            "require": {
+              "types": "./dist/commonjs/index.d.ts",
+              "default": "./dist/commonjs/index.js"
+            }
+          },
+          "./package.json": "./package.json"
+        },
+        "license": "BlueOak-1.0.0",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "minimatch",
+      "version": "11.0.8",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/minimatch/11.0.8",
+      "fetchedAt": "2026-12-02T22:23:58.760Z",
+      "evidence": {
+        "file": "evidence/1bd8867c1517ab9c105882022142a932fc5e88f2e95643843783b84e5fa46b78.json",
+        "sha256": "1bd8867c1517ab9c105882022142a932fc5e88f2e95643843783b84e5fa46b78"
+      },
+      "record": {
+        "name": "minimatch",
+        "version": "11.0.8",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.8.tgz",
+          "integrity": "sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig=="
+        },
+        "dependencies": {
+          "brace-expansion": "^5.0.12",
+          "@isaacs/nonrecursive-glob-match": "^1.1.0"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": "20 || >=22"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/esm/index.d.ts",
+              "default": "./dist/esm/index.js"
+            },
+            "require": {
+              "types": "./dist/commonjs/index.d.ts",
+              "default": "./dist/commonjs/index.js"
+            }
+          },
+          "./package.json": "./package.json"
+        },
+        "license": "BlueOak-1.0.0",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "test-exclude",
+      "version": "7.0.2",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/test-exclude/7.0.2",
+      "fetchedAt": "2026-12-02T22:23:58.735Z",
+      "evidence": {
+        "file": "evidence/96a6a5ee867842809f204db7bb055a8fd0aaef1adbf0d46d21b74957d7e1c9de.json",
+        "sha256": "96a6a5ee867842809f204db7bb055a8fd0aaef1adbf0d46d21b74957d7e1c9de"
+      },
+      "record": {
+        "name": "test-exclude",
+        "version": "7.0.2",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/test-exclude/-/test-exclude-7.0.2.tgz",
+          "integrity": "sha512-u9E6A+ZDYdp7a4WnarkXPZOx8Ilz46+kby6p1yZ8zsGTz9gYa6FIS7lj2oezzNKmtdyyJNNmmXDppga5GB7kSw=="
+        },
+        "dependencies": {
+          "glob": "^10.4.1",
+          "minimatch": "^10.2.2",
+          "@istanbuljs/schema": "^0.1.2"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": ">=18"
+        },
+        "exports": null,
+        "license": "ISC",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "test-exclude",
+      "version": "8.0.0",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/test-exclude/8.0.0",
+      "fetchedAt": "2026-12-02T22:23:59.646Z",
+      "evidence": {
+        "file": "evidence/c91eba4eb1e05afdd7c0dcefe612e58a5b6ccdd54b55ca31a32c128137dd524a.json",
+        "sha256": "c91eba4eb1e05afdd7c0dcefe612e58a5b6ccdd54b55ca31a32c128137dd524a"
+      },
+      "record": {
+        "name": "test-exclude",
+        "version": "8.0.0",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/test-exclude/-/test-exclude-8.0.0.tgz",
+          "integrity": "sha512-ZOffsNrXYggvU1mDGHk54I96r26P8SyMjO5slMKSc7+IWmtB/MQKnEC2fP51imB3/pT6YK5cT5E8f+Dd9KdyOQ=="
+        },
+        "dependencies": {
+          "glob": "^13.0.6",
+          "minimatch": "^10.2.2",
+          "@istanbuljs/schema": "^0.1.2"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": "20 || >=22"
+        },
+        "exports": null,
+        "license": "ISC",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "prisma",
+      "version": "6.19.3",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/prisma/6.19.3",
+      "fetchedAt": "2026-12-02T22:23:59.654Z",
+      "evidence": {
+        "file": "evidence/56a67e3e546363aabbe63a0859c718c48f47ba2c8f30dcd79e38ae067c6325be.json",
+        "sha256": "56a67e3e546363aabbe63a0859c718c48f47ba2c8f30dcd79e38ae067c6325be"
+      },
+      "record": {
+        "name": "prisma",
+        "version": "6.19.3",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/prisma/-/prisma-6.19.3.tgz",
+          "integrity": "sha512-++ZJ0ijLrDJF6hNB4t4uxg2br3fC4H9Yc9tcbjr2fcNFP3rh/SBNrAgjhsqBU4Ght8JPrVofG/ZkXfnSfnYsFg=="
+        },
+        "dependencies": {
+          "@prisma/config": "6.19.3",
+          "@prisma/engines": "6.19.3"
+        },
+        "peerDependencies": {
+          "typescript": ">=5.1.0"
+        },
+        "peerDependenciesMeta": {
+          "typescript": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {
+          "node": ">=18.18"
+        },
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./dist/cli/src/types.d.ts",
+              "default": "./build/types.js"
+            },
+            "default": "./build/types.js",
+            "require": {
+              "types": "./dist/cli/src/types.d.ts",
+              "default": "./build/types.js"
+            }
+          },
+          "./config": {
+            "import": {
+              "types": "./config.d.ts",
+              "default": "./config.js"
+            },
+            "default": "./config.js",
+            "require": {
+              "types": "./config.d.ts",
+              "default": "./config.js"
+            }
+          },
+          "./package.json": "./package.json",
+          "./build/index.js": {
+            "default": "./build/index.js",
+            "require": {
+              "types": "./dist/cli/src/types.d.ts",
+              "default": "./build/index.js"
+            }
+          }
+        },
+        "license": "Apache-2.0",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "prisma",
+      "version": "6.19.4",
+      "sourceUrl": "https://registry.npmjs.org/prisma/6.19.4",
+      "status": "UNAVAILABLE_HTTP_404",
+      "fetchedAt": "2026-12-02T22:24:01.258Z"
+    },
+    {
+      "name": "@prisma/config",
+      "version": "6.19.3",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40prisma%2Fconfig/6.19.3",
+      "fetchedAt": "2026-12-02T22:23:59.663Z",
+      "evidence": {
+        "file": "evidence/e5828b06242f74ee9e9935efdacca77ccccdf347807670e0fe72e93ec2c38412.json",
+        "sha256": "e5828b06242f74ee9e9935efdacca77ccccdf347807670e0fe72e93ec2c38412"
+      },
+      "record": {
+        "name": "@prisma/config",
+        "version": "6.19.3",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@prisma/config/-/config-6.19.3.tgz",
+          "integrity": "sha512-CBPT44BjlQxEt8kiMEauji2WHTDoVBOKl7UlewXmUgBPnr/oPRZC3psci5chJnYmH0ivEIog2OU9PGWoki3DLQ=="
+        },
+        "dependencies": {
+          "c12": "3.1.0",
+          "effect": "3.21.0",
+          "empathic": "2.0.0",
+          "deepmerge-ts": "7.1.5"
+        },
+        "peerDependencies": {},
+        "peerDependenciesMeta": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": null,
+        "license": "Apache-2.0",
+        "deprecated": null
+      }
+    },
+    {
+      "name": "@prisma/config",
+      "version": "6.19.4",
+      "sourceUrl": "https://registry.npmjs.org/%40prisma%2Fconfig/6.19.4",
+      "status": "UNAVAILABLE_HTTP_404",
+      "fetchedAt": "2026-12-02T22:23:59.861Z"
+    },
+    {
+      "name": "@hookform/resolvers",
+      "version": "5.9.2",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "sourceUrl": "https://registry.npmjs.org/%40hookform%2Fresolvers/5.9.2",
+      "fetchedAt": "2026-12-02T22:23:59.662Z",
+      "evidence": {
+        "file": "evidence/4a17170c7682556a369d104080599183da438e52637963b30c962c1224f82d0c.json",
+        "sha256": "4a17170c7682556a369d104080599183da438e52637963b30c962c1224f82d0c"
+      },
+      "record": {
+        "name": "@hookform/resolvers",
+        "version": "5.9.2",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@hookform/resolvers/-/resolvers-5.9.2.tgz",
+          "integrity": "sha512-RtjTnZqsC38s4NKp2XO3fD8IA5uyN4tB7McQ5C6uiMPcV+WWO8F+wVa3e+BXUpH2ScgxghAlwFRMVqjT9WChAQ=="
+        },
+        "dependencies": {
+          "@standard-schema/utils": "^0.3.0"
+        },
+        "peerDependencies": {
+          "ajv": "^8.12.0",
+          "joi": "^17.0.0 || ^18.0.0",
+          "yup": "^1.0.0",
+          "zod": "^3.25.0 || ^4.0.0",
+          "vest": ">=6.0.0",
+          "fp-ts": "^2.7.0",
+          "io-ts": "^2.0.0",
+          "effect": "^3.10.3",
+          "arktype": "^2.0.0",
+          "valibot": ">=0.31.0 || ^1.0.0-beta.4 || ^1.0.0-rc",
+          "typanion": "^3.3.2",
+          "ajv-errors": "^3.0.0",
+          "ajv-formats": "^2.1.1",
+          "superstruct": ">=0.12.0",
+          "@vinejs/vine": "^2.0.0 || ^3.0.0 || ^4.0.0",
+          "ata-validator": "^1.23.0",
+          "computed-types": "^1.0.0",
+          "nope-validator": ">=0.12.0",
+          "class-validator": ">=0.12.0",
+          "react-hook-form": "^7.55.0",
+          "@typeschema/main": ">=0.13.7",
+          "@sinclair/typebox": ">=0.25.24",
+          "class-transformer": ">=0.4.0",
+          "fluentvalidation-ts": "^3.0.0",
+          "@standard-schema/spec": "^1.0.0"
+        },
+        "peerDependenciesMeta": {
+          "ajv": {
+            "optional": true
+          },
+          "joi": {
+            "optional": true
+          },
+          "yup": {
+            "optional": true
+          },
+          "zod": {
+            "optional": true
+          },
+          "vest": {
+            "optional": true
+          },
+          "fp-ts": {
+            "optional": true
+          },
+          "io-ts": {
+            "optional": true
+          },
+          "effect": {
+            "optional": true
+          },
+          "arktype": {
+            "optional": true
+          },
+          "valibot": {
+            "optional": true
+          },
+          "typanion": {
+            "optional": true
+          },
+          "ajv-errors": {
+            "optional": true
+          },
+          "ajv-formats": {
+            "optional": true
+          },
+          "superstruct": {
+            "optional": true
+          },
+          "@vinejs/vine": {
+            "optional": true
+          },
+          "ata-validator": {
+            "optional": true
+          },
+          "computed-types": {
+            "optional": true
+          },
+          "nope-validator": {
+            "optional": true
+          },
+          "class-validator": {
+            "optional": true
+          },
+          "@typeschema/main": {
+            "optional": true
+          },
+          "@sinclair/typebox": {
+            "optional": true
+          },
+          "class-transformer": {
+            "optional": true
+          },
+          "fluentvalidation-ts": {
+            "optional": true
+          },
+          "@standard-schema/spec": {
+            "optional": true
+          }
+        },
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "umd": "./dist/resolvers.umd.js",
+            "types": "./dist/index.d.ts",
+            "import": "./dist/resolvers.mjs",
+            "require": "./dist/resolvers.js"
+          },
+          "./*": "./*",
+          "./ajv": {
+            "umd": "./ajv/dist/ajv.umd.js",
+            "types": "./ajv/dist/index.d.ts",
+            "import": "./ajv/dist/ajv.mjs",
+            "require": "./ajv/dist/ajv.js"
+          },
+          "./joi": {
+            "umd": "./joi/dist/joi.umd.js",
+            "types": "./joi/dist/index.d.ts",
+            "import": "./joi/dist/joi.mjs",
+            "require": "./joi/dist/joi.js"
+          },
+          "./yup": {
+            "umd": "./yup/dist/yup.umd.js",
+            "types": "./yup/dist/index.d.ts",
+            "import": "./yup/dist/yup.mjs",
+            "require": "./yup/dist/yup.js"
+          },
+          "./zod": {
+            "umd": "./zod/dist/zod.umd.js",
+            "types": "./zod/dist/index.d.ts",
+            "import": "./zod/dist/zod.mjs",
+            "require": "./zod/dist/zod.js"
+          },
+          "./nope": {
+            "umd": "./nope/dist/nope.umd.js",
+            "types": "./nope/dist/index.d.ts",
+            "import": "./nope/dist/nope.mjs",
+            "require": "./nope/dist/nope.js"
+          },
+          "./vest": {
+            "umd": "./vest/dist/vest.umd.js",
+            "types": "./vest/dist/index.d.ts",
+            "import": "./vest/dist/vest.mjs",
+            "require": "./vest/dist/vest.js"
+          },
+          "./vine": {
+            "umd": "./vine/dist/vine.umd.js",
+            "types": "./vine/dist/index.d.ts",
+            "import": "./vine/dist/vine.mjs",
+            "require": "./vine/dist/vine.js"
+          },
+          "./io-ts": {
+            "umd": "./io-ts/dist/io-ts.umd.js",
+            "types": "./io-ts/dist/index.d.ts",
+            "import": "./io-ts/dist/io-ts.mjs",
+            "require": "./io-ts/dist/io-ts.js"
+          },
+          "./arktype": {
+            "umd": "./arktype/dist/arktype.umd.js",
+            "types": "./arktype/dist/index.d.ts",
+            "import": "./arktype/dist/arktype.mjs",
+            "require": "./arktype/dist/arktype.js"
+          },
+          "./typebox": {
+            "umd": "./typebox/dist/typebox.umd.js",
+            "types": "./typebox/dist/index.d.ts",
+            "import": "./typebox/dist/typebox.mjs",
+            "require": "./typebox/dist/typebox.js"
+          },
+          "./valibot": {
+            "umd": "./valibot/dist/valibot.umd.js",
+            "types": "./valibot/dist/index.d.ts",
+            "import": "./valibot/dist/valibot.mjs",
+            "require": "./valibot/dist/valibot.js"
+          },
+          "./typanion": {
+            "umd": "./typanion/dist/typanion.umd.js",
+            "types": "./typanion/dist/index.d.ts",
+            "import": "./typanion/dist/typanion.mjs",
+            "require": "./typanion/dist/typanion.js"
+          },
+          "./effect-ts": {
+            "umd": "./effect-ts/dist/effect-ts.umd.js",
+            "types": "./effect-ts/dist/index.d.ts",
+            "import": "./effect-ts/dist/effect-ts.mjs",
+            "require": "./effect-ts/dist/effect-ts.js"
+          },
+          "./typeschema": {
+            "umd": "./typeschema/dist/typeschema.umd.js",
+            "types": "./typeschema/dist/index.d.ts",
+            "import": "./typeschema/dist/typeschema.mjs",
+            "require": "./typeschema/dist/typeschema.js"
+          },
+          "./superstruct": {
+            "umd": "./superstruct/dist/superstruct.umd.js",
+            "types": "./superstruct/dist/index.d.ts",
+            "import": "./superstruct/dist/superstruct.mjs",
+            "require": "./superstruct/dist/superstruct.js"
+          },
+          "./package.json": "./package.json",
+          "./ata-validator": {
+            "umd": "./ata-validator/dist/ata-validator.umd.js",
+            "types": "./ata-validator/dist/index.d.ts",
+            "import": "./ata-validator/dist/ata-validator.mjs",
+            "require": "./ata-validator/dist/ata-validator.js"
+          },
+          "./computed-types": {
+            "umd": "./computed-types/dist/computed-types.umd.js",
+            "types": "./computed-types/dist/index.d.ts",
+            "import": "./computed-types/dist/computed-types.mjs",
+            "require": "./computed-types/dist/computed-types.js"
+          },
+          "./class-validator": {
+            "umd": "./class-validator/dist/class-validator.umd.js",
+            "types": "./class-validator/dist/index.d.ts",
+            "import": "./class-validator/dist/class-validator.mjs",
+            "require": "./class-validator/dist/class-validator.js"
+          },
+          "./standard-schema": {
+            "umd": "./standard-schema/dist/standard-schema.umd.js",
+            "types": "./standard-schema/dist/index.d.ts",
+            "import": "./standard-schema/dist/standard-schema.mjs",
+            "require": "./standard-schema/dist/standard-schema.js"
+          },
+          "./fluentvalidation-ts": {
+            "umd": "./fluentvalidation-ts/dist/fluentvalidation-ts.umd.js",
+            "types": "./fluentvalidation-ts/dist/index.d.ts",
+            "import": "./fluentvalidation-ts/dist/fluentvalidation-ts.mjs",
+            "require": "./fluentvalidation-ts/dist/fluentvalidation-ts.js"
+          }
+        },
+        "license": "MIT",
+        "deprecated": null
+      }
+    }
+  ],
+  "originalAdvisoryRanges": [
+    {
+      "packageId": "@vitest/mocker@3.2.7",
+      "advisoryId": "GHSA-82fw-gwwq-j7x9",
+      "ranges": [
+        {
+          "name": "@vitest/mocker",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "2.1.0"
+                },
+                {
+                  "fixed": "4.1.11"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "@vitest/mocker",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.0.0-rc.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "4.1.11",
+        "5.0.0-rc.2"
+      ],
+      "evidence": {
+        "file": "evidence/fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd.json",
+        "sha256": "fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd"
+      }
+    },
+    {
+      "packageId": "@vitest/mocker@3.2.7",
+      "advisoryId": "GHSA-qxg6-89mg-rqv8",
+      "ranges": [
+        {
+          "name": "@vitest/mocker",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "2.1.0-beta.7"
+                },
+                {
+                  "fixed": "4.1.12"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "@vitest/mocker",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.0.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "4.1.12",
+        "5.0.3"
+      ],
+      "evidence": {
+        "file": "evidence/3202a90864244b2d8a8bf468d2a5c2c6f298b0148c517c9f2d0af5f99f08b441.json",
+        "sha256": "3202a90864244b2d8a8bf468d2a5c2c6f298b0148c517c9f2d0af5f99f08b441"
+      }
+    },
+    {
+      "packageId": "deepmerge-ts@7.1.5",
+      "advisoryId": "GHSA-ggr8-5vv4-36mx",
+      "ranges": [
+        {
+          "name": "deepmerge-ts",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "8.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "8.0.0"
+      ],
+      "evidence": {
+        "file": "evidence/1745ac70d68f9af9505ecd4973efe87e00c584cee00fb99c3e39365087e46d37.json",
+        "sha256": "1745ac70d68f9af9505ecd4973efe87e00c584cee00fb99c3e39365087e46d37"
+      }
+    },
+    {
+      "packageId": "effect@3.21.0",
+      "advisoryId": "GHSA-7589-6fvf-x4pw",
+      "ranges": [
+        {
+          "name": "effect",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.22.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "3.22.1"
+      ],
+      "evidence": {
+        "file": "evidence/2876dabef3639c33dc583e7bf8255a740219da82a52ffab10a6b06c64fc00992.json",
+        "sha256": "2876dabef3639c33dc583e7bf8255a740219da82a52ffab10a6b06c64fc00992"
+      }
+    },
+    {
+      "packageId": "glob@10.5.0",
+      "advisoryId": "GHSA-3g3m-2fjr-6pw4",
+      "ranges": [
+        {
+          "name": "glob",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "14.0.0"
+                },
+                {
+                  "fixed": "14.0.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "glob",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "9.0.0"
+                },
+                {
+                  "fixed": "13.0.7"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "14.0.2",
+        "13.0.7"
+      ],
+      "evidence": {
+        "file": "evidence/e15c49539d8a7db51551ff1262ca470fef1125b9c742384560182ed4aee8c9c2.json",
+        "sha256": "e15c49539d8a7db51551ff1262ca470fef1125b9c742384560182ed4aee8c9c2"
+      }
+    },
+    {
+      "packageId": "minimatch@10.2.6",
+      "advisoryId": "GHSA-c859-jr93-m5j4",
+      "ranges": [
+        {
+          "name": "minimatch",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.4.0"
+                },
+                {
+                  "fixed": "11.0.8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "11.0.8"
+      ],
+      "evidence": {
+        "file": "evidence/a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402.json",
+        "sha256": "a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402"
+      }
+    },
+    {
+      "packageId": "minimatch@10.2.6",
+      "advisoryId": "GHSA-g3hv-75wg-m249",
+      "ranges": [
+        {
+          "name": "minimatch",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "11.0.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "11.0.1"
+      ],
+      "evidence": {
+        "file": "evidence/d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b.json",
+        "sha256": "d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b"
+      }
+    },
+    {
+      "packageId": "minimatch@9.0.9",
+      "advisoryId": "GHSA-c859-jr93-m5j4",
+      "ranges": [
+        {
+          "name": "minimatch",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.4.0"
+                },
+                {
+                  "fixed": "11.0.8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "11.0.8"
+      ],
+      "evidence": {
+        "file": "evidence/a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402.json",
+        "sha256": "a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402"
+      }
+    },
+    {
+      "packageId": "minimatch@9.0.9",
+      "advisoryId": "GHSA-g3hv-75wg-m249",
+      "ranges": [
+        {
+          "name": "minimatch",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "11.0.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "11.0.1"
+      ],
+      "evidence": {
+        "file": "evidence/d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b.json",
+        "sha256": "d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b"
+      }
+    },
+    {
+      "packageId": "tinypool@1.1.1",
+      "advisoryId": "GHSA-5gmw-xhrv-c9v3",
+      "ranges": [
+        {
+          "name": "tinypool",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.1.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "2.1.1"
+      ],
+      "evidence": {
+        "file": "evidence/6123f1402f7bfc341a6c129225a7f2c1004a1f1e2debddb77c5a4152b3187a08.json",
+        "sha256": "6123f1402f7bfc341a6c129225a7f2c1004a1f1e2debddb77c5a4152b3187a08"
+      }
+    },
+    {
+      "packageId": "tinypool@1.1.1",
+      "advisoryId": "GHSA-85c8-ppgw-ccpr",
+      "ranges": [
+        {
+          "name": "tinypool",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.1.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "2.1.2"
+      ],
+      "evidence": {
+        "file": "evidence/63f4fbb8c41333a44e4865b395d6b2ce228b0bc9ea6fac84e8883ace96581f3c.json",
+        "sha256": "63f4fbb8c41333a44e4865b395d6b2ce228b0bc9ea6fac84e8883ace96581f3c"
+      }
+    },
+    {
+      "packageId": "vitest@3.2.7",
+      "advisoryId": "GHSA-82fw-gwwq-j7x9",
+      "ranges": [
+        {
+          "name": "vitest",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "2.1.0"
+                },
+                {
+                  "fixed": "4.1.11"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "vitest",
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.0.0-rc.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fixVersions": [
+        "4.1.11",
+        "5.0.0-rc.2"
+      ],
+      "evidence": {
+        "file": "evidence/fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd.json",
+        "sha256": "fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd"
+      }
+    }
+  ],
+  "additionalCandidates": [
+    {
+      "name": "@vitest/runner",
+      "version": "4.1.12",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "record": {
+        "name": "@vitest/runner",
+        "version": "4.1.12",
+        "dependencies": {
+          "pathe": "^2.0.3",
+          "@vitest/utils": "4.1.12"
+        },
+        "peerDependencies": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./*": "./*",
+          "./types": {
+            "types": "./dist/types.d.ts",
+            "default": "./dist/types.js"
+          },
+          "./utils": {
+            "types": "./dist/utils.d.ts",
+            "default": "./dist/utils.js"
+          }
+        },
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/runner/-/runner-4.1.12.tgz",
+          "integrity": "sha512-NKlVKCr5QnCe8jijdMnmkpHHU+WTqiLFR6G0pHji9uRjXK9xJl1k1nTw6F3pOOj2PDcsDt2GKQMI7wIsaT491w=="
+        }
+      },
+      "evidence": {
+        "file": "evidence/b9f57bbda8db8cc1720ff901016f8755d255860e4fa63f38453c2105080c2957.json",
+        "sha256": "b9f57bbda8db8cc1720ff901016f8755d255860e4fa63f38453c2105080c2957"
+      },
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Frunner/4.1.12"
+    },
+    {
+      "name": "@vitest/utils",
+      "version": "4.1.12",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "record": {
+        "name": "@vitest/utils",
+        "version": "4.1.12",
+        "dependencies": {
+          "tinyrainbow": "^3.1.0",
+          "convert-source-map": "^2.0.0",
+          "@vitest/pretty-format": "4.1.12"
+        },
+        "peerDependencies": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./*": "./*",
+          "./diff": {
+            "types": "./dist/diff.d.ts",
+            "default": "./dist/diff.js"
+          },
+          "./error": {
+            "types": "./dist/error.d.ts",
+            "default": "./dist/error.js"
+          },
+          "./offset": {
+            "types": "./dist/offset.d.ts",
+            "default": "./dist/offset.js"
+          },
+          "./timers": {
+            "types": "./dist/timers.d.ts",
+            "default": "./dist/timers.js"
+          },
+          "./display": {
+            "types": "./dist/display.d.ts",
+            "default": "./dist/display.js"
+          },
+          "./helpers": {
+            "types": "./dist/helpers.d.ts",
+            "default": "./dist/helpers.js"
+          },
+          "./resolver": {
+            "types": "./dist/resolver.d.ts",
+            "default": "./dist/resolver.js"
+          },
+          "./constants": {
+            "types": "./dist/constants.d.ts",
+            "default": "./dist/constants.js"
+          },
+          "./serialize": {
+            "types": "./dist/serialize.d.ts",
+            "default": "./dist/serialize.js"
+          },
+          "./source-map": {
+            "types": "./dist/source-map.d.ts",
+            "default": "./dist/source-map.js"
+          },
+          "./source-map/node": {
+            "types": "./dist/source-map/node.d.ts",
+            "default": "./dist/source-map/node.js"
+          }
+        },
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/utils/-/utils-4.1.12.tgz",
+          "integrity": "sha512-Q3awXrwOfEV+qc3WmO5ONyE0yO7Q1gQ9/oyHxGLZ/pl7N3NO/ZztqQwKLuwMkV+CA1JYSIeO3gkHnRDIo4AVaA=="
+        }
+      },
+      "evidence": {
+        "file": "evidence/b98db9ae522dbb0f6f56a4dfa5a44fcc1f11a3b2b6c0a677ea851b7b1e89782e.json",
+        "sha256": "b98db9ae522dbb0f6f56a4dfa5a44fcc1f11a3b2b6c0a677ea851b7b1e89782e"
+      },
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Futils/4.1.12"
+    },
+    {
+      "name": "@vitest/snapshot",
+      "version": "4.1.12",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "record": {
+        "name": "@vitest/snapshot",
+        "version": "4.1.12",
+        "dependencies": {
+          "pathe": "^2.0.3",
+          "magic-string": "^0.30.21",
+          "@vitest/utils": "4.1.12",
+          "@vitest/pretty-format": "4.1.12"
+        },
+        "peerDependencies": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+          },
+          "./*": "./*",
+          "./manager": {
+            "types": "./dist/manager.d.ts",
+            "default": "./dist/manager.js"
+          },
+          "./environment": {
+            "types": "./dist/environment.d.ts",
+            "default": "./dist/environment.js"
+          }
+        },
+        "dist": {
+          "tarball": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-4.1.12.tgz",
+          "integrity": "sha512-ko1y1Qgb/slzQ9mr+b89Cuqud8WG1TKtsPD8r7ZUBdvVOGt85Af2HwCqHujrhwJq95hs/9RM7fcAPg57o1vlzw=="
+        }
+      },
+      "evidence": {
+        "file": "evidence/b7f96d8fdd3ff28314ca5d7b5315c9706d68006e90cdd2be659d3c272dfb6ae4.json",
+        "sha256": "b7f96d8fdd3ff28314ca5d7b5315c9706d68006e90cdd2be659d3c272dfb6ae4"
+      },
+      "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fsnapshot/4.1.12"
+    },
+    {
+      "name": "ast-v8-to-istanbul",
+      "version": "1.0.0",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "record": {
+        "name": "ast-v8-to-istanbul",
+        "version": "1.0.0",
+        "dependencies": {
+          "js-tokens": "^10.0.0",
+          "estree-walker": "^3.0.3",
+          "@jridgewell/trace-mapping": "^0.3.31"
+        },
+        "peerDependencies": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": "./dist/index.mjs",
+        "dist": {
+          "tarball": "https://registry.npmjs.org/ast-v8-to-istanbul/-/ast-v8-to-istanbul-1.0.0.tgz",
+          "integrity": "sha512-1fSfIwuDICFA4LKkCzRPO7F0hzFf0B7+Xqrl27ynQaa+Rh0e1Es0v6kWHPott3lU10AyAr7oKHa65OppjLn3Rg=="
+        }
+      },
+      "evidence": {
+        "file": "evidence/95d307f38722758ee8a6145cb34fe63559125bac538d1c94d50a1e3b17a4e387.json",
+        "sha256": "95d307f38722758ee8a6145cb34fe63559125bac538d1c94d50a1e3b17a4e387"
+      },
+      "sourceUrl": "https://registry.npmjs.org/ast-v8-to-istanbul/1.0.0"
+    },
+    {
+      "name": "deepmerge-ts",
+      "version": "7.1.5",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "record": {
+        "name": "deepmerge-ts",
+        "version": "7.1.5",
+        "dependencies": {},
+        "peerDependencies": {},
+        "optionalDependencies": {},
+        "engines": {
+          "node": ">=16.0.0"
+        },
+        "exports": {
+          "types": {
+            "import": "./dist/index.d.mts",
+            "require": "./dist/index.d.cts"
+          },
+          "import": "./dist/index.mjs",
+          "require": "./dist/index.cjs"
+        },
+        "dist": {
+          "tarball": "https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-7.1.5.tgz",
+          "integrity": "sha512-HOJkrhaYsweh+W+e74Yn7YStZOilkoPb6fycpwNLKzSPtruFs48nYis0zy5yJz1+ktUhHxoRDJ27RQAWLIJVJw=="
+        }
+      },
+      "evidence": {
+        "file": "evidence/adc23babc9b3173a9ec6420d000f5fc433ebeda91e1e5d0ffb01092231d69256.json",
+        "sha256": "adc23babc9b3173a9ec6420d000f5fc433ebeda91e1e5d0ffb01092231d69256"
+      },
+      "sourceUrl": "https://registry.npmjs.org/deepmerge-ts/7.1.5"
+    },
+    {
+      "name": "effect",
+      "version": "3.21.0",
+      "status": "CANDIDATE_METADATA_OBSERVED_NOT_APPROVED",
+      "record": {
+        "name": "effect",
+        "version": "3.21.0",
+        "dependencies": {
+          "fast-check": "^3.23.1",
+          "@standard-schema/spec": "^1.0.0"
+        },
+        "peerDependencies": {},
+        "optionalDependencies": {},
+        "engines": {},
+        "exports": {
+          ".": {
+            "types": "./dist/dts/index.d.ts",
+            "import": "./dist/esm/index.js",
+            "default": "./dist/cjs/index.js"
+          },
+          "./HKT": {
+            "types": "./dist/dts/HKT.d.ts",
+            "import": "./dist/esm/HKT.js",
+            "default": "./dist/cjs/HKT.js"
+          },
+          "./Ref": {
+            "types": "./dist/dts/Ref.d.ts",
+            "import": "./dist/esm/Ref.js",
+            "default": "./dist/cjs/Ref.js"
+          },
+          "./STM": {
+            "types": "./dist/dts/STM.d.ts",
+            "import": "./dist/esm/STM.js",
+            "default": "./dist/cjs/STM.js"
+          },
+          "./Cron": {
+            "types": "./dist/dts/Cron.d.ts",
+            "import": "./dist/esm/Cron.js",
+            "default": "./dist/cjs/Cron.js"
+          },
+          "./Data": {
+            "types": "./dist/dts/Data.d.ts",
+            "import": "./dist/esm/Data.js",
+            "default": "./dist/cjs/Data.js"
+          },
+          "./Exit": {
+            "types": "./dist/dts/Exit.d.ts",
+            "import": "./dist/esm/Exit.js",
+            "default": "./dist/cjs/Exit.js"
+          },
+          "./Hash": {
+            "types": "./dist/dts/Hash.d.ts",
+            "import": "./dist/esm/Hash.js",
+            "default": "./dist/cjs/Hash.js"
+          },
+          "./List": {
+            "types": "./dist/dts/List.d.ts",
+            "import": "./dist/esm/List.js",
+            "default": "./dist/cjs/List.js"
+          },
+          "./Pool": {
+            "types": "./dist/dts/Pool.d.ts",
+            "import": "./dist/esm/Pool.js",
+            "default": "./dist/cjs/Pool.js"
+          },
+          "./Sink": {
+            "types": "./dist/dts/Sink.d.ts",
+            "import": "./dist/esm/Sink.js",
+            "default": "./dist/cjs/Sink.js"
+          },
+          "./TMap": {
+            "types": "./dist/dts/TMap.d.ts",
+            "import": "./dist/esm/TMap.js",
+            "default": "./dist/cjs/TMap.js"
+          },
+          "./TRef": {
+            "types": "./dist/dts/TRef.d.ts",
+            "import": "./dist/esm/TRef.js",
+            "default": "./dist/cjs/TRef.js"
+          },
+          "./TSet": {
+            "types": "./dist/dts/TSet.d.ts",
+            "import": "./dist/esm/TSet.js",
+            "default": "./dist/cjs/TSet.js"
+          },
+          "./Take": {
+            "types": "./dist/dts/Take.d.ts",
+            "import": "./dist/esm/Take.js",
+            "default": "./dist/cjs/Take.js"
+          },
+          "./Trie": {
+            "types": "./dist/dts/Trie.d.ts",
+            "import": "./dist/esm/Trie.js",
+            "default": "./dist/cjs/Trie.js"
+          },
+          "./Array": {
+            "types": "./dist/dts/Array.d.ts",
+            "import": "./dist/esm/Array.js",
+            "default": "./dist/cjs/Array.js"
+          },
+          "./Brand": {
+            "types": "./dist/dts/Brand.d.ts",
+            "import": "./dist/esm/Brand.js",
+            "default": "./dist/cjs/Brand.js"
+          },
+          "./Cache": {
+            "types": "./dist/dts/Cache.d.ts",
+            "import": "./dist/esm/Cache.js",
+            "default": "./dist/cjs/Cache.js"
+          },
+          "./Cause": {
+            "types": "./dist/dts/Cause.d.ts",
+            "import": "./dist/esm/Cause.js",
+            "default": "./dist/cjs/Cause.js"
+          },
+          "./Chunk": {
+            "types": "./dist/dts/Chunk.d.ts",
+            "import": "./dist/esm/Chunk.js",
+            "default": "./dist/cjs/Chunk.js"
+          },
+          "./Clock": {
+            "types": "./dist/dts/Clock.d.ts",
+            "import": "./dist/esm/Clock.js",
+            "default": "./dist/cjs/Clock.js"
+          },
+          "./Equal": {
+            "types": "./dist/dts/Equal.d.ts",
+            "import": "./dist/esm/Equal.js",
+            "default": "./dist/cjs/Equal.js"
+          },
+          "./Fiber": {
+            "types": "./dist/dts/Fiber.d.ts",
+            "import": "./dist/esm/Fiber.js",
+            "default": "./dist/cjs/Fiber.js"
+          },
+          "./Graph": {
+            "types": "./dist/dts/Graph.d.ts",
+            "import": "./dist/esm/Graph.js",
+            "default": "./dist/cjs/Graph.js"
+          },
+          "./Layer": {
+            "types": "./dist/dts/Layer.d.ts",
+            "import": "./dist/esm/Layer.js",
+            "default": "./dist/cjs/Layer.js"
+          },
+          "./Match": {
+            "types": "./dist/dts/Match.d.ts",
+            "import": "./dist/esm/Match.js",
+            "default": "./dist/cjs/Match.js"
+          },
+          "./Micro": {
+            "types": "./dist/dts/Micro.d.ts",
+            "import": "./dist/esm/Micro.js",
+            "default": "./dist/cjs/Micro.js"
+          },
+          "./Order": {
+            "types": "./dist/dts/Order.d.ts",
+            "import": "./dist/esm/Order.js",
+            "default": "./dist/cjs/Order.js"
+          },
+          "./Queue": {
+            "types": "./dist/dts/Queue.d.ts",
+            "import": "./dist/esm/Queue.js",
+            "default": "./dist/cjs/Queue.js"
+          },
+          "./RcMap": {
+            "types": "./dist/dts/RcMap.d.ts",
+            "import": "./dist/esm/RcMap.js",
+            "default": "./dist/cjs/RcMap.js"
+          },
+          "./RcRef": {
+            "types": "./dist/dts/RcRef.d.ts",
+            "import": "./dist/esm/RcRef.js",
+            "default": "./dist/cjs/RcRef.js"
+          },
+          "./Scope": {
+            "types": "./dist/dts/Scope.d.ts",
+            "import": "./dist/esm/Scope.js",
+            "default": "./dist/cjs/Scope.js"
+          },
+          "./Tuple": {
+            "types": "./dist/dts/Tuple.d.ts",
+            "import": "./dist/esm/Tuple.js",
+            "default": "./dist/cjs/Tuple.js"
+          },
+          "./Types": {
+            "types": "./dist/dts/Types.d.ts",
+            "import": "./dist/esm/Types.js",
+            "default": "./dist/cjs/Types.js"
+          },
+          "./Unify": {
+            "types": "./dist/dts/Unify.d.ts",
+            "import": "./dist/esm/Unify.js",
+            "default": "./dist/cjs/Unify.js"
+          },
+          "./Utils": {
+            "types": "./dist/dts/Utils.d.ts",
+            "import": "./dist/esm/Utils.js",
+            "default": "./dist/cjs/Utils.js"
+          },
+          "./index": {
+            "types": "./dist/dts/index.d.ts",
+            "import": "./dist/esm/index.js",
+            "default": "./dist/cjs/index.js"
+          },
+          "./.index": {
+            "types": "./dist/dts/.index.d.ts",
+            "import": "./dist/esm/.index.js",
+            "default": "./dist/cjs/.index.js"
+          },
+          "./BigInt": {
+            "types": "./dist/dts/BigInt.d.ts",
+            "import": "./dist/esm/BigInt.js",
+            "default": "./dist/cjs/BigInt.js"
+          },
+          "./Config": {
+            "types": "./dist/dts/Config.d.ts",
+            "import": "./dist/esm/Config.js",
+            "default": "./dist/cjs/Config.js"
+          },
+          "./Differ": {
+            "types": "./dist/dts/Differ.d.ts",
+            "import": "./dist/esm/Differ.js",
+            "default": "./dist/cjs/Differ.js"
+          },
+          "./Effect": {
+            "types": "./dist/dts/Effect.d.ts",
+            "import": "./dist/esm/Effect.js",
+            "default": "./dist/cjs/Effect.js"
+          },
+          "./Either": {
+            "types": "./dist/dts/Either.d.ts",
+            "import": "./dist/esm/Either.js",
+            "default": "./dist/cjs/Either.js"
+          },
+          "./Logger": {
+            "types": "./dist/dts/Logger.d.ts",
+            "import": "./dist/esm/Logger.js",
+            "default": "./dist/cjs/Logger.js"
+          },
+          "./Metric": {
+            "types": "./dist/dts/Metric.d.ts",
+            "import": "./dist/esm/Metric.js",
+            "default": "./dist/cjs/Metric.js"
+          },
+          "./Number": {
+            "types": "./dist/dts/Number.d.ts",
+            "import": "./dist/esm/Number.js",
+            "default": "./dist/cjs/Number.js"
+          },
+          "./Option": {
+            "types": "./dist/dts/Option.d.ts",
+            "import": "./dist/esm/Option.js",
+            "default": "./dist/cjs/Option.js"
+          },
+          "./Pretty": {
+            "types": "./dist/dts/Pretty.d.ts",
+            "import": "./dist/esm/Pretty.js",
+            "default": "./dist/cjs/Pretty.js"
+          },
+          "./PubSub": {
+            "types": "./dist/dts/PubSub.d.ts",
+            "import": "./dist/esm/PubSub.js",
+            "default": "./dist/cjs/PubSub.js"
+          },
+          "./Random": {
+            "types": "./dist/dts/Random.d.ts",
+            "import": "./dist/esm/Random.js",
+            "default": "./dist/cjs/Random.js"
+          },
+          "./Record": {
+            "types": "./dist/dts/Record.d.ts",
+            "import": "./dist/esm/Record.js",
+            "default": "./dist/cjs/Record.js"
+          },
+          "./RegExp": {
+            "types": "./dist/dts/RegExp.d.ts",
+            "import": "./dist/esm/RegExp.js",
+            "default": "./dist/cjs/RegExp.js"
+          },
+          "./Schema": {
+            "types": "./dist/dts/Schema.d.ts",
+            "import": "./dist/esm/Schema.js",
+            "default": "./dist/cjs/Schema.js"
+          },
+          "./Secret": {
+            "types": "./dist/dts/Secret.d.ts",
+            "import": "./dist/esm/Secret.js",
+            "default": "./dist/cjs/Secret.js"
+          },
+          "./Stream": {
+            "types": "./dist/dts/Stream.d.ts",
+            "import": "./dist/esm/Stream.js",
+            "default": "./dist/cjs/Stream.js"
+          },
+          "./String": {
+            "types": "./dist/dts/String.d.ts",
+            "import": "./dist/esm/String.js",
+            "default": "./dist/cjs/String.js"
+          },
+          "./Struct": {
+            "types": "./dist/dts/Struct.d.ts",
+            "import": "./dist/esm/Struct.js",
+            "default": "./dist/cjs/Struct.js"
+          },
+          "./Symbol": {
+            "types": "./dist/dts/Symbol.d.ts",
+            "import": "./dist/esm/Symbol.js",
+            "default": "./dist/cjs/Symbol.js"
+          },
+          "./TArray": {
+            "types": "./dist/dts/TArray.d.ts",
+            "import": "./dist/esm/TArray.js",
+            "default": "./dist/cjs/TArray.js"
+          },
+          "./TQueue": {
+            "types": "./dist/dts/TQueue.d.ts",
+            "import": "./dist/esm/TQueue.js",
+            "default": "./dist/cjs/TQueue.js"
+          },
+          "./Tracer": {
+            "types": "./dist/dts/Tracer.d.ts",
+            "import": "./dist/esm/Tracer.js",
+            "default": "./dist/cjs/Tracer.js"
+          },
+          "./Boolean": {
+            "types": "./dist/dts/Boolean.d.ts",
+            "import": "./dist/esm/Boolean.js",
+            "default": "./dist/cjs/Boolean.js"
+          },
+          "./Channel": {
+            "types": "./dist/dts/Channel.d.ts",
+            "import": "./dist/esm/Channel.js",
+            "default": "./dist/cjs/Channel.js"
+          },
+          "./Console": {
+            "types": "./dist/dts/Console.d.ts",
+            "import": "./dist/esm/Console.js",
+            "default": "./dist/cjs/Console.js"
+          },
+          "./Context": {
+            "types": "./dist/dts/Context.d.ts",
+            "import": "./dist/esm/Context.js",
+            "default": "./dist/cjs/Context.js"
+          },
+          "./FiberId": {
+            "types": "./dist/dts/FiberId.d.ts",
+            "import": "./dist/esm/FiberId.js",
+            "default": "./dist/cjs/FiberId.js"
+          },
+          "./GroupBy": {
+            "types": "./dist/dts/GroupBy.d.ts",
+            "import": "./dist/esm/GroupBy.js",
+            "default": "./dist/cjs/GroupBy.js"
+          },
+          "./HashMap": {
+            "types": "./dist/dts/HashMap.d.ts",
+            "import": "./dist/esm/HashMap.js",
+            "default": "./dist/cjs/HashMap.js"
+          },
+          "./HashSet": {
+            "types": "./dist/dts/HashSet.d.ts",
+            "import": "./dist/esm/HashSet.js",
+            "default": "./dist/cjs/HashSet.js"
+          },
+          "./LogSpan": {
+            "types": "./dist/dts/LogSpan.d.ts",
+            "import": "./dist/esm/LogSpan.js",
+            "default": "./dist/cjs/LogSpan.js"
+          },
+          "./Mailbox": {
+            "types": "./dist/dts/Mailbox.d.ts",
+            "import": "./dist/esm/Mailbox.js",
+            "default": "./dist/cjs/Mailbox.js"
+          },
+          "./Request": {
+            "types": "./dist/dts/Request.d.ts",
+            "import": "./dist/esm/Request.js",
+            "default": "./dist/cjs/Request.js"
+          },
+          "./Runtime": {
+            "types": "./dist/dts/Runtime.d.ts",
+            "import": "./dist/esm/Runtime.js",
+            "default": "./dist/cjs/Runtime.js"
+          },
+          "./TPubSub": {
+            "types": "./dist/dts/TPubSub.d.ts",
+            "import": "./dist/esm/TPubSub.js",
+            "default": "./dist/cjs/TPubSub.js"
+          },
+          "./TRandom": {
+            "types": "./dist/dts/TRandom.d.ts",
+            "import": "./dist/esm/TRandom.js",
+            "default": "./dist/cjs/TRandom.js"
+          },
+          "./DateTime": {
+            "types": "./dist/dts/DateTime.d.ts",
+            "import": "./dist/esm/DateTime.js",
+            "default": "./dist/cjs/DateTime.js"
+          },
+          "./Deferred": {
+            "types": "./dist/dts/Deferred.d.ts",
+            "import": "./dist/esm/Deferred.js",
+            "default": "./dist/cjs/Deferred.js"
+          },
+          "./Duration": {
+            "types": "./dist/dts/Duration.d.ts",
+            "import": "./dist/esm/Duration.js",
+            "default": "./dist/cjs/Duration.js"
+          },
+          "./Encoding": {
+            "types": "./dist/dts/Encoding.d.ts",
+            "import": "./dist/esm/Encoding.js",
+            "default": "./dist/cjs/Encoding.js"
+          },
+          "./FiberMap": {
+            "types": "./dist/dts/FiberMap.d.ts",
+            "import": "./dist/esm/FiberMap.js",
+            "default": "./dist/cjs/FiberMap.js"
+          },
+          "./FiberRef": {
+            "types": "./dist/dts/FiberRef.d.ts",
+            "import": "./dist/esm/FiberRef.js",
+            "default": "./dist/cjs/FiberRef.js"
+          },
+          "./FiberSet": {
+            "types": "./dist/dts/FiberSet.d.ts",
+            "import": "./dist/esm/FiberSet.js",
+            "default": "./dist/cjs/FiberSet.js"
+          },
+          "./Function": {
+            "types": "./dist/dts/Function.d.ts",
+            "import": "./dist/esm/Function.js",
+            "default": "./dist/cjs/Function.js"
+          },
+          "./HashRing": {
+            "types": "./dist/dts/HashRing.d.ts",
+            "import": "./dist/esm/HashRing.js",
+            "default": "./dist/cjs/HashRing.js"
+          },
+          "./Iterable": {
+            "types": "./dist/dts/Iterable.d.ts",
+            "import": "./dist/esm/Iterable.js",
+            "default": "./dist/cjs/Iterable.js"
+          },
+          "./LayerMap": {
+            "types": "./dist/dts/LayerMap.d.ts",
+            "import": "./dist/esm/LayerMap.js",
+            "default": "./dist/cjs/LayerMap.js"
+          },
+          "./LogLevel": {
+            "types": "./dist/dts/LogLevel.d.ts",
+            "import": "./dist/esm/LogLevel.js",
+            "default": "./dist/cjs/LogLevel.js"
+          },
+          "./Ordering": {
+            "types": "./dist/dts/Ordering.d.ts",
+            "import": "./dist/esm/Ordering.js",
+            "default": "./dist/cjs/Ordering.js"
+          },
+          "./Pipeable": {
+            "types": "./dist/dts/Pipeable.d.ts",
+            "import": "./dist/esm/Pipeable.js",
+            "default": "./dist/cjs/Pipeable.js"
+          },
+          "./Readable": {
+            "types": "./dist/dts/Readable.d.ts",
+            "import": "./dist/esm/Readable.js",
+            "default": "./dist/cjs/Readable.js"
+          },
+          "./Redacted": {
+            "types": "./dist/dts/Redacted.d.ts",
+            "import": "./dist/esm/Redacted.js",
+            "default": "./dist/cjs/Redacted.js"
+          },
+          "./Resource": {
+            "types": "./dist/dts/Resource.d.ts",
+            "import": "./dist/esm/Resource.js",
+            "default": "./dist/cjs/Resource.js"
+          },
+          "./Schedule": {
+            "types": "./dist/dts/Schedule.d.ts",
+            "import": "./dist/esm/Schedule.js",
+            "default": "./dist/cjs/Schedule.js"
+          },
+          "./TestLive": {
+            "types": "./dist/dts/TestLive.d.ts",
+            "import": "./dist/esm/TestLive.js",
+            "default": "./dist/cjs/TestLive.js"
+          },
+          "./Arbitrary": {
+            "types": "./dist/dts/Arbitrary.d.ts",
+            "import": "./dist/esm/Arbitrary.js",
+            "default": "./dist/cjs/Arbitrary.js"
+          },
+          "./FastCheck": {
+            "types": "./dist/dts/FastCheck.d.ts",
+            "import": "./dist/esm/FastCheck.js",
+            "default": "./dist/cjs/FastCheck.js"
+          },
+          "./FiberRefs": {
+            "types": "./dist/dts/FiberRefs.d.ts",
+            "import": "./dist/esm/FiberRefs.js",
+            "default": "./dist/cjs/FiberRefs.js"
+          },
+          "./KeyedPool": {
+            "types": "./dist/dts/KeyedPool.d.ts",
+            "import": "./dist/esm/KeyedPool.js",
+            "default": "./dist/cjs/KeyedPool.js"
+          },
+          "./MetricKey": {
+            "types": "./dist/dts/MetricKey.d.ts",
+            "import": "./dist/esm/MetricKey.js",
+            "default": "./dist/cjs/MetricKey.js"
+          },
+          "./Predicate": {
+            "types": "./dist/dts/Predicate.d.ts",
+            "import": "./dist/esm/Predicate.js",
+            "default": "./dist/cjs/Predicate.js"
+          },
+          "./Scheduler": {
+            "types": "./dist/dts/Scheduler.d.ts",
+            "import": "./dist/esm/Scheduler.js",
+            "default": "./dist/cjs/Scheduler.js"
+          },
+          "./SchemaAST": {
+            "types": "./dist/dts/SchemaAST.d.ts",
+            "import": "./dist/esm/SchemaAST.js",
+            "default": "./dist/cjs/SchemaAST.js"
+          },
+          "./ScopedRef": {
+            "types": "./dist/dts/ScopedRef.d.ts",
+            "import": "./dist/esm/ScopedRef.js",
+            "default": "./dist/cjs/ScopedRef.js"
+          },
+          "./SortedMap": {
+            "types": "./dist/dts/SortedMap.d.ts",
+            "import": "./dist/esm/SortedMap.js",
+            "default": "./dist/cjs/SortedMap.js"
+          },
+          "./SortedSet": {
+            "types": "./dist/dts/SortedSet.d.ts",
+            "import": "./dist/esm/SortedSet.js",
+            "default": "./dist/cjs/SortedSet.js"
+          },
+          "./TDeferred": {
+            "types": "./dist/dts/TDeferred.d.ts",
+            "import": "./dist/esm/TDeferred.js",
+            "default": "./dist/cjs/TDeferred.js"
+          },
+          "./TestClock": {
+            "types": "./dist/dts/TestClock.d.ts",
+            "import": "./dist/esm/TestClock.js",
+            "default": "./dist/cjs/TestClock.js"
+          },
+          "./TestSized": {
+            "types": "./dist/dts/TestSized.d.ts",
+            "import": "./dist/esm/TestSized.js",
+            "default": "./dist/cjs/TestSized.js"
+          },
+          "./BigDecimal": {
+            "types": "./dist/dts/BigDecimal.d.ts",
+            "import": "./dist/esm/BigDecimal.js",
+            "default": "./dist/cjs/BigDecimal.js"
+          },
+          "./Effectable": {
+            "types": "./dist/dts/Effectable.d.ts",
+            "import": "./dist/esm/Effectable.js",
+            "default": "./dist/cjs/Effectable.js"
+          },
+          "./JSONSchema": {
+            "types": "./dist/dts/JSONSchema.d.ts",
+            "import": "./dist/esm/JSONSchema.js",
+            "default": "./dist/cjs/JSONSchema.js"
+          },
+          "./MergeState": {
+            "types": "./dist/dts/MergeState.d.ts",
+            "import": "./dist/esm/MergeState.js",
+            "default": "./dist/cjs/MergeState.js"
+          },
+          "./MetricHook": {
+            "types": "./dist/dts/MetricHook.d.ts",
+            "import": "./dist/esm/MetricHook.js",
+            "default": "./dist/cjs/MetricHook.js"
+          },
+          "./MetricPair": {
+            "types": "./dist/dts/MetricPair.d.ts",
+            "import": "./dist/esm/MetricPair.js",
+            "default": "./dist/cjs/MetricPair.js"
+          },
+          "./MutableRef": {
+            "types": "./dist/dts/MutableRef.d.ts",
+            "import": "./dist/esm/MutableRef.js",
+            "default": "./dist/cjs/MutableRef.js"
+          },
+          "./PrimaryKey": {
+            "types": "./dist/dts/PrimaryKey.d.ts",
+            "import": "./dist/esm/PrimaryKey.js",
+            "default": "./dist/cjs/PrimaryKey.js"
+          },
+          "./Reloadable": {
+            "types": "./dist/dts/Reloadable.d.ts",
+            "import": "./dist/esm/Reloadable.js",
+            "default": "./dist/cjs/Reloadable.js"
+          },
+          "./StreamEmit": {
+            "types": "./dist/dts/StreamEmit.d.ts",
+            "import": "./dist/esm/StreamEmit.js",
+            "default": "./dist/cjs/StreamEmit.js"
+          },
+          "./Streamable": {
+            "types": "./dist/dts/Streamable.d.ts",
+            "import": "./dist/esm/Streamable.js",
+            "default": "./dist/cjs/Streamable.js"
+          },
+          "./Supervisor": {
+            "types": "./dist/dts/Supervisor.d.ts",
+            "import": "./dist/esm/Supervisor.js",
+            "default": "./dist/cjs/Supervisor.js"
+          },
+          "./TSemaphore": {
+            "types": "./dist/dts/TSemaphore.d.ts",
+            "import": "./dist/esm/TSemaphore.js",
+            "default": "./dist/cjs/TSemaphore.js"
+          },
+          "./TestConfig": {
+            "types": "./dist/dts/TestConfig.d.ts",
+            "import": "./dist/esm/TestConfig.js",
+            "default": "./dist/cjs/TestConfig.js"
+          },
+          "./ConfigError": {
+            "types": "./dist/dts/ConfigError.d.ts",
+            "import": "./dist/esm/ConfigError.js",
+            "default": "./dist/cjs/ConfigError.js"
+          },
+          "./Equivalence": {
+            "types": "./dist/dts/Equivalence.d.ts",
+            "import": "./dist/esm/Equivalence.js",
+            "default": "./dist/cjs/Equivalence.js"
+          },
+          "./FiberHandle": {
+            "types": "./dist/dts/FiberHandle.d.ts",
+            "import": "./dist/esm/FiberHandle.js",
+            "default": "./dist/cjs/FiberHandle.js"
+          },
+          "./FiberStatus": {
+            "types": "./dist/dts/FiberStatus.d.ts",
+            "import": "./dist/esm/FiberStatus.js",
+            "default": "./dist/cjs/FiberStatus.js"
+          },
+          "./GlobalValue": {
+            "types": "./dist/dts/GlobalValue.d.ts",
+            "import": "./dist/esm/GlobalValue.js",
+            "default": "./dist/cjs/GlobalValue.js"
+          },
+          "./Inspectable": {
+            "types": "./dist/dts/Inspectable.d.ts",
+            "import": "./dist/esm/Inspectable.js",
+            "default": "./dist/cjs/Inspectable.js"
+          },
+          "./MetricLabel": {
+            "types": "./dist/dts/MetricLabel.d.ts",
+            "import": "./dist/esm/MetricLabel.js",
+            "default": "./dist/cjs/MetricLabel.js"
+          },
+          "./MetricState": {
+            "types": "./dist/dts/MetricState.d.ts",
+            "import": "./dist/esm/MetricState.js",
+            "default": "./dist/cjs/MetricState.js"
+          },
+          "./MutableList": {
+            "types": "./dist/dts/MutableList.d.ts",
+            "import": "./dist/esm/MutableList.js",
+            "default": "./dist/cjs/MutableList.js"
+          },
+          "./ParseResult": {
+            "types": "./dist/dts/ParseResult.d.ts",
+            "import": "./dist/esm/ParseResult.js",
+            "default": "./dist/cjs/ParseResult.js"
+          },
+          "./RateLimiter": {
+            "types": "./dist/dts/RateLimiter.d.ts",
+            "import": "./dist/esm/RateLimiter.js",
+            "default": "./dist/cjs/RateLimiter.js"
+          },
+          "./ScopedCache": {
+            "types": "./dist/dts/ScopedCache.d.ts",
+            "import": "./dist/esm/ScopedCache.js",
+            "default": "./dist/cjs/ScopedCache.js"
+          },
+          "./TestContext": {
+            "types": "./dist/dts/TestContext.d.ts",
+            "import": "./dist/esm/TestContext.js",
+            "default": "./dist/cjs/TestContext.js"
+          },
+          "./MutableQueue": {
+            "types": "./dist/dts/MutableQueue.d.ts",
+            "import": "./dist/esm/MutableQueue.js",
+            "default": "./dist/cjs/MutableQueue.js"
+          },
+          "./RedBlackTree": {
+            "types": "./dist/dts/RedBlackTree.d.ts",
+            "import": "./dist/esm/RedBlackTree.js",
+            "default": "./dist/cjs/RedBlackTree.js"
+          },
+          "./RequestBlock": {
+            "types": "./dist/dts/RequestBlock.d.ts",
+            "import": "./dist/esm/RequestBlock.js",
+            "default": "./dist/cjs/RequestBlock.js"
+          },
+          "./RuntimeFlags": {
+            "types": "./dist/dts/RuntimeFlags.d.ts",
+            "import": "./dist/esm/RuntimeFlags.js",
+            "default": "./dist/cjs/RuntimeFlags.js"
+          },
+          "./Subscribable": {
+            "types": "./dist/dts/Subscribable.d.ts",
+            "import": "./dist/esm/Subscribable.js",
+            "default": "./dist/cjs/Subscribable.js"
+          },
+          "./TestServices": {
+            "types": "./dist/dts/TestServices.d.ts",
+            "import": "./dist/esm/TestServices.js",
+            "default": "./dist/cjs/TestServices.js"
+          },
+          "./package.json": "./package.json",
+          "./ExecutionPlan": {
+            "types": "./dist/dts/ExecutionPlan.d.ts",
+            "import": "./dist/esm/ExecutionPlan.js",
+            "default": "./dist/cjs/ExecutionPlan.js"
+          },
+          "./MergeDecision": {
+            "types": "./dist/dts/MergeDecision.d.ts",
+            "import": "./dist/esm/MergeDecision.js",
+            "default": "./dist/cjs/MergeDecision.js"
+          },
+          "./MergeStrategy": {
+            "types": "./dist/dts/MergeStrategy.d.ts",
+            "import": "./dist/esm/MergeStrategy.js",
+            "default": "./dist/cjs/MergeStrategy.js"
+          },
+          "./MetricKeyType": {
+            "types": "./dist/dts/MetricKeyType.d.ts",
+            "import": "./dist/esm/MetricKeyType.js",
+            "default": "./dist/cjs/MetricKeyType.js"
+          },
+          "./MetricPolling": {
+            "types": "./dist/dts/MetricPolling.d.ts",
+            "import": "./dist/esm/MetricPolling.js",
+            "default": "./dist/cjs/MetricPolling.js"
+          },
+          "./ModuleVersion": {
+            "types": "./dist/dts/ModuleVersion.d.ts",
+            "import": "./dist/esm/ModuleVersion.js",
+            "default": "./dist/cjs/ModuleVersion.js"
+          },
+          "./ConfigProvider": {
+            "types": "./dist/dts/ConfigProvider.d.ts",
+            "import": "./dist/esm/ConfigProvider.js",
+            "default": "./dist/cjs/ConfigProvider.js"
+          },
+          "./FiberRefsPatch": {
+            "types": "./dist/dts/FiberRefsPatch.d.ts",
+            "import": "./dist/esm/FiberRefsPatch.js",
+            "default": "./dist/cjs/FiberRefsPatch.js"
+          },
+          "./ManagedRuntime": {
+            "types": "./dist/dts/ManagedRuntime.d.ts",
+            "import": "./dist/esm/ManagedRuntime.js",
+            "default": "./dist/cjs/ManagedRuntime.js"
+          },
+          "./MetricRegistry": {
+            "types": "./dist/dts/MetricRegistry.d.ts",
+            "import": "./dist/esm/MetricRegistry.js",
+            "default": "./dist/cjs/MetricRegistry.js"
+          },
+          "./MutableHashMap": {
+            "types": "./dist/dts/MutableHashMap.d.ts",
+            "import": "./dist/esm/MutableHashMap.js",
+            "default": "./dist/cjs/MutableHashMap.js"
+          },
+          "./MutableHashSet": {
+            "types": "./dist/dts/MutableHashSet.d.ts",
+            "import": "./dist/esm/MutableHashSet.js",
+            "default": "./dist/cjs/MutableHashSet.js"
+          },
+          "./TPriorityQueue": {
+            "types": "./dist/dts/TPriorityQueue.d.ts",
+            "import": "./dist/esm/TPriorityQueue.js",
+            "default": "./dist/cjs/TPriorityQueue.js"
+          },
+          "./TReentrantLock": {
+            "types": "./dist/dts/TReentrantLock.d.ts",
+            "import": "./dist/esm/TReentrantLock.js",
+            "default": "./dist/cjs/TReentrantLock.js"
+          },
+          "./TestAnnotation": {
+            "types": "./dist/dts/TestAnnotation.d.ts",
+            "import": "./dist/esm/TestAnnotation.js",
+            "default": "./dist/cjs/TestAnnotation.js"
+          },
+          "./DefaultServices": {
+            "types": "./dist/dts/DefaultServices.d.ts",
+            "import": "./dist/esm/DefaultServices.js",
+            "default": "./dist/cjs/DefaultServices.js"
+          },
+          "./RequestResolver": {
+            "types": "./dist/dts/RequestResolver.d.ts",
+            "import": "./dist/esm/RequestResolver.js",
+            "default": "./dist/cjs/RequestResolver.js"
+          },
+          "./SubscriptionRef": {
+            "types": "./dist/dts/SubscriptionRef.d.ts",
+            "import": "./dist/esm/SubscriptionRef.js",
+            "default": "./dist/cjs/SubscriptionRef.js"
+          },
+          "./SynchronizedRef": {
+            "types": "./dist/dts/SynchronizedRef.d.ts",
+            "import": "./dist/esm/SynchronizedRef.js",
+            "default": "./dist/cjs/SynchronizedRef.js"
+          },
+          "./TestAnnotations": {
+            "types": "./dist/dts/TestAnnotations.d.ts",
+            "import": "./dist/esm/TestAnnotations.js",
+            "default": "./dist/cjs/TestAnnotations.js"
+          },
+          "./MetricBoundaries": {
+            "types": "./dist/dts/MetricBoundaries.d.ts",
+            "import": "./dist/esm/MetricBoundaries.js",
+            "default": "./dist/cjs/MetricBoundaries.js"
+          },
+          "./NonEmptyIterable": {
+            "types": "./dist/dts/NonEmptyIterable.d.ts",
+            "import": "./dist/esm/NonEmptyIterable.js",
+            "default": "./dist/cjs/NonEmptyIterable.js"
+          },
+          "./ScheduleDecision": {
+            "types": "./dist/dts/ScheduleDecision.d.ts",
+            "import": "./dist/esm/ScheduleDecision.js",
+            "default": "./dist/cjs/ScheduleDecision.js"
+          },
+          "./ScheduleInterval": {
+            "types": "./dist/dts/ScheduleInterval.d.ts",
+            "import": "./dist/esm/ScheduleInterval.js",
+            "default": "./dist/cjs/ScheduleInterval.js"
+          },
+          "./TSubscriptionRef": {
+            "types": "./dist/dts/TSubscriptionRef.d.ts",
+            "import": "./dist/esm/TSubscriptionRef.js",
+            "default": "./dist/cjs/TSubscriptionRef.js"
+          },
+          "./ExecutionStrategy": {
+            "types": "./dist/dts/ExecutionStrategy.d.ts",
+            "import": "./dist/esm/ExecutionStrategy.js",
+            "default": "./dist/cjs/ExecutionStrategy.js"
+          },
+          "./RuntimeFlagsPatch": {
+            "types": "./dist/dts/RuntimeFlagsPatch.d.ts",
+            "import": "./dist/esm/RuntimeFlagsPatch.js",
+            "default": "./dist/cjs/RuntimeFlagsPatch.js"
+          },
+          "./ScheduleIntervals": {
+            "types": "./dist/dts/ScheduleIntervals.d.ts",
+            "import": "./dist/esm/ScheduleIntervals.js",
+            "default": "./dist/cjs/ScheduleIntervals.js"
+          },
+          "./TestAnnotationMap": {
+            "types": "./dist/dts/TestAnnotationMap.d.ts",
+            "import": "./dist/esm/TestAnnotationMap.js",
+            "default": "./dist/cjs/TestAnnotationMap.js"
+          },
+          "./StreamHaltStrategy": {
+            "types": "./dist/dts/StreamHaltStrategy.d.ts",
+            "import": "./dist/esm/StreamHaltStrategy.js",
+            "default": "./dist/cjs/StreamHaltStrategy.js"
+          },
+          "./UpstreamPullRequest": {
+            "types": "./dist/dts/UpstreamPullRequest.d.ts",
+            "import": "./dist/esm/UpstreamPullRequest.js",
+            "default": "./dist/cjs/UpstreamPullRequest.js"
+          },
+          "./PartitionedSemaphore": {
+            "types": "./dist/dts/PartitionedSemaphore.d.ts",
+            "import": "./dist/esm/PartitionedSemaphore.js",
+            "default": "./dist/cjs/PartitionedSemaphore.js"
+          },
+          "./UpstreamPullStrategy": {
+            "types": "./dist/dts/UpstreamPullStrategy.d.ts",
+            "import": "./dist/esm/UpstreamPullStrategy.js",
+            "default": "./dist/cjs/UpstreamPullStrategy.js"
+          },
+          "./ChildExecutorDecision": {
+            "types": "./dist/dts/ChildExecutorDecision.d.ts",
+            "import": "./dist/esm/ChildExecutorDecision.js",
+            "default": "./dist/cjs/ChildExecutorDecision.js"
+          },
+          "./ConfigProviderPathPatch": {
+            "types": "./dist/dts/ConfigProviderPathPatch.d.ts",
+            "import": "./dist/esm/ConfigProviderPathPatch.js",
+            "default": "./dist/cjs/ConfigProviderPathPatch.js"
+          },
+          "./SingleProducerAsyncInput": {
+            "types": "./dist/dts/SingleProducerAsyncInput.d.ts",
+            "import": "./dist/esm/SingleProducerAsyncInput.js",
+            "default": "./dist/cjs/SingleProducerAsyncInput.js"
+          }
+        },
+        "dist": {
+          "tarball": "https://registry.npmjs.org/effect/-/effect-3.21.0.tgz",
+          "integrity": "sha512-PPN80qRokCd1f015IANNhrwOnLO7GrrMQfk4/lnZRE/8j7UPWrNNjPV0uBrZutI/nHzernbW+J0hdqQysHiSnQ=="
+        }
+      },
+      "evidence": {
+        "file": "evidence/0fc2c8f8cfcdfcb1f600fcdc6d2082e68ca628f080a032b7fbd087f8ee27c7a1.json",
+        "sha256": "0fc2c8f8cfcdfcb1f600fcdc6d2082e68ca628f080a032b7fbd087f8ee27c7a1"
+      },
+      "sourceUrl": "https://registry.npmjs.org/effect/3.21.0"
+    }
+  ],
+  "completedAt": "2026-12-02T22:25:21.455Z"
+}

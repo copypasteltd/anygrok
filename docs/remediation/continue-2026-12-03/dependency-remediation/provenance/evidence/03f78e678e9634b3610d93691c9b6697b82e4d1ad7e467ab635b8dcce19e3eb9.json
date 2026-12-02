@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:33.785Z",
+  "sourceUrl": "https://registry.npmjs.org/ioredis/5.11.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:34 GMT",
+  "responseSha256": "b80c362af300d97d8b7272eb7f892a812e64bf09f6cb9977b9335bff77b17277",
+  "responseBytes": 3643,
+  "lockIdentity": {
+    "id": "ioredis@5.11.1",
+    "name": "ioredis",
+    "version": "5.11.1",
+    "integrity": "sha512-ehuGcf94bQXhfagULNXrJdfnWO38v070jxSx/qE87Kjzmu2fU7ro5EFAb+OPituLqgfyuQaym5DlrNydW2sJ9A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ioredis",
+    "version": "5.11.1",
+    "dist": {
+      "integrity": "sha512-ehuGcf94bQXhfagULNXrJdfnWO38v070jxSx/qE87Kjzmu2fU7ro5EFAb+OPituLqgfyuQaym5DlrNydW2sJ9A==",
+      "tarball": "https://registry.npmjs.org/ioredis/-/ioredis-5.11.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/luin/ioredis.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

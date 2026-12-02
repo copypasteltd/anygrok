@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:26.128Z",
+  "sourceUrl": "https://registry.npmjs.org/cron-parser/4.9.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:27 GMT",
+  "responseSha256": "b8979a45efc32892f93fe533fcdf8e3238dfcbcd897c0cd435a68ff6db2b14b8",
+  "responseBytes": 3097,
+  "lockIdentity": {
+    "id": "cron-parser@4.9.0",
+    "name": "cron-parser",
+    "version": "4.9.0",
+    "integrity": "sha512-p0SaNjrHOnQeR8/VnfGbmg9te2kfyYSQ7Sc/j/6DtPL3JQvKxmjO9TSjNFpujqV3vEYYBvNNvXSxzyksBWAx1Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "cron-parser",
+    "version": "4.9.0",
+    "dist": {
+      "integrity": "sha512-p0SaNjrHOnQeR8/VnfGbmg9te2kfyYSQ7Sc/j/6DtPL3JQvKxmjO9TSjNFpujqV3vEYYBvNNvXSxzyksBWAx1Q==",
+      "tarball": "https://registry.npmjs.org/cron-parser/-/cron-parser-4.9.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/harrisiirak/cron-parser.git",
+      "directory": null
+    },
+    "deprecated": "v4 is no longer maintained, upgrade to v5"
+  }
+}

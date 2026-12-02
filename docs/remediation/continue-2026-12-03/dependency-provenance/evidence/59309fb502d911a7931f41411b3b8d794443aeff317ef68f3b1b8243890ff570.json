@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:04.435Z",
+  "sourceUrl": "https://registry.npmjs.org/%40babel%2Fhelper-validator-option/7.29.7",
+  "responseDate": "Wed, 02 Dec 2026 22:08:05 GMT",
+  "responseSha256": "d8c400e871758a5b1250bb52dd8c8a929591b6c830952db54f8730185f1fd194",
+  "responseBytes": 1816,
+  "lockIdentity": {
+    "id": "@babel/helper-validator-option@7.29.7",
+    "name": "@babel/helper-validator-option",
+    "version": "7.29.7",
+    "integrity": "sha512-N9ZErrD+yW5geCDtBqnOoxmR8+tNKiGuxKlDpuJxfsqpa2dFcexaziGAE/qoHLiDDreVNMupxGmSoNlyvsA3gw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@babel/helper-validator-option",
+    "version": "7.29.7",
+    "dist": {
+      "integrity": "sha512-N9ZErrD+yW5geCDtBqnOoxmR8+tNKiGuxKlDpuJxfsqpa2dFcexaziGAE/qoHLiDDreVNMupxGmSoNlyvsA3gw==",
+      "tarball": "https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/babel/babel.git",
+      "directory": "packages/babel-helper-validator-option"
+    },
+    "deprecated": null
+  }
+}

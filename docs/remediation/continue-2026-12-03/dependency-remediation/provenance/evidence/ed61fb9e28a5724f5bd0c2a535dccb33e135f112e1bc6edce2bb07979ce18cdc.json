@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:43.797Z",
+  "sourceUrl": "https://registry.npmjs.org/react-router/7.18.7",
+  "responseDate": "Wed, 02 Dec 2026 22:53:44 GMT",
+  "responseSha256": "6ba4675f8150357452f16cd159b0ad801c970b702580a54085445fac533f89d2",
+  "responseBytes": 5119,
+  "lockIdentity": {
+    "id": "react-router@7.18.7",
+    "name": "react-router",
+    "version": "7.18.7",
+    "integrity": "sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "react-router",
+    "version": "7.18.7",
+    "dist": {
+      "integrity": "sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow==",
+      "tarball": "https://registry.npmjs.org/react-router/-/react-router-7.18.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/remix-run/react-router.git",
+      "directory": "packages/react-router"
+    },
+    "deprecated": null
+  }
+}

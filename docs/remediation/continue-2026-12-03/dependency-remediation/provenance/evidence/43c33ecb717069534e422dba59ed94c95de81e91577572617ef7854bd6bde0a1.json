@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:26.498Z",
+  "sourceUrl": "https://registry.npmjs.org/dequal/2.0.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:27 GMT",
+  "responseSha256": "168498dec44427d64a11f507ad0566157ac8ba4ffd3eeee76f3716306c8b9125",
+  "responseBytes": 2875,
+  "lockIdentity": {
+    "id": "dequal@2.0.3",
+    "name": "dequal",
+    "version": "2.0.3",
+    "integrity": "sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "dequal",
+    "version": "2.0.3",
+    "dist": {
+      "integrity": "sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==",
+      "tarball": "https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/lukeed/dequal.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

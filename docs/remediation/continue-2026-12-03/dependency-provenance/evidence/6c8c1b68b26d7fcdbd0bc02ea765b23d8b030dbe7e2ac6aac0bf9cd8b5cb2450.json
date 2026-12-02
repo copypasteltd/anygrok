@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.183Z",
+  "sourceUrl": "https://registry.npmjs.org/find-my-way/9.10.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "6c56d28383a8e04bc4283c364c4eb584be46d49cd86d93c0dc7177f48204a124",
+  "responseBytes": 2306,
+  "lockIdentity": {
+    "id": "find-my-way@9.10.0",
+    "name": "find-my-way",
+    "version": "9.10.0",
+    "integrity": "sha512-eru+uCPQ2g+nLBkf84MHP/KyNNMar0BDy0j+i8Fb72GF9/YHBZ58q7FODUtfVV7XU9nfRUHXSmaM8NmZcIbZ4Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "find-my-way",
+    "version": "9.10.0",
+    "dist": {
+      "integrity": "sha512-eru+uCPQ2g+nLBkf84MHP/KyNNMar0BDy0j+i8Fb72GF9/YHBZ58q7FODUtfVV7XU9nfRUHXSmaM8NmZcIbZ4Q==",
+      "tarball": "https://registry.npmjs.org/find-my-way/-/find-my-way-9.10.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/delvedor/find-my-way.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

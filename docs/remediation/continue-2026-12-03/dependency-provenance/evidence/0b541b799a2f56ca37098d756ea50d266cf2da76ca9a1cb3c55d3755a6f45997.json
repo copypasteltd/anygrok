@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:42.420Z",
+  "sourceUrl": "https://registry.npmjs.org/signal-exit/4.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:43 GMT",
+  "responseSha256": "1b8069549117be9ac5a68ecca3ab87934c283e59157de78eb4ade128423b63b8",
+  "responseBytes": 2978,
+  "lockIdentity": {
+    "id": "signal-exit@4.1.0",
+    "name": "signal-exit",
+    "version": "4.1.0",
+    "integrity": "sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "signal-exit",
+    "version": "4.1.0",
+    "dist": {
+      "integrity": "sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==",
+      "tarball": "https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tapjs/signal-exit.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

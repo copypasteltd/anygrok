@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:31.874Z",
+  "sourceUrl": "https://registry.npmjs.org/file-type/21.3.4",
+  "responseDate": "Wed, 02 Dec 2026 22:53:32 GMT",
+  "responseSha256": "7b8f7b77f10cd47a6bc8896fc9f50c77ee5f570d710cd75ff5c63015d0e778bf",
+  "responseBytes": 3762,
+  "lockIdentity": {
+    "id": "file-type@21.3.4",
+    "name": "file-type",
+    "version": "21.3.4",
+    "integrity": "sha512-Ievi/yy8DS3ygGvT47PjSfdFoX+2isQueoYP1cntFW1JLYAuS4GD7NUPGg4zv2iZfV52uDyk5w5Z0TdpRS6Q1g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "file-type",
+    "version": "21.3.4",
+    "dist": {
+      "integrity": "sha512-Ievi/yy8DS3ygGvT47PjSfdFoX+2isQueoYP1cntFW1JLYAuS4GD7NUPGg4zv2iZfV52uDyk5w5Z0TdpRS6Q1g==",
+      "tarball": "https://registry.npmjs.org/file-type/-/file-type-21.3.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/file-type.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.756Z",
+  "sourceUrl": "https://registry.npmjs.org/enhanced-resolve/5.27.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:29 GMT",
+  "responseSha256": "7b11e666cd88429b503f74773595462c4665e955b9c07263fc194164ae3394c3",
+  "responseBytes": 4635,
+  "lockIdentity": {
+    "id": "enhanced-resolve@5.27.1",
+    "name": "enhanced-resolve",
+    "version": "5.27.1",
+    "integrity": "sha512-QnT3ioXm47iCbUZ4yz+I04XStINU9hslvd0XuifFqp9VjkEP3tOAhmhfbRCn4W5uFlpP76XqzFh4eQ8wRGRWMQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "enhanced-resolve",
+    "version": "5.27.1",
+    "dist": {
+      "integrity": "sha512-QnT3ioXm47iCbUZ4yz+I04XStINU9hslvd0XuifFqp9VjkEP3tOAhmhfbRCn4W5uFlpP76XqzFh4eQ8wRGRWMQ==",
+      "tarball": "https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.27.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/webpack/enhanced-resolve.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

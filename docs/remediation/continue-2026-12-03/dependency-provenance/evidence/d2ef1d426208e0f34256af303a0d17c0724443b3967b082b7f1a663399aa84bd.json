@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:37.584Z",
+  "sourceUrl": "https://registry.npmjs.org/msgpackr/2.0.5",
+  "responseDate": "Wed, 02 Dec 2026 22:08:38 GMT",
+  "responseSha256": "c8d6b80492417a588ef18c30c5dcb15970ac3861f339b441401e07b90292fc77",
+  "responseBytes": 3002,
+  "lockIdentity": {
+    "id": "msgpackr@2.0.5",
+    "name": "msgpackr",
+    "version": "2.0.5",
+    "integrity": "sha512-cef05H/dSYpLpqp3sj/qyZh5vhUYCalnaLO7j1yOmpsR0y/XwLVtK7r5gn+U/F7CTEfMowcGhlUQJDLcLf7jcA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "msgpackr",
+    "version": "2.0.5",
+    "dist": {
+      "integrity": "sha512-cef05H/dSYpLpqp3sj/qyZh5vhUYCalnaLO7j1yOmpsR0y/XwLVtK7r5gn+U/F7CTEfMowcGhlUQJDLcLf7jcA==",
+      "tarball": "https://registry.npmjs.org/msgpackr/-/msgpackr-2.0.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/kriszyp/msgpackr.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

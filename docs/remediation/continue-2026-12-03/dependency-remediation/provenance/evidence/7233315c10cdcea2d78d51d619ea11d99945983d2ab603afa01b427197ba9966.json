@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:50.730Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Faix-ppc64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:51 GMT",
+  "responseSha256": "fc514a714b59da6599bb4d8b4a903eb89639d58403ef53929f9b5e93c9a86cbc",
+  "responseBytes": 1779,
+  "lockIdentity": {
+    "id": "@esbuild/aix-ppc64@0.28.2",
+    "name": "@esbuild/aix-ppc64",
+    "version": "0.28.2",
+    "integrity": "sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/aix-ppc64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==",
+      "tarball": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

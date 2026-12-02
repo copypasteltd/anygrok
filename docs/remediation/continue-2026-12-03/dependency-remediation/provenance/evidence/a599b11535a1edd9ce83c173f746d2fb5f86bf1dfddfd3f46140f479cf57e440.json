@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:21.565Z",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fspy/4.1.12",
+  "responseDate": "Wed, 02 Dec 2026 22:53:22 GMT",
+  "responseSha256": "f05eb9a7f06b3c45f150c2735e48feaa79a65a217f247f29fa9e2373c1f2ebe9",
+  "responseBytes": 2108,
+  "lockIdentity": {
+    "id": "@vitest/spy@4.1.12",
+    "name": "@vitest/spy",
+    "version": "4.1.12",
+    "integrity": "sha512-RGq9x4JNGNTZHEJxvN0oSiJjeSCExm0n2gZKKJZHY9cX5AVA6M7VJILBT3ZJ/tJ/0J9uWT7fETV9/btoi//vSg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@vitest/spy",
+    "version": "4.1.12",
+    "dist": {
+      "integrity": "sha512-RGq9x4JNGNTZHEJxvN0oSiJjeSCExm0n2gZKKJZHY9cX5AVA6M7VJILBT3ZJ/tJ/0J9uWT7fETV9/btoi//vSg==",
+      "tarball": "https://registry.npmjs.org/@vitest/spy/-/spy-4.1.12.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "directory": "packages/spy"
+    },
+    "deprecated": null
+  }
+}

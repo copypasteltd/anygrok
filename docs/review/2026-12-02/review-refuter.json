@@ -1,0 +1,620 @@
+{
+  "schema": "anygrok.review-refuter.v1",
+  "date": "2026-12-02",
+  "reviewer": "review-refuter",
+  "objective": "只读独立反驳核验指定五组候选与父代理追加A/B；非全面安全审计及有界追加角色撤销单项",
+  "project": "D:/dev/copypaste/anygrok",
+  "method": {
+    "sourceOnly": true,
+    "execution": "未执行 target 代码、测试、构建、浏览器、网络或虚拟化；仅工具读源/搜索，Node 标准库解析既有ZIP中央目录。",
+    "secrets": "未读 .runtime、运行时 env/凭据或 secret 文件；源码内变量名不等于部署凭据。",
+    "independence": "不采纳其他 agent 结论为证据；父代理只提供候选与导航提示，均独立定位源码。",
+    "limits": "有界源码核验；按分配时间收敛，未继续扩围；不是100%需求满足评审；不宣称测试通过或生产可用。"
+  },
+  "summary": {
+    "confirmed_source": 10,
+    "false_positive": 0,
+    "needs_validation_primary": 0,
+    "note": "主项10条均经缩窄后源码成立。R4实际部署风险与R8真实角色撤销触发均需运行/运维验证；被驳回的过度推论另列。"
+  },
+  "artifacts": {
+    "zip": "releases/AnyGrok-source-v0.4.0.zip",
+    "zipEntryCount": 477,
+    "manifestFileCount": 476,
+    "zipRootTestsCount": 0,
+    "manifestRootTestsCount": 0,
+    "missingTestFiles": [
+      "tests/integration/api.test.ts",
+      "tests/integration/webauthn.test.ts",
+      "tests/e2e/console.spec.ts"
+    ],
+    "integrationCasesBySource": {
+      "api": 19,
+      "webauthn": 5
+    },
+    "e2eCasesBySource": 3,
+    "executed": false
+  },
+  "items": [
+    {
+      "id": "R1",
+      "candidate": "①",
+      "status": "confirmed_source",
+      "title": "源码 ZIP 漏掉根 tests：24 个 integration 用例及 3 个 e2e 用例",
+      "risk": "medium / 交付可复现性",
+      "evidence": [
+        {
+          "file": "scripts/package-source.mjs",
+          "lines": "4-10",
+          "observation": "目录白名单不含 tests；只遍历 allowlist 根。"
+        },
+        {
+          "file": "package.json",
+          "lines": "14-16",
+          "observation": "test/test:e2e 仍作为交付命令存在。"
+        },
+        {
+          "file": "vitest.config.ts",
+          "lines": "2",
+          "observation": "include 包含 tests/integration/**/*.test.ts。"
+        },
+        {
+          "file": "playwright.config.ts",
+          "lines": "2",
+          "observation": "testDir=./tests/e2e。"
+        },
+        {
+          "file": "tests/integration/api.test.ts",
+          "lines": "20-39",
+          "observation": "19 个 it 用例；不是 19 个文件。"
+        },
+        {
+          "file": "tests/integration/webauthn.test.ts",
+          "lines": "9-13",
+          "observation": "5 个 it 用例。"
+        },
+        {
+          "file": "tests/e2e/console.spec.ts",
+          "lines": "2-26",
+          "observation": "3 个 test 用例。"
+        },
+        {
+          "file": "releases/source-manifest.json",
+          "lines": "1-2390",
+          "observation": "完整解析 476 files，无 tests/ 成员；2250、2385 仍列两个测试配置。"
+        },
+        {
+          "file": "docs/delivery/source-delivery.md",
+          "lines": "5",
+          "observation": "交付自称完整 monorepo 源码、测试。"
+        }
+      ],
+      "counterevidence": "ZIP 确实含 apps/packages 内测试及配置，故不能说所有测试均缺失。manifest 与 ZIP 成员一致只能证明按同一错误 selection 打包，不能证明完整性。",
+      "impact": "接收者无法从该 ZIP 重跑这 24 integration 与 3 e2e 用例；pnpm test 仍可能运行其余套件并通过，不能据其余通过数否认遗漏。未执行交付包测试。",
+      "preconditions": "使用当前 releases/AnyGrok-source-v0.4.0.zip 交付；后续重打包不在本次快照。"
+    },
+    {
+      "id": "R2a",
+      "candidate": "②",
+      "status": "confirmed_source",
+      "title": "真实 X 登录 UI 恒禁用，但后端 X OAuth 并非完全缺失",
+      "risk": "high / 身份入口功能缺口",
+      "evidence": [
+        {
+          "file": "apps/console/src/settings.tsx",
+          "lines": "22",
+          "observation": "Button disabled 无条件，未绑定服务端 capability，无 onClick 发起真实 X。"
+        },
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "77-87",
+          "observation": "beginXLogin/completeXLogin 有 custom handler。"
+        },
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "64-110",
+          "observation": "批准配置后可生成 PKCE authorization URL、exchange code、读取稳定 X subject、建立 app 会话。"
+        }
+      ],
+      "counterevidence": "可以通过同源受控 API 客户端调用已存在的 beginX；所以“X OAuth 全无实现/只补配置也绝无任何登录可能”是过度说法。",
+      "impact": "标准登录页即使真实 X 配置获批也不会启用按钮；正常用户缺正式入口。后端调用与实际 X 成功未经运行验证。",
+      "preconditions": "现有 React 控制台；无外部自定义入口。"
+    },
+    {
+      "id": "R2b",
+      "candidate": "②",
+      "status": "confirmed_source",
+      "title": "首次 X 身份不创建 consumer 或持久 provisioning 意图，未找到生产补齐路径",
+      "risk": "high / FR-ID-002 未闭环",
+      "evidence": [
+        {
+          "file": "docs/requirements/01-functional-requirements.md",
+          "lines": "30-37",
+          "observation": "首次开户应创建个人消费主体、同步任务、零余额 native user 和映射。"
+        },
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "99-109",
+          "observation": "新 user consumerId:null；事务只写 users/identities 并删 OAuth 会话，无 consumer/outbox。"
+        },
+        {
+          "file": "packages/domain/src/personal.ts",
+          "lines": "20-23",
+          "observation": "getProvisioning 只读，缺主体返回 absent/CURRENCY_POLICY_UNAPPROVED。"
+        },
+        {
+          "file": "packages/domain/src/state.ts",
+          "lines": "19-37",
+          "observation": "唯一直接建 consumer 的用户工厂 createDemoUser 要求 state.demo。"
+        },
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "64-75",
+          "observation": "native facade 要求已有 user.consumerId 及完整 native 映射。"
+        },
+        {
+          "file": "apps/api/src/native-runtime.ts",
+          "lines": "52-70",
+          "observation": "只消费已有 consumer/native alias/password reference；不负责开户。"
+        },
+        {
+          "file": "apps/worker/src/native-runner.ts",
+          "lines": "249-253",
+          "observation": "createConsumer 确有低层封装，但非已接通的生产开户触发器。"
+        }
+      ],
+      "counterevidence": "consumer_id 可 null 是为纯 ops/未开户身份合理建模，本身不是缺陷。已有身份若预先具有可信映射可用，不代表新注册自动建户。NativeRunner 和 createConsumer 是反证候选，审查后仅是可注入库。",
+      "impact": "即使通过后端 X 登录，新身份仍 absent，无法获得消费 ready、Key/支付相关消费权限；需额外开户/映射/恢复编排，不是仅放入凭据即可。",
+      "preconditions": "首次 X subject，没有运维直接修改 DB 或外部未纳入仓库的补齐程序。"
+    },
+    {
+      "id": "R2c",
+      "candidate": "②",
+      "status": "confirmed_source",
+      "title": "正式 ops 没有可达的新会话登录入口",
+      "risk": "high / 运营接入缺口",
+      "evidence": [
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "49-54",
+          "observation": "demoLogin 可 issue ops 会话，但 demoAllowed=false 时 503。"
+        },
+        {
+          "file": "apps/api/src/config.ts",
+          "lines": "46-59",
+          "observation": "production 必须 native/postgres；demoAllowed 仅 demo 且非生产。"
+        },
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "64-67",
+          "observation": "beginX 拒绝 ops audience。"
+        },
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "109",
+          "observation": "completeX 只 issueSession(user,app)。"
+        },
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "101-104",
+          "observation": "WebAuthn 在 actor 已存在后才处理 enrollment/step-up。"
+        },
+        {
+          "file": "apps/api/src/webauthn-service.ts",
+          "lines": "12-16",
+          "observation": "WebAuthn enrollment 需要已有 actor/session，非初次 ops 登录。"
+        }
+      ],
+      "counterevidence": "issueSession 支持 ops 且已有有效 ops cookie 可访问；这不提供正常生产获取该 cookie 的路由。不能断言整个权限模型不存在。",
+      "impact": "部署配置和预置 operator user 仍不足以由现有正式入口建立 ops audience 会话。",
+      "preconditions": "无外部 SSO/手工 session 注入；搜索范围限仓库生产 API 源码和启动脚本。"
+    },
+    {
+      "id": "R3",
+      "candidate": "③",
+      "status": "confirmed_source",
+      "title": "生产 worker 与金融/供给端点未闭环；不能将 native 开关等同生产链可用",
+      "risk": "high / 生产业务完整性",
+      "evidence": [
+        {
+          "file": "apps/worker/src/main.ts",
+          "lines": "16-29",
+          "observation": "tick 的唯一执行逻辑被 mode===demo 包裹；没有 NativeRunner import/构造；记录 native_writes_enabled:false。"
+        },
+        {
+          "file": "apps/worker/src/native-runner.ts",
+          "lines": "183-184",
+          "observation": "部分功能 resolver-required，若干 unsupported，production_verified:false；无 payout dispatch。"
+        },
+        {
+          "file": "apps/worker/src/native-runner.ts",
+          "lines": "198-240",
+          "observation": "可注入 resolver/claim/dispatch 模块存在，不等于生产 main 接线。"
+        },
+        {
+          "file": "packages/domain/src/engine.ts",
+          "lines": "149-164",
+          "observation": "applyNativeOutcome 对 confirmed 仍 result_unknown/manual_hold，等待 capability verifier。"
+        },
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "89-90",
+          "observation": "webhook-signature/service 一律503，无配置分支。"
+        },
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "122-126",
+          "observation": "内置 tick 同样只处理 demo。"
+        },
+        {
+          "file": "packages/domain/src/commerce.ts",
+          "lines": "13-14",
+          "observation": "报价受 c.demo 限制。"
+        },
+        {
+          "file": "packages/domain/src/commerce.ts",
+          "lines": "166-167",
+          "observation": "提现创建受 c.demo 限制。"
+        },
+        {
+          "file": "packages/domain/src/supply.ts",
+          "lines": "10-15",
+          "observation": "供给申请受 c.demo 限制。"
+        },
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "119-174",
+          "observation": "native facade 仍可支持余额/用量/私有Key读写，非完全 no-op。"
+        },
+        {
+          "file": "docs/delivery/source-delivery.md",
+          "lines": "54-67",
+          "observation": "交付已明确生产开户、供给与资金依赖未闭环，真实支付/出款默认关闭。"
+        }
+      ],
+      "counterevidence": "拒绝在许可/证据缺失时外写是正确安全默认，不应当作不安全实现。NativeRunner 有真实 HTTP dispatch，API 也有 native facade，故“所有 native 功能全模拟”错误。",
+      "impact": "现有发布入口不因提供 native 环境及凭据自动完成首次开户→credit→supply→payout；缺可达编排、provider wiring、映射与业务 verifier。是交付阶段/需求完成度缺口，不是已确认可导致重复加款或越权出款的漏洞。",
+      "preconditions": "仓库提供的 worker/API 启动入口；外部生产编排未提供且未检查。"
+    },
+    {
+      "id": "R4",
+      "candidate": "④",
+      "status": "confirmed_source",
+      "title": "API native runtime 允许同进程持有 admin/billing 凭据；实际部署违背程度待验",
+      "risk": "medium / 条件式秘密域隔离偏差",
+      "evidence": [
+        {
+          "file": "docs/technical/06-api-and-adapter-contracts.md",
+          "lines": "312-319",
+          "observation": "credit 独立 scoped；provision/Grok full_access 要独立进程/队列/秘密域。"
+        },
+        {
+          "file": "docs/technical/10-implementation-and-traceability.md",
+          "lines": "79-80",
+          "observation": "ND-002：full_access 不进普通 BFF。"
+        },
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "50-51",
+          "observation": "native 时在 API 进程创建 native runtime。"
+        },
+        {
+          "file": "apps/api/src/native-runtime.ts",
+          "lines": "42-47",
+          "observation": "env admin/billing 字段直接放入同一 NativeSub2ApiClient。"
+        },
+        {
+          "file": "packages/sub2api-adapter/src/client.ts",
+          "lines": "42-44",
+          "observation": "client 保存 config 并创建 transport。"
+        },
+        {
+          "file": "packages/sub2api-adapter/src/http.ts",
+          "lines": "28-34",
+          "observation": "transport 校验并保留 admin/read/billing credential。"
+        },
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "119-174",
+          "observation": "当前 facade 仅余额/usage/Key；没有 createConsumer/addBalance 入口。"
+        },
+        {
+          "file": "packages/sub2api-adapter/src/http.ts",
+          "lines": "46-59",
+          "observation": "固定 domain/path 与写门禁，不是任意代理。"
+        }
+      ],
+      "counterevidence": "配置字段是可选的；若 API 只注入 read key，则没有已观察的 admin/billing 装载。未找到当前 facade 对这两类高权调用；不能推导远程用户可利用。",
+      "impact": "若向 API 提供管理员/账务凭据，API 内存、凭据配置域和未来改动影响面被扩张，与 worker 隔离目标冲突。即使当前调用链未使用，持有本身不是跨进程秘密域隔离。真实 key scope/full_access 与部署 env 未读取。",
+      "preconditions": "NATIVE_RUNTIME_CONFIG 已启用且 API env 实际提供 SUB2API_ADMIN_KEY 或 SUB2API_BILLING_KEY；admin 是否 full_access 需要运维证据。",
+      "runtimeVerdict": "needs_validation"
+    },
+    {
+      "id": "R5",
+      "candidate": "⑤",
+      "status": "confirmed_source",
+      "title": "账户级非 active 身份被全拒，保留历史/申诉路径不可达",
+      "risk": "medium / FR-ID-005 权利保留功能缺口",
+      "evidence": [
+        {
+          "file": "docs/requirements/01-functional-requirements.md",
+          "lines": "60-67",
+          "observation": "冻结后按政策保留本人凭证与申诉。"
+        },
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "29-41",
+          "observation": "valid session 后仍因 user.status 非 active 返回401/null。"
+        },
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "93-111",
+          "observation": "所有 cookie 私有路由先 actor，后 domain/native。"
+        },
+        {
+          "file": "packages/domain/src/engine.ts",
+          "lines": "20-24",
+          "observation": "非 public 一律要求 active，先于具体 handler。"
+        },
+        {
+          "file": "packages/domain/src/personal.ts",
+          "lines": "71-85",
+          "observation": "recovery/support/history handlers 存在但位于总门禁之后。"
+        },
+        {
+          "file": "packages/domain/src/registry.ts",
+          "lines": "192-203",
+          "observation": "恢复端点是 /me/recovery-requests。"
+        },
+        {
+          "file": "packages/domain/src/registry.ts",
+          "lines": "874-919",
+          "observation": "工单及操作回执均非 public。"
+        },
+        {
+          "file": "packages/domain/src/commerce.ts",
+          "lines": "65",
+          "observation": "历史订单过滤本人，但仍在总门禁后。"
+        },
+        {
+          "file": "packages/domain/src/supply.ts",
+          "lines": "93-119",
+          "observation": "用量和结算历史按主体过滤，但仍在总门禁后。"
+        }
+      ],
+      "counterevidence": "仅 consumer.barrier/供给资格暂停而 user.status 仍 active 时，未必影响所有历史；必须区分资源/消费冻结与账户级冻结。规范保留范围依政策，具体字段/可写申诉动作仍需批准。public catalog、logout、OAuth callback 不构成受控历史或申诉通道。",
+      "impact": "只要系统用 user.status 非 active 表示账户冻结，本人已有有效 cookie 也不能走工单/恢复/历史端点；缺窄化保留访问模式。非“所有暂停类型必然失去历史”。",
+      "preconditions": "账户级 user.status 变为非 active；尚未审查或运行冻结入口/正式冻结政策。"
+    },
+    {
+      "id": "R6",
+      "candidate": "追加A",
+      "status": "confirmed_source",
+      "title": "Context.page 游标非签名且未绑定筛选/快照",
+      "risk": "low / 列表一致性契约偏差，非越权",
+      "evidence": [
+        {
+          "file": "docs/technical/06-api-and-adapter-contracts.md",
+          "lines": "73",
+          "observation": "要求 opaque 签名 cursor 绑定 actor/tenant/filter/snapshot/sort。"
+        },
+        {
+          "file": "packages/domain/src/context.ts",
+          "lines": "48-62",
+          "observation": "明文 v1:offset，仅检查格式和 offset，重新读取/排序当前 items。"
+        },
+        {
+          "file": "packages/domain/src/personal.ts",
+          "lines": "73-74",
+          "observation": "工单先本人过滤。"
+        },
+        {
+          "file": "packages/domain/src/supply.ts",
+          "lines": "93-95",
+          "observation": "usage 先消费主体过滤。"
+        },
+        {
+          "file": "packages/domain/src/supply.ts",
+          "lines": "112-114",
+          "observation": "结算先本人 supplier 过滤。"
+        }
+      ],
+      "counterevidence": "过滤在 c.page 前，伪造 offset 不会由此读到他人记录；相同快照与筛选不变时 offset 可正常翻页。",
+      "impact": "游标可跨筛选/列表重用且并发插入/删除时页漂移，不能实现文档的冻结投影/签名绑定承诺；无资金或秘密泄露证据。",
+      "preconditions": "使用 Context.page 的领域列表；非 native 独立分页策略。"
+    },
+    {
+      "id": "R7",
+      "candidate": "追加B",
+      "status": "confirmed_source",
+      "title": "native usage 默认窗口翻页在时钟变化后 cursor 失配",
+      "risk": "medium / 用量分页可用性",
+      "evidence": [
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "176-189",
+          "observation": "缺窗口时 start/end 基于本次 now，cursor scope hash 含精确 start/end；后页要求 hash 相同。"
+        },
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "214-215",
+          "observation": "多原生页时返回 next_cursor 与 resolved coverage 窗口。"
+        },
+        {
+          "file": "packages/contracts/src/openapi.generated.ts",
+          "lines": "2421-2433",
+          "observation": "listUsage 接受 cursor/limit/window parameters。"
+        },
+        {
+          "file": "packages/contracts/src/openapi.generated.ts",
+          "lines": "15311-15330",
+          "observation": "两个 window 参数 required:false。"
+        },
+        {
+          "file": "packages/contracts/src/catalog.ts",
+          "lines": "113-119",
+          "observation": "只拒单边窗口，不拒都缺。"
+        },
+        {
+          "file": "apps/console/src/consumer.tsx",
+          "lines": "73-81",
+          "observation": "当前 UI 请求 /consumer/usage，无显式 window；当前也没完整后页操作。"
+        }
+      ],
+      "counterevidence": "调用者把首响应 coverage.window_start/window_end 原样带入后页可保持 hash；相同时钟/fixed now 也不触发。当前 UI 无翻页交互限制了直接可见性，不能说所有用户必遭报错。",
+      "impact": "已映射 native consumer 发首请求不带 window 且 has_more=true，第二请求只补 next_cursor、保持相同 limit 时，若时间推进且摘要不同，源码将422 INVALID_CURSOR。此是有界静态推导，未执行请求。",
+      "preconditions": "native facade enabled、可信已有 consumer、多页返回；后页省略两窗口且 now 改变。"
+    },
+    {
+      "id": "R8",
+      "candidate": "追加角色撤销",
+      "status": "confirmed_source",
+      "title": "native facade 前置短路绕过消费角色门禁；须两类消费资格角色均撤销才构成差异",
+      "risk": "medium / 条件式本人消费授权撤销不生效",
+      "evidence": [
+        {
+          "file": "apps/api/src/app.ts",
+          "lines": "93-111",
+          "observation": "Auth actor 后先执行 nativeControl；有结果立即返回，PlatformEngine 权限校验位于之后。"
+        },
+        {
+          "file": "apps/api/src/auth-service.ts",
+          "lines": "29-41",
+          "observation": "会读取服务端当前roles，但app audience不校验consumer/supplier资格，只给actor复制当前roles和既有consumerId。"
+        },
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "64-75",
+          "observation": "mapping检查active、app、session、本人consumer归属、ready/barrier/native映射；不检查user.roles或actor.roles。"
+        },
+        {
+          "file": "apps/api/src/native-control.ts",
+          "lines": "119-138",
+          "observation": "getBalance经过policy与mapping后直接client.getConsumer并返回，不走domain role guard。"
+        },
+        {
+          "file": "packages/domain/src/engine.ts",
+          "lines": "37-40",
+          "observation": "普通engine consumer/key/usage权限要求当前user有consumer或supplier至少其一。"
+        }
+      ],
+      "counterevidence": "仅撤consumer但仍保留supplier时，domain本身也允许消费，不能算旁路；撤角色同时撤session/consumer映射、设置user非active、consumer非ready/barrier都会使native路径拒绝。此项只证明门禁缺失条件，不证明当前存在可达撤角色管理端点或实际生产用户受影响。",
+      "impact": "native facade启用、有效app session、本人的可信native ready consumer保持不变，而当前user.roles既不含consumer也不含supplier时，getBalance仍可执行本人native读取，普通engine则403。Key/usage共用同一缺角色mapping，但写操作还受step-up/写policy等保护，不据此推导任意写入、他人数据访问、角色自升或公网可利用。",
+      "preconditions": "native读取策略启用；已有本人映射、active与session仍有效；server-side roles两类资格均撤销而未同步其他撤销措施；client调用成功。",
+      "runtimeVerdict": "needs_validation"
+    }
+  ],
+  "rejectedOverclaims": [
+    {
+      "claim": "X OAuth 服务端完全没有实现",
+      "status": "false_positive",
+      "reason": "auth-service.ts:64-110 有完整受控 OAuth 流程；缺的是可用UI/开户/ops闭环。"
+    },
+    {
+      "claim": "所有 native 路径均为demo no-op",
+      "status": "false_positive",
+      "reason": "native-control.ts:119-174 与217-331有真实查询/Key client调用；不得抹去已接通边界。"
+    },
+    {
+      "claim": "BFF 已经让远程用户可用 admin/billing 任意开户或加款",
+      "status": "needs_validation",
+      "reason": "当前 facade 白名单无该入口；没有读真实部署凭据/scopes，也没有可利用链。"
+    },
+    {
+      "claim": "Context.page 可通过伪造offset越权",
+      "status": "false_positive",
+      "reason": "个人/消费/供给过滤位于分页前；只证明游标签名与一致性契约缺失。"
+    }
+  ],
+  "searchLog": [
+    {
+      "id": "S1",
+      "scope": "根目录与 apps/packages/scripts/deploy 的生产src；排除 *.test.ts/*.generated.ts/dist/runtime",
+      "patterns": [
+        "new NativeRunner",
+        "issueSession",
+        "createDemoUser",
+        "consumerId\\s*=",
+        "consumerId:",
+        "createConsumer(",
+        "claimPendingNative",
+        "native-runner"
+      ],
+      "result": "完整有界scan，31条相关匹配；new NativeRunner无生产命中。issueSession仅demoLogin与completeX；createConsumer生产caller仅NativeRunner。脚本seed-demo只simulation。"
+    },
+    {
+      "id": "S2",
+      "scope": "apps/api/src 所有非test ts",
+      "patterns": [
+        ".actor",
+        "issueSession"
+      ],
+      "result": "13匹配，auth actor callers app.ts:73/74/75/93；auth-service:25/58/60；actor->session->requestState/store，所有历史/申诉具体handler在门禁后。"
+    },
+    {
+      "id": "S3",
+      "scope": "packages/domain/src engine/context/personal/commerce/supply/registry + API native facade",
+      "patterns": [
+        "user.status",
+        "requestRecovery",
+        "createSupportTicket",
+        "listUsage",
+        "listPaymentOrders",
+        "listSettlements",
+        "c.demo"
+      ],
+      "result": "直接读完整engine/context/personal及具体callee；未找到冻结保留路径。native mapping也要求active。"
+    },
+    {
+      "id": "S4",
+      "scope": "tests/integration/**/*.ts",
+      "patterns": [
+        "\\bit\\("
+      ],
+      "result": "完整2文件计数：api19+webauthn5=24；只源码计数未执行。e2e源码3test。"
+    },
+    {
+      "id": "S5",
+      "scope": "releases/source-manifest.json + 既有ZIP",
+      "patterns": [
+        "tests/integration",
+        "tests/e2e",
+        "playwright.config.ts",
+        "vitest.config.ts"
+      ],
+      "result": "完整manifest 2390行解析无根tests；ZIP 477中央目录条目同样无anygrok/tests；配置仍在。"
+    },
+    {
+      "id": "S6",
+      "scope": "packages/contracts/src + apps/console/src/consumer.tsx + native-control.ts",
+      "patterns": [
+        "window_start",
+        "window_end",
+        "next_cursor",
+        "listUsage"
+      ],
+      "result": "WindowStart/End optional，成对校验但允许都缺；UI不总传window；后页静态scope时钟漂移成立。"
+    },
+    {
+      "id": "S7",
+      "scope": "追加有界 app.ts:89-112 / native-control.ts:61-80、119-138 / auth-service.ts:29-41；对照先前已读engine.ts:37-40",
+      "patterns": [
+        "nativeControl.execute-before-PlatformEngine",
+        "mapping",
+        "current user.roles"
+      ],
+      "result": "独立读指定分支；getBalance无roles检查即返回。反证后限定两类角色consumer/supplier均无；仅撤consumer仍留supplier不构成engine差异。未继续检索撤角色端点或其他漏洞。"
+    }
+  ],
+  "notChecked": [
+    "未执行或复跑任何 tests/build/browser，历史PASS日志未作为独立运行证据。",
+    "未核对真实X/native/PG/Redis/provider运行环境、管理员实际scope或部署env注入。",
+    "未读生产数据库、.runtime、加密secret或浏览器状态。",
+    "未证明仓库之外不存在独立开户/SSO/worker控制器；absence仅限所记源码入口范围。",
+    "未逐条覆盖全部FR/AC/TC/ND；父代理其他分工矩阵不在本refuter范围。",
+    "追加C step-up/永久幂等回放未审，避免扩围。",
+    "冻结入口及正式保留访问政策细目未读；R5是账户非active总门禁的条件式冲突。",
+    "未验证角色撤销管理入口或部署撤销措施；R8仅复核指定HTTP控制流与总权限门禁差异。"
+  ],
+  "writtenAt": "2026-12-02T07:23:27.449Z"
+}

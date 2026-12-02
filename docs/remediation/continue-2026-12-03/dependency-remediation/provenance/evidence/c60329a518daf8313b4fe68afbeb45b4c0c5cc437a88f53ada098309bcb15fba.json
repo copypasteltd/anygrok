@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:24.361Z",
+  "sourceUrl": "https://registry.npmjs.org/chokidar/4.0.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:25 GMT",
+  "responseSha256": "5fb8bb98dc4ab26a102b74bec92bb318044f93c9591be82655ed5c74daf43828",
+  "responseBytes": 2023,
+  "lockIdentity": {
+    "id": "chokidar@4.0.3",
+    "name": "chokidar",
+    "version": "4.0.3",
+    "integrity": "sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "chokidar",
+    "version": "4.0.3",
+    "dist": {
+      "integrity": "sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA==",
+      "tarball": "https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/paulmillr/chokidar.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

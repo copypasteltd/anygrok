@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:11.180Z",
+  "sourceUrl": "https://registry.npmjs.org/%40tailwindcss%2Foxide-darwin-x64/4.3.5",
+  "responseDate": "Wed, 02 Dec 2026 22:53:12 GMT",
+  "responseSha256": "c4a09b9271d8c0c7c62e0ef857b8f534d627341a2f7f0fc9078e56bba1027dd5",
+  "responseBytes": 1786,
+  "lockIdentity": {
+    "id": "@tailwindcss/oxide-darwin-x64@4.3.5",
+    "name": "@tailwindcss/oxide-darwin-x64",
+    "version": "4.3.5",
+    "integrity": "sha512-E+p7HEtjI0b8D7kbbWxH067cGui6d4c79COGko9fAPVE3rwc1E7ld2HFCbaG86AOGWS5VKQYqZOaf38ya4uxTQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@tailwindcss/oxide-darwin-x64",
+    "version": "4.3.5",
+    "dist": {
+      "integrity": "sha512-E+p7HEtjI0b8D7kbbWxH067cGui6d4c79COGko9fAPVE3rwc1E7ld2HFCbaG86AOGWS5VKQYqZOaf38ya4uxTQ==",
+      "tarball": "https://registry.npmjs.org/@tailwindcss/oxide-darwin-x64/-/oxide-darwin-x64-4.3.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tailwindlabs/tailwindcss.git",
+      "directory": "crates/node/npm/darwin-x64"
+    },
+    "deprecated": null
+  }
+}

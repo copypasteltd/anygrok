@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:37.361Z",
+  "sourceUrl": "https://registry.npmjs.org/node-gyp-build-optional-packages/5.2.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:38 GMT",
+  "responseSha256": "3964032ea9d75edca37d0484671352af97117527812a170743cad5ee6010f87d",
+  "responseBytes": 1733,
+  "lockIdentity": {
+    "id": "node-gyp-build-optional-packages@5.2.2",
+    "name": "node-gyp-build-optional-packages",
+    "version": "5.2.2",
+    "integrity": "sha512-s+w+rBWnpTMwSFbaE0UXsRlg7hU4FjekKU4eyAih5T8nJuNZT1nNsskXpxmeqSK9UzkBl6UgRlnKc8hz8IEqOw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "node-gyp-build-optional-packages",
+    "version": "5.2.2",
+    "dist": {
+      "integrity": "sha512-s+w+rBWnpTMwSFbaE0UXsRlg7hU4FjekKU4eyAih5T8nJuNZT1nNsskXpxmeqSK9UzkBl6UgRlnKc8hz8IEqOw==",
+      "tarball": "https://registry.npmjs.org/node-gyp-build-optional-packages/-/node-gyp-build-optional-packages-5.2.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/prebuild/node-gyp-build.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

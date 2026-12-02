@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:31.822Z",
+  "sourceUrl": "https://registry.npmjs.org/fastq/1.20.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:32 GMT",
+  "responseSha256": "95d8b9a432779c20978d3dcce6da8fcdf80886a6c9dfe5f2a1af43e8dffabfb4",
+  "responseBytes": 2426,
+  "lockIdentity": {
+    "id": "fastq@1.20.3",
+    "name": "fastq",
+    "version": "1.20.3",
+    "integrity": "sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fastq",
+    "version": "1.20.3",
+    "dist": {
+      "integrity": "sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==",
+      "tarball": "https://registry.npmjs.org/fastq/-/fastq-1.20.3.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/mcollina/fastq.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

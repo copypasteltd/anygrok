@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:37.378Z",
+  "sourceUrl": "https://registry.npmjs.org/natural-compare/1.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:38 GMT",
+  "responseSha256": "8b910f6ec433d27eb98fa7d846e586b7ce571ed92e0da5685d6e77c1689cc9d4",
+  "responseBytes": 1791,
+  "lockIdentity": {
+    "id": "natural-compare@1.4.0",
+    "name": "natural-compare",
+    "version": "1.4.0",
+    "integrity": "sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "natural-compare",
+    "version": "1.4.0",
+    "dist": {
+      "integrity": "sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==",
+      "tarball": "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/litejs/natural-compare-lite.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

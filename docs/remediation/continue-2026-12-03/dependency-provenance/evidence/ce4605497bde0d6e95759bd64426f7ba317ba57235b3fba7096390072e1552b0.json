@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:29.882Z",
+  "sourceUrl": "https://registry.npmjs.org/fast-json-stable-stringify/2.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:30 GMT",
+  "responseSha256": "787b4a3f766e8cfa6ae748511b19e07e39857c4347236b795c1e41125055fe0b",
+  "responseBytes": 2934,
+  "lockIdentity": {
+    "id": "fast-json-stable-stringify@2.1.0",
+    "name": "fast-json-stable-stringify",
+    "version": "2.1.0",
+    "integrity": "sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fast-json-stable-stringify",
+    "version": "2.1.0",
+    "dist": {
+      "integrity": "sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw==",
+      "tarball": "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/epoberezkin/fast-json-stable-stringify.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

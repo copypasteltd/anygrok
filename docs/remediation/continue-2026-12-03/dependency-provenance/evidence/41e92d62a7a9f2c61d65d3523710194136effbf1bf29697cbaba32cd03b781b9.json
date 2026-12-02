@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:41.588Z",
+  "sourceUrl": "https://registry.npmjs.org/safe-regex2/5.1.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:42 GMT",
+  "responseSha256": "5929cb15c75596eb219f32b6c05543513eaa8ed86c2e63044c96c9c676de1e70",
+  "responseBytes": 2743,
+  "lockIdentity": {
+    "id": "safe-regex2@5.1.2",
+    "name": "safe-regex2",
+    "version": "5.1.2",
+    "integrity": "sha512-tAtCGFPPP02VroDVzp4daGi6bC7jWG+41D47GKf18FeH/ubvKQHT9VmhAkvtjNOmJwqtApzWeUpEhkyEYULvmw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "safe-regex2",
+    "version": "5.1.2",
+    "dist": {
+      "integrity": "sha512-tAtCGFPPP02VroDVzp4daGi6bC7jWG+41D47GKf18FeH/ubvKQHT9VmhAkvtjNOmJwqtApzWeUpEhkyEYULvmw==",
+      "tarball": "https://registry.npmjs.org/safe-regex2/-/safe-regex2-5.1.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/safe-regex2.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

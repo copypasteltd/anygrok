@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:03.098Z",
+  "sourceUrl": "https://registry.npmjs.org/%40radix-ui%2Freact-compose-refs/1.1.5",
+  "responseDate": "Wed, 02 Dec 2026 22:53:04 GMT",
+  "responseSha256": "dd24f9d80d9ce163a3f000533a5846f1949c095d6bf4d7b138db832e73ce8fc0",
+  "responseBytes": 2573,
+  "lockIdentity": {
+    "id": "@radix-ui/react-compose-refs@1.1.5",
+    "name": "@radix-ui/react-compose-refs",
+    "version": "1.1.5",
+    "integrity": "sha512-+48PbAAbq3didjJxa+OaWY2ZwgAKsNiRGyeHKszblZMQ+kcpd9pAaT11cMkGEie0vsOi3QdeTE6d5Fe3Gn61kA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@radix-ui/react-compose-refs",
+    "version": "1.1.5",
+    "dist": {
+      "integrity": "sha512-+48PbAAbq3didjJxa+OaWY2ZwgAKsNiRGyeHKszblZMQ+kcpd9pAaT11cMkGEie0vsOi3QdeTE6d5Fe3Gn61kA==",
+      "tarball": "https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/radix-ui/primitives.git",
+      "directory": "packages/react/compose-refs"
+    },
+    "deprecated": null
+  }
+}

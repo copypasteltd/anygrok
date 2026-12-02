@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "361e8224-9b4d-4d05-bc6c-815fd6abb47d",
+  "status": "current",
+  "command": "deliver",
+  "type": "lifecycle",
+  "input": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\candidate.json",
+  "output": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+  "specification": {
+    "sha256": "5f7abf72dab57fd7c2d22b9528b51a10d0e69d1908f0fb19c91370f0da45c579",
+    "bytes": 3959
+  },
+  "artifact": {
+    "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9",
+    "bytes": 845209
+  }
+}

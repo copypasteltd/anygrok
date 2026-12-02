@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:34.461Z",
+  "sourceUrl": "https://registry.npmjs.org/jsesc/3.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:35 GMT",
+  "responseSha256": "e6d533b45e4f1d6fc1ef9975c6ca356f9629a4ddbcc6e5b8a8f23c882fb8e399",
+  "responseBytes": 1935,
+  "lockIdentity": {
+    "id": "jsesc@3.1.0",
+    "name": "jsesc",
+    "version": "3.1.0",
+    "integrity": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "jsesc",
+    "version": "3.1.0",
+    "dist": {
+      "integrity": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==",
+      "tarball": "https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/mathiasbynens/jsesc.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:40.021Z",
+  "sourceUrl": "https://registry.npmjs.org/ohash/2.0.12",
+  "responseDate": "Wed, 02 Dec 2026 22:53:41 GMT",
+  "responseSha256": "97a4a1238ec74be78403c5cd77a89fd949ff8dedf0eb16c3566c56bc98742c7d",
+  "responseBytes": 2176,
+  "lockIdentity": {
+    "id": "ohash@2.0.12",
+    "name": "ohash",
+    "version": "2.0.12",
+    "integrity": "sha512-65S/5gk9YSsaRjcyf7Nfa6h/d3E8/1gslpXfI4W7Dxn/oap8IKRuNT5VXkLQ1YFKIEg4apRY4Pj6aiwFzrDdmw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ohash",
+    "version": "2.0.12",
+    "dist": {
+      "integrity": "sha512-65S/5gk9YSsaRjcyf7Nfa6h/d3E8/1gslpXfI4W7Dxn/oap8IKRuNT5VXkLQ1YFKIEg4apRY4Pj6aiwFzrDdmw==",
+      "tarball": "https://registry.npmjs.org/ohash/-/ohash-2.0.12.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/ohash.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

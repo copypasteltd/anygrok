@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:11.437Z",
+  "sourceUrl": "https://registry.npmjs.org/%40jridgewell%2Fsourcemap-codec/1.6.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:12 GMT",
+  "responseSha256": "c64e07350f24b5dcbce77e6538e8369e7694f15033719d186bb4d951180a2f95",
+  "responseBytes": 2996,
+  "lockIdentity": {
+    "id": "@jridgewell/sourcemap-codec@1.6.0",
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "integrity": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "dist": {
+      "integrity": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==",
+      "tarball": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jridgewell/sourcemaps.git",
+      "directory": "packages/sourcemap-codec"
+    },
+    "deprecated": null
+  }
+}

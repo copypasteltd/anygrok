@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:03.004Z",
+  "sourceUrl": "https://registry.npmjs.org/%40prisma%2Ffetch-engine/6.19.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:03 GMT",
+  "responseSha256": "d80adf968b510700ed8aaab8c9bf606aaddd6928423f3b526808ed0717b5e971",
+  "responseBytes": 2587,
+  "lockIdentity": {
+    "id": "@prisma/fetch-engine@6.19.3",
+    "name": "@prisma/fetch-engine",
+    "version": "6.19.3",
+    "integrity": "sha512-tKtl/qco9Nt7LU5iKhpultD8O4vMCZcU2CHjNTnRrL1QvSUr5W/GcyFPjNL87GtRrwBc7ubXXD9xy4EvLvt8JA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@prisma/fetch-engine",
+    "version": "6.19.3",
+    "dist": {
+      "integrity": "sha512-tKtl/qco9Nt7LU5iKhpultD8O4vMCZcU2CHjNTnRrL1QvSUr5W/GcyFPjNL87GtRrwBc7ubXXD9xy4EvLvt8JA==",
+      "tarball": "https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-6.19.3.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/prisma/prisma.git",
+      "directory": "packages/fetch-engine"
+    },
+    "deprecated": null
+  }
+}

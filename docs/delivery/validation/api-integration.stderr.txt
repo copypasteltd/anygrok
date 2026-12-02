@@ -1,0 +1,276 @@
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: UNAUTHENTICATED
+    at AuthService.actor (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:16:125)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Object.handler (D:\dev\copypaste\anygrok\apps\api\src\app.ts:49:86) {
+  code: 'UNAUTHENTICATED',
+  httpStatus: 401,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: CSRF_INVALID
+    at AuthService.verifyCsrf (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:17:574)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at AuthService.demoLogin (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:20:139) {
+  code: 'CSRF_INVALID',
+  httpStatus: 403,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: AUDIENCE_MISMATCH
+    at AuthService.demoLogin (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:20:423)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  code: 'AUDIENCE_MISMATCH',
+  httpStatus: 403,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: OPS_ORIGIN_REJECTED
+    at AuthService.actor (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:16:821)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Object.handler (D:\dev\copypaste\anygrok\apps\api\src\app.ts:49:86) {
+  code: 'OPS_ORIGIN_REJECTED',
+  httpStatus: 403,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: OAUTH_NOT_CONFIGURED
+    at AuthService.beginX (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:25:164)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  code: 'OAUTH_NOT_CONFIGURED',
+  httpStatus: 503,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: External provider or internal service not configured
+    at Object.handler (D:\dev\copypaste\anygrok\apps\api\src\app.ts:47:86)
+    at preHandlerCallbackInner (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:190:24)
+    at preHandlerCallback (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:155:5)
+    at validationCompleted (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:145:5)
+    at preValidationCallback (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:122:5)
+    at handler (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:99:7)
+    at onDone (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\content-type-parser.js:247:5)
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at done (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\content-type-parser.js:211:14)
+    at Parser.fn (D:\dev\copypaste\anygrok\apps\api\src\app.ts:31:205) {
+  code: 'CAPABILITY_UNAVAILABLE',
+  httpStatus: 503,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: External provider or internal service not configured
+    at Object.handler (D:\dev\copypaste\anygrok\apps\api\src\app.ts:47:86)
+    at preHandlerCallbackInner (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:190:24)
+    at preHandlerCallback (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:155:5)
+    at validationCompleted (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:145:5)
+    at preValidationCallback (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:122:5)
+    at handler (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\handle-request.js:99:7)
+    at onDone (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\content-type-parser.js:247:5)
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at done (D:\dev\copypaste\anygrok\node_modules\.pnpm\fastify@5.12.8\node_modules\fastify\lib\content-type-parser.js:211:14)
+    at Parser.fn (D:\dev\copypaste\anygrok\apps\api\src\app.ts:31:205) {
+  code: 'CAPABILITY_UNAVAILABLE',
+  httpStatus: 503,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] PlatformError: UNAUTHENTICATED
+    at AuthService.actor (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:16:125)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at AuthService.me (D:\dev\copypaste\anygrok\apps\api\src\auth-service.ts:22:43) {
+  code: 'UNAUTHENTICATED',
+  httpStatus: 401,
+  effectState: 'none'
+}
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+[Nest] 135804  - 2026/12/02 13:24:09   ERROR [ExceptionsHandler] ZodError: [
+  {
+    "expected": "object",
+    "code": "invalid_type",
+    "path": [
+      "body",
+      "requested_amount"
+    ],
+    "message": "Invalid input: expected object, received undefined"
+  },
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "body",
+      "channel_config_id"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  },
+  {
+    "code": "unrecognized_keys",
+    "keys": [
+      "admin_override"
+    ],
+    "path": [
+      "body"
+    ],
+    "message": "Unrecognized key: \"admin_override\""
+  }
+]
+    at parseRequest (D:\dev\copypaste\anygrok\packages\contracts\src\catalog.ts:169:35)
+    at Object.handler (D:\dev\copypaste\anygrok\apps\api\src\app.ts:53:15)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+(node:135804) [FSTWRN004] FastifyWarning: It seems that you are overriding an errorHandler in the same scope, which can lead to subtle bugs. To disable this behavior, set 'allowErrorHandlerOverride' to false. For more information, visit: https://fastify.dev/docs/latest/Reference/Server/#allowerrorhandleroverride
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 11 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > requires session for private balance
+AssertionError: expected 500 to be 401 // Object.is equality
+
+- Expected
++ Received
+
+- 401
++ 500
+
+ ❯ tests/integration/api.test.ts:16:131
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > rejects login without CSRF or unapproved Origin
+AssertionError: expected 500 to be 403 // Object.is equality
+
+- Expected
++ Received
+
+- 403
++ 500
+
+ ❯ tests/integration/api.test.ts:17:207
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > does not let browser choose ops audience on app origin
+AssertionError: expected 500 to be 403 // Object.is equality
+
+- Expected
++ Received
+
+- 403
++ 500
+
+ ❯ tests/integration/api.test.ts:19:122
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > requires independent ops origin and ops cookie
+AssertionError: expected 404 to be 401 // Object.is equality
+
+- Expected
++ Received
+
+- 401
++ 404
+
+ ❯ tests/integration/api.test.ts:20:229
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > blocks app-origin reads using an existing ops cookie
+AssertionError: expected 500 to be 403 // Object.is equality
+
+- Expected
++ Received
+
+- 403
++ 500
+
+ ❯ tests/integration/api.test.ts:21:254
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > rejects a CSRF token from another user
+AssertionError: expected 404 to be 403 // Object.is equality
+
+- Expected
++ Received
+
+- 403
++ 404
+
+ ❯ tests/integration/api.test.ts:22:342
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > fails closed for unconfigured X OAuth
+AssertionError: expected 500 to be 503 // Object.is equality
+
+- Expected
++ Received
+
+- 503
++ 500
+
+ ❯ tests/integration/api.test.ts:24:158
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > fails closed for raw payment webhooks without configured provider
+AssertionError: expected 500 to be 503 // Object.is equality
+
+- Expected
++ Received
+
+- 503
++ 500
+
+ ❯ tests/integration/api.test.ts:25:210
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > fails closed for internal observation ingestion from a browser
+AssertionError: expected 500 to be 503 // Object.is equality
+
+- Expected
++ Received
+
+- 503
++ 500
+
+ ❯ tests/integration/api.test.ts:26:175
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > supports authenticated logout and rejects old cookie afterwards
+AssertionError: expected 500 to be 401 // Object.is equality
+
+- Expected
++ Received
+
+- 401
++ 500
+
+ ❯ tests/integration/api.test.ts:27:310
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/11]⎯
+
+ FAIL  tests/integration/api.test.ts > contract driven API security > rejects unknown body properties before side effects
+AssertionError: expected [ 400, 422 ] to include 500
+ ❯ tests/integration/api.test.ts:28:198
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/11]⎯
+

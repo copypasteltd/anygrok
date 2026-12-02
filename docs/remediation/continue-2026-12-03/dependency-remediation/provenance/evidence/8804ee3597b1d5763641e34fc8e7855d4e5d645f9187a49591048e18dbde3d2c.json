@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:18.199Z",
+  "sourceUrl": "https://registry.npmjs.org/%40tokenizer%2Ftoken/0.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:19 GMT",
+  "responseSha256": "506b2cbb65b0292a53d41d07ebe17712f7c885772e49e5151ae27fbd3ba87b11",
+  "responseBytes": 2362,
+  "lockIdentity": {
+    "id": "@tokenizer/token@0.3.0",
+    "name": "@tokenizer/token",
+    "version": "0.3.0",
+    "integrity": "sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@tokenizer/token",
+    "version": "0.3.0",
+    "dist": {
+      "integrity": "sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==",
+      "tarball": "https://registry.npmjs.org/@tokenizer/token/-/token-0.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Borewit/tokenizer-token.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

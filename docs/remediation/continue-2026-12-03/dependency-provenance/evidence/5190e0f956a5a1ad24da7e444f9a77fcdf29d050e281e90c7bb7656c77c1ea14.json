@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:38.311Z",
+  "sourceUrl": "https://registry.npmjs.org/parent-module/1.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:39 GMT",
+  "responseSha256": "12a7b2d0dd2a4d49d0d86ce81c1f443c94059471f87778d368c3caf4215331d9",
+  "responseBytes": 2555,
+  "lockIdentity": {
+    "id": "parent-module@1.0.1",
+    "name": "parent-module",
+    "version": "1.0.1",
+    "integrity": "sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "parent-module",
+    "version": "1.0.1",
+    "dist": {
+      "integrity": "sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==",
+      "tarball": "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/parent-module.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

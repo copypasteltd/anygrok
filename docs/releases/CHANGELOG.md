@@ -1,0 +1,43 @@
+# 变更记录
+
+[English](<CHANGELOG.en.md>) · [项目首页](<../../README.md>) · [文档中心](<../README.md>)
+
+本记录区分当前未发布工作与历史归档。package.version、Git commit/push、tag/release、外部商业批准和生产 promote 是不同事实。未记录的版本不推测其发布日期或完成度。
+
+## 未发布 · 2026-12-03
+
+### 本次集成交付
+
+- 整理完整双语README体系：平台、文档中心、APP、Admin、API、worker、Sub2API与支付适配器，保留历史需求和验收证据。
+- 实际采集APP、Admin及开发者集成页面，公开PNG截图、静音MP4、截图序列GIF和脱敏HTTP响应，绑定媒体及源码SHA-256。
+- 修复实际浏览器发现的审计响应契约错误，并在重启后验证GET /ops/audit返回200；保留原失败记录。
+- 提供安全分支同步脚本：默认预览、显式应用、普通原子推送、拒绝脏工作目录，保持main/docs/app/admin/plugins完整历史及有效双语入口链接。
+- 依赖升级为Vitest/coverage 4.1.12，限域修复Prisma配置依赖；当前494个精确依赖OSV查询无公告匹配，不能替代整体安全或法律批准。
+
+### 文档与导航
+
+- 新增中英文产品首页，明确官网、用户 Web App、独立 Ops 与服务端 integrations 的真实边界。
+- 新增双语架构、使用、部署和分支指南，覆盖原始收据/before-state replay/CAS、分域凭据、X/OIDC/WebAuthn、数据库角色、Key秘密/轮换、退款和奖金/补贴。
+- 文档中心增加当前阅读路线，**保留原 v0.2 需求索引与历史语境**，不抹掉旧限制、失败或待批准项。
+- 规范单仓 main/docs/app/admin/plugins 全 monorepo + 独立 worktree 模型；docs 分支有配对入口。工作流说明不单独证明已推送远端。
+- 固定截图/GIF/MP4目标与诚实媒体来源规则；实际文件存在后才链接，不以静态/生成UI冒充运行证据。
+
+### 当前源码增量的定位（非本次文档执行结果）
+
+后续工作树实现见 [Key caller](<../remediation/continue-2026-12-03/batch02-key-caller.md>)、[原会话一次性秘密交付](<../remediation/continue-2026-12-03/batch02-key-delivery.md>)、[轮换](<../remediation/continue-2026-12-03/batch03-rotation.md>)、[退款控制](<../remediation/continue-2026-12-03/batch03-refund.md>)、[奖金/补贴](<../remediation/continue-2026-12-03/batch03-bonus.md>)与[当前会话政策](<../remediation/continue-2026-12-03/final-session-policy.md>)。这些链接分别限定实现、合成测试和目标未测范围，不把独立批次数字累加为全部完成。
+
+### 验证与未放行
+
+- 本次文档整理仅做源码/配置/脚本/历史文档读取和最终静态路径检查；不运行依赖安装、build、浏览器、网络、数据库或生产操作。整合者若另行执行，需单独记录准确命令与结果。
+- 用户 App **不是原生安装器**；plugins **不是浏览器扩展UI**；Sub2API **未修改且唯一模型扣费**。
+- 真实 PG/Redis、来源 verifier/registry/attestor、原生强保证、IdP/OAuth/硬件因子、命名支付/银行/KYC、Linux/TLS/egress/drain、备份恢复与商业/财务批准仍需对应版本独立实证。
+- 真实 bonus-native sender 未配置/未完成验收；partial/held/unknown 不能因 fail-closed 就改成业务完成。生产状态 **HOLD**。本条目不批准新 tag、商业放行或生产发布。
+- 未声明根项目 LICENSE，不自行授予 MIT/Apache 或商业许可。SBOM/lock不替代CVE与法律审查。
+
+## 历史候选 · 0.5.0
+
+[包元数据](<../../package.json>)版本为 0.5.0；[原交付状态](<../remediation/final-status.md>)与[当前进度入口](<../remediation/current-progress.json>)保留历史候选及后续批次。旧报告的测试数字是当时 scope，旧源码包不自动包含后续工作树。本索引没有据文件时间杜撰正式 release 日期，也不覆盖历史 archive。
+
+## 历史设计 · v0.1 / v0.2 / v0.3
+
+[总体方案](<../01-product-and-architecture.md>)、[v0.2需求](<../requirements/00-scope-and-decisions.md>)、[v0.3技术手册](<../technical/README.md>)是设计/审查来源，不是产品版本均已商业发布的声明。维护时追加有来源的新事实，不回写历史为“全部已通过”。

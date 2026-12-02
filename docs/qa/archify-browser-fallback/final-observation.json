@@ -1,0 +1,28 @@
+{
+  "method": "post-run observation and actual image review",
+  "originalLaunchReport": "report.json",
+  "originalLaunchLimitation": "launcher exited before de-elevated browser completed; original DOM output unavailable",
+  "officialArchifyBrowserCheck": "failed-runtime; not replaced",
+  "screenshots": [
+    {
+      "file": "architecture.png",
+      "observedSize": "1600x1100",
+      "visuallyReviewed": true,
+      "notes": "Main architecture visible; lower cards require scroll"
+    },
+    {
+      "file": "funds.png",
+      "observedSize": "1600x1100",
+      "visuallyReviewed": true,
+      "notes": "All 11 data nodes visible; lower cards require scroll"
+    },
+    {
+      "file": "payout.png",
+      "observedSize": "1600x1100",
+      "visuallyReviewed": true,
+      "notes": "State diagram and explanation visible"
+    }
+  ],
+  "allOwnedProfilesRemoved": true,
+  "businessTests": "NOT_RUN"
+}

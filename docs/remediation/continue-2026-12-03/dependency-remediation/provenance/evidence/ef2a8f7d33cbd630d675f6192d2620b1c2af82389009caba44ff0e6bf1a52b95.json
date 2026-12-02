@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:47.060Z",
+  "sourceUrl": "https://registry.npmjs.org/std-env/4.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:48 GMT",
+  "responseSha256": "e651c2efe5bf38b04efce943f2ea5ab6b7e3397871a4c16261de393a56a6adb9",
+  "responseBytes": 1821,
+  "lockIdentity": {
+    "id": "std-env@4.3.0",
+    "name": "std-env",
+    "version": "4.3.0",
+    "integrity": "sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "std-env",
+    "version": "4.3.0",
+    "dist": {
+      "integrity": "sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==",
+      "tarball": "https://registry.npmjs.org/std-env/-/std-env-4.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": null,
+    "deprecated": null
+  }
+}

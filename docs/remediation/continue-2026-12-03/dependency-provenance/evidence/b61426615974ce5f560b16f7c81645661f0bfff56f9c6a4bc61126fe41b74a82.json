@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:38.740Z",
+  "sourceUrl": "https://registry.npmjs.org/pathe/2.0.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:39 GMT",
+  "responseSha256": "d7ccc7bb83f21bc447b4c211ad631273715863b2ab20485d485c23d61c2042d1",
+  "responseBytes": 2417,
+  "lockIdentity": {
+    "id": "pathe@2.0.3",
+    "name": "pathe",
+    "version": "2.0.3",
+    "integrity": "sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "pathe",
+    "version": "2.0.3",
+    "dist": {
+      "integrity": "sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==",
+      "tarball": "https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/pathe.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

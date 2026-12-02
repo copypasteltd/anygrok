@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:45.699Z",
+  "sourceUrl": "https://registry.npmjs.org/semver/7.8.5",
+  "responseDate": "Wed, 02 Dec 2026 22:53:46 GMT",
+  "responseSha256": "595600ec8060055e4582121441e8227bc6ab12ff63b42030686e18ec46226ff2",
+  "responseBytes": 2569,
+  "lockIdentity": {
+    "id": "semver@7.8.5",
+    "name": "semver",
+    "version": "7.8.5",
+    "integrity": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "semver",
+    "version": "7.8.5",
+    "dist": {
+      "integrity": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==",
+      "tarball": "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/npm/node-semver.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

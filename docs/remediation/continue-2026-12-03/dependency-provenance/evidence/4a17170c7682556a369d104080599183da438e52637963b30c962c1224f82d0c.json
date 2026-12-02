@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/%40hookform%2Fresolvers/5.9.2",
+  "fetchedAt": "2026-12-02T22:23:59.662Z",
+  "responseDate": "Wed, 02 Dec 2026 22:24:00 GMT",
+  "responseSha256": "ac529d46f15139e240968c662fc90ee80bff9d7d776f1f310acefae70e64a799",
+  "responseBytes": 12080,
+  "record": {
+    "name": "@hookform/resolvers",
+    "version": "5.9.2",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/@hookform/resolvers/-/resolvers-5.9.2.tgz",
+      "integrity": "sha512-RtjTnZqsC38s4NKp2XO3fD8IA5uyN4tB7McQ5C6uiMPcV+WWO8F+wVa3e+BXUpH2ScgxghAlwFRMVqjT9WChAQ=="
+    },
+    "dependencies": {
+      "@standard-schema/utils": "^0.3.0"
+    },
+    "peerDependencies": {
+      "ajv": "^8.12.0",
+      "joi": "^17.0.0 || ^18.0.0",
+      "yup": "^1.0.0",
+      "zod": "^3.25.0 || ^4.0.0",
+      "vest": ">=6.0.0",
+      "fp-ts": "^2.7.0",
+      "io-ts": "^2.0.0",
+      "effect": "^3.10.3",
+      "arktype": "^2.0.0",
+      "valibot": ">=0.31.0 || ^1.0.0-beta.4 || ^1.0.0-rc",
+      "typanion": "^3.3.2",
+      "ajv-errors": "^3.0.0",
+      "ajv-formats": "^2.1.1",
+      "superstruct": ">=0.12.0",
+      "@vinejs/vine": "^2.0.0 || ^3.0.0 || ^4.0.0",
+      "ata-validator": "^1.23.0",
+      "computed-types": "^1.0.0",
+      "nope-validator": ">=0.12.0",
+      "class-validator": ">=0.12.0",
+      "react-hook-form": "^7.55.0",
+      "@typeschema/main": ">=0.13.7",
+      "@sinclair/typebox": ">=0.25.24",
+      "class-transformer": ">=0.4.0",
+      "fluentvalidation-ts": "^3.0.0",
+      "@standard-schema/spec": "^1.0.0"
+    },
+    "peerDependenciesMeta": {
+      "ajv": {
+        "optional": true
+      },
+      "joi": {
+        "optional": true
+      },
+      "yup": {
+        "optional": true
+      },
+      "zod": {
+        "optional": true
+      },
+      "vest": {
+        "optional": true
+      },
+      "fp-ts": {
+        "optional": true
+      },
+      "io-ts": {
+        "optional": true
+      },
+      "effect": {
+        "optional": true
+      },
+      "arktype": {
+        "optional": true
+      },
+      "valibot": {
+        "optional": true
+      },
+      "typanion": {
+        "optional": true
+      },
+      "ajv-errors": {
+        "optional": true
+      },
+      "ajv-formats": {
+        "optional": true
+      },
+      "superstruct": {
+        "optional": true
+      },
+      "@vinejs/vine": {
+        "optional": true
+      },
+      "ata-validator": {
+        "optional": true
+      },
+      "computed-types": {
+        "optional": true
+      },
+      "nope-validator": {
+        "optional": true
+      },
+      "class-validator": {
+        "optional": true
+      },
+      "@typeschema/main": {
+        "optional": true
+      },
+      "@sinclair/typebox": {
+        "optional": true
+      },
+      "class-transformer": {
+        "optional": true
+      },
+      "fluentvalidation-ts": {
+        "optional": true
+      },
+      "@standard-schema/spec": {
+        "optional": true
+      }
+    },
+    "optionalDependencies": {},
+    "engines": {},
+    "exports": {
+      ".": {
+        "umd": "./dist/resolvers.umd.js",
+        "types": "./dist/index.d.ts",
+        "import": "./dist/resolvers.mjs",
+        "require": "./dist/resolvers.js"
+      },
+      "./*": "./*",
+      "./ajv": {
+        "umd": "./ajv/dist/ajv.umd.js",
+        "types": "./ajv/dist/index.d.ts",
+        "import": "./ajv/dist/ajv.mjs",
+        "require": "./ajv/dist/ajv.js"
+      },
+      "./joi": {
+        "umd": "./joi/dist/joi.umd.js",
+        "types": "./joi/dist/index.d.ts",
+        "import": "./joi/dist/joi.mjs",
+        "require": "./joi/dist/joi.js"
+      },
+      "./yup": {
+        "umd": "./yup/dist/yup.umd.js",
+        "types": "./yup/dist/index.d.ts",
+        "import": "./yup/dist/yup.mjs",
+        "require": "./yup/dist/yup.js"
+      },
+      "./zod": {
+        "umd": "./zod/dist/zod.umd.js",
+        "types": "./zod/dist/index.d.ts",
+        "import": "./zod/dist/zod.mjs",
+        "require": "./zod/dist/zod.js"
+      },
+      "./nope": {
+        "umd": "./nope/dist/nope.umd.js",
+        "types": "./nope/dist/index.d.ts",
+        "import": "./nope/dist/nope.mjs",
+        "require": "./nope/dist/nope.js"
+      },
+      "./vest": {
+        "umd": "./vest/dist/vest.umd.js",
+        "types": "./vest/dist/index.d.ts",
+        "import": "./vest/dist/vest.mjs",
+        "require": "./vest/dist/vest.js"
+      },
+      "./vine": {
+        "umd": "./vine/dist/vine.umd.js",
+        "types": "./vine/dist/index.d.ts",
+        "import": "./vine/dist/vine.mjs",
+        "require": "./vine/dist/vine.js"
+      },
+      "./io-ts": {
+        "umd": "./io-ts/dist/io-ts.umd.js",
+        "types": "./io-ts/dist/index.d.ts",
+        "import": "./io-ts/dist/io-ts.mjs",
+        "require": "./io-ts/dist/io-ts.js"
+      },
+      "./arktype": {
+        "umd": "./arktype/dist/arktype.umd.js",
+        "types": "./arktype/dist/index.d.ts",
+        "import": "./arktype/dist/arktype.mjs",
+        "require": "./arktype/dist/arktype.js"
+      },
+      "./typebox": {
+        "umd": "./typebox/dist/typebox.umd.js",
+        "types": "./typebox/dist/index.d.ts",
+        "import": "./typebox/dist/typebox.mjs",
+        "require": "./typebox/dist/typebox.js"
+      },
+      "./valibot": {
+        "umd": "./valibot/dist/valibot.umd.js",
+        "types": "./valibot/dist/index.d.ts",
+        "import": "./valibot/dist/valibot.mjs",
+        "require": "./valibot/dist/valibot.js"
+      },
+      "./typanion": {
+        "umd": "./typanion/dist/typanion.umd.js",
+        "types": "./typanion/dist/index.d.ts",
+        "import": "./typanion/dist/typanion.mjs",
+        "require": "./typanion/dist/typanion.js"
+      },
+      "./effect-ts": {
+        "umd": "./effect-ts/dist/effect-ts.umd.js",
+        "types": "./effect-ts/dist/index.d.ts",
+        "import": "./effect-ts/dist/effect-ts.mjs",
+        "require": "./effect-ts/dist/effect-ts.js"
+      },
+      "./typeschema": {
+        "umd": "./typeschema/dist/typeschema.umd.js",
+        "types": "./typeschema/dist/index.d.ts",
+        "import": "./typeschema/dist/typeschema.mjs",
+        "require": "./typeschema/dist/typeschema.js"
+      },
+      "./superstruct": {
+        "umd": "./superstruct/dist/superstruct.umd.js",
+        "types": "./superstruct/dist/index.d.ts",
+        "import": "./superstruct/dist/superstruct.mjs",
+        "require": "./superstruct/dist/superstruct.js"
+      },
+      "./package.json": "./package.json",
+      "./ata-validator": {
+        "umd": "./ata-validator/dist/ata-validator.umd.js",
+        "types": "./ata-validator/dist/index.d.ts",
+        "import": "./ata-validator/dist/ata-validator.mjs",
+        "require": "./ata-validator/dist/ata-validator.js"
+      },
+      "./computed-types": {
+        "umd": "./computed-types/dist/computed-types.umd.js",
+        "types": "./computed-types/dist/index.d.ts",
+        "import": "./computed-types/dist/computed-types.mjs",
+        "require": "./computed-types/dist/computed-types.js"
+      },
+      "./class-validator": {
+        "umd": "./class-validator/dist/class-validator.umd.js",
+        "types": "./class-validator/dist/index.d.ts",
+        "import": "./class-validator/dist/class-validator.mjs",
+        "require": "./class-validator/dist/class-validator.js"
+      },
+      "./standard-schema": {
+        "umd": "./standard-schema/dist/standard-schema.umd.js",
+        "types": "./standard-schema/dist/index.d.ts",
+        "import": "./standard-schema/dist/standard-schema.mjs",
+        "require": "./standard-schema/dist/standard-schema.js"
+      },
+      "./fluentvalidation-ts": {
+        "umd": "./fluentvalidation-ts/dist/fluentvalidation-ts.umd.js",
+        "types": "./fluentvalidation-ts/dist/index.d.ts",
+        "import": "./fluentvalidation-ts/dist/fluentvalidation-ts.mjs",
+        "require": "./fluentvalidation-ts/dist/fluentvalidation-ts.js"
+      }
+    },
+    "license": "MIT",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

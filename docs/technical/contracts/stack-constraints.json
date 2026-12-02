@@ -1,0 +1,74 @@
+{
+  "schema_version": "anygrok.tech-stack.v1",
+  "document_version": "draft v0.3",
+  "status": "design_target_not_installed",
+  "runtime": {
+    "node": "24 LTS",
+    "package_manager": "pnpm 10",
+    "language": "TypeScript 5.9 strict"
+  },
+  "frontend": {
+    "react": "19",
+    "vite": "7",
+    "router": "React Router 7",
+    "server_state": "TanStack Query 5",
+    "style": "Tailwind CSS 4",
+    "primitives": "Radix primitives (per-package pin at bootstrap)",
+    "forms": "React Hook Form 7",
+    "schema": "Zod 4"
+  },
+  "backend": {
+    "framework": "NestJS 11",
+    "http": "Fastify 5",
+    "orm": "Prisma 6",
+    "database": "PostgreSQL 17",
+    "cache": "Redis 7.4",
+    "jobs": "BullMQ 5",
+    "money": "decimal.js 10",
+    "native_json": "lossless-json 4",
+    "http_client": "Node built-in fetch/Undici",
+    "jwt": "jose 6",
+    "webauthn": "@simplewebauthn/server and browser 13"
+  },
+  "edge": {
+    "server": "Caddy 2",
+    "model_routing": "explicit method/path allowlist; native API key; no automatic POST retries"
+  },
+  "testing": {
+    "unit": "Vitest 3",
+    "mocks": "MSW 2",
+    "properties": "fast-check 4",
+    "e2e": "Playwright 1"
+  },
+  "observability": {
+    "logs": "Pino",
+    "traces": "OpenTelemetry SDK",
+    "metrics": "Prometheus format",
+    "pinning": "lock exact compatible dependency versions at bootstrap; no latest"
+  },
+  "native_kernel": {
+    "repository": "https://github.com/Wei-Shaw/sub2api",
+    "source_evidence_revision": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+    "source_revision_is_release_identity": false,
+    "modification_policy": "unmodified upstream release; HTTP-only; no fork/schema changes/DB read-write/CDC/hook/native outbox",
+    "public_exposure": "AnyGrok model proxy only; native UI/auth/admin/JWT remain private"
+  },
+  "dependency_lock": {
+    "policy": "select maintained secure patches within approved lines; pin all exact versions in packageManager/engines/pnpm-lock; verify plugin and Node24 compatibility before development acceptance",
+    "automatic_dependency_latest": false
+  },
+  "environment": {
+    "local_development": "native Windows or approved managed dependencies; no local Docker/WSL/virtualization",
+    "production_design": "native Linux processes + systemd; no deployment performed"
+  },
+  "business_configuration": {
+    "currency": "TBD_APPROVAL_REQUIRED",
+    "payment_provider": "TBD_MOCK_DEFAULT",
+    "payout_provider": "TBD_MOCK_DEFAULT",
+    "sharing_ratio": "TBD_APPROVAL_REQUIRED",
+    "auto_financial_post": false,
+    "auto_earning_release": false,
+    "bonus_mixed_sources": false
+  },
+  "runtime_tests": "NOT_RUN"
+}

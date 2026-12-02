@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": "anygrok.dependency-triage.v1",
+  "triagedAt": "2026-12-02T22:16:16.863Z",
+  "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+  "sourceReview": "2026-12-02T22:08:51.733Z",
+  "decision": "OPEN_HUMAN_REVIEW_REQUIRED_NOT_SECURITY_APPROVED",
+  "exploitability": "Not executed or established in this repository. Remote advisory prose and PoCs were read as untrusted data, never executed.",
+  "findings": [
+    {
+      "advisoryId": "GHSA-82fw-gwwq-j7x9",
+      "aliases": [
+        "CVE-2026-84373"
+      ],
+      "packageId": "@vitest/mocker@3.2.7",
+      "name": "@vitest/mocker",
+      "version": "3.2.7",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+      "withdrawn": null,
+      "published": "2026-09-08T20:46:45Z",
+      "modified": "2026-09-08T21:00:07.248611070Z",
+      "affectedVersion": "3.2.7",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "@vitest/mocker",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40vitest/mocker"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "2.1.0"
+                },
+                {
+                  "fixed": "4.1.11"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/09/GHSA-82fw-gwwq-j7x9/GHSA-82fw-gwwq-j7x9.json"
+          }
+        },
+        {
+          "package": {
+            "name": "@vitest/mocker",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40vitest/mocker"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.0.0-rc.2"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/09/GHSA-82fw-gwwq-j7x9/GHSA-82fw-gwwq-j7x9.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "4.1.11",
+        "5.0.0-rc.2"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-82fw-gwwq-j7x9",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/security/advisories/GHSA-82fw-gwwq-j7x9"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84373"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/pull/10972"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/pull/10974"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/51edf2b072902aec6d30c90ebaafd8f121c6f9d8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/8ff9b9a9efca7c6cfd5243569440de8d7a33aec4"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/fe5a11d3ceac5ec10d6d7d21a46d4caca132c48f"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/vitest-dev/vitest"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/releases/tag/v4.1.11"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.0.0-rc.2"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd.json",
+        "sha256": "fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd"
+      },
+      "queryEvidence": {
+        "file": "evidence/0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c.json",
+        "sha256": "0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_DEVELOPMENT_SERVER_EXPOSURE",
+        "conditions": "Reachable dev-server WebSocket and public mockerPlugin/interceptorPlugin redirect registration bypass the file-serving boundary. Advisory distinguishes token-authenticated Vitest browser RPC from unauthenticated standalone plugin exports.",
+        "action": "Check whether the public plugins are used and whether a dev server is network/proxy exposed. Keep untrusted clients away from dev ports; review a supported Vitest major migration, not a mass upgrade."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "vitest@3.2.7",
+        "@vitest/mocker@3.2.7"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-qxg6-89mg-rqv8",
+      "aliases": [
+        "CVE-2026-112949"
+      ],
+      "packageId": "@vitest/mocker@3.2.7",
+      "name": "@vitest/mocker",
+      "version": "3.2.7",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "Vitest: Code injection via unauthenticated manual mock registration",
+      "withdrawn": null,
+      "published": "2026-10-21T19:54:26Z",
+      "modified": "2026-10-21T20:01:39.911013327Z",
+      "affectedVersion": "3.2.7",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "@vitest/mocker",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40vitest/mocker"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "2.1.0-beta.7"
+                },
+                {
+                  "fixed": "4.1.12"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-qxg6-89mg-rqv8/GHSA-qxg6-89mg-rqv8.json"
+          }
+        },
+        {
+          "package": {
+            "name": "@vitest/mocker",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40vitest/mocker"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.0.3"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-qxg6-89mg-rqv8/GHSA-qxg6-89mg-rqv8.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "4.1.12",
+        "5.0.3"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-qxg6-89mg-rqv8",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/security/advisories/GHSA-qxg6-89mg-rqv8"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112949"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/15cc006aa9f8683dc5f7e895d011fa7dc751ce35"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/b825313243dc55757e8d7c0f9e7a792135e13473"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/vitest-dev/vitest"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/releases/tag/v4.1.12"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.0.3"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/3202a90864244b2d8a8bf468d2a5c2c6f298b0148c517c9f2d0af5f99f08b441.json",
+        "sha256": "3202a90864244b2d8a8bf468d2a5c2c6f298b0148c517c9f2d0af5f99f08b441"
+      },
+      "queryEvidence": {
+        "file": "evidence/0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c.json",
+        "sha256": "0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_DEVELOPMENT_SERVER_EXPOSURE",
+        "conditions": "Reachable unauthenticated standalone mocker/interceptor registration interpolates a manual-mock URL into browser module code. Advisory says Node runs do not register these handlers and build/preview do not run configureServer.",
+        "action": "Review plugin registration and reachable dev-server origin. Treat this separately from the redirect fix; assess supported parent-tool versions with both corrections."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "vitest@3.2.7",
+        "@vitest/mocker@3.2.7"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-ggr8-5vv4-36mx",
+      "aliases": [
+        "CVE-2026-40345"
+      ],
+      "packageId": "deepmerge-ts@7.1.5",
+      "name": "deepmerge-ts",
+      "version": "7.1.5",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "HIGH",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "DeepmergeTS has stack exhaustion when merging recursive object graphs",
+      "withdrawn": null,
+      "published": "2026-08-17T13:32:13Z",
+      "modified": "2026-09-10T03:51:14.089937520Z",
+      "affectedVersion": "7.1.5",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "deepmerge-ts",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/deepmerge-ts"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "8.0.0"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/08/GHSA-ggr8-5vv4-36mx/GHSA-ggr8-5vv4-36mx.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "8.0.0"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-ggr8-5vv4-36mx",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/RebeccaStevens/deepmerge-ts/security/advisories/GHSA-ggr8-5vv4-36mx"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/RebeccaStevens/deepmerge-ts"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/RebeccaStevens/deepmerge-ts/releases/tag/v8.0.0"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/1745ac70d68f9af9505ecd4973efe87e00c584cee00fb99c3e39365087e46d37.json",
+        "sha256": "1745ac70d68f9af9505ecd4973efe87e00c584cee00fb99c3e39365087e46d37"
+      },
+      "queryEvidence": {
+        "file": "evidence/0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c.json",
+        "sha256": "0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_RECURSIVE_CONFIG_BOUNDARY",
+        "conditions": "Two merged object graphs contain matching recursive self-references. The advisory explicitly says plain JSON alone does not create this condition.",
+        "action": "Trace Prisma configuration/plugin merge inputs for cyclic attacker-controlled graphs. Review deepmerge-ts8/Prisma compatibility before any controlled lock change."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": "packages/db",
+          "kind": "devDependencies"
+        },
+        "prisma@6.19.3",
+        "@prisma/config@6.19.3",
+        "deepmerge-ts@7.1.5"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-7589-6fvf-x4pw",
+      "aliases": [
+        "CVE-2026-121707"
+      ],
+      "packageId": "effect@3.21.0",
+      "name": "effect",
+      "version": "3.21.0",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "HIGH",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "Effect: ReDoS in Schema.TemplateLiteral compiled regex",
+      "withdrawn": null,
+      "published": "2026-11-19T20:51:01Z",
+      "modified": "2026-11-19T21:00:03.957083566Z",
+      "affectedVersion": "3.21.0",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "effect",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/effect"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.22.1"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "last_known_affected_version_range": "<= 3.22.0",
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/11/GHSA-7589-6fvf-x4pw/GHSA-7589-6fvf-x4pw.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "3.22.1"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-7589-6fvf-x4pw",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/Effect-TS/effect/security/advisories/GHSA-7589-6fvf-x4pw"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121707"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/Effect-TS/effect/pull/6761"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/Effect-TS/effect/commit/3cc3c6e1a64cbdc360e9d28e44f3ec3ce0ece6e3"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/Effect-TS/effect"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/Effect-TS/effect/releases/tag/effect@3.22.1"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/2876dabef3639c33dc583e7bf8255a740219da82a52ffab10a6b06c64fc00992.json",
+        "sha256": "2876dabef3639c33dc583e7bf8255a740219da82a52ffab10a6b06c64fc00992"
+      },
+      "queryEvidence": {
+        "file": "evidence/0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c.json",
+        "sha256": "0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_SCHEMA_INPUT_BOUNDARY",
+        "conditions": "Untrusted strings reach Effect Schema.TemplateLiteral with multiple Schema.String spans. Advisory recommends an input-side length check; an output-side pipe filter runs too late.",
+        "action": "Review actual resolver/Effect schema usage and body limits. Candidate fix3.22.1 requires owner compatibility review; no update applied."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "@hookform/resolvers@5.9.2",
+        "effect@3.21.0"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-3g3m-2fjr-6pw4",
+      "aliases": [
+        "CVE-2026-118773"
+      ],
+      "packageId": "glob@10.5.0",
+      "name": "glob",
+      "version": "10.5.0",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+      "withdrawn": null,
+      "published": "2026-10-30T23:09:11Z",
+      "modified": "2026-11-30T16:00:17.656153820Z",
+      "affectedVersion": "10.5.0",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "glob",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/glob"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "14.0.0"
+                },
+                {
+                  "fixed": "14.0.2"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "last_known_affected_version_range": "<= 14.0.1",
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-3g3m-2fjr-6pw4/GHSA-3g3m-2fjr-6pw4.json"
+          }
+        },
+        {
+          "package": {
+            "name": "glob",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/glob"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "9.0.0"
+                },
+                {
+                  "fixed": "13.0.7"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-3g3m-2fjr-6pw4/GHSA-3g3m-2fjr-6pw4.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "14.0.2",
+        "13.0.7"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-3g3m-2fjr-6pw4",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/node-glob/security/advisories/GHSA-3g3m-2fjr-6pw4"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118773"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/node-glob/issues/664"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/node-glob/commit/4682e8c9babee1b385202ede36389634e12076d7"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/node-glob/commit/d94a8c8d0a89b89436d9612ebea6f9995104e05e"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/isaacs/node-glob"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/node-glob/releases/tag/v14.0.2"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/e15c49539d8a7db51551ff1262ca470fef1125b9c742384560182ed4aee8c9c2.json",
+        "sha256": "e15c49539d8a7db51551ff1262ca470fef1125b9c742384560182ed4aee8c9c2"
+      },
+      "queryEvidence": {
+        "file": "evidence/6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94.json",
+        "sha256": "6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_GLOB_INPUT_BOUNDARY",
+        "conditions": "Attacker-influenced glob patterns/directory trees and reliance on AbortSignal cancellation permit background traversal after rejection. Reported impact is availability, not established data disclosure.",
+        "action": "Review traversal input/control and external execution budgets. Candidate supported glob13/14 fixes are major changes from the pin10; parent tooling needs compatibility review."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "@vitest/coverage-v8@3.2.7",
+        "test-exclude@7.0.2",
+        "glob@10.5.0"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "packageId": "minimatch@10.2.6",
+      "name": "minimatch",
+      "version": "10.2.6",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+      "withdrawn": null,
+      "published": "2026-12-01T18:06:47Z",
+      "modified": "2026-12-01T18:15:04.042668500Z",
+      "affectedVersion": "10.2.6",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "minimatch",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/minimatch"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.4.0"
+                },
+                {
+                  "fixed": "11.0.8"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "last_known_affected_version_range": "<= 11.0.7",
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/12/GHSA-c859-jr93-m5j4/GHSA-c859-jr93-m5j4.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "11.0.8"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/security/advisories/GHSA-c859-jr93-m5j4"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140006"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/784603e09641970d2ba2caf8c73a95d1015cc67d"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/isaacs/minimatch"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402.json",
+        "sha256": "a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402"
+      },
+      "queryEvidence": {
+        "file": "evidence/6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94.json",
+        "sha256": "6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_MATCH_POLICY_BOUNDARY",
+        "conditions": "minimatch.escape output used as a literal allow/deny/ignore boundary can widen or empty matches for leading !/# or brace/backslash cases, with Windows-specific options also described.",
+        "action": "Review whether untrusted literals become authorization/exclusion patterns. Parent-tool migration to minimatch11 may change pattern semantics; verify compatibility rather than overriding blindly."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "@vitest/coverage-v8@3.2.7",
+        "test-exclude@7.0.2",
+        "minimatch@10.2.6"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-g3hv-75wg-m249",
+      "aliases": [
+        "CVE-2026-118764"
+      ],
+      "packageId": "minimatch@10.2.6",
+      "name": "minimatch",
+      "version": "10.2.6",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "minimatch has potential denial of service via globparts amplification",
+      "withdrawn": null,
+      "published": "2026-10-30T23:09:55Z",
+      "modified": "2026-11-04T17:01:25.850114200Z",
+      "affectedVersion": "10.2.6",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "minimatch",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/minimatch"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "11.0.1"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-g3hv-75wg-m249/GHSA-g3hv-75wg-m249.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "11.0.1"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-g3hv-75wg-m249",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/security/advisories/GHSA-g3hv-75wg-m249"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118764"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/297b6c1a01f2410b3ba1ebed14ba222d0c3c1033"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/77a0f5c4b80bdc641c3c930a1d9edf5ad2db57f8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/fd0b3ab9cbc5bf1aff1c99f1f46e413c2b3340da"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/isaacs/minimatch"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/releases/tag/v11.0.1"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b.json",
+        "sha256": "d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b"
+      },
+      "queryEvidence": {
+        "file": "evidence/6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94.json",
+        "sha256": "6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_GLOB_INPUT_BOUNDARY",
+        "conditions": "Attacker-controlled patterns and minimatch optimizationLevel >=2 trigger globparts amplification and quadratic preprocessing.",
+        "action": "Review actual optimizationLevel and attacker pattern control in coverage/file tools; candidate11.0.1 is not a same-major fix for the pinned9/10."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "@vitest/coverage-v8@3.2.7",
+        "test-exclude@7.0.2",
+        "minimatch@10.2.6"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "packageId": "minimatch@9.0.9",
+      "name": "minimatch",
+      "version": "9.0.9",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+      "withdrawn": null,
+      "published": "2026-12-01T18:06:47Z",
+      "modified": "2026-12-01T18:15:04.042668500Z",
+      "affectedVersion": "9.0.9",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "minimatch",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/minimatch"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.4.0"
+                },
+                {
+                  "fixed": "11.0.8"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "last_known_affected_version_range": "<= 11.0.7",
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/12/GHSA-c859-jr93-m5j4/GHSA-c859-jr93-m5j4.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "11.0.8"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/security/advisories/GHSA-c859-jr93-m5j4"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140006"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/784603e09641970d2ba2caf8c73a95d1015cc67d"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/isaacs/minimatch"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402.json",
+        "sha256": "a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402"
+      },
+      "queryEvidence": {
+        "file": "evidence/6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94.json",
+        "sha256": "6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_MATCH_POLICY_BOUNDARY",
+        "conditions": "minimatch.escape output used as a literal allow/deny/ignore boundary can widen or empty matches for leading !/# or brace/backslash cases, with Windows-specific options also described.",
+        "action": "Review whether untrusted literals become authorization/exclusion patterns. Parent-tool migration to minimatch11 may change pattern semantics; verify compatibility rather than overriding blindly."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "@vitest/coverage-v8@3.2.7",
+        "test-exclude@7.0.2",
+        "glob@10.5.0",
+        "minimatch@9.0.9"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-g3hv-75wg-m249",
+      "aliases": [
+        "CVE-2026-118764"
+      ],
+      "packageId": "minimatch@9.0.9",
+      "name": "minimatch",
+      "version": "9.0.9",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "minimatch has potential denial of service via globparts amplification",
+      "withdrawn": null,
+      "published": "2026-10-30T23:09:55Z",
+      "modified": "2026-11-04T17:01:25.850114200Z",
+      "affectedVersion": "9.0.9",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "minimatch",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/minimatch"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "11.0.1"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-g3hv-75wg-m249/GHSA-g3hv-75wg-m249.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "11.0.1"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-g3hv-75wg-m249",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/security/advisories/GHSA-g3hv-75wg-m249"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118764"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/297b6c1a01f2410b3ba1ebed14ba222d0c3c1033"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/77a0f5c4b80bdc641c3c930a1d9edf5ad2db57f8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/commit/fd0b3ab9cbc5bf1aff1c99f1f46e413c2b3340da"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/isaacs/minimatch"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/isaacs/minimatch/releases/tag/v11.0.1"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b.json",
+        "sha256": "d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b"
+      },
+      "queryEvidence": {
+        "file": "evidence/6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94.json",
+        "sha256": "6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_GLOB_INPUT_BOUNDARY",
+        "conditions": "Attacker-controlled patterns and minimatch optimizationLevel >=2 trigger globparts amplification and quadratic preprocessing.",
+        "action": "Review actual optimizationLevel and attacker pattern control in coverage/file tools; candidate11.0.1 is not a same-major fix for the pinned9/10."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "@vitest/coverage-v8@3.2.7",
+        "test-exclude@7.0.2",
+        "glob@10.5.0",
+        "minimatch@9.0.9"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-5gmw-xhrv-c9v3",
+      "aliases": [
+        "CVE-2026-104848"
+      ],
+      "packageId": "tinypool@1.1.1",
+      "name": "tinypool",
+      "version": "1.1.1",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "CRITICAL",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+      "withdrawn": null,
+      "published": "2026-10-05T22:50:01Z",
+      "modified": "2026-10-05T23:00:04.259458991Z",
+      "affectedVersion": "1.1.1",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "tinypool",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/tinypool"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.1.1"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "last_known_affected_version_range": "<= 2.1.0",
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-5gmw-xhrv-c9v3/GHSA-5gmw-xhrv-c9v3.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "2.1.1"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-5gmw-xhrv-c9v3",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/security/advisories/GHSA-5gmw-xhrv-c9v3"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104848"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/pull/134"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/commit/24df4e730e7d0857a6d226c9b58f8924227404fd"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/tinylibs/tinypool"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/releases/tag/v2.1.1"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/6123f1402f7bfc341a6c129225a7f2c1004a1f1e2debddb77c5a4152b3187a08.json",
+        "sha256": "6123f1402f7bfc341a6c129225a7f2c1004a1f1e2debddb77c5a4152b3187a08"
+      },
+      "queryEvidence": {
+        "file": "evidence/d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1.json",
+        "sha256": "d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P1_REVIEW_BUILD_TEST_BOUNDARY",
+        "conditions": "A separate prototype-pollution primitive influences inherited worker options execArgv/env. The advisory describes a gadget, not a demonstrated pollution source in this repository.",
+        "action": "Review untrusted test/code/config execution and inherited worker options; assess compatible supported parent-tool migration. Do not claim arbitrary remote RCE from lock presence alone."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "vitest@3.2.7",
+        "tinypool@1.1.1"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-85c8-ppgw-ccpr",
+      "aliases": [
+        "CVE-2026-104849"
+      ],
+      "packageId": "tinypool@1.1.1",
+      "name": "tinypool",
+      "version": "1.1.1",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "CRITICAL",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "dependencyRelation": "TRANSITIVE",
+      "directScopes": [],
+      "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+      "withdrawn": null,
+      "published": "2026-10-05T22:49:52Z",
+      "modified": "2026-10-05T23:00:05.324545780Z",
+      "affectedVersion": "1.1.1",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "tinypool",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/tinypool"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.1.2"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-85c8-ppgw-ccpr/GHSA-85c8-ppgw-ccpr.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "2.1.2"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-85c8-ppgw-ccpr",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/security/advisories/GHSA-85c8-ppgw-ccpr"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104849"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/pull/135"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/commit/f41411a3e23324c674f35a19a3240f7a7c40ffbf"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/tinylibs/tinypool"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/tinylibs/tinypool/releases/tag/v2.1.2"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/63f4fbb8c41333a44e4865b395d6b2ce228b0bc9ea6fac84e8883ace96581f3c.json",
+        "sha256": "63f4fbb8c41333a44e4865b395d6b2ce228b0bc9ea6fac84e8883ace96581f3c"
+      },
+      "queryEvidence": {
+        "file": "evidence/d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1.json",
+        "sha256": "d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P1_REVIEW_BUILD_TEST_BOUNDARY",
+        "conditions": "A separate Object.prototype.filename pollution source plus a caller-supplied pool.run(task, options) object lacking its own filename. Advisory explicitly excludes pool.run(task) without a second argument.",
+        "action": "Review actual Vitest/tinypool call options and pollution sources, then parent-tool compatibility. Do not auto-override tinypool across major versions."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "vitest@3.2.7",
+        "tinypool@1.1.1"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    },
+    {
+      "advisoryId": "GHSA-82fw-gwwq-j7x9",
+      "aliases": [
+        "CVE-2026-84373"
+      ],
+      "packageId": "vitest@3.2.7",
+      "name": "vitest",
+      "version": "3.2.7",
+      "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+      "severity": "MODERATE",
+      "severityEvidence": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "dependencyRelation": "DIRECT",
+      "directScopes": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        }
+      ],
+      "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+      "withdrawn": null,
+      "published": "2026-09-08T20:46:45Z",
+      "modified": "2026-09-08T21:00:07.248611070Z",
+      "affectedVersion": "3.2.7",
+      "matchBasis": "OSV exact ecosystem/name/version query; not independent semver evaluation or runtime exploitability validation",
+      "affected": [
+        {
+          "package": {
+            "name": "vitest",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/vitest"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "2.1.0"
+                },
+                {
+                  "fixed": "4.1.11"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/09/GHSA-82fw-gwwq-j7x9/GHSA-82fw-gwwq-j7x9.json"
+          }
+        },
+        {
+          "package": {
+            "name": "vitest",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/vitest"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.0.0-rc.2"
+                }
+              ]
+            }
+          ],
+          "versions": [],
+          "databaseSpecific": {
+            "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/09/GHSA-82fw-gwwq-j7x9/GHSA-82fw-gwwq-j7x9.json"
+          }
+        }
+      ],
+      "sourceDeclaredFixVersions": [
+        "4.1.11",
+        "5.0.0-rc.2"
+      ],
+      "fixCaveat": "Branch-specific source-declared fixes only; no mass upgrade, update, audit fix or compatibility approval performed.",
+      "sourceUrl": "https://osv.dev/vulnerability/GHSA-82fw-gwwq-j7x9",
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/security/advisories/GHSA-82fw-gwwq-j7x9"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84373"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/pull/10972"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/pull/10974"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/51edf2b072902aec6d30c90ebaafd8f121c6f9d8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/8ff9b9a9efca7c6cfd5243569440de8d7a33aec4"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/commit/fe5a11d3ceac5ec10d6d7d21a46d4caca132c48f"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/vitest-dev/vitest"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/releases/tag/v4.1.11"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.0.0-rc.2"
+        }
+      ],
+      "advisoryEvidence": {
+        "file": "evidence/fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd.json",
+        "sha256": "fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd"
+      },
+      "queryEvidence": {
+        "file": "evidence/d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1.json",
+        "sha256": "d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1"
+      },
+      "triage": {
+        "status": "OPEN_HUMAN_REVIEW_REQUIRED",
+        "owner": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null
+      },
+      "review": {
+        "priority": "P2_REVIEW_DEVELOPMENT_SERVER_EXPOSURE",
+        "conditions": "Reachable dev-server WebSocket and public mockerPlugin/interceptorPlugin redirect registration bypass the file-serving boundary. Advisory distinguishes token-authenticated Vitest browser RPC from unauthenticated standalone plugin exports.",
+        "action": "Check whether the public plugins are used and whether a dev server is network/proxy exposed. Keep untrusted clients away from dev ports; review a supported Vitest major migration, not a mass upgrade."
+      },
+      "exampleActualLockPath": [
+        {
+          "importer": ".",
+          "kind": "devDependencies"
+        },
+        "vitest@3.2.7"
+      ],
+      "approval": {
+        "owner": null,
+        "licenseApproval": null,
+        "riskAcceptance": null,
+        "exceptionExpiry": null,
+        "upgradeApproval": null
+      }
+    }
+  ],
+  "license": {
+    "declarations": 533,
+    "unknownDeclarations": [],
+    "approval": "HUMAN_EXTERNAL_APPROVAL_REQUIRED_NOT_GRANTED",
+    "inventory": "license-declarations.json"
+  },
+  "remoteCi": {
+    "status": "NOT_CONFIGURED",
+    "evidence": "remote-ci.json",
+    "reason": "git rev-parse --verify HEAD exit128; git remote exit0 and zero names; repository unborn and no remote configured."
+  },
+  "limits": [
+    "Severity and source-declared fixes are advisory-database facts, not proof of local reachability or compatibility.",
+    "All 533 exact lock pins were queried. No version changes, audit fix, installs, native database, build/dist, remote write or CI action occurred.",
+    "Lock-graph aliases string-width-cjs/strip-ansi-cjs/wrap-ansi-cjs remain explicitly unresolved; the separately captured actual pnpm installed graph is available."
+  ]
+}

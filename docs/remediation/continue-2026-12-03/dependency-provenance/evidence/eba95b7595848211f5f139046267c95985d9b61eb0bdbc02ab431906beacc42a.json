@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:42.829Z",
+  "sourceUrl": "https://registry.npmjs.org/split2/4.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:43 GMT",
+  "responseSha256": "113447596ab7b00cc2fb5dde52ffb6c1832da1bd069f2f1077c8d2eaa5e5eda6",
+  "responseBytes": 2865,
+  "lockIdentity": {
+    "id": "split2@4.2.0",
+    "name": "split2",
+    "version": "4.2.0",
+    "integrity": "sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "split2",
+    "version": "4.2.0",
+    "dist": {
+      "integrity": "sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==",
+      "tarball": "https://registry.npmjs.org/split2/-/split2-4.2.0.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/mcollina/split2.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

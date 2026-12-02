@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:32.314Z",
+  "sourceUrl": "https://registry.npmjs.org/flatted/3.5.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:33 GMT",
+  "responseSha256": "3209baf12f642690f3529a7984d61464e17bb1106ad8aaf3876a4c995c0213b7",
+  "responseBytes": 3082,
+  "lockIdentity": {
+    "id": "flatted@3.5.1",
+    "name": "flatted",
+    "version": "3.5.1",
+    "integrity": "sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "flatted",
+    "version": "3.5.1",
+    "dist": {
+      "integrity": "sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==",
+      "tarball": "https://registry.npmjs.org/flatted/-/flatted-3.5.1.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/WebReflection/flatted.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:25.217Z",
+  "sourceUrl": "https://registry.npmjs.org/citty/0.2.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:26 GMT",
+  "responseSha256": "b555f682af4651c5199e982acc1fb05c9b2b7dd6164354414a5a60265b967ba3",
+  "responseBytes": 1919,
+  "lockIdentity": {
+    "id": "citty@0.2.2",
+    "name": "citty",
+    "version": "0.2.2",
+    "integrity": "sha512-+6vJA3L98yv+IdfKGZHBNiGW5KHn22e/JwID0Strsz8h4S/csAu/OuICwxrg44k5MRiZHWIo8XXuJgQTriRP4w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "citty",
+    "version": "0.2.2",
+    "dist": {
+      "integrity": "sha512-+6vJA3L98yv+IdfKGZHBNiGW5KHn22e/JwID0Strsz8h4S/csAu/OuICwxrg44k5MRiZHWIo8XXuJgQTriRP4w==",
+      "tarball": "https://registry.npmjs.org/citty/-/citty-0.2.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/citty.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:02.315Z",
+  "sourceUrl": "https://registry.npmjs.org/%40playwright%2Ftest/1.65.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:03 GMT",
+  "responseSha256": "05e3793c166696acc443816eedf8686350cd6d7b6e0f0c4715c815636b5b835c",
+  "responseBytes": 2266,
+  "lockIdentity": {
+    "id": "@playwright/test@1.65.2",
+    "name": "@playwright/test",
+    "version": "1.65.2",
+    "integrity": "sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@playwright/test",
+    "version": "1.65.2",
+    "dist": {
+      "integrity": "sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==",
+      "tarball": "https://registry.npmjs.org/@playwright/test/-/test-1.65.2.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/microsoft/playwright.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,20 @@
+# 源码发布验证记录
+
+[English](<verification.en.md>) · [变更记录](<CHANGELOG.md>) · [媒体来源](<../media/README.md>)
+
+## 本地实际执行
+
+- 原生Node24.21.0 / pnpm10.34.9 / TypeScript5.9.3 / Vitest4.1.12。
+- TypeScript全仓服务构建exit0；APP、Admin、官网Vite构建exit0。Rollup对第三方注释给出非阻断警告，未更改其代码。
+- 实际ESLint检查478个文件，0错误、0警告；保留boundary539文件与AST464文件检查。
+- README/指南684个本地链接检查无缺失。精确提交成员文本秘密扫描无未处理命中；二进制媒体登记哈希并人工核对，不伪称文本扫描检查像素。
+- 实际浏览器中APP、Admin、开发者页面已操作、截图、录屏；重启后审计页面返回200。无真实上游、IdP、支付、银行或资金。
+- 最终核心回归2468项：2465通过、1项20秒HTTP测试超时、2项PG跳过；该HTTP文件随后单独复验3/3通过。加密秘密存储28/28通过；创建/交付50场景组合覆盖为48项完成后600秒总预算退出加剩余2项单独通过，不声明单次50项全通过。
+- 固定源码核心回归与两组Windows实盘测试分别留存，结果见[最终核心报告](<../remediation/continue-2026-12-03/publication-core-final.json>)、[秘密存储报告](<../remediation/continue-2026-12-03/publication-secret-store-final.json>)、[Vitest兼容记录](<../remediation/continue-2026-12-03/vitest4-compat.md>)。不得将重叠报告测试数相加为独立需求数。
+- 旧失败报告原样保留，后续定向修复包括：误生成JS掩盖TS源码、旧退款/周结/隔离夹具、Vitest4既有mock再次spy导致递归、实盘测试时长预算及真实审计输出契约。未移除生产证据校验。
+
+## 供应链与未执行项
+
+[当前依赖复核](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>)核对494个精确依赖元数据，并完成494个版本的OSV查询，未返回公告匹配。原533个依赖、12组受影响关系的历史记录保留。扫描结果不等于无漏洞保证或法律批准。
+
+真实PG迁移/权限/并发、Redis故障、X/OIDC、硬件WebAuthn、上游强保证、具名收付渠道、Linux/TLS/egress、备份恢复、许可与人类商业/财务批准仍按具体目标保持NOT_RUN/未批准。源码推送不触发生产部署，不创建正式release/tag。

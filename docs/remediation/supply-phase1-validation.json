@@ -1,0 +1,44 @@
+{
+  "scope": "W29-W38 domain supply first phase; W39 historical attribution guard only",
+  "timestamp": "2026-12-02T16:22:00+08:00",
+  "environment": "local synthetic only; no real resource/payment/credential; no Docker/WSL; dependencies preinstalled",
+  "commands": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run packages/domain/src/supply-lifecycle.test.ts --maxWorkers=1 --minWorkers=1",
+      "jobId": "bash-e442d2b810ee4d6a",
+      "result": {
+        "text": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ packages/domain/src/supply-lifecycle.test.ts (33 tests) 127ms\n\n Test Files  1 passed (1)\n      Tests  33 passed (33)\n   Start at  16:21:51\n   Duration  1.46s (transform 257ms, setup 0ms, collect 789ms, tests 127ms, environment 0ms, prepare 99ms)\n\n",
+        "job": {
+          "id": "bash-e442d2b810ee4d6a",
+          "kind": "bash",
+          "label": "Run frozen phase one supply tests serially",
+          "status": "completed",
+          "detail": "exit code: 0",
+          "startedAt": 1796199710556,
+          "finishedAt": 1796199720149
+        }
+      }
+    },
+    {
+      "command": "node node_modules/typescript/bin/tsc --project packages/domain/tsconfig.json --pretty false --noEmit --incremental false --composite false",
+      "jobId": "bash-46300d559ac3473f",
+      "result": {
+        "text": "",
+        "job": {
+          "id": "bash-46300d559ac3473f",
+          "kind": "bash",
+          "label": "Typecheck frozen supply domain without generating artifacts",
+          "status": "completed",
+          "detail": "exit code: 0",
+          "startedAt": 1796199710584,
+          "finishedAt": 1796199720105
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "PASS means synthetic local source behavior, not external deployment verification",
+    "Earlier combined legacy domain.test.ts run: 18 FORBIDDEN failures under concurrently introduced access-control; root informed; not declared PASS",
+    "No live Grok client, quarantine, paid/privacy, drain, upstream grant revoke/destruction or capacity authority tested"
+  ]
+}

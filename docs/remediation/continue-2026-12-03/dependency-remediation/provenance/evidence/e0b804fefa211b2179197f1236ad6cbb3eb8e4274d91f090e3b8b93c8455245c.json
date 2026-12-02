@@ -1,0 +1,816 @@
+{
+  "schemaVersion": "anygrok.osv-evidence.v1",
+  "fetchedAt": "2026-12-02T22:57:37.403Z",
+  "sourceUrl": "https://api.osv.dev/v1/querybatch",
+  "request": {
+    "queries": [
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/code-frame"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/compat-data"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/core"
+        },
+        "version": "7.29.16"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/generator"
+        },
+        "version": "7.29.16"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-compilation-targets"
+        },
+        "version": "7.29.13"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-globals"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-module-imports"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-module-transforms"
+        },
+        "version": "7.29.16"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-plugin-utils"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-string-parser"
+        },
+        "version": "7.29.15"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-validator-identifier"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helper-validator-option"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/helpers"
+        },
+        "version": "7.29.16"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/parser"
+        },
+        "version": "7.29.15"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/plugin-transform-react-jsx-self"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/plugin-transform-react-jsx-source"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/template"
+        },
+        "version": "7.29.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/traverse"
+        },
+        "version": "7.29.16"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@babel/types"
+        },
+        "version": "7.29.15"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@bcoe/v8-coverage"
+        },
+        "version": "1.0.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@borewit/text-codec"
+        },
+        "version": "0.2.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/aix-ppc64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/android-arm"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/android-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/android-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/darwin-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/darwin-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/freebsd-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/freebsd-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-arm"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-ia32"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-loong64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-mips64el"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-ppc64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-riscv64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-s390x"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/netbsd-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/netbsd-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/openbsd-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/openbsd-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/openharmony-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/sunos-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/win32-arm64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/win32-ia32"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@esbuild/win32-x64"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint-community/eslint-utils"
+        },
+        "version": "4.10.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint-community/regexpp"
+        },
+        "version": "4.12.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/config-array"
+        },
+        "version": "0.21.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/config-helpers"
+        },
+        "version": "0.4.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/core"
+        },
+        "version": "0.17.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/eslintrc"
+        },
+        "version": "3.3.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/js"
+        },
+        "version": "9.39.5"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/object-schema"
+        },
+        "version": "2.1.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@eslint/plugin-kit"
+        },
+        "version": "0.4.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/ajv-compiler"
+        },
+        "version": "4.0.8"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/cookie"
+        },
+        "version": "11.1.5"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/cors"
+        },
+        "version": "11.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/deepmerge"
+        },
+        "version": "3.2.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/error"
+        },
+        "version": "4.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/fast-json-stringify-compiler"
+        },
+        "version": "5.2.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/formbody"
+        },
+        "version": "8.0.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/forwarded"
+        },
+        "version": "3.1.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/helmet"
+        },
+        "version": "13.2.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/merge-json-schemas"
+        },
+        "version": "0.2.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/middie"
+        },
+        "version": "9.3.9"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/proxy-addr"
+        },
+        "version": "5.1.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@fastify/rate-limit"
+        },
+        "version": "10.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@hexagon/base64"
+        },
+        "version": "1.1.28"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@hookform/resolvers"
+        },
+        "version": "5.9.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@humanfs/core"
+        },
+        "version": "0.19.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@humanfs/node"
+        },
+        "version": "0.16.8"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@humanfs/types"
+        },
+        "version": "0.15.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@humanwhocodes/module-importer"
+        },
+        "version": "1.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@humanwhocodes/retry"
+        },
+        "version": "0.4.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@ioredis/commands"
+        },
+        "version": "1.10.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@isaacs/nonrecursive-glob-match"
+        },
+        "version": "1.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@jridgewell/gen-mapping"
+        },
+        "version": "0.3.13"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@jridgewell/remapping"
+        },
+        "version": "2.3.5"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@jridgewell/resolve-uri"
+        },
+        "version": "3.1.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@jridgewell/sourcemap-codec"
+        },
+        "version": "1.6.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@jridgewell/trace-mapping"
+        },
+        "version": "0.3.31"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@levischuck/tiny-cbor"
+        },
+        "version": "0.2.13"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@lukeed/csprng"
+        },
+        "version": "1.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@lukeed/ms"
+        },
+        "version": "2.0.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@msgpackr-extract/msgpackr-extract-darwin-arm64"
+        },
+        "version": "3.0.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@msgpackr-extract/msgpackr-extract-darwin-x64"
+        },
+        "version": "3.0.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@msgpackr-extract/msgpackr-extract-linux-arm"
+        },
+        "version": "3.0.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@msgpackr-extract/msgpackr-extract-linux-arm64"
+        },
+        "version": "3.0.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@msgpackr-extract/msgpackr-extract-linux-x64"
+        },
+        "version": "3.0.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@msgpackr-extract/msgpackr-extract-win32-x64"
+        },
+        "version": "3.0.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@nestjs/common"
+        },
+        "version": "11.2.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@nestjs/core"
+        },
+        "version": "11.2.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@nestjs/platform-fastify"
+        },
+        "version": "11.2.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@peculiar/asn1-android"
+        },
+        "version": "2.11.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@peculiar/asn1-cms"
+        },
+        "version": "2.11.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@peculiar/asn1-csr"
+        },
+        "version": "2.11.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@peculiar/asn1-ecc"
+        },
+        "version": "2.11.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@peculiar/asn1-pfx"
+        },
+        "version": "2.11.1"
+      }
+    ]
+  },
+  "responseDate": "Wed, 02 Dec 2026 22:57:37 GMT",
+  "responseSha256": "944db654f4a1bde30f0266bfad6de1f77f99d4db288b2d45764262cb91b25686",
+  "responseBytes": 313,
+  "response": {
+    "results": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  }
+}

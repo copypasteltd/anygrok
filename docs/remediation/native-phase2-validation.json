@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "scope": "native-key-and-supply-phase2",
+  "tests": {
+    "files": 11,
+    "total": 135,
+    "passed": 135,
+    "failed": 0,
+    "exitCode": 0,
+    "maxWorkers": 1,
+    "minWorkers": 1,
+    "report": "docs/remediation/native-phase2-tests.json"
+  },
+  "typechecks": [
+    {
+      "config": "docs/remediation/native-key-typecheck.json",
+      "exitCode": 0,
+      "emit": false
+    },
+    {
+      "config": "docs/remediation/native-supply-typecheck.json",
+      "exitCode": 0,
+      "emit": false
+    }
+  ],
+  "newTests": {
+    "keySaga": 12,
+    "actualIsolationHttp": 4,
+    "abortExecutor": 3
+  },
+  "actualInjectedHttp": true,
+  "independentChildFixture": true,
+  "networkOutsideTransaction": true,
+  "realNativeCalls": false,
+  "realPaymentCalls": false,
+  "realCredentials": false,
+  "install": false,
+  "docker": false,
+  "wsl": false,
+  "sourceRemediatedGapIds": [
+    "GAP-017",
+    "GAP-018",
+    "GAP-022",
+    "GAP-024",
+    "GAP-200",
+    "GAP-204",
+    "GAP-228",
+    "GAP-156",
+    "GAP-215",
+    "GAP-216"
+  ],
+  "unsupportedByCurrentApprovedProfile": [
+    "native key per-model allowlist",
+    "hard customer-currency key budget",
+    "approved_overlap rotation",
+    "native held account credential destruction",
+    "upstream grant revocation",
+    "inactive native user delegated CRUD where native rejects auth"
+  ],
+  "externalAcceptance": "NOT_RUN",
+  "productionWithoutSignedProfile": "OFF"
+}

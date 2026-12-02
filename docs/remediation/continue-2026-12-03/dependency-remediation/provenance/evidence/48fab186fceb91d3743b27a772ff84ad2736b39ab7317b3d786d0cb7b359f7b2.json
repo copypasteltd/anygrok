@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:47.343Z",
+  "sourceUrl": "https://registry.npmjs.org/%40babel%2Fgenerator/7.29.16",
+  "responseDate": "Wed, 02 Dec 2026 22:52:47 GMT",
+  "responseSha256": "c2d8a7c14af131d255182b9faf261dc52a814938236c5cf8faeed6423b816b93",
+  "responseBytes": 2295,
+  "lockIdentity": {
+    "id": "@babel/generator@7.29.16",
+    "name": "@babel/generator",
+    "version": "7.29.16",
+    "integrity": "sha512-yRtddtrcYdLJt0l70aP7usb2YpMHNXAdAvJW2hXdka5boR4vKMS/F5BTR5sULkbht9xPk/EKzbY2mCczMutZqQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@babel/generator",
+    "version": "7.29.16",
+    "dist": {
+      "integrity": "sha512-yRtddtrcYdLJt0l70aP7usb2YpMHNXAdAvJW2hXdka5boR4vKMS/F5BTR5sULkbht9xPk/EKzbY2mCczMutZqQ==",
+      "tarball": "https://registry.npmjs.org/@babel/generator/-/generator-7.29.16.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/babel/babel.git",
+      "directory": "packages/babel-generator"
+    },
+    "deprecated": null
+  }
+}

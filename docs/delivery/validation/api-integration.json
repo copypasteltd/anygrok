@@ -1,0 +1,18 @@
+{
+  "label": "api-integration",
+  "node": "v24.21.0",
+  "command": [
+    "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "node_modules/vitest/vitest.mjs",
+    "run",
+    "tests/integration",
+    "--maxWorkers=1",
+    "--minWorkers=1",
+    "--reporter=verbose"
+  ],
+  "exitCode": 1,
+  "signal": null,
+  "durationMs": 4711,
+  "passed": false,
+  "scope": "Command result only; see delivery report for live integration boundaries"
+}

@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "diagram_type": "dataflow",
+  "meta": {
+    "title": "充值与收益分账 · 资金证据流 · 拟建 v0.2",
+    "locale": "zh-CN",
+    "output": "docs/diagrams/archify/funds-20261202-042029/anygrok-funds.html",
+    "quality_profile": "showcase"
+  },
+  "stages": [
+    {
+      "label": "事实来源"
+    },
+    {
+      "label": "核验关联"
+    },
+    {
+      "label": "账务归集"
+    },
+    {
+      "label": "受控执行"
+    },
+    {
+      "label": "到账结果"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "payment",
+      "type": "external",
+      "label": "支付渠道",
+      "sublabel": "订单与实收",
+      "stage": 0,
+      "row": 0
+    },
+    {
+      "id": "paycheck",
+      "type": "security",
+      "label": "支付核验",
+      "sublabel": "验签 / 核单",
+      "stage": 1,
+      "row": 0
+    },
+    {
+      "id": "prepaid",
+      "type": "database",
+      "label": "消费资金账",
+      "sublabel": "本金 / 赠金分源",
+      "stage": 2,
+      "row": 0
+    },
+    {
+      "id": "credit",
+      "type": "messagebus",
+      "label": "加额度指令",
+      "sublabel": "稳定幂等键",
+      "stage": 3,
+      "row": 0
+    },
+    {
+      "id": "balance",
+      "type": "backend",
+      "label": "调用余额",
+      "sublabel": "Sub2API 执行",
+      "stage": 4,
+      "row": 0
+    },
+    {
+      "id": "usage",
+      "type": "backend",
+      "label": "内核扣费证据",
+      "sublabel": "用量 / 实际账号",
+      "stage": 0,
+      "row": 2
+    },
+    {
+      "id": "ingest",
+      "type": "security",
+      "label": "用量核验",
+      "sublabel": "去重 / 补拉",
+      "stage": 1,
+      "row": 2
+    },
+    {
+      "id": "earning",
+      "type": "backend",
+      "label": "收益归因",
+      "sublabel": "净实付服务额",
+      "stage": 2,
+      "row": 2
+    },
+    {
+      "id": "weekly",
+      "type": "backend",
+      "label": "周结与保留",
+      "sublabel": "核验 / 风险释放",
+      "stage": 3,
+      "row": 2
+    },
+    {
+      "id": "payout",
+      "type": "external",
+      "label": "提现出款",
+      "sublabel": "占款 / 查原单",
+      "stage": 4,
+      "row": 2
+    },
+    {
+      "id": "snapshot",
+      "type": "database",
+      "label": "请求规则快照",
+      "sublabel": "费率 / 归属 / 协议",
+      "stage": 1,
+      "row": 4
+    }
+  ],
+  "flows": [
+    {
+      "id": "paid-event",
+      "from": "payment",
+      "to": "paycheck",
+      "label": "支付凭证",
+      "variant": "security"
+    },
+    {
+      "id": "confirmed-cash",
+      "from": "paycheck",
+      "to": "prepaid",
+      "label": "确认实收"
+    },
+    {
+      "id": "credit-outbox",
+      "from": "prepaid",
+      "to": "credit",
+      "label": "入额事件",
+      "variant": "dashed"
+    },
+    {
+      "id": "credit-execution",
+      "from": "credit",
+      "to": "balance",
+      "label": "幂等增加",
+      "variant": "dashed"
+    },
+    {
+      "id": "usage-proof",
+      "from": "usage",
+      "to": "ingest",
+      "label": "扣费证据",
+      "variant": "emphasis"
+    },
+    {
+      "id": "verified-usage",
+      "from": "ingest",
+      "to": "earning",
+      "label": "已核实用量",
+      "variant": "emphasis"
+    },
+    {
+      "id": "principal-allocation",
+      "from": "prepaid",
+      "to": "earning",
+      "label": "本金核销"
+    },
+    {
+      "id": "request-policy",
+      "from": "snapshot",
+      "to": "earning",
+      "label": "规则归属",
+      "variant": "security"
+    },
+    {
+      "id": "earning-confirm",
+      "from": "earning",
+      "to": "weekly",
+      "label": "合格收益",
+      "variant": "dashed"
+    },
+    {
+      "id": "available-only",
+      "from": "weekly",
+      "to": "payout",
+      "label": "仅已释放",
+      "variant": "security"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "两条不同的负债链",
+      "items": [
+        "上行为客户充值和调用额度；下行为已履约服务产生的供应商应付。",
+        "资金证据流不等于现金直接转账，所有金额都有币种和来源。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "分润证据必须齐备",
+      "items": [
+        "用量、净实付本金和请求时的费率/归属共同决定收益。",
+        "赠金、自关联消费、平台缓存命中和未决用量不自动产生可提现收益。"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "失败与待核实",
+      "items": [
+        "加款超时查原幂等操作；退款及拒付用关联冲正，不改历史。",
+        "周结不消灭支付风险；提现结果未知时保留占款，禁止新单重付。"
+      ]
+    }
+  ]
+}

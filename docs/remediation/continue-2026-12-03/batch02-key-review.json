@@ -1,0 +1,135 @@
+{
+  "schema_version": "anygrok.bounded-review.v1",
+  "review_id": "batch02-key-review",
+  "reviewer": "review-batch02-key",
+  "date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "status": "complete",
+  "disposition": "no_new_confirmed_strong_findings",
+  "findings": [],
+  "maximum_findings": 2,
+  "method": "read-only source caller-callee trace; no execution",
+  "coverage_not_global_equivalence": true,
+  "source_edits": false,
+  "outputs": [
+    "docs/remediation/continue-2026-12-03/batch02-key-review.md",
+    "docs/remediation/continue-2026-12-03/batch02-key-review.json"
+  ],
+  "coverage": [
+    {
+      "id": "actual_factory_facade",
+      "status": "reviewed",
+      "evidence": [
+        "apps/api/src/native-runtime.ts:43-46",
+        "apps/api/src/native-control.ts:189-206",
+        "apps/worker/src/native-key-create-main.ts:61-84,119-123"
+      ]
+    },
+    {
+      "id": "original_http_rawhash_exact_signed_receipt",
+      "status": "reviewed",
+      "evidence": [
+        "apps/worker/src/native-key-create-executor.ts:184-209,335-356",
+        "apps/api/src/native-key-create-runtime.ts:155-190",
+        "packages/db/src/normalized-source-port.ts:11-15",
+        "apps/api/src/native-key-coordinator.ts:59-72"
+      ]
+    },
+    {
+      "id": "immutable_plan_durable_prepost_fence",
+      "status": "reviewed",
+      "evidence": [
+        "apps/api/src/native-key-coordinator.ts:29-35",
+        "apps/worker/src/native-key-create-executor.ts:239-278,324-333",
+        "packages/sub2api-adapter/src/key-secret-store.ts:360-372"
+      ],
+      "claim": "at most one native create POST per original operation while protected permanent store is retained; not guaranteed successful native creation"
+    },
+    {
+      "id": "signed_receipt_ack_current_registry",
+      "status": "reviewed",
+      "evidence": [
+        "apps/worker/src/native-key-create-executor.ts:292-302,370-414,441-450",
+        "apps/api/src/native-key-create-runtime.ts:187-190,217-223",
+        "apps/worker/src/native-key-create-main.ts:65-78",
+        "packages/db/src/normalized-unit.ts:71"
+      ]
+    },
+    {
+      "id": "secret_metadata_original_s1_rotated_s2",
+      "status": "reviewed",
+      "evidence": [
+        "packages/sub2api-adapter/src/key-secret-store.ts:57-66,352-358",
+        "apps/api/src/auth-service.ts:84-96",
+        "packages/domain/src/session-continuity.ts:3-5",
+        "packages/domain/src/key-delivery.ts:61-75,102-114",
+        "apps/worker/src/native-key-create-executor.ts:393-402"
+      ]
+    },
+    {
+      "id": "consume_lock_fresh_db_registry_recheck",
+      "status": "reviewed",
+      "evidence": [
+        "apps/worker/src/native-key-create-executor.ts:475-522",
+        "packages/sub2api-adapter/src/key-secret-store.ts:405-417",
+        "apps/api/src/key-delivery-coordinator.ts:50-88"
+      ]
+    },
+    {
+      "id": "lost_ack_unknown_no_replay",
+      "status": "reviewed",
+      "evidence": [
+        "apps/api/src/native-key-coordinator.ts:30,72-74",
+        "apps/worker/src/native-key-create-executor.ts:495-503",
+        "apps/api/src/key-delivery-coordinator.ts:53-54,84-102",
+        "packages/domain/src/key-delivery.ts:123-163"
+      ]
+    },
+    {
+      "id": "actual_source_validator_native_mapper_verifier",
+      "status": "reviewed",
+      "evidence": [
+        "packages/db/src/normalized-verifier-service.ts:30-50",
+        "packages/db/src/key-delivery-replay.ts:17-59,72-109",
+        "packages/db/src/native-key-source-validation.ts:13-38",
+        "packages/db/src/normalized-key-mapper.ts:11-21"
+      ]
+    }
+  ],
+  "checked_non_findings": [
+    {
+      "candidate": "Facade reconstructs delivery result without coordinator headers",
+      "disposition": "not_confirmed_actual_http_route_has_global_no_store",
+      "evidence": [
+        "apps/api/src/native-control.ts:205",
+        "apps/api/src/app.ts:48"
+      ]
+    }
+  ],
+  "reported_validation": {
+    "not_rerun_by_reviewer": true,
+    "initial_task_baseline": {
+      "source": 48,
+      "delivery": 26,
+      "caller": 28,
+      "actual_class_integration": "passed per task"
+    },
+    "parent_latest_report": {
+      "source": 50,
+      "delivery": 26,
+      "actual_chain": 1
+    },
+    "inspected_test": "tests/integration/key-create-delivery.test.ts:177-228",
+    "real_postgresql_acceptance": false
+  },
+  "limitations": [
+    "Finite listed source coverage, not global equivalence or complete application security.",
+    "No test/build/dependency/network/browser/service/virtualization execution in this review.",
+    "Actual-class integration uses fixture registry/business persistence; no real PostgreSQL/native deployment acceptance claimed.",
+    "Protected local filesystem permanent fence assumes no privileged rollback/deletion; not distributed consensus or anti-rollback.",
+    "Windows directory metadata power-loss durability is not established.",
+    "Unknown outcomes may permanently burn delivery/create opportunity; no exactly-once success or browser receipt guarantee."
+  ],
+  "required_root_fixes": [],
+  "stopped": true
+}

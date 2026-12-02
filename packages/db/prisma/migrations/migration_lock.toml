@@ -1,0 +1,2 @@
+# PostgreSQL business database only. Never point this migration at native Sub2API.
+provider = "postgresql"

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:23.777Z",
+  "sourceUrl": "https://registry.npmjs.org/assertion-error/2.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:24 GMT",
+  "responseSha256": "af5fa69e7e792f59b4e445d67256f68a61385c3e6982de478d9c7652a329ab2f",
+  "responseBytes": 1823,
+  "lockIdentity": {
+    "id": "assertion-error@2.0.1",
+    "name": "assertion-error",
+    "version": "2.0.1",
+    "integrity": "sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "assertion-error",
+    "version": "2.0.1",
+    "dist": {
+      "integrity": "sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==",
+      "tarball": "https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/chaijs/assertion-error.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

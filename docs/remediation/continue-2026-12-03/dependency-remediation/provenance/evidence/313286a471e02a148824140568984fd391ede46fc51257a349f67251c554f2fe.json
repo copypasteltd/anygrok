@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:37.860Z",
+  "sourceUrl": "https://registry.npmjs.org/magicast/0.3.5",
+  "responseDate": "Wed, 02 Dec 2026 22:53:38 GMT",
+  "responseSha256": "88ad5c1a2abbb62c3a1b81e1a9e9af0263d1fd23f5164f62118e80bd9ee50e33",
+  "responseBytes": 3257,
+  "lockIdentity": {
+    "id": "magicast@0.3.5",
+    "name": "magicast",
+    "version": "0.3.5",
+    "integrity": "sha512-L0WhttDl+2BOsybvEOLK7fW3UA0OQ0IQ2d6Zl2x/a6vVRs3bAY0ECOSHHeL5jD+SbOpOCUEi0y1DgHEn9Qn1AQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "magicast",
+    "version": "0.3.5",
+    "dist": {
+      "integrity": "sha512-L0WhttDl+2BOsybvEOLK7fW3UA0OQ0IQ2d6Zl2x/a6vVRs3bAY0ECOSHHeL5jD+SbOpOCUEi0y1DgHEn9Qn1AQ==",
+      "tarball": "https://registry.npmjs.org/magicast/-/magicast-0.3.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/magicast.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

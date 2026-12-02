@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:45.865Z",
+  "sourceUrl": "https://registry.npmjs.org/uint8array-extras/1.6.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:46 GMT",
+  "responseSha256": "912645880c8b361138fc6f81bebac7fdc47eca39a5d445411d3b347f63bbe963",
+  "responseBytes": 2106,
+  "lockIdentity": {
+    "id": "uint8array-extras@1.6.0",
+    "name": "uint8array-extras",
+    "version": "1.6.0",
+    "integrity": "sha512-8iAasVS4wUx0gPLjH8Xtz2PeDzTSiy8QiLGu2DT3X5GU+egFEQhpnbtkehbAwjvDcxIERmCYcysiODFmE3Ud0Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "uint8array-extras",
+    "version": "1.6.0",
+    "dist": {
+      "integrity": "sha512-8iAasVS4wUx0gPLjH8Xtz2PeDzTSiy8QiLGu2DT3X5GU+egFEQhpnbtkehbAwjvDcxIERmCYcysiODFmE3Ud0Q==",
+      "tarball": "https://registry.npmjs.org/uint8array-extras/-/uint8array-extras-1.6.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/uint8array-extras.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

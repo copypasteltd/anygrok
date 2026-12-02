@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "anygrok.osv-cache.v1",
+  "records": {
+    "67c1414acbe8e531e9188c49e37b712db8a2dbf10d638e3d403f190338c31244": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/be83fe58b566e8f0869fb4da9b2690237cf08767e42018dc02391d624b57b99e.json",
+        "sha256": "be83fe58b566e8f0869fb4da9b2690237cf08767e42018dc02391d624b57b99e"
+      },
+      "fetchedAt": "2026-12-02T22:08:49.801Z"
+    },
+    "cc6393bb255b67a8d284f8f0f608a85f643e403b2bf483d956c29e46a2c2b08d": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/4ac255a3d904f6b57b53d3ef50c8bfd157c1c9eb96443e8e72b976e891521fe7.json",
+        "sha256": "4ac255a3d904f6b57b53d3ef50c8bfd157c1c9eb96443e8e72b976e891521fe7"
+      },
+      "fetchedAt": "2026-12-02T22:08:49.823Z"
+    },
+    "b08ea071bf4d41ff4077a2232e36cd1efa5f37d00d71d14153087e308a5e069b": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c.json",
+        "sha256": "0e35b233d16b1ec8c11f116aef8d703c1878b621e4ac799a5faf84fc02f1936c"
+      },
+      "fetchedAt": "2026-12-02T22:08:49.836Z"
+    },
+    "c0acacf1eb6ecc19426750617a8c0ef42abe81b193174809f0252b6216f01a33": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/34d84ba1ecd6ea9f56142d880283bbc04fabe067f6282239cfbfff4877447797.json",
+        "sha256": "34d84ba1ecd6ea9f56142d880283bbc04fabe067f6282239cfbfff4877447797"
+      },
+      "fetchedAt": "2026-12-02T22:08:49.868Z"
+    },
+    "0b06e08339642fcf0f4fb0c49fa2efbfc8b9de029c150a15890757799e9ab130": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1.json",
+        "sha256": "d34ea521efa96d09d4c742174d95f90d8568170073bbfb9f8ba4c88194276ce1"
+      },
+      "fetchedAt": "2026-12-02T22:08:49.949Z"
+    },
+    "767fe1d3cd381d3346bd0fd4d0e8616684df5552ad85fd2eaddb325cd7a9582a": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94.json",
+        "sha256": "6ccc6d830a28c3eb113ef66f7c73048e863d88333dd8ebc7ee25d0482b204f94"
+      },
+      "fetchedAt": "2026-12-02T22:08:50.868Z"
+    },
+    "cc77f11a09149bcddd1bc4e5b1bb1b29270770d9dc57d3283dabd2349642fd64": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/e15c49539d8a7db51551ff1262ca470fef1125b9c742384560182ed4aee8c9c2.json",
+        "sha256": "e15c49539d8a7db51551ff1262ca470fef1125b9c742384560182ed4aee8c9c2"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.130Z"
+    },
+    "fddaa1b29f293950aaa940341979ecdd8e9d4bf6f65d02b93bcb2d95e31203eb": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/2876dabef3639c33dc583e7bf8255a740219da82a52ffab10a6b06c64fc00992.json",
+        "sha256": "2876dabef3639c33dc583e7bf8255a740219da82a52ffab10a6b06c64fc00992"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.136Z"
+    },
+    "331a71037de5759153a8f86ccdc0fc14b75726bd18b4e1b870b31346c4ed74fc": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/63f4fbb8c41333a44e4865b395d6b2ce228b0bc9ea6fac84e8883ace96581f3c.json",
+        "sha256": "63f4fbb8c41333a44e4865b395d6b2ce228b0bc9ea6fac84e8883ace96581f3c"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.138Z"
+    },
+    "694d868a37fdc8bd4318e5bf6bbd60f19bdd80d5dcea89aa9b5fd0376869faa3": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd.json",
+        "sha256": "fe764d4e2aebf93432aa534783721a71cdf0bdb0a5d53ef1218b0aa944fb2cfd"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.144Z"
+    },
+    "6f4083129d911690679bf019661d6af188f4b31242d2f95f59a0d5410a592edd": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/6123f1402f7bfc341a6c129225a7f2c1004a1f1e2debddb77c5a4152b3187a08.json",
+        "sha256": "6123f1402f7bfc341a6c129225a7f2c1004a1f1e2debddb77c5a4152b3187a08"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.150Z"
+    },
+    "bbe405cf0ffd088aa000dd23f8084f5dc8275679b39c8feb53b0f5faedcff60b": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402.json",
+        "sha256": "a962d5f66f32011ad0cecdb036b1da19188baa16ad5fa64bdbfb4ce721e9c402"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.412Z"
+    },
+    "fbdf677155737989418f761037e8857017ccbea1136325b374ab659a8f055ee2": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/1745ac70d68f9af9505ecd4973efe87e00c584cee00fb99c3e39365087e46d37.json",
+        "sha256": "1745ac70d68f9af9505ecd4973efe87e00c584cee00fb99c3e39365087e46d37"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.694Z"
+    },
+    "39d646fc54dacddabca46c1a1975bdf7d8b89d6dd7627cfb4d0a0db35e912e96": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b.json",
+        "sha256": "d4669f771a20ccc0743da031c775f7772f3af38f47b1946f4cf3ff1935ff639b"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.723Z"
+    },
+    "043ed94563748e758688aa667dd9ea9b323f6d5f32fb9a75f91c7409dd127d9e": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/3202a90864244b2d8a8bf468d2a5c2c6f298b0148c517c9f2d0af5f99f08b441.json",
+        "sha256": "3202a90864244b2d8a8bf468d2a5c2c6f298b0148c517c9f2d0af5f99f08b441"
+      },
+      "fetchedAt": "2026-12-02T22:08:51.729Z"
+    }
+  }
+}

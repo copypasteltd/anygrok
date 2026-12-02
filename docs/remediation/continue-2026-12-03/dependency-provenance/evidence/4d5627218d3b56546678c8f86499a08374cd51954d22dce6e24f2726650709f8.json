@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:11.483Z",
+  "sourceUrl": "https://registry.npmjs.org/%40lukeed%2Fcsprng/1.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:12 GMT",
+  "responseSha256": "f11758ce4c2e0dfebf8bf34ba4c318c896999b663ba016299d2e438687173ea0",
+  "responseBytes": 3171,
+  "lockIdentity": {
+    "id": "@lukeed/csprng@1.1.0",
+    "name": "@lukeed/csprng",
+    "version": "1.1.0",
+    "integrity": "sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@lukeed/csprng",
+    "version": "1.1.0",
+    "dist": {
+      "integrity": "sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA==",
+      "tarball": "https://registry.npmjs.org/@lukeed/csprng/-/csprng-1.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/lukeed/csprng.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

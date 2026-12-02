@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:40.323Z",
+  "sourceUrl": "https://registry.npmjs.org/path-exists/4.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:41 GMT",
+  "responseSha256": "18a73d5900ca5a98475dc3d712f93b0033969b99e7f071f10d949e412935fa5c",
+  "responseBytes": 2446,
+  "lockIdentity": {
+    "id": "path-exists@4.0.0",
+    "name": "path-exists",
+    "version": "4.0.0",
+    "integrity": "sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "path-exists",
+    "version": "4.0.0",
+    "dist": {
+      "integrity": "sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==",
+      "tarball": "https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/path-exists.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

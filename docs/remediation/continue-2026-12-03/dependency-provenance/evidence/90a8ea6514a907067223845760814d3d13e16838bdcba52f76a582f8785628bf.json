@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:19.049Z",
+  "sourceUrl": "https://registry.npmjs.org/%40simplewebauthn%2Fserver/13.3.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:19 GMT",
+  "responseSha256": "f00541292b5a85ed881ff8a84d9da19c3dec245d9f443114341f030dcec6a2eb",
+  "responseBytes": 2591,
+  "lockIdentity": {
+    "id": "@simplewebauthn/server@13.3.3",
+    "name": "@simplewebauthn/server",
+    "version": "13.3.3",
+    "integrity": "sha512-LelX/lcy5cjc15A86i/aNxHhB5eU7dd20QsbP0VLAf9e38+SLlsnqCCyecx3xqfGofhmX05h1J9fKRYWxw+luA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@simplewebauthn/server",
+    "version": "13.3.3",
+    "dist": {
+      "integrity": "sha512-LelX/lcy5cjc15A86i/aNxHhB5eU7dd20QsbP0VLAf9e38+SLlsnqCCyecx3xqfGofhmX05h1J9fKRYWxw+luA==",
+      "tarball": "https://registry.npmjs.org/@simplewebauthn/server/-/server-13.3.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/MasterKale/SimpleWebAuthn.git",
+      "directory": "packages/server"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,918 @@
+{
+  "version": "draft v0.2",
+  "scope": "requirements and diagrams only; business tests NOT_RUN",
+  "created_at": "2026-12-01T21:13:08.672208+00:00",
+  "entrypoint": "index.html",
+  "files": [
+    {
+      "path": "01-product-and-architecture.md",
+      "bytes": 39465,
+      "sha256": "968709e9cdbc7d1d27da0b18bc16b02e4d426cc4f635d42d40a0f73301390845"
+    },
+    {
+      "path": "02-sub2api-feasibility-and-validation.md",
+      "bytes": 15113,
+      "sha256": "91d0c5f5a4529d7ebf53c10af1eeb9c1216cb6482011a4072204cc043129a38c"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/anygrok-architecture.browser-check.json",
+      "bytes": 3153,
+      "sha256": "8c6fc3627fe384447230f0150fa07b84b1ecb7ac1c8196c3163e1dc2bc90bc45"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/anygrok-architecture.delivery.json",
+      "bytes": 640,
+      "sha256": "e67b67ce60ac31309546e0f139897a21b251708df683336feba5b3844a663e55"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/anygrok-architecture.finalize-summary.json",
+      "bytes": 3447,
+      "sha256": "f44f4878a4dea7cbe64dfa0ab4231b3f8c5d9e73f2109845d1556f4ab0a48fda"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/anygrok-architecture.finalize.json",
+      "bytes": 14984,
+      "sha256": "5d07cc80dffdd740f086c0046d135c29ac8e974a37414fa55b417e65c54d6621"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/anygrok-architecture.html",
+      "bytes": 846407,
+      "sha256": "aa0ca9fc93c33be66f44ee485ec37630316fd1873b0d37834164f56e7487b548"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/candidate.json",
+      "bytes": 4888,
+      "sha256": "8a0585b54e4f99ff9816d091111633d541f542d906ef339a9275f9be01e251c0"
+    },
+    {
+      "path": "diagrams/archify/architecture-20261202-042029/edge-review/anygrok-architecture.browser-check.json",
+      "bytes": 3261,
+      "sha256": "f9f8a7ec2cf825804d6a690cb7d1ce253ea1ddb52e83ae50cd91b12c9bc96de7"
+    },
+    {
+      "path": "diagrams/archify/funds-20261202-042029/anygrok-funds.browser-check.json",
+      "bytes": 3110,
+      "sha256": "4f77aee1d6e4482da65690f466bd4846a27f9e0a600920b249f35f953e4f3287"
+    },
+    {
+      "path": "diagrams/archify/funds-20261202-042029/anygrok-funds.delivery.json",
+      "bytes": 615,
+      "sha256": "947d400ef2a382acef94ad1e9bf7a0a6cbf665403ea6e807f23ff22d092ca598"
+    },
+    {
+      "path": "diagrams/archify/funds-20261202-042029/anygrok-funds.finalize-summary.json",
+      "bytes": 3366,
+      "sha256": "11f815ad62eda352a0eb43832bedad0cec80f86a8d7eea55a785f60f8a368505"
+    },
+    {
+      "path": "diagrams/archify/funds-20261202-042029/anygrok-funds.finalize.json",
+      "bytes": 14361,
+      "sha256": "6aeaec22332a8ebcf3d69efb79d5e80e7e15086bfc0ab780ac9d332bcae80686"
+    },
+    {
+      "path": "diagrams/archify/funds-20261202-042029/anygrok-funds.html",
+      "bytes": 842168,
+      "sha256": "9daaca337f0bde5e8313ce5f8bb0ca1fa594b5d9692fefd0479a4b707d9de82f"
+    },
+    {
+      "path": "diagrams/archify/funds-20261202-042029/candidate.json",
+      "bytes": 4716,
+      "sha256": "52526cb662fc1f62def41bf5e0747032626fbdffcb95485cb6e9a88f868dfdb5"
+    },
+    {
+      "path": "diagrams/archify/payout-20261202-042029/anygrok-payout.browser-check.json",
+      "bytes": 3115,
+      "sha256": "99bc4f08a03aff872ef8f48db233f292877885d40915e9856c4722312858b46e"
+    },
+    {
+      "path": "diagrams/archify/payout-20261202-042029/anygrok-payout.delivery.json",
+      "bytes": 619,
+      "sha256": "2d1954abbde02b496a15214a6f4842033b8c9118b231eea6e3d9821febe1c501"
+    },
+    {
+      "path": "diagrams/archify/payout-20261202-042029/anygrok-payout.finalize-summary.json",
+      "bytes": 3378,
+      "sha256": "929ffe53986164379ea98858bfc8994925793070e289c0e3be098154a69b2bb0"
+    },
+    {
+      "path": "diagrams/archify/payout-20261202-042029/anygrok-payout.finalize.json",
+      "bytes": 14396,
+      "sha256": "dc8c533e715490e19eb6a635aca40ad77d8fe1b7c7b42f4c137f4103136dea54"
+    },
+    {
+      "path": "diagrams/archify/payout-20261202-042029/anygrok-payout.html",
+      "bytes": 845209,
+      "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9"
+    },
+    {
+      "path": "diagrams/archify/payout-20261202-042029/candidate.json",
+      "bytes": 3959,
+      "sha256": "5f7abf72dab57fd7c2d22b9528b51a10d0e69d1908f0fb19c91370f0da45c579"
+    },
+    {
+      "path": "diagrams/archify/README.md",
+      "bytes": 1958,
+      "sha256": "b64c1162e9bfb418d2454a9de3a48e6f734566c719b616f15b9fca2e0402bf52"
+    },
+    {
+      "path": "diagrams/drawio/01-p01.draft.png",
+      "bytes": 187780,
+      "sha256": "34cbde60b3b56b10ba126524e073d2f621b7a36595ec9ab693c06a25f0607b17"
+    },
+    {
+      "path": "diagrams/drawio/01-p01.drawio",
+      "bytes": 21715,
+      "sha256": "f1487826bcb7d327d987f45d30fd65908acd9894c3363d32e49046ed314a9124"
+    },
+    {
+      "path": "diagrams/drawio/02-p02.draft.png",
+      "bytes": 134317,
+      "sha256": "089c7dc7e99d2d14315f91b34c8237b8539dd7e266f46f190e234e0f9c8d513f"
+    },
+    {
+      "path": "diagrams/drawio/02-p02.drawio",
+      "bytes": 14783,
+      "sha256": "8f11330ece9c6809e11d920f2fa111daf471db1eff31b746fc6c0a2294eeef29"
+    },
+    {
+      "path": "diagrams/drawio/03-p03.draft.png",
+      "bytes": 174411,
+      "sha256": "fbffc6cfd5b7968d75ed2f11226689eb70f6ee371151908946e818915731ab5a"
+    },
+    {
+      "path": "diagrams/drawio/03-p03.drawio",
+      "bytes": 14692,
+      "sha256": "0ab57f216ed38776720fa7c6adf44bd83885cbb41180c60539f732bdc5c85bb6"
+    },
+    {
+      "path": "diagrams/drawio/04-p04.draft.png",
+      "bytes": 157365,
+      "sha256": "75dbe2cdaff5337f7af02767aee1af7eff352df650483989cc6e31ef208f7b52"
+    },
+    {
+      "path": "diagrams/drawio/04-p04.drawio",
+      "bytes": 20323,
+      "sha256": "cfcde54d0f4ae3cd30e35c4c66ebb221e194ef5ab986eaea1370ad4e6867f15c"
+    },
+    {
+      "path": "diagrams/drawio/05-p05.draft.png",
+      "bytes": 113717,
+      "sha256": "c88aba4cbb56dbdf94a565fbb657650efae99f511551afeba4b244756c03b51b"
+    },
+    {
+      "path": "diagrams/drawio/05-p05.drawio",
+      "bytes": 13612,
+      "sha256": "e4add59001a766b99de2ad0fd3511dd3424813bb3e3fe7ff7cabd9924c4c89ea"
+    },
+    {
+      "path": "diagrams/drawio/05-payment.sequence.json",
+      "bytes": 2194,
+      "sha256": "e7b3ea05e16589babe55199da6c695e380d518f4cdcd541c57957b12d00d4998"
+    },
+    {
+      "path": "diagrams/drawio/06-p06.draft.png",
+      "bytes": 128668,
+      "sha256": "c38a12527cd52964ceacb5cdd5a5d818f398c2e112b10e94d9f413c630761fc0"
+    },
+    {
+      "path": "diagrams/drawio/06-p06.drawio",
+      "bytes": 17403,
+      "sha256": "b7beb4e89ccfde3a166b863dd719bb52674b6f94069772bc7a0e6f5900b7fce4"
+    },
+    {
+      "path": "diagrams/drawio/07-p07.draft.png",
+      "bytes": 134158,
+      "sha256": "65d9e3b014d8d4cc5644d928c1a1e69ccb32b69ded9590ec3d70940125a7bd75"
+    },
+    {
+      "path": "diagrams/drawio/07-p07.drawio",
+      "bytes": 14996,
+      "sha256": "47172c6ea7fa248596ae8ec1d07b3f5c72c7e08f3a69c7034fef654a56d89d6d"
+    },
+    {
+      "path": "diagrams/drawio/08-p08.draft.png",
+      "bytes": 191346,
+      "sha256": "5e1ef1665c395050cdd3ace0aa88ce67aa0d840a487215fd234b908dcb301c45"
+    },
+    {
+      "path": "diagrams/drawio/08-p08.drawio",
+      "bytes": 15679,
+      "sha256": "83f70c37483339cde3c314bd958dbd0e17c44695405c84ab74e9d78d8a9024bf"
+    },
+    {
+      "path": "diagrams/drawio/09-p09.draft.png",
+      "bytes": 165202,
+      "sha256": "f1071c9b1ccc4ee63ea5b22e6e7c2b35b4e71928664455300be753662d8ae15e"
+    },
+    {
+      "path": "diagrams/drawio/09-p09.drawio",
+      "bytes": 19094,
+      "sha256": "69ba41a186d0cf32c3b0490db5965da26aed9053487ce48cd70352aa9bd7bf45"
+    },
+    {
+      "path": "diagrams/drawio/anygrok-logic-atlas.drawio",
+      "bytes": 151715,
+      "sha256": "a853d9933865a9d16b53a9088f4e6bed360e7f454898da6f98c0c2d4d7e7c02b"
+    },
+    {
+      "path": "diagrams/drawio/atlas-review.html",
+      "bytes": 5104,
+      "sha256": "46538db494d9c604d7b756028407d7d4820a10c7f6e2e98df95a18109a007147"
+    },
+    {
+      "path": "diagrams/drawio/manifest.json",
+      "bytes": 11194,
+      "sha256": "a2e9219f54d4aa7bb152f288d582b42748b02c1b5f984c3db8a803b2737b25d4"
+    },
+    {
+      "path": "diagrams/drawio/README.md",
+      "bytes": 3846,
+      "sha256": "0fc7570e2367d1f26eef86bc4a290b9861a54503bdbdfbcf194b14eb84f2b95a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 384693,
+      "sha256": "b376b9f1e617b253b2dcc99bc20d2a11b5af8ed0b67fd28a80063d758014cf4a"
+    },
+    {
+      "path": "qa/archify-browser-fallback/architecture.dom.html",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/archify-browser-fallback/architecture.png",
+      "bytes": 114151,
+      "sha256": "6acd0b3831b34ef68bf9fe454ccaeb8ffc4ad5db55c4d7f9ab79a76403c2dbaa"
+    },
+    {
+      "path": "qa/archify-browser-fallback/architecture.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/archify-browser-fallback/final-observation.json",
+      "bytes": 901,
+      "sha256": "2829380a8af4cf1e526347b1b2098ae6c55712956acb47e179527e17e4153787"
+    },
+    {
+      "path": "qa/archify-browser-fallback/funds.dom.html",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/archify-browser-fallback/funds.png",
+      "bytes": 130050,
+      "sha256": "0fc764eadde92406c132cf62f25530893e388df25a854e3d544ba52c71d4ed02"
+    },
+    {
+      "path": "qa/archify-browser-fallback/funds.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/archify-browser-fallback/payout.dom.html",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/archify-browser-fallback/payout.png",
+      "bytes": 140273,
+      "sha256": "593ecbb0b2244addd955ab621efcccecc184b40d12508a292b3cbb55873338fa"
+    },
+    {
+      "path": "qa/archify-browser-fallback/payout.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/archify-browser-fallback/report.json",
+      "bytes": 1794,
+      "sha256": "49df8e491d4925074bccc78cd6ff27ef1eb5662d798e3f20eb0b388828915388"
+    },
+    {
+      "path": "qa/archify-profile-cleanup.json",
+      "bytes": 429,
+      "sha256": "00ed04641941586ee4122d12cf0edd0ac3fe156e0d24389162238f9b0370e0b5"
+    },
+    {
+      "path": "qa/documentation-static.json",
+      "bytes": 718,
+      "sha256": "0eaaab499be21792dffd026353a73d029c1205fa6546fde2c15413dd28114537"
+    },
+    {
+      "path": "qa/documentation-validation.md",
+      "bytes": 3420,
+      "sha256": "678d835f4f0c3f9649c9dede2580576ca1033623f1af7c6d4ae4dca970381677"
+    },
+    {
+      "path": "qa/drawio-browser-cleanup.json",
+      "bytes": 214,
+      "sha256": "dd31a3c18ca5283e5306104f7cdb4b388ff4ee7fdc77b660c5035531ee515b3e"
+    },
+    {
+      "path": "qa/drawio-doctor.json",
+      "bytes": 920,
+      "sha256": "730b327e16a84a6fb1d9944fefbcb64010b11f11923817b70e3d5c3e6ddde02c"
+    },
+    {
+      "path": "qa/drawio-dom-verification.json",
+      "bytes": 3638,
+      "sha256": "52699e29acb8c860280deaa0d9fbae002ebf26a652e505b5976ad563714e5322"
+    },
+    {
+      "path": "qa/drawio-environment.json",
+      "bytes": 1257,
+      "sha256": "03b5278ca9e74c3e3d06bbb8ef4ca1ad377793dbddf625f1c1bf3d47be71cca9"
+    },
+    {
+      "path": "qa/drawio-object-reference-report.json",
+      "bytes": 14645,
+      "sha256": "be93b068d8d746bb11e7c82e6f62e039528c9036a2dc81433312dca8edfc634e"
+    },
+    {
+      "path": "qa/drawio-p01.dom-geometry.json",
+      "bytes": 8146,
+      "sha256": "0ad831b01a5d6a474eeab589b85af100cf4cfdbc629ab72f2ec25000b60143b9"
+    },
+    {
+      "path": "qa/drawio-p01.dom-verification.json",
+      "bytes": 14262,
+      "sha256": "5c1c3be4327aaf402e1d9ab427285abe3d9271f00e3c6db01feff5795c7a4b90"
+    },
+    {
+      "path": "qa/drawio-p01.dom.html",
+      "bytes": 60136,
+      "sha256": "c414f29956445f1f511a2a17619ae8acdb5df4a2de921a6b532a8ebe219d481b"
+    },
+    {
+      "path": "qa/drawio-p01.process.json",
+      "bytes": 112,
+      "sha256": "8ae3238877056f6654c1f86d66943d3c0c5631a297a0a511268754745071b454"
+    },
+    {
+      "path": "qa/drawio-p01.render.json",
+      "bytes": 492,
+      "sha256": "fb1201eff9a511f721b89defc789db5681531f6fef08720fa526127945a4a113"
+    },
+    {
+      "path": "qa/drawio-p01.stderr.txt",
+      "bytes": 592,
+      "sha256": "a688cc8c9ca572454b0d4aff464e39db041c0d1510ac1aa3e164444b93fcf81d"
+    },
+    {
+      "path": "qa/drawio-p02.dom-geometry.json",
+      "bytes": 4719,
+      "sha256": "b151767b1c466ed2dede3da77cf711a0b00cb05fe1f36d8af43b156c192b8ac1"
+    },
+    {
+      "path": "qa/drawio-p02.dom-verification.json",
+      "bytes": 9890,
+      "sha256": "d9d1146aba355b93070791ea404b1b0e428db290e47075d0349fc4b6810edccf"
+    },
+    {
+      "path": "qa/drawio-p02.dom.html",
+      "bytes": 47348,
+      "sha256": "147b844023078658463ad5796e1277befc437272c30749df17c4c4a8a26daecf"
+    },
+    {
+      "path": "qa/drawio-p02.process.json",
+      "bytes": 112,
+      "sha256": "d22c9c2bb48078638672f3fb38f464ca485f33d8c5204773936dac42acaaa048"
+    },
+    {
+      "path": "qa/drawio-p02.render.json",
+      "bytes": 492,
+      "sha256": "a1c1478ed00cbacb1e43170057f693e0757b34d57a30d6901ee5a48ef145a67d"
+    },
+    {
+      "path": "qa/drawio-p02.stderr.txt",
+      "bytes": 775,
+      "sha256": "75260e670cfccd30bfc1d976a1d89c68bb8d3c1ea396814fe019dfd43e9eb119"
+    },
+    {
+      "path": "qa/drawio-p03.dom-geometry.json",
+      "bytes": 3783,
+      "sha256": "6c6bfd8d5e67cd22d98a6cab1e260412a8b62fead51a40bf3c15966edc0e7a28"
+    },
+    {
+      "path": "qa/drawio-p03.dom-verification.json",
+      "bytes": 13058,
+      "sha256": "e1eb755cbc3c84f2467245e01eb999ee17a5f27865ea390a2b90a006df563ad9"
+    },
+    {
+      "path": "qa/drawio-p03.dom.html",
+      "bytes": 45751,
+      "sha256": "735bb57a9aac831c47729838f7754da7147aebf3de5e2bd88823cf6dad3caa39"
+    },
+    {
+      "path": "qa/drawio-p03.process.json",
+      "bytes": 112,
+      "sha256": "f42a32fb2e7291060e8d8ed350a3f4f5aebe5f7df6b5130912f5d680281b6fec"
+    },
+    {
+      "path": "qa/drawio-p03.render.json",
+      "bytes": 536,
+      "sha256": "e0e346426f3dc18acefe75e2c13a527764e819ed408fb5de440c81eb39ae0c5d"
+    },
+    {
+      "path": "qa/drawio-p03.stderr.txt",
+      "bytes": 432,
+      "sha256": "7cab7a3f18acf81a20a1b184b6d0ff057582bbf5fafec040921a6ce7cad80bc4"
+    },
+    {
+      "path": "qa/drawio-p04.dom-geometry.json",
+      "bytes": 6151,
+      "sha256": "e3392bdbc3b2ffab14c76a0ede6dfb103f844a8367c37433f866149754000bca"
+    },
+    {
+      "path": "qa/drawio-p04.dom-verification.json",
+      "bytes": 16694,
+      "sha256": "a6ab4a40b6918657d51a6800772c9c287abc9f61ab818a8a4c86972c94fdb677"
+    },
+    {
+      "path": "qa/drawio-p04.dom.html",
+      "bytes": 55173,
+      "sha256": "869640f59c454b26d172f2215bcf95f2d12e70706d87953b83c864b4a38d5440"
+    },
+    {
+      "path": "qa/drawio-p04.process.json",
+      "bytes": 112,
+      "sha256": "0e4db9a09a35ec39522fbe40275537ef8faabfcb024bc7d1b7e5aca84b22cc7e"
+    },
+    {
+      "path": "qa/drawio-p04.render.json",
+      "bytes": 492,
+      "sha256": "b6de17da79f181a984f221f8d6a62c2f833bc889f85fecc522b95bdc7583b189"
+    },
+    {
+      "path": "qa/drawio-p04.stderr.txt",
+      "bytes": 432,
+      "sha256": "e3c8f0de7db45852af8526f636081891fee9f4fbfa075e7f5205d6ffe31a872d"
+    },
+    {
+      "path": "qa/drawio-p05.dom-geometry.json",
+      "bytes": 7558,
+      "sha256": "0eac158a30edc22348c161b69c0f2fcab437267d84a1c170b4010397aad90c23"
+    },
+    {
+      "path": "qa/drawio-p05.dom-verification.json",
+      "bytes": 2685,
+      "sha256": "09509b4e68f1b5dd638caac02d221f12a84b2124abda31b6d870f4acb7e6cec0"
+    },
+    {
+      "path": "qa/drawio-p05.dom.html",
+      "bytes": 52924,
+      "sha256": "d4ae6305510f47b5c872faa2024eb32bb45fddcd0b6294a986a0adc7c90ec3a0"
+    },
+    {
+      "path": "qa/drawio-p05.process.json",
+      "bytes": 112,
+      "sha256": "cf6fb8bc7228303ea4dd48acc0a4fbe3c3a72a45c5ac4d86131e5b800bc26509"
+    },
+    {
+      "path": "qa/drawio-p05.render.json",
+      "bytes": 491,
+      "sha256": "cb9a68f7b1852e79a186eeae9f543d2f96511540cd3319a29a5639ec183d3f73"
+    },
+    {
+      "path": "qa/drawio-p05.stderr.txt",
+      "bytes": 775,
+      "sha256": "791cb115b2f9ea127b9f23e62216539d4924cbf9cf901b97f300f7583ac4e140"
+    },
+    {
+      "path": "qa/drawio-p06.dom-geometry.json",
+      "bytes": 4240,
+      "sha256": "bff7230bc621cb1df2a397d2173fa60c1d96da4693738564446f0bea4bed2568"
+    },
+    {
+      "path": "qa/drawio-p06.dom-verification.json",
+      "bytes": 13351,
+      "sha256": "b584f41c0db2dcbab36d747c97482ff478940905c6fcb39425dc667a0a2bf187"
+    },
+    {
+      "path": "qa/drawio-p06.dom.html",
+      "bytes": 48097,
+      "sha256": "1348c3f7a6eabaa563b2b97d9a24f9c718f77f63ce60eecf5442cd3680468136"
+    },
+    {
+      "path": "qa/drawio-p06.process.json",
+      "bytes": 112,
+      "sha256": "ac066b37f39088c7f40f86f28f8defce30fae48d0cec1163b630d5a5aae52aad"
+    },
+    {
+      "path": "qa/drawio-p06.render.json",
+      "bytes": 492,
+      "sha256": "444b2e6419ad0f558f6db8018dd753f38302ec6c3698d0fdc201f87869b61400"
+    },
+    {
+      "path": "qa/drawio-p06.stderr.txt",
+      "bytes": 432,
+      "sha256": "17801599da2c2d665f42a03c8b1ff7a7da395beb55cea09ef4581113707895f0"
+    },
+    {
+      "path": "qa/drawio-p07.dom-geometry.json",
+      "bytes": 3506,
+      "sha256": "e60bbe569574595cc81b3379e4fcf3e092478c35590ce60b9a8d4fc8634424b2"
+    },
+    {
+      "path": "qa/drawio-p07.dom-verification.json",
+      "bytes": 12067,
+      "sha256": "bdffc4774c8b882214102b139206a7b6ff1849d9e3514534f036baf0cfd4bd65"
+    },
+    {
+      "path": "qa/drawio-p07.dom.html",
+      "bytes": 44483,
+      "sha256": "7a10b38005c394075bdcdfff1d8bc210e6ac3c4cf6b30d3fb2f8b15ec7108f8e"
+    },
+    {
+      "path": "qa/drawio-p07.process.json",
+      "bytes": 112,
+      "sha256": "877441aef8c592fed6a52ab8ae44091e9c5b5d270d8ba7dcbde5c9ec265cec72"
+    },
+    {
+      "path": "qa/drawio-p07.render.json",
+      "bytes": 492,
+      "sha256": "f2115f0efcb3a2fc087d1f2b12fbf99f5c1b235e2fd70e048e174d4f1a8eaecd"
+    },
+    {
+      "path": "qa/drawio-p07.stderr.txt",
+      "bytes": 615,
+      "sha256": "3a7728d3f764814134788650340d2da277c712b575fe4381bd3efe3b944c8821"
+    },
+    {
+      "path": "qa/drawio-p08.dom-geometry.json",
+      "bytes": 4826,
+      "sha256": "a9086ec831690258fa13c6334f13967903a399dd7c0f55c1e452cd7e9da9fa34"
+    },
+    {
+      "path": "qa/drawio-p08.dom-verification.json",
+      "bytes": 13109,
+      "sha256": "4b2da50f9c83d7df2942e3db7dc21f93eccf0ac070464816f67ae13161340bde"
+    },
+    {
+      "path": "qa/drawio-p08.dom.html",
+      "bytes": 47934,
+      "sha256": "d1655428ba62c5565633e50e28eb41e26da92b4d1a18269ba5ae47a62766e592"
+    },
+    {
+      "path": "qa/drawio-p08.process.json",
+      "bytes": 112,
+      "sha256": "ec7bc69d8376e2ce79fa3a51b74cb3bc35d39787573f44fec0c9f43257ea8d3b"
+    },
+    {
+      "path": "qa/drawio-p08.render.json",
+      "bytes": 492,
+      "sha256": "bdebaf8f9f66888f827c68ce64db9e5544c25fd18ea2d33798b03c25cfe8a197"
+    },
+    {
+      "path": "qa/drawio-p08.stderr.txt",
+      "bytes": 618,
+      "sha256": "4a3ec24b86700a548ff7ed35679d414602a967266b36478c075ad11a56d8f0ef"
+    },
+    {
+      "path": "qa/drawio-p09.dom-geometry.json",
+      "bytes": 6101,
+      "sha256": "bd91e3be715295fd0701d5091db0463e96399c39e25a51e704ba22b3abde2ee1"
+    },
+    {
+      "path": "qa/drawio-p09.dom-verification.json",
+      "bytes": 16074,
+      "sha256": "8c121a2a7dfeca30a0330f66e0d43bdae1db7ffb9d77c9d04836e903425b75fa"
+    },
+    {
+      "path": "qa/drawio-p09.dom.html",
+      "bytes": 53209,
+      "sha256": "694c3f2bcb43a0f4432dd7cebb0e3f4bd7bc5d41744dac7d03397ec1cdc2fb9f"
+    },
+    {
+      "path": "qa/drawio-p09.process.json",
+      "bytes": 112,
+      "sha256": "d2d67cf3cb7b09589ba70374c3f2c441e794af7411779aa269016ed2acd70d1c"
+    },
+    {
+      "path": "qa/drawio-p09.render.json",
+      "bytes": 492,
+      "sha256": "9895c0a2f1379f21fd6a4c962960ac777d6556cc5dd96dff72272702271bf47d"
+    },
+    {
+      "path": "qa/drawio-p09.stderr.txt",
+      "bytes": 775,
+      "sha256": "a404ee9b75e72f8d60d4a5ea940a2a5d5e80c55e7c52660301888c68c382b19e"
+    },
+    {
+      "path": "qa/drawio-profile-cleanup.json",
+      "bytes": 190,
+      "sha256": "7c1534ce6679509e028361b96dbaf6cd9d9aee346ec2ff2f074b45a01d5a1725"
+    },
+    {
+      "path": "qa/drawio-validate-score.txt",
+      "bytes": 80,
+      "sha256": "59e47a6e103ae3a0850969eaba836ba474685f5de15a80fb3ec319203547017d"
+    },
+    {
+      "path": "qa/drawio-validate.json",
+      "bytes": 58,
+      "sha256": "b3a0312ba46ef278724658ff06c582b1b5b13d229000310a0633a1b984562044"
+    },
+    {
+      "path": "qa/drawio-visual-review.json",
+      "bytes": 3917,
+      "sha256": "260b5b4d2fec188b76103d9975265dfa88540f6fa31189b9d44d85ffd17c2a05"
+    },
+    {
+      "path": "qa/reader/reader-1600.png",
+      "bytes": 136622,
+      "sha256": "d605eaf6770641e66585e7e22e917bbe440414d214b675fe9d1e1d42efcbca66"
+    },
+    {
+      "path": "qa/reader/reader-390.png",
+      "bytes": 61636,
+      "sha256": "6b9c2ae0cbae7b9d2b75d8221b354798c9a2293423899642113655bf73a81788"
+    },
+    {
+      "path": "qa/reader/reader-768.png",
+      "bytes": 112115,
+      "sha256": "52c70b521ff17d011a610e520520c726c4d5407d09efa3b1bb9d0e031ee48b62"
+    },
+    {
+      "path": "qa/reader/report.json",
+      "bytes": 5375,
+      "sha256": "2e9d4ea357a165bad9b0fb2bbb4fd23fb3075a2053c953e58e100a08a753e956"
+    },
+    {
+      "path": "qa/requirement-catalog.json",
+      "bytes": 58729,
+      "sha256": "7f23bd58d9c948c72f5e69ebe9f81df5c5c26546efae34da00cfdc5d34fb6266"
+    },
+    {
+      "path": "qa/roadmap-cleanup.json",
+      "bytes": 388,
+      "sha256": "ffd1517f5ff9563cd2c2f98a55db2bcbd250a0cff9b4ade3d93fc4aa01815727"
+    },
+    {
+      "path": "qa/roadmap-portability.json",
+      "bytes": 1212,
+      "sha256": "8f9971ef946411da023d77a8c52c021c2bfd422c35823230bd178797a8908881"
+    },
+    {
+      "path": "qa/roadmap-probe.json",
+      "bytes": 1114,
+      "sha256": "8d054a0cc30c295a2e456850d76f2dafa00469082977aaab818e3195180ad618"
+    },
+    {
+      "path": "qa/roadmap-render.json",
+      "bytes": 11256,
+      "sha256": "a3905f96365b48b5d20b8bbc8f6947c58fe689d1469ccf80c0c32c4586669665"
+    },
+    {
+      "path": "qa/roadmap-schedule.json",
+      "bytes": 34351,
+      "sha256": "8e412c55734d7fde31a38239fd68e70f89066e2f550b6b29767e688cebf1edc1"
+    },
+    {
+      "path": "qa/roadmap-validation.json",
+      "bytes": 51780,
+      "sha256": "d6229dfc0338a20c357dea0f2990378d490d6dd8ebb10a0f212ad2b10d8d8d1a"
+    },
+    {
+      "path": "qa/roadmap-validation.md",
+      "bytes": 1218,
+      "sha256": "9789133f79435d94860e3fd83ea37ab7f148052ad65c407bf06e0748cdbc402c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4772,
+      "sha256": "98002bb3ff5133686ca421be62d10d12b2c4ae64978c8da594ad1b1231ebea11"
+    },
+    {
+      "path": "requirements/00-scope-and-decisions.md",
+      "bytes": 24866,
+      "sha256": "6458764bb9cd64fa2f9ca82bb4fdfc68ab4fad7a83bce84fb5b1cfa9a7b58166"
+    },
+    {
+      "path": "requirements/01-functional-requirements.md",
+      "bytes": 42094,
+      "sha256": "b06981056e88f798c452be2aae19f4fa311864365714a03a80529c74c1e38722"
+    },
+    {
+      "path": "requirements/02-pages-and-user-journeys.md",
+      "bytes": 40555,
+      "sha256": "db810adde20d401716002dd7260a5676f4874c8d313aa678e4acd2e9cb9694c8"
+    },
+    {
+      "path": "requirements/03-financial-rules.md",
+      "bytes": 48254,
+      "sha256": "d933cf7f9d99b8343538c0c8a41b8be602545365c1f7689371d0efb8a43f1708"
+    },
+    {
+      "path": "requirements/04-domain-and-state-machines.md",
+      "bytes": 49780,
+      "sha256": "b0ceff504d2b047412a15b15175c7dbd940ad88b02bd163106aaf63030ea40bf"
+    },
+    {
+      "path": "requirements/05-system-and-api-contracts.md",
+      "bytes": 39312,
+      "sha256": "2ef42303153007d0dfb1258e5699dcbc4b5bc0efdc700b79be4e57f381c86df2"
+    },
+    {
+      "path": "requirements/06-quality-and-acceptance.md",
+      "bytes": 34455,
+      "sha256": "878b69cad832b512af50cbe509bba15ca1e144bd98038d7c524c989cdc880074"
+    },
+    {
+      "path": "requirements/07-traceability.csv",
+      "bytes": 9696,
+      "sha256": "7004b623b39f8d4f1448d2bc6e5da813bccb912c77c4f0ad2171b46fc6afb99e"
+    },
+    {
+      "path": "requirements/07-traceability.md",
+      "bytes": 22498,
+      "sha256": "2a220bb156bb342448830740e36524254cf1edcf40a67413c06447e2c3ff1340"
+    },
+    {
+      "path": "roadmap/roadmap.html",
+      "bytes": 168946,
+      "sha256": "f45938b84e7c28980fd253b3461c8944fcf01567f00ec4a391594f88a89f692d"
+    },
+    {
+      "path": "roadmap/roadmap.ics",
+      "bytes": 37766,
+      "sha256": "1591d7698ed2609c1b8383c904b42ebb7846c85b6f0b56332be7c9378b495b11"
+    },
+    {
+      "path": "roadmap/roadmap.md",
+      "bytes": 18188,
+      "sha256": "d64be38c5a19b829cb179672e6e0c796e01f3d0ed0ef209c12c8c0079145e6dc"
+    },
+    {
+      "path": "roadmap/roadmap.mmd",
+      "bytes": 4090,
+      "sha256": "1356e92ac65dc5c458baa6cd1cfc493932a6e9cde4f961584d3592ee58c1634b"
+    },
+    {
+      "path": "roadmap/roadmap.png",
+      "bytes": 123180,
+      "sha256": "f95bffc15abee985e3dc0e948957d9d5a2d65e652c2545bcec32c6d91a233d66"
+    },
+    {
+      "path": "roadmap/roadmap.svg",
+      "bytes": 25615,
+      "sha256": "01b193cbc9c882e796cbd25d48288bf569573b1b2d00710f9542731501ca2ec9"
+    },
+    {
+      "path": "roadmap/tasks.json",
+      "bytes": 22533,
+      "sha256": "b27eb772b7cfd8ce90f8bc065d8b5ccd1f3790492470c6c91160e858cc784efd"
+    },
+    {
+      "path": "tools/archify-browser-fallback.py",
+      "bytes": 2216,
+      "sha256": "092ddd8fa96fbea4cacabcc1a453a325cd230ae193228d288ad5afd2cf9da30c"
+    },
+    {
+      "path": "tools/archify-finalize.mjs",
+      "bytes": 533,
+      "sha256": "32c4bad112e43517c3e21249062610d6df489043b359512fee15425c35905030"
+    },
+    {
+      "path": "tools/build-docs-reader.cjs",
+      "bytes": 5255,
+      "sha256": "6ada407871a8e5c5aacb3ccfed8a5a647589e80291ec3a0b1199502545fb4531"
+    },
+    {
+      "path": "tools/build-traceability.py",
+      "bytes": 13343,
+      "sha256": "7cf8bdc743f31f2de1dad482ce38b885263543abb5b2c60ce8784b6f334e5d66"
+    },
+    {
+      "path": "tools/cleanup-archify-browsers.ps1",
+      "bytes": 637,
+      "sha256": "14403fd926ea7a6b1aa816b54bff103bd6b756591378b535b4159ee6a81b0925"
+    },
+    {
+      "path": "tools/cleanup-owned-profiles.ps1",
+      "bytes": 967,
+      "sha256": "d261351e5506c8f979f4517a262a1046587c961ccda95c6ee7a2e0ac091f8af4"
+    },
+    {
+      "path": "tools/drawio-build-atlas.py",
+      "bytes": 30978,
+      "sha256": "f4150a21ae70c6aeba03834c432e7faa0b2c57af30dfbc107675056354aa23a4"
+    },
+    {
+      "path": "tools/drawio-check-atlas.py",
+      "bytes": 7698,
+      "sha256": "63ef88ff6b305b4901a3e3e81294c7d9d1155271b77847310486792367dfa81a"
+    },
+    {
+      "path": "tools/drawio-clean-profile.py",
+      "bytes": 953,
+      "sha256": "1a00a4b95f363ad6b108bc7068baddb419eae3e7d0aee7ee24b4e29fa06678da"
+    },
+    {
+      "path": "tools/drawio-cleanup.ps1",
+      "bytes": 1095,
+      "sha256": "45dd1d2ecda9666ed9a7f29a1fdedf4443b4f0cf4ef5246d612a874379f2741c"
+    },
+    {
+      "path": "tools/drawio-dom-inspect.py",
+      "bytes": 727,
+      "sha256": "3d30a9ea8f56015bc014f4c8cdab1cbb8307e3bc9e2338dfb7e8625b4120bb79"
+    },
+    {
+      "path": "tools/drawio-dom-verify.py",
+      "bytes": 4858,
+      "sha256": "55215caa2e1b91bf76d81d871b16e6d70282e29206712f9cbe979b50edc98bb7"
+    },
+    {
+      "path": "tools/drawio-environment.py",
+      "bytes": 1166,
+      "sha256": "47903f0be4f39622f647622c6ae1af7c22c3d242a43b40e707f62335456cdd7d"
+    },
+    {
+      "path": "tools/drawio-finish-atlas.py",
+      "bytes": 8043,
+      "sha256": "036090d31c7509883c9dd0a6a93014d4520ebae5591d1d66a7e0cc786a928280"
+    },
+    {
+      "path": "tools/drawio-render-atlas.py",
+      "bytes": 3102,
+      "sha256": "a84ddb39ed1ffc607f94bdeb5ba041f4da95577465c4414d6752928c2fdef4d1"
+    },
+    {
+      "path": "tools/inspect-diagram-browsers.ps1",
+      "bytes": 252,
+      "sha256": "d1fe0c284e6097daa334cd828f02f24ba9d84c83ec7b006018366248af7fabb6"
+    },
+    {
+      "path": "tools/package-documentation.py",
+      "bytes": 2191,
+      "sha256": "e6e7b5c349f964b1129589bf7a5056e927c5a90cbbfdfe6d50de1bdc04ba2c57"
+    },
+    {
+      "path": "tools/reader.css",
+      "bytes": 5077,
+      "sha256": "aa4fca8bde9b7212c2e282d1df60adf703919226b47cb213459a0fd889c202e4"
+    },
+    {
+      "path": "tools/reader.js",
+      "bytes": 2313,
+      "sha256": "14370a105fe866624846d2b86ee548d8fe60aa1d48f5c6ee0708db77da03b8c6"
+    },
+    {
+      "path": "tools/roadmap-browser.mjs",
+      "bytes": 4449,
+      "sha256": "ca6143b4e07f5f6905753fbe76792d29b7ceb2e43b58f83b4ca31b04a8f719ba"
+    },
+    {
+      "path": "tools/roadmap-generate.mjs",
+      "bytes": 16665,
+      "sha256": "1a3a08591fcc99ede12a5a5468988ea3ea6c48768579148ccf0a88ca729df260"
+    },
+    {
+      "path": "tools/roadmap-probe.mjs",
+      "bytes": 826,
+      "sha256": "8936b7fc28c267447738626ba86677adb411fd6dfcf519cb5bcd07fdcbdad165"
+    },
+    {
+      "path": "tools/roadmap-template.mjs",
+      "bytes": 9378,
+      "sha256": "c38b817f9e9fea4ea3b0ddf754b6380d9aca38efdea1a36b12a1551ffe0d6d7a"
+    },
+    {
+      "path": "tools/roadmap-validate.mjs",
+      "bytes": 8330,
+      "sha256": "00143685842c2eac805f925aa5a79a2925b6e2b79456ededf83c90a73fcfdf70"
+    },
+    {
+      "path": "tools/validate-documentation.py",
+      "bytes": 5660,
+      "sha256": "310bdbd68d2b6372dae2bf2d77566c77439c092855aca566c6a3259f699c4853"
+    },
+    {
+      "path": "tools/validate-reader.mjs",
+      "bytes": 3861,
+      "sha256": "760b26642085fc7ce825c5fbb055e292ed258d3b676a2a88375074da565ee7b1"
+    },
+    {
+      "path": "tools/vendor/markdown-it-14.1.0.min.js",
+      "bytes": 123618,
+      "sha256": "38c70a1e7ca91ab40e2d9e6e60129851a717ed1c7d4acbbdd41bf9503791cf68"
+    },
+    {
+      "path": "tools/vendor/markdown-it-LICENSE.txt",
+      "bytes": 1073,
+      "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+    },
+    {
+      "path": "tools/vendor/mermaid-11.12.2.min.js",
+      "bytes": 2754895,
+      "sha256": "d0830a6c05546e9edb8fe20a8f545f3e0dc7c4c3134d584bad9c13a99d7a71e0"
+    },
+    {
+      "path": "tools/vendor/mermaid-LICENSE.txt",
+      "bytes": 1089,
+      "sha256": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80"
+    }
+  ]
+}

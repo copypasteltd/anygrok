@@ -1,0 +1,30 @@
+{
+  "status": "pass-static-scope",
+  "integrationStatus": "NOT_TESTED",
+  "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "document": "01-native-sub2api-contracts.md",
+  "checks": {
+    "jsonExamples": 3,
+    "allJSONParse": true,
+    "noNativeAtomicFalseFieldInCreate": true,
+    "nativeUserBalanceExplicitZero": true,
+    "nativeUserNoXPassword": true,
+    "allNativeWritesSingleDispatchPolicy": true,
+    "coreSourceFiles": 12,
+    "coreResnapshotsSuccessful": 10,
+    "sourceCitationCoverage": "Every route/body table fact attributed to fixed routes/handler source; source-only limitations explicit; auxiliary group/auth/idempotency sources linked",
+    "sourceNotIntegration": true,
+    "capabilityMatrix": "VERIFIED_SOURCE / NOT_PROVEN / BLOCKED_NATIVE_PROFILE, never runtime PASS",
+    "parallelBillingAuditRead": true,
+    "balanceUsageConstraints": "Referenced native-billing-audit.md: native number input, best-effort histories/logs, single-dispatch unknown handling, offset paging, committed debit vs usage separation",
+    "responseDTONotOverclaimed": true
+  },
+  "limitations": [
+    "No real endpoint invocation",
+    "No proof of safe write replay at crash gap; wrappers/strict/same key/TTL not transaction proof",
+    "Group quarantine must pass all-open-path negative testing; generic native create defaults active/schedulable true and may temporarily ungroup",
+    "Two core resnapshot fetches failed but read in this session; retained as priorRead, not fabricated snapshots",
+    "Native settings persistence key for backend mode not traced; no YAML/env name invented"
+  ],
+  "runtimeVerification": "NOT_TESTED"
+}

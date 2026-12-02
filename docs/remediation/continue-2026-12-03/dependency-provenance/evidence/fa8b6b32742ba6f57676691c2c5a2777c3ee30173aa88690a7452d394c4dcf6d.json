@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:43.780Z",
+  "sourceUrl": "https://registry.npmjs.org/tailwindcss/4.3.5",
+  "responseDate": "Wed, 02 Dec 2026 22:08:44 GMT",
+  "responseSha256": "7ae9a23d9bbd2e7a7b1fb22a05283670a575b69694ea70bd8813b17e60e1de44",
+  "responseBytes": 3275,
+  "lockIdentity": {
+    "id": "tailwindcss@4.3.5",
+    "name": "tailwindcss",
+    "version": "4.3.5",
+    "integrity": "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tailwindcss",
+    "version": "4.3.5",
+    "dist": {
+      "integrity": "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==",
+      "tarball": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/tailwindlabs/tailwindcss.git",
+      "directory": "packages/tailwindcss"
+    },
+    "deprecated": null
+  }
+}

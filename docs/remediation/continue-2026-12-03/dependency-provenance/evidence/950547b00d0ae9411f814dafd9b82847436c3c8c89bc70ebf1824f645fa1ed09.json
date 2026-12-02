@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.862Z",
+  "sourceUrl": "https://registry.npmjs.org/glob/10.5.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "dfc6ca6164d1d7dbe8288d0e171e119c121bd7b64e087c26f39816ff2a661062",
+  "responseBytes": 3336,
+  "lockIdentity": {
+    "id": "glob@10.5.0",
+    "name": "glob",
+    "version": "10.5.0",
+    "integrity": "sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "glob",
+    "version": "10.5.0",
+    "dist": {
+      "integrity": "sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg==",
+      "tarball": "https://registry.npmjs.org/glob/-/glob-10.5.0.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/isaacs/node-glob.git",
+      "directory": null
+    },
+    "deprecated": "Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me"
+  }
+}

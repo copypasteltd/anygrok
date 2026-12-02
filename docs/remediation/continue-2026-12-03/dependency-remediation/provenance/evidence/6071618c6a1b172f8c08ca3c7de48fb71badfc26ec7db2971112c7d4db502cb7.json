@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:50.729Z",
+  "sourceUrl": "https://registry.npmjs.org/%40borewit%2Ftext-codec/0.2.3",
+  "responseDate": "Wed, 02 Dec 2026 22:52:51 GMT",
+  "responseSha256": "2b1ad13dea2cce662efc72d5150ee3b3fb70bf68b600f7f0f8b033f46d79588d",
+  "responseBytes": 2496,
+  "lockIdentity": {
+    "id": "@borewit/text-codec@0.2.3",
+    "name": "@borewit/text-codec",
+    "version": "0.2.3",
+    "integrity": "sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@borewit/text-codec",
+    "version": "0.2.3",
+    "dist": {
+      "integrity": "sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw==",
+      "tarball": "https://registry.npmjs.org/@borewit/text-codec/-/text-codec-0.2.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Borewit/text-codec.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:51.684Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Ffreebsd-arm64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:52 GMT",
+  "responseSha256": "0fc4c73a51ffadbd1c3626e845b53936a2dfd3ac3c95c509647e8f95befabc7c",
+  "responseBytes": 1803,
+  "lockIdentity": {
+    "id": "@esbuild/freebsd-arm64@0.28.2",
+    "name": "@esbuild/freebsd-arm64",
+    "version": "0.28.2",
+    "integrity": "sha512-n+I0BTSRIoy+d6RPKnEVwql5UwBJolytvY4mAOIEJorKlqgPII8ix6slVVrfZ5Tnj7glIZvloylbB/EJPMWEXw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/freebsd-arm64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-n+I0BTSRIoy+d6RPKnEVwql5UwBJolytvY4mAOIEJorKlqgPII8ix6slVVrfZ5Tnj7glIZvloylbB/EJPMWEXw==",
+      "tarball": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:44.865Z",
+  "sourceUrl": "https://registry.npmjs.org/ret/0.5.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:45 GMT",
+  "responseSha256": "b412a7c0a515cb8b6beb9257b245165d1c5596a37b51d8ee7025973af090c5b0",
+  "responseBytes": 2370,
+  "lockIdentity": {
+    "id": "ret@0.5.1",
+    "name": "ret",
+    "version": "0.5.1",
+    "integrity": "sha512-Z/nyvABwcRnRD2mMP7Kz6G1dFZZqX1mNErOnxF42OCQKE07b9k9hK9SQxHL3LFEZUdzQaLM4dId1E/E6Vm4WhA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ret",
+    "version": "0.5.1",
+    "dist": {
+      "integrity": "sha512-Z/nyvABwcRnRD2mMP7Kz6G1dFZZqX1mNErOnxF42OCQKE07b9k9hK9SQxHL3LFEZUdzQaLM4dId1E/E6Vm4WhA==",
+      "tarball": "https://registry.npmjs.org/ret/-/ret-0.5.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/fent/ret.js.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

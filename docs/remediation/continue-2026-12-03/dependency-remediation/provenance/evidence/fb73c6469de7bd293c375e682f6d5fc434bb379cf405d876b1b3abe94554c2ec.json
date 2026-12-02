@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:32.769Z",
+  "sourceUrl": "https://registry.npmjs.org/graceful-fs/4.2.12",
+  "responseDate": "Wed, 02 Dec 2026 22:53:33 GMT",
+  "responseSha256": "bc37c38bce7d4c45bcefd17240ba9cb5ca08b26be5707921deeba80f51767d65",
+  "responseBytes": 2010,
+  "lockIdentity": {
+    "id": "graceful-fs@4.2.12",
+    "name": "graceful-fs",
+    "version": "4.2.12",
+    "integrity": "sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "graceful-fs",
+    "version": "4.2.12",
+    "dist": {
+      "integrity": "sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==",
+      "tarball": "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.12.tgz"
+    },
+    "license": "BlueOak-1.0.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/isaacs/node-graceful-fs.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:37.647Z",
+  "sourceUrl": "https://registry.npmjs.org/magic-string/0.30.21",
+  "responseDate": "Wed, 02 Dec 2026 22:53:38 GMT",
+  "responseSha256": "deedc119a03eee77531bf48a0187c27cfdb587ff59278c3c36c81dd711e27039",
+  "responseBytes": 3130,
+  "lockIdentity": {
+    "id": "magic-string@0.30.21",
+    "name": "magic-string",
+    "version": "0.30.21",
+    "integrity": "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "magic-string",
+    "version": "0.30.21",
+    "dist": {
+      "integrity": "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==",
+      "tarball": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Rich-Harris/magic-string.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

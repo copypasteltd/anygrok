@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:09.249Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Fmiddie/9.3.9",
+  "responseDate": "Wed, 02 Dec 2026 22:08:10 GMT",
+  "responseSha256": "ee646731c567b0a0c85e27216bd789f819eadaa67fe16512fe6c5341fa25510d",
+  "responseBytes": 2878,
+  "lockIdentity": {
+    "id": "@fastify/middie@9.3.9",
+    "name": "@fastify/middie",
+    "version": "9.3.9",
+    "integrity": "sha512-rQurVm1gDVF+k5H0I+hpk7UEtldJ2SeHPyNnhuVcDjsAxla1vbQKCQjgqnmHUk9shqswZC7vZdx0gNMjF5YKeA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/middie",
+    "version": "9.3.9",
+    "dist": {
+      "integrity": "sha512-rQurVm1gDVF+k5H0I+hpk7UEtldJ2SeHPyNnhuVcDjsAxla1vbQKCQjgqnmHUk9shqswZC7vZdx0gNMjF5YKeA==",
+      "tarball": "https://registry.npmjs.org/@fastify/middie/-/middie-9.3.9.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/middie.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "scope": "built local demo with real in-memory API and HTTP-only cookies; persistence verified separately; no real funds or upstream resources",
+  "transport": "Explicit Node HTTP loopback forwarding; no mocked API responses. Native Edge direct-loopback navigation was unreliable on this host.",
+  "checks": [
+    {
+      "name": "login renders explicit demo boundary"
+    },
+    {
+      "name": "consumer authenticated through real cookie and CSRF"
+    },
+    {
+      "name": "Key creation accepted and listed from API"
+    },
+    {
+      "name": "one-time Key delivery uses scoped step-up; value not captured"
+    },
+    {
+      "name": "server quote acceptance payment confirmation and credit fulfillment through UI"
+    },
+    {
+      "name": "supplier application authorization and quarantined resource through UI"
+    },
+    {
+      "name": "ordinary app origin cannot become operator workspace"
+    },
+    {
+      "name": "operator authenticates with separate origin and cookie"
+    },
+    {
+      "name": "public site desktop and mobile rendering without horizontal overflow"
+    }
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/demo-login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consumer/balance",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/catalog",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consumer/keys",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me/provisioning",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/me/step-up/demo",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/consumer/keys",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consumer/keys",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/57b97aca-c9dd-4479-94ed-ca73b16ad884",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consumer/keys",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me/provisioning",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consumer/keys",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/me/step-up/demo",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/consumer/keys/fb780b11-1cb0-432e-a11a-ff1329f7e663/secret-delivery",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consumer/keys",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/financial-quotes",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/me/step-up/demo",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/financial-quotes/3a315bd4-cb9c-4761-809c-f7d1d893b6d4/accept",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/me/step-up/demo",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/payments/orders",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/6bfc8c72-9427-4826-a463-d1ca25d6ad98",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/payments/orders/3900ef13-957a-4f74-83a5-48b3e1be57b3",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/payments/orders/3900ef13-957a-4f74-83a5-48b3e1be57b3/demo-confirm",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/payments/orders/3900ef13-957a-4f74-83a5-48b3e1be57b3",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/0bc1b4d4-b23a-4e23-8c7f-92f7b308d3fa",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/0bc1b4d4-b23a-4e23-8c7f-92f7b308d3fa",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/payments/orders/3900ef13-957a-4f74-83a5-48b3e1be57b3",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/demo-login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/catalog",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/supply/applications",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/catalog",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/me/step-up/demo",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/supply/authorizations",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/me/step-up/demo",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b/complete",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/4c470292-f466-4d02-8df8-272234753f07",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/4c470292-f466-4d02-8df8-272234753f07",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operations/4c470292-f466-4d02-8df8-272234753f07",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/authorizations/790a2669-e125-447f-98d7-0c2f6aee955b",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/accounts/f1ee6d1e-da9a-411a-a5cf-381fc6b03bba/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/accounts",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/accounts/f1ee6d1e-da9a-411a-a5cf-381fc6b03bba/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/supply/accounts/f1ee6d1e-da9a-411a-a5cf-381fc6b03bba/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/demo-login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/browser-context",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ops/supply",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ops/payouts",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ops/risk/cases",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/catalog",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/status",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "cleanup": {
+    "launcher_pid": 129124,
+    "actual_browser_pid": 138888,
+    "target_closed": true,
+    "launcher_exited": true,
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "cdp_endpoint_closed": true,
+    "profile_removed": false,
+    "user_browser_touched": false,
+    "no_sandbox_flag": false,
+    "log_tail": ""
+  },
+  "status": "passed"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:47.801Z",
+  "sourceUrl": "https://registry.npmjs.org/tinyglobby/0.2.17",
+  "responseDate": "Wed, 02 Dec 2026 22:53:48 GMT",
+  "responseSha256": "418710fc9fbf23a1dd44eb53d2ed9a3048a868e0b409ac78d4a036119ebf773a",
+  "responseBytes": 2568,
+  "lockIdentity": {
+    "id": "tinyglobby@0.2.17",
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "integrity": "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "dist": {
+      "integrity": "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==",
+      "tarball": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/SuperchupuDev/tinyglobby.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

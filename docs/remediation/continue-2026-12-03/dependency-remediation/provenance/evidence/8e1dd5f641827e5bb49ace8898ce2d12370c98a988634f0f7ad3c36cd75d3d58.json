@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:54.196Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Fopenharmony-arm64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:55 GMT",
+  "responseSha256": "80f0791e3f09d694568a197a54721d4fbf69b558d7010b0da0472786335ed380",
+  "responseBytes": 1819,
+  "lockIdentity": {
+    "id": "@esbuild/openharmony-arm64@0.28.2",
+    "name": "@esbuild/openharmony-arm64",
+    "version": "0.28.2",
+    "integrity": "sha512-WkhYDmpTjLvGlScA1rwjRUmhl4k8oXR3cIbtqWmELgU/dFeHHlEllxDvdWcNJV9rbzCexB5vz8gtNewWLgCT7Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/openharmony-arm64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-WkhYDmpTjLvGlScA1rwjRUmhl4k8oXR3cIbtqWmELgU/dFeHHlEllxDvdWcNJV9rbzCexB5vz8gtNewWLgCT7Q==",
+      "tarball": "https://registry.npmjs.org/@esbuild/openharmony-arm64/-/openharmony-arm64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

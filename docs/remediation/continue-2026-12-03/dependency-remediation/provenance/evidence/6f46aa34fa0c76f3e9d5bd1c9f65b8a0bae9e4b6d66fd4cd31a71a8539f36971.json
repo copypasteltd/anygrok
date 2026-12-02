@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:29.993Z",
+  "sourceUrl": "https://registry.npmjs.org/estraverse/5.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:30 GMT",
+  "responseSha256": "9bad9ba7e99266ea74d8fa2068b7f3d342e0a94a1bd8375af40460910ac25342",
+  "responseBytes": 2693,
+  "lockIdentity": {
+    "id": "estraverse@5.3.0",
+    "name": "estraverse",
+    "version": "5.3.0",
+    "integrity": "sha512-MMdARuVEQziNTeJD8DgMqmhwR11BRQ/cBP+pLtYdSTnf3MIO8fFeiINEbX36ZdNlfU/7A9f3gUw49B3oQsvwBA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "estraverse",
+    "version": "5.3.0",
+    "dist": {
+      "integrity": "sha512-MMdARuVEQziNTeJD8DgMqmhwR11BRQ/cBP+pLtYdSTnf3MIO8fFeiINEbX36ZdNlfU/7A9f3gUw49B3oQsvwBA==",
+      "tarball": "https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz"
+    },
+    "license": "BSD-2-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/estools/estraverse.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

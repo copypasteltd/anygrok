@@ -1,0 +1,816 @@
+{
+  "schemaVersion": "anygrok.osv-evidence.v1",
+  "fetchedAt": "2026-12-02T22:57:37.405Z",
+  "sourceUrl": "https://api.osv.dev/v1/querybatch",
+  "request": {
+    "queries": [
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/types"
+        },
+        "version": "8.73.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/typescript-estree"
+        },
+        "version": "8.73.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/utils"
+        },
+        "version": "8.73.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/visitor-keys"
+        },
+        "version": "8.73.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react"
+        },
+        "version": "5.2.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/coverage-v8"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/expect"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/mocker"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/pretty-format"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/runner"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/snapshot"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/spy"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "@vitest/utils"
+        },
+        "version": "4.1.12"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "abstract-logging"
+        },
+        "version": "2.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "acorn-jsx"
+        },
+        "version": "5.3.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "acorn"
+        },
+        "version": "8.19.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "ajv-formats"
+        },
+        "version": "3.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "ajv"
+        },
+        "version": "6.15.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "ajv"
+        },
+        "version": "8.20.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "ansi-styles"
+        },
+        "version": "4.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "argparse"
+        },
+        "version": "2.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "aria-hidden"
+        },
+        "version": "1.2.6"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "asn1js"
+        },
+        "version": "3.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "assertion-error"
+        },
+        "version": "2.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "ast-v8-to-istanbul"
+        },
+        "version": "1.0.8"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "atomic-sleep"
+        },
+        "version": "1.0.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "avvio"
+        },
+        "version": "9.3.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "balanced-match"
+        },
+        "version": "1.0.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "balanced-match"
+        },
+        "version": "4.0.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "baseline-browser-mapping"
+        },
+        "version": "2.11.41"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "brace-expansion"
+        },
+        "version": "1.1.22"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "brace-expansion"
+        },
+        "version": "5.1.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "browserslist"
+        },
+        "version": "4.29.6"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "bullmq"
+        },
+        "version": "5.81.6"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "c12"
+        },
+        "version": "3.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "callsites"
+        },
+        "version": "3.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "caniuse-lite"
+        },
+        "version": "1.0.30001829"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "chai"
+        },
+        "version": "6.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "chalk"
+        },
+        "version": "4.1.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "chokidar"
+        },
+        "version": "4.0.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "citty"
+        },
+        "version": "0.1.6"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "citty"
+        },
+        "version": "0.2.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "cluster-key-slot"
+        },
+        "version": "1.1.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "color-convert"
+        },
+        "version": "2.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "color-name"
+        },
+        "version": "1.1.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "concat-map"
+        },
+        "version": "0.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "confbox"
+        },
+        "version": "0.2.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "confbox"
+        },
+        "version": "0.3.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "consola"
+        },
+        "version": "3.4.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "convert-source-map"
+        },
+        "version": "2.0.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "cookie"
+        },
+        "version": "1.1.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "cookie"
+        },
+        "version": "2.0.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "cron-parser"
+        },
+        "version": "4.9.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "cross-spawn"
+        },
+        "version": "7.1.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "csstype"
+        },
+        "version": "3.2.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "debug"
+        },
+        "version": "4.4.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "decimal.js"
+        },
+        "version": "10.6.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "deep-is"
+        },
+        "version": "0.1.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "deepmerge-ts"
+        },
+        "version": "8.0.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "defu"
+        },
+        "version": "6.1.7"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "denque"
+        },
+        "version": "2.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "dequal"
+        },
+        "version": "2.0.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "destr"
+        },
+        "version": "2.0.5"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "detect-libc"
+        },
+        "version": "2.1.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "detect-node-es"
+        },
+        "version": "1.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "dotenv"
+        },
+        "version": "16.6.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "effect"
+        },
+        "version": "3.22.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "electron-to-chromium"
+        },
+        "version": "1.5.496"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "empathic"
+        },
+        "version": "2.0.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "enhanced-resolve"
+        },
+        "version": "5.27.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "es-module-lexer"
+        },
+        "version": "2.3.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "esbuild"
+        },
+        "version": "0.28.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "escalade"
+        },
+        "version": "3.2.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "escape-string-regexp"
+        },
+        "version": "4.0.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "eslint-scope"
+        },
+        "version": "8.4.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "eslint-visitor-keys"
+        },
+        "version": "3.4.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "eslint-visitor-keys"
+        },
+        "version": "4.2.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "eslint-visitor-keys"
+        },
+        "version": "5.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "eslint"
+        },
+        "version": "9.39.5"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "espree"
+        },
+        "version": "10.4.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "esquery"
+        },
+        "version": "1.7.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "esrecurse"
+        },
+        "version": "4.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "estraverse"
+        },
+        "version": "5.3.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "estree-walker"
+        },
+        "version": "3.0.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "esutils"
+        },
+        "version": "2.0.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "expect-type"
+        },
+        "version": "1.4.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "exsolve"
+        },
+        "version": "1.2.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-check"
+        },
+        "version": "3.23.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-check"
+        },
+        "version": "4.11.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-decode-uri-component"
+        },
+        "version": "1.0.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-deep-equal"
+        },
+        "version": "3.1.3"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-json-stable-stringify"
+        },
+        "version": "2.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-json-stringify"
+        },
+        "version": "7.3.11"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-levenshtein"
+        },
+        "version": "2.0.6"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-querystring"
+        },
+        "version": "1.1.2"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-safe-stringify"
+        },
+        "version": "2.1.1"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-uri"
+        },
+        "version": "3.1.9"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fast-uri"
+        },
+        "version": "4.2.4"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fastify-plugin"
+        },
+        "version": "5.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "fastify-plugin"
+        },
+        "version": "6.0.1"
+      }
+    ]
+  },
+  "responseDate": "Wed, 02 Dec 2026 22:57:38 GMT",
+  "responseSha256": "944db654f4a1bde30f0266bfad6de1f77f99d4db288b2d45764262cb91b25686",
+  "responseBytes": 313,
+  "response": {
+    "results": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  }
+}

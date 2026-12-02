@@ -1,0 +1,2 @@
+Prisma schema loaded from ..\..\..\..\..\packages\db\prisma\schema.prisma
+The schema at ..\..\..\..\..\packages\db\prisma\schema.prisma is valid 🚀

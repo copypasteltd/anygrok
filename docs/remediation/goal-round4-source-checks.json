@@ -1,0 +1,28 @@
+{
+  "format": "anygrok.source-checks.v1",
+  "verifiedAt": "2026-12-02T17:20:46.959Z",
+  "checks": [
+    {
+      "command": "node scripts/check-boundaries.mjs",
+      "exitCode": 0,
+      "files": 376,
+      "findings": []
+    },
+    {
+      "command": "node scripts/verify-lock.mjs --source-check",
+      "exitCode": 0,
+      "files": 308,
+      "findings": [],
+      "scope": "Read-only TypeScript AST syntax/eval/BOM/conflict/import constraints; not full ESLint."
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0,
+      "scope": "Tracked diff only; source manifest hashes current edited/new files."
+    }
+  ],
+  "limitations": [
+    "Not a full security audit or dynamic egress proof.",
+    "No native endpoints, cash, credentials, browser or virtualization used."
+  ]
+}

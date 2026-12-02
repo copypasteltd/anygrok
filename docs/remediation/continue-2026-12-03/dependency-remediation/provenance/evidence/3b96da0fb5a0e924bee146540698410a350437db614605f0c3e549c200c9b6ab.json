@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:26.701Z",
+  "sourceUrl": "https://registry.npmjs.org/deepmerge-ts/8.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:27 GMT",
+  "responseSha256": "7273d6b7ac1ea9e96d419442d1f554b6965054c087aa83695c5d232bbfe07371",
+  "responseBytes": 6216,
+  "lockIdentity": {
+    "id": "deepmerge-ts@8.0.0",
+    "name": "deepmerge-ts",
+    "version": "8.0.0",
+    "integrity": "sha512-ICNjaP0ML+eSdEpJYQC46XiAn/UjAdwbEl0dE8p85ZTeNDinN4Kd4+9jS4OSAuH7st6eC7rQhsqTF5zIDaUm2g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "deepmerge-ts",
+    "version": "8.0.0",
+    "dist": {
+      "integrity": "sha512-ICNjaP0ML+eSdEpJYQC46XiAn/UjAdwbEl0dE8p85ZTeNDinN4Kd4+9jS4OSAuH7st6eC7rQhsqTF5zIDaUm2g==",
+      "tarball": "https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-8.0.0.tgz"
+    },
+    "license": "BSD-3-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/RebeccaStevens/deepmerge-ts.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

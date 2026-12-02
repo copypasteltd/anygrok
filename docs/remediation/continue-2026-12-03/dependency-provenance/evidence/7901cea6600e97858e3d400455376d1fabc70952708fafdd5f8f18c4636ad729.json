@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.759Z",
+  "sourceUrl": "https://registry.npmjs.org/escalade/3.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:29 GMT",
+  "responseSha256": "957d664a767c837a52291d1687cffb3e024b2f9ea08a4f0ece6c6517ff012269",
+  "responseBytes": 1994,
+  "lockIdentity": {
+    "id": "escalade@3.2.0",
+    "name": "escalade",
+    "version": "3.2.0",
+    "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "escalade",
+    "version": "3.2.0",
+    "dist": {
+      "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==",
+      "tarball": "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/lukeed/escalade.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

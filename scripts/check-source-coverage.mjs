@@ -1,0 +1,12 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+const root=path.resolve('.');const api=JSON.parse(await readFile('docs/technical/contracts/platform-openapi.json','utf8'));
+const source=await readFile('packages/domain/src/capabilities.ts','utf8');
+const handlers=new Set([...source.matchAll(/["']([A-Za-z][A-Za-z0-9]+)["']/g)].map(m=>m[1]));
+const routes=Object.entries(api.paths).flatMap(([p,v])=>Object.entries(v).filter(([m])=>['get','post','patch','put','delete'].includes(m)).map(([m,o])=>({id:o.operationId,method:m.toUpperCase(),path:p})));
+const auth=new Set(['getBrowserContext','beginXLogin','completeXLogin','beginAuthenticatorEnrollment','completeAuthenticatorEnrollment']);
+const blocked=new Set(['receivePaymentWebhook','receivePayoutWebhook','postAdjustment']);
+const entries=routes.map(r=>({...r,status:auth.has(r.id)?'implemented_server_auth_requires_config':blocked.has(r.id)?'fail_closed_provider_or_builder_required':handlers.has(r.id)?'domain_handler_demo_or_local_state':'review_required'}));
+const report={schema_version:'anygrok.source-coverage.v1',version:'0.4.0',scope:'static handler map, not runtime test or production readiness',operations:entries,counts:entries.reduce((a,r)=>(a[r.status]=(a[r.status]??0)+1,a),{})};
+await mkdir('docs/delivery',{recursive:true});await writeFile('docs/delivery/operation-coverage.json',JSON.stringify(report,null,2));
+console.log(JSON.stringify({counts:report.counts,operations:entries.length}));if(entries.some(e=>e.status==='review_required'))process.exitCode=1;

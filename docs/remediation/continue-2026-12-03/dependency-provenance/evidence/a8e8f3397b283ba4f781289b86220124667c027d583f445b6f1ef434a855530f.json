@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:33.343Z",
+  "sourceUrl": "https://registry.npmjs.org/jackspeak/3.4.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:34 GMT",
+  "responseSha256": "a0aee2327c71388173c5c7bd9eba5b9c7b69fe6cd1de36ad086766c8d824a8c0",
+  "responseBytes": 2705,
+  "lockIdentity": {
+    "id": "jackspeak@3.4.3",
+    "name": "jackspeak",
+    "version": "3.4.3",
+    "integrity": "sha512-OGlZQpz2yfahA/Rd1Y8Cd9SIEsqvXkLVoSw/cgwhnhFMDbsQFeZYoJJ7bIZBS9BcamUW96asq/npPWugM+RQBw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "jackspeak",
+    "version": "3.4.3",
+    "dist": {
+      "integrity": "sha512-OGlZQpz2yfahA/Rd1Y8Cd9SIEsqvXkLVoSw/cgwhnhFMDbsQFeZYoJJ7bIZBS9BcamUW96asq/npPWugM+RQBw==",
+      "tarball": "https://registry.npmjs.org/jackspeak/-/jackspeak-3.4.3.tgz"
+    },
+    "license": "BlueOak-1.0.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/isaacs/jackspeak.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

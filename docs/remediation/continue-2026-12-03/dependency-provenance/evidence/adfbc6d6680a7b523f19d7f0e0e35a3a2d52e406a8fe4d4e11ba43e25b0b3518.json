@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:40.001Z",
+  "sourceUrl": "https://registry.npmjs.org/pvutils/1.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "770aec12a4b1cb9700b838a8920a4e77e8c2f0b98c169009558d8cf1804dbc1e",
+  "responseBytes": 2746,
+  "lockIdentity": {
+    "id": "pvutils@1.2.0",
+    "name": "pvutils",
+    "version": "1.2.0",
+    "integrity": "sha512-BbubeCEyTuQjVMakvJQ/Sxbc93F2pwmbsxONT/ZRrwU7Ua38d8unYTwXpTVLAKJ4BDuH9IGztCjQcd/N/39Dvg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "pvutils",
+    "version": "1.2.0",
+    "dist": {
+      "integrity": "sha512-BbubeCEyTuQjVMakvJQ/Sxbc93F2pwmbsxONT/ZRrwU7Ua38d8unYTwXpTVLAKJ4BDuH9IGztCjQcd/N/39Dvg==",
+      "tarball": "https://registry.npmjs.org/pvutils/-/pvutils-1.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/PeculiarVentures/pvutils.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

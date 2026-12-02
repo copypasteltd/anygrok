@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:33.327Z",
+  "sourceUrl": "https://registry.npmjs.org/jiti/2.7.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:34 GMT",
+  "responseSha256": "bd23f997d32af282912067261db4ca2571832ff03b93971f482c8f4a0fe79da0",
+  "responseBytes": 4893,
+  "lockIdentity": {
+    "id": "jiti@2.7.0",
+    "name": "jiti",
+    "version": "2.7.0",
+    "integrity": "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "jiti",
+    "version": "2.7.0",
+    "dist": {
+      "integrity": "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==",
+      "tarball": "https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/jiti.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

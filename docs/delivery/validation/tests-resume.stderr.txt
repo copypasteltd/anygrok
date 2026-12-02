@@ -1,0 +1,202 @@
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/integration/api.test.ts [ tests/integration/api.test.ts ]
+Error: Cannot find package '@anygrok/db' imported from 'D:/dev/copypaste/anygrok/tests/integration/api.test.ts'
+ ❯ tests/integration/api.test.ts:4:1
+      2| import {buildApp} from '../../apps/api/src/app.js';
+      3| import {loadConfig} from '../../apps/api/src/config.js';
+      4| import {createStore} from '@anygrok/db';
+       | ^
+      5| import {createInitialState} from '@anygrok/domain';
+      6| import {randomUUID} from 'node:crypto';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'ERR_MODULE_NOT_FOUND' }
+Caused by: Error: Failed to load url @anygrok/db (resolved id: @anygrok/db) in D:/dev/copypaste/anygrok/tests/integration/api.test.ts. Does the file exist?
+ ❯ loadAndTransform node_modules/.pnpm/vite@7.3.8_@types+node@24.1_4a3898f72682c9b980f5f27b4fd81fe1/node_modules/vite/dist/node/chunks/config.js:22907:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  tests/integration/webauthn.test.ts [ tests/integration/webauthn.test.ts ]
+Error: Cannot find package '@anygrok/db' imported from 'D:/dev/copypaste/anygrok/tests/integration/webauthn.test.ts'
+ ❯ tests/integration/webauthn.test.ts:3:1
+      1| import {describe,it,expect,vi} from 'vitest';
+      2| import {randomUUID} from 'node:crypto';
+      3| import {createStore} from '@anygrok/db';
+       | ^
+      4| import {createInitialState,createDemoUser,type Actor} from '@anygrok/d…
+      5| import {WebAuthnService} from '../../apps/api/src/webauthn-service.js';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'ERR_MODULE_NOT_FOUND' }
+Caused by: Error: Failed to load url @anygrok/db (resolved id: @anygrok/db) in D:/dev/copypaste/anygrok/tests/integration/api.test.ts. Does the file exist?
+ ❯ loadAndTransform node_modules/.pnpm/vite@7.3.8_@types+node@24.1_4a3898f72682c9b980f5f27b4fd81fe1/node_modules/vite/dist/node/chunks/config.js:22907:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  apps/api/src/native-control.test.ts > narrow live native control facade > unknown create never redispatches when same request returns
+ZodError: [
+  {
+    "code": "invalid_union",
+    "errors": [
+      [
+        {
+          "expected": "object",
+          "code": "invalid_type",
+          "path": [
+            "error"
+          ],
+          "message": "Invalid input: expected object, received undefined"
+        },
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "code"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"code\""
+        }
+      ],
+      [
+        {
+          "expected": "null",
+          "code": "invalid_type",
+          "path": [],
+          "message": "Invalid input: expected null, received object"
+        }
+      ]
+    ],
+    "path": [
+      "operation",
+      "error"
+    ],
+    "message": "Invalid input"
+  }
+]
+ ❯ parseOperationResponse packages/contracts/src/catalog.ts:175:17
+    173|   const schema = definition.responseSchemas[String(status)];
+    174|   if (!schema) throw new ContractSchemaError('No JSON response schema …
+    175|   return schema.parse(value);
+       |                 ^
+    176| }
+    177| 
+ ❯ NativeControlFacade.#response apps/api/src/native-control.ts:51:170
+ ❯ NativeControlFacade.#write apps/api/src/native-control.ts:135:54
+ ❯ apps/api/src/native-control.test.ts:44:199
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { _zod: { def: [ { code: 'invalid_union', errors: [ [ { expected: 'object', code: 'invalid_type', path: [ 'error' ], message: 'Invalid input: expected object, received undefined' }, { code: 'unrecognized_keys', keys: [ 'code' ], path: [], message: 'Unrecognized key: "code"' } ], [ { expected: 'null', code: 'invalid_type', path: [], message: 'Invalid input: expected null, received object' } ] ], path: [ 'operation', 'error' ], message: 'Invalid input' } ], constr: 'Function<ZodError>', traits: { constructor: 'Function<Set>', has: 'Function<has>', add: 'Function<add>', delete: 'Function<delete>', difference: 'Function<difference>', clear: 'Function<clear>', entries: 'Function<entries>', forEach: 'Function<forEach>', intersection: 'Function<intersection>', isSubsetOf: 'Function<isSubsetOf>', isSupersetOf: 'Function<isSupersetOf>', isDisjointFrom: 'Function<isDisjointFrom>', size: 2, symmetricDifference: 'Function<symmetricDifference>', union: 'Function<union>', values: 'Function<values>', keys: 'Function<values>' }, message: '[\n  {\n    "code": "invalid_union",\n    "errors": [\n      [\n        {\n          "expected": "object",\n          "code": "invalid_type",\n          "path": [\n            "error"\n          ],\n          "message": "Invalid input: expected object, received undefined"\n        },\n        {\n          "code": "unrecognized_keys",\n          "keys": [\n            "code"\n          ],\n          "path": [],\n          "message": "Unrecognized key: \"code\""\n        }\n      ],\n      [\n        {\n          "expected": "null",\n          "code": "invalid_type",\n          "path": [],\n          "message": "Invalid input: expected null, received object"\n        }\n      ]\n    ],\n    "path": [\n      "operation",\n      "error"\n    ],\n    "message": "Invalid input"\n  }\n]' }, issues: [ { code: 'invalid_union', errors: [ [ { expected: 'object', code: 'invalid_type', path: [ 'error' ], message: 'Invalid input: expected object, received undefined' }, { code: 'unrecognized_keys', keys: [ 'code' ], path: [], message: 'Unrecognized key: "code"' } ], [ { expected: 'null', code: 'invalid_type', path: [], message: 'Invalid input: expected null, received object' } ] ], path: [ 'operation', 'error' ], message: 'Invalid input' } ], format: 'Function<anonymous>', flatten: 'Function<anonymous>', addIssue: 'Function<anonymous>', addIssues: 'Function<anonymous>', isEmpty: false }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  apps/api/src/native-control.test.ts > narrow live native control facade > unknown create blocks a new-key intent instead of losing original responsibility
+ZodError: [
+  {
+    "code": "invalid_union",
+    "errors": [
+      [
+        {
+          "expected": "object",
+          "code": "invalid_type",
+          "path": [
+            "error"
+          ],
+          "message": "Invalid input: expected object, received undefined"
+        },
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "code"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"code\""
+        }
+      ],
+      [
+        {
+          "expected": "null",
+          "code": "invalid_type",
+          "path": [],
+          "message": "Invalid input: expected null, received object"
+        }
+      ]
+    ],
+    "path": [
+      "operation",
+      "error"
+    ],
+    "message": "Invalid input"
+  }
+]
+ ❯ parseOperationResponse packages/contracts/src/catalog.ts:175:17
+    173|   const schema = definition.responseSchemas[String(status)];
+    174|   if (!schema) throw new ContractSchemaError('No JSON response schema …
+    175|   return schema.parse(value);
+       |                 ^
+    176| }
+    177| 
+ ❯ NativeControlFacade.#response apps/api/src/native-control.ts:51:170
+ ❯ NativeControlFacade.#write apps/api/src/native-control.ts:135:54
+ ❯ apps/api/src/native-control.test.ts:45:137
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { _zod: { def: [ { code: 'invalid_union', errors: [ [ { expected: 'object', code: 'invalid_type', path: [ 'error' ], message: 'Invalid input: expected object, received undefined' }, { code: 'unrecognized_keys', keys: [ 'code' ], path: [], message: 'Unrecognized key: "code"' } ], [ { expected: 'null', code: 'invalid_type', path: [], message: 'Invalid input: expected null, received object' } ] ], path: [ 'operation', 'error' ], message: 'Invalid input' } ], constr: 'Function<ZodError>', traits: { constructor: 'Function<Set>', has: 'Function<has>', add: 'Function<add>', delete: 'Function<delete>', difference: 'Function<difference>', clear: 'Function<clear>', entries: 'Function<entries>', forEach: 'Function<forEach>', intersection: 'Function<intersection>', isSubsetOf: 'Function<isSubsetOf>', isSupersetOf: 'Function<isSupersetOf>', isDisjointFrom: 'Function<isDisjointFrom>', size: 2, symmetricDifference: 'Function<symmetricDifference>', union: 'Function<union>', values: 'Function<values>', keys: 'Function<values>' }, message: '[\n  {\n    "code": "invalid_union",\n    "errors": [\n      [\n        {\n          "expected": "object",\n          "code": "invalid_type",\n          "path": [\n            "error"\n          ],\n          "message": "Invalid input: expected object, received undefined"\n        },\n        {\n          "code": "unrecognized_keys",\n          "keys": [\n            "code"\n          ],\n          "path": [],\n          "message": "Unrecognized key: \"code\""\n        }\n      ],\n      [\n        {\n          "expected": "null",\n          "code": "invalid_type",\n          "path": [],\n          "message": "Invalid input: expected null, received object"\n        }\n      ]\n    ],\n    "path": [\n      "operation",\n      "error"\n    ],\n    "message": "Invalid input"\n  }\n]' }, issues: [ { code: 'invalid_union', errors: [ [ { expected: 'object', code: 'invalid_type', path: [ 'error' ], message: 'Invalid input: expected object, received undefined' }, { code: 'unrecognized_keys', keys: [ 'code' ], path: [], message: 'Unrecognized key: "code"' } ], [ { expected: 'null', code: 'invalid_type', path: [], message: 'Invalid input: expected null, received object' } ] ], path: [ 'operation', 'error' ], message: 'Invalid input' } ], format: 'Function<anonymous>', flatten: 'Function<anonymous>', addIssue: 'Function<anonymous>', addIssues: 'Function<anonymous>', isEmpty: false }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  apps/api/src/native-control.test.ts > narrow live native control facade > native owner mismatch never maps a key as active
+ZodError: [
+  {
+    "code": "invalid_union",
+    "errors": [
+      [
+        {
+          "expected": "object",
+          "code": "invalid_type",
+          "path": [
+            "error"
+          ],
+          "message": "Invalid input: expected object, received undefined"
+        },
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "code"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"code\""
+        }
+      ],
+      [
+        {
+          "expected": "null",
+          "code": "invalid_type",
+          "path": [],
+          "message": "Invalid input: expected null, received object"
+        }
+      ]
+    ],
+    "path": [
+      "operation",
+      "error"
+    ],
+    "message": "Invalid input"
+  }
+]
+ ❯ parseOperationResponse packages/contracts/src/catalog.ts:175:17
+    173|   const schema = definition.responseSchemas[String(status)];
+    174|   if (!schema) throw new ContractSchemaError('No JSON response schema …
+    175|   return schema.parse(value);
+       |                 ^
+    176| }
+    177| 
+ ❯ NativeControlFacade.#response apps/api/src/native-control.ts:51:170
+ ❯ NativeControlFacade.#write apps/api/src/native-control.ts:135:54
+ ❯ apps/api/src/native-control.test.ts:48:228
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { _zod: { def: [ { code: 'invalid_union', errors: [ [ { expected: 'object', code: 'invalid_type', path: [ 'error' ], message: 'Invalid input: expected object, received undefined' }, { code: 'unrecognized_keys', keys: [ 'code' ], path: [], message: 'Unrecognized key: "code"' } ], [ { expected: 'null', code: 'invalid_type', path: [], message: 'Invalid input: expected null, received object' } ] ], path: [ 'operation', 'error' ], message: 'Invalid input' } ], constr: 'Function<ZodError>', traits: { constructor: 'Function<Set>', has: 'Function<has>', add: 'Function<add>', delete: 'Function<delete>', difference: 'Function<difference>', clear: 'Function<clear>', entries: 'Function<entries>', forEach: 'Function<forEach>', intersection: 'Function<intersection>', isSubsetOf: 'Function<isSubsetOf>', isSupersetOf: 'Function<isSupersetOf>', isDisjointFrom: 'Function<isDisjointFrom>', size: 2, symmetricDifference: 'Function<symmetricDifference>', union: 'Function<union>', values: 'Function<values>', keys: 'Function<values>' }, message: '[\n  {\n    "code": "invalid_union",\n    "errors": [\n      [\n        {\n          "expected": "object",\n          "code": "invalid_type",\n          "path": [\n            "error"\n          ],\n          "message": "Invalid input: expected object, received undefined"\n        },\n        {\n          "code": "unrecognized_keys",\n          "keys": [\n            "code"\n          ],\n          "path": [],\n          "message": "Unrecognized key: \"code\""\n        }\n      ],\n      [\n        {\n          "expected": "null",\n          "code": "invalid_type",\n          "path": [],\n          "message": "Invalid input: expected null, received object"\n        }\n      ]\n    ],\n    "path": [\n      "operation",\n      "error"\n    ],\n    "message": "Invalid input"\n  }\n]' }, issues: [ { code: 'invalid_union', errors: [ [ { expected: 'object', code: 'invalid_type', path: [ 'error' ], message: 'Invalid input: expected object, received undefined' }, { code: 'unrecognized_keys', keys: [ 'code' ], path: [], message: 'Unrecognized key: "code"' } ], [ { expected: 'null', code: 'invalid_type', path: [], message: 'Invalid input: expected null, received object' } ] ], path: [ 'operation', 'error' ], message: 'Invalid input' } ], format: 'Function<anonymous>', flatten: 'Function<anonymous>', addIssue: 'Function<anonymous>', addIssues: 'Function<anonymous>', isEmpty: false }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+

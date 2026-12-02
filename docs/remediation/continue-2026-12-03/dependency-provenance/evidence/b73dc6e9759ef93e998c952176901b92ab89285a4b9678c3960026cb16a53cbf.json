@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:39.160Z",
+  "sourceUrl": "https://registry.npmjs.org/pkg-types/2.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "6a5df047f8cd9622accb93dbb4a42df3ab29ae5914c9006f8b3a9234a88375fc",
+  "responseBytes": 1969,
+  "lockIdentity": {
+    "id": "pkg-types@2.4.0",
+    "name": "pkg-types",
+    "version": "2.4.0",
+    "integrity": "sha512-07Fys7iVx0X6TcviMOgogM1Lk33ZyqOezMnU79S+kffWqwolG/5W9V8EgQSeYCIfFTYVgssRbnH630Oa2+soBA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "pkg-types",
+    "version": "2.4.0",
+    "dist": {
+      "integrity": "sha512-07Fys7iVx0X6TcviMOgogM1Lk33ZyqOezMnU79S+kffWqwolG/5W9V8EgQSeYCIfFTYVgssRbnH630Oa2+soBA==",
+      "tarball": "https://registry.npmjs.org/pkg-types/-/pkg-types-2.4.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": null,
+    "deprecated": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "scope": "fix-native-runtime-phase1",
+  "executedAt": "2026-12-02T16:34:35+08:00",
+  "tests": {
+    "files": 8,
+    "passed": 116,
+    "failed": 0,
+    "exitCode": 0,
+    "maxWorkers": 1,
+    "minWorkers": 1,
+    "report": "docs/remediation/native-phase1-tests.json"
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc -p docs/remediation/native-typecheck.json --pretty false",
+    "exitCode": 0,
+    "emit": false
+  },
+  "environment": "synthetic-only",
+  "actualFactory": true,
+  "actualInjectedFetch": true,
+  "childProcess": true,
+  "networkOutsideBusinessTransactions": true,
+  "realNativeRun": false,
+  "realPayments": false,
+  "credentialsUsed": false,
+  "install": false,
+  "docker": false,
+  "wsl": false,
+  "originalReviewModified": false,
+  "fullyClosedLocalCodeGapIds": [
+    "GAP-021",
+    "GAP-277",
+    "GAP-031"
+  ],
+  "sourceRemediatedButExternalAcceptanceOpen": [
+    "GAP-001",
+    "GAP-085",
+    "GAP-086",
+    "GAP-087",
+    "GAP-044",
+    "GAP-193",
+    "GAP-196",
+    "GAP-047",
+    "GAP-033",
+    "GAP-149",
+    "GAP-177",
+    "GAP-045",
+    "GAP-058",
+    "GAP-276",
+    "GAP-110",
+    "GAP-182",
+    "GAP-200",
+    "GAP-204",
+    "GAP-228",
+    "GAP-156",
+    "GAP-215",
+    "GAP-216",
+    "GAP-009",
+    "GAP-278"
+  ],
+  "codeWorkStillOpen": [
+    "GAP-017",
+    "GAP-018",
+    "GAP-022",
+    "GAP-024"
+  ],
+  "notes": [
+    "External untested cases are NOT PASS.",
+    "Production remains config-off without signed scope-bound evidence.",
+    "Native upstream grant revocation and credential destruction remain unsupported/held, not local-stop success."
+  ]
+}

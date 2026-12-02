@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:24.077Z",
+  "sourceUrl": "https://registry.npmjs.org/bullmq/5.81.6",
+  "responseDate": "Wed, 02 Dec 2026 22:53:25 GMT",
+  "responseSha256": "ad31b9517a0bd33d903883da6794130390385993afb5490b411b75417e56b75e",
+  "responseBytes": 7807,
+  "lockIdentity": {
+    "id": "bullmq@5.81.6",
+    "name": "bullmq",
+    "version": "5.81.6",
+    "integrity": "sha512-LkOmfh8Fer/8ZuLGiGtU0rc9h9kHNpE7s1dy40vARv/yp6VhUfLCj7vwAYYJPdTxQ/FRNXQB+47npr+MUPyg2w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "bullmq",
+    "version": "5.81.6",
+    "dist": {
+      "integrity": "sha512-LkOmfh8Fer/8ZuLGiGtU0rc9h9kHNpE7s1dy40vARv/yp6VhUfLCj7vwAYYJPdTxQ/FRNXQB+47npr+MUPyg2w==",
+      "tarball": "https://registry.npmjs.org/bullmq/-/bullmq-5.81.6.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/taskforcesh/bullmq.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

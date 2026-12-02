@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:21.432Z",
+  "sourceUrl": "https://registry.npmjs.org/%40types%2Fdeep-eql/4.0.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:22 GMT",
+  "responseSha256": "b868272ad41c1eedf4bcfc375332ca8810b6bd9cb5712d44b5ed7bc7833e9e47",
+  "responseBytes": 1406,
+  "lockIdentity": {
+    "id": "@types/deep-eql@4.0.2",
+    "name": "@types/deep-eql",
+    "version": "4.0.2",
+    "integrity": "sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@types/deep-eql",
+    "version": "4.0.2",
+    "dist": {
+      "integrity": "sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==",
+      "tarball": "https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "directory": "types/deep-eql"
+    },
+    "deprecated": null
+  }
+}

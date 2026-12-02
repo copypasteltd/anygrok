@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.636Z",
+  "sourceUrl": "https://registry.npmjs.org/giget/2.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "c73ebad9f93a98e2cc2c22684ca538709d4faf4ce8b59adc1dee01b78e5f0487",
+  "responseBytes": 2237,
+  "lockIdentity": {
+    "id": "giget@2.0.0",
+    "name": "giget",
+    "version": "2.0.0",
+    "integrity": "sha512-L5bGsVkxJbJgdnwyuheIunkGatUF/zssUoxxjACCseZYAVbaqdh9Tsmmlkl8vYan09H7sbvKt4pS8GqKLBrEzA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "giget",
+    "version": "2.0.0",
+    "dist": {
+      "integrity": "sha512-L5bGsVkxJbJgdnwyuheIunkGatUF/zssUoxxjACCseZYAVbaqdh9Tsmmlkl8vYan09H7sbvKt4pS8GqKLBrEzA==",
+      "tarball": "https://registry.npmjs.org/giget/-/giget-2.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/giget.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

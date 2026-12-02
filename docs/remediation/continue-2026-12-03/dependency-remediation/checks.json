@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "anygrok.dependency-remediation-checks.v1",
+  "node": "v24.21.0",
+  "checks": [
+    {
+      "name": "vitest-help",
+      "args": [
+        "node_modules/vitest/vitest.mjs",
+        "--help"
+      ],
+      "cwd": ".",
+      "expectedExit": 0,
+      "exitCode": 0,
+      "error": null,
+      "startedAt": "2026-12-02T22:52:44.846Z",
+      "finishedAt": "2026-12-02T22:52:44.948Z",
+      "status": "PASS"
+    },
+    {
+      "name": "node-regression",
+      "args": [
+        "--test",
+        "--test-concurrency=1",
+        "scripts/tests/dependency-remediation.test.mjs"
+      ],
+      "cwd": ".",
+      "expectedExit": 0,
+      "exitCode": 0,
+      "error": null,
+      "startedAt": "2026-12-02T22:52:44.949Z",
+      "finishedAt": "2026-12-02T22:52:50.038Z",
+      "status": "PASS"
+    },
+    {
+      "name": "focused-vitest",
+      "args": [
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=1",
+        "--coverage",
+        "--coverage.reporter=json",
+        "--coverage.reportsDirectory=D:\\dev\\copypaste\\anygrok\\docs\\remediation\\continue-2026-12-03\\dependency-remediation\\focused-coverage",
+        "packages/ui/src/focus-restoration.test.ts",
+        "packages/contracts/src/headers.test.ts",
+        "packages/contracts/src/contracts.test.ts",
+        "-t",
+        "restores connected opener|does not focus missing removed or disabled opener|normalizes names but never changes header value lexemes|requires only headers flagged for the selected operation|checks optional Step-Up UUID and rejects duplicate case-insensitive headers|retains the exact reviewed OpenAPI JSON snapshot"
+      ],
+      "cwd": ".",
+      "expectedExit": 0,
+      "exitCode": 0,
+      "error": null,
+      "startedAt": "2026-12-02T22:52:50.038Z",
+      "finishedAt": "2026-12-02T22:52:57.291Z",
+      "status": "PASS"
+    },
+    {
+      "name": "prisma-validate",
+      "args": [
+        "D:\\dev\\copypaste\\anygrok\\node_modules\\.pnpm\\prisma@6.19.3_magicast@0.3.5_typescript@5.9.3\\node_modules\\prisma\\build\\index.js",
+        "validate",
+        "--schema",
+        "D:\\dev\\copypaste\\anygrok\\packages\\db\\prisma\\schema.prisma"
+      ],
+      "cwd": "docs\\remediation\\continue-2026-12-03\\dependency-remediation\\.scratch",
+      "expectedExit": 0,
+      "exitCode": 0,
+      "error": null,
+      "startedAt": "2026-12-02T22:52:57.293Z",
+      "finishedAt": "2026-12-02T22:53:01.488Z",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Only authored inert Prisma config module executes. No lifecycle, generation, migration, seed, database query, build, full suite, browser or remote write.",
+    "Local node toolchain checks do not prove public request exploitability or human legal approval."
+  ]
+}

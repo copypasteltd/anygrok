@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:23.055Z",
+  "sourceUrl": "https://registry.npmjs.org/abstract-logging/2.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:23 GMT",
+  "responseSha256": "abe9ef6d311721b8b8eb17083f8d39e22a484c0aff2c20f403e573ebda376a86",
+  "responseBytes": 2382,
+  "lockIdentity": {
+    "id": "abstract-logging@2.0.1",
+    "name": "abstract-logging",
+    "version": "2.0.1",
+    "integrity": "sha512-2BjRTZxTPvheOvGbBslFSYOUkr+SjPtOnrLP33f+VIWLzezQpZcqVg7ja3L4dBXmzzgwT+a029jRx5PCi3JuiA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "abstract-logging",
+    "version": "2.0.1",
+    "dist": {
+      "integrity": "sha512-2BjRTZxTPvheOvGbBslFSYOUkr+SjPtOnrLP33f+VIWLzezQpZcqVg7ja3L4dBXmzzgwT+a029jRx5PCi3JuiA==",
+      "tarball": "https://registry.npmjs.org/abstract-logging/-/abstract-logging-2.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jsumners/abstract-logging.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:34.652Z",
+  "sourceUrl": "https://registry.npmjs.org/json-schema-ref-resolver/3.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:35 GMT",
+  "responseSha256": "00912728d6e2cf3efc929d9d4905e2382c8670afced478a180a2e639f0323daf",
+  "responseBytes": 2830,
+  "lockIdentity": {
+    "id": "json-schema-ref-resolver@3.0.1",
+    "name": "json-schema-ref-resolver",
+    "version": "3.0.1",
+    "integrity": "sha512-w+HwgljXpVwZ3IidoUR1qPZxSOQ+NRQWuVe6a5pe8XbHsNZE4UAwVPUvzZagn7yBKbJtt6UJnRFYbNTRPZI45Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "json-schema-ref-resolver",
+    "version": "3.0.1",
+    "dist": {
+      "integrity": "sha512-w+HwgljXpVwZ3IidoUR1qPZxSOQ+NRQWuVe6a5pe8XbHsNZE4UAwVPUvzZagn7yBKbJtt6UJnRFYbNTRPZI45Q==",
+      "tarball": "https://registry.npmjs.org/json-schema-ref-resolver/-/json-schema-ref-resolver-3.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/json-schema-ref-resolver.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

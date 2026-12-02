@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:32.976Z",
+  "sourceUrl": "https://registry.npmjs.org/ieee754/1.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:33 GMT",
+  "responseSha256": "8724a5a7820bfab09637d74f7806efe16609bcdefdf9e32c2ed86857fd82aec5",
+  "responseBytes": 2842,
+  "lockIdentity": {
+    "id": "ieee754@1.2.1",
+    "name": "ieee754",
+    "version": "1.2.1",
+    "integrity": "sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ieee754",
+    "version": "1.2.1",
+    "dist": {
+      "integrity": "sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==",
+      "tarball": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz"
+    },
+    "license": "BSD-3-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/feross/ieee754.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

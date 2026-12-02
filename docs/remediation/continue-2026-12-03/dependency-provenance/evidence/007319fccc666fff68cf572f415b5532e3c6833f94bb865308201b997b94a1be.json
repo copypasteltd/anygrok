@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:04.014Z",
+  "sourceUrl": "https://registry.npmjs.org/%40babel%2Fhelper-module-transforms/7.29.16",
+  "responseDate": "Wed, 02 Dec 2026 22:08:04 GMT",
+  "responseSha256": "ea0c5c250084e8069cbb975eafcfa935b7dc03053cf1d6dbee704b9b22ee5902",
+  "responseBytes": 2216,
+  "lockIdentity": {
+    "id": "@babel/helper-module-transforms@7.29.16",
+    "name": "@babel/helper-module-transforms",
+    "version": "7.29.16",
+    "integrity": "sha512-jzdW9nRNJXbNAfcbtfZA75vcQK8c/PRniwNL1KIQukiptryb5JlCl+nwi3idOSj611tMgiZxb9PuKg1FI0BvVQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@babel/helper-module-transforms",
+    "version": "7.29.16",
+    "dist": {
+      "integrity": "sha512-jzdW9nRNJXbNAfcbtfZA75vcQK8c/PRniwNL1KIQukiptryb5JlCl+nwi3idOSj611tMgiZxb9PuKg1FI0BvVQ==",
+      "tarball": "https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.16.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/babel/babel.git",
+      "directory": "packages/babel-helper-module-transforms"
+    },
+    "deprecated": null
+  }
+}

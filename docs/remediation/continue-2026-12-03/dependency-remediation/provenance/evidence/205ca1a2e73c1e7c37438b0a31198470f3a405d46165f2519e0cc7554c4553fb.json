@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:08.698Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-linux-s390x-gnu/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:09 GMT",
+  "responseSha256": "b6d0bd3534fd48d0e3752e238447183af7098f200cbb925ceb14f1fa466b6476",
+  "responseBytes": 2011,
+  "lockIdentity": {
+    "id": "@rollup/rollup-linux-s390x-gnu@4.69.2",
+    "name": "@rollup/rollup-linux-s390x-gnu",
+    "version": "4.69.2",
+    "integrity": "sha512-1OtbEn4eSRxLwcv3JyGAGCSDnzSRwhTXM0F0lqH+W3yk+VYsvRl+eMYspQ1OC3U9fRbYuaVADIXwXEMBzu+30Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-linux-s390x-gnu",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-1OtbEn4eSRxLwcv3JyGAGCSDnzSRwhTXM0F0lqH+W3yk+VYsvRl+eMYspQ1OC3U9fRbYuaVADIXwXEMBzu+30Q==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

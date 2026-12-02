@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "anygrok.dependency-provenance.v1",
+  "status": "EVIDENCE_GENERATED_REQUIRES_HUMAN_REVIEW",
+  "startedAt": "2026-12-02T22:08:02.322Z",
+  "completedAt": "2026-12-02T22:08:51.736Z",
+  "hostTimeZone": "Asia/Taipei",
+  "lockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+  "manifests": [
+    {
+      "file": "apps/api/package.json",
+      "sha256": "bfc420db3086221dd3c1c0b7da2a4485fa0fd6f67ae6e1575fa170bcc189ef9a"
+    },
+    {
+      "file": "apps/console/package.json",
+      "sha256": "1c175b0ac9df4e4f41195ab39fe728c1e4836477131f4cc49e3bf135a16b1a74"
+    },
+    {
+      "file": "apps/site/package.json",
+      "sha256": "1ca1aed6add320b684bbbe3b62c94a7bb6d3a795128825cfddcfbb51291fe94f"
+    },
+    {
+      "file": "apps/worker/package.json",
+      "sha256": "7b873ed9a8030f65f1bdc144bde90cccd3dc3bf35b7eb696db145d25c734f022"
+    },
+    {
+      "file": "package.json",
+      "sha256": "6b1281a346555e01c07d01dfdae1728b0f39bd14969212c464c93349950b7005"
+    },
+    {
+      "file": "packages/contracts/package.json",
+      "sha256": "48bc2b18bdf9c24b71c39197027a0fb117ba623f82b267e193c3e25670c1d3ac"
+    },
+    {
+      "file": "packages/db/package.json",
+      "sha256": "4a1b869ae8675ca1a9091c8f46d87654e07214873a4d3ccb5898bb0d3008eb6e"
+    },
+    {
+      "file": "packages/domain/package.json",
+      "sha256": "3aa2250c30d06a4adefb70dbbb4b8b42632276c68f6d3e2a2049b912d23498f2"
+    },
+    {
+      "file": "packages/payment-adapters/package.json",
+      "sha256": "dcb9ed17cf4a5166e87ca4256a6e673248717c8df14cc1791b4d507e8d8392a6"
+    },
+    {
+      "file": "packages/sub2api-adapter/package.json",
+      "sha256": "3c743b3065ca09c5d7caabec85948720107d0356e11bb660d702a124a305795f"
+    },
+    {
+      "file": "packages/testkit/package.json",
+      "sha256": "46ef6478f40647e18186a730956bd8d3984951eaeb4cc10c973c808fe1acf749"
+    },
+    {
+      "file": "packages/ui/package.json",
+      "sha256": "46f6120809bf3d4312206d3e2b2dbbba1d56c707c670f8ee58996f3c4de6b828"
+    }
+  ],
+  "lockedPackages": 533,
+  "registryVerified": 533,
+  "registryUnknown": [],
+  "unknownLicenseDeclarations": [],
+  "deprecatedPackages": [
+    {
+      "id": "cron-parser@4.9.0",
+      "deprecated": "v4 is no longer maintained, upgrade to v5"
+    },
+    {
+      "id": "eslint@9.39.5",
+      "deprecated": "This version is no longer supported. Please see https://eslint.org/version-support for other options."
+    },
+    {
+      "id": "glob@10.5.0",
+      "deprecated": "Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me"
+    },
+    {
+      "id": "node-abort-controller@3.1.1",
+      "deprecated": "This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead."
+    }
+  ],
+  "graph": {
+    "snapshotNodes": 533,
+    "snapshotEdges": 884,
+    "importerEdges": 130,
+    "unresolved": 3,
+    "installedGraph": {
+      "status": "READ",
+      "nodes": 560,
+      "edges": 1029,
+      "unknownNodes": 0,
+      "evidence": {
+        "file": "evidence/1f22a078665dbc8712fdaed0307a9e26e92a52742e58b7a25338f77e387819b8.json",
+        "sha256": "1f22a078665dbc8712fdaed0307a9e26e92a52742e58b7a25338f77e387819b8"
+      }
+    }
+  },
+  "advisory": {
+    "status": "CURRENT_ADVISORIES_REQUIRE_HUMAN_TRIAGE",
+    "packagesQueried": 533,
+    "findings": 12,
+    "advisoryIds": [
+      "GHSA-82fw-gwwq-j7x9",
+      "GHSA-qxg6-89mg-rqv8",
+      "GHSA-ggr8-5vv4-36mx",
+      "GHSA-7589-6fvf-x4pw",
+      "GHSA-3g3m-2fjr-6pw4",
+      "GHSA-c859-jr93-m5j4",
+      "GHSA-g3hv-75wg-m249",
+      "GHSA-5gmw-xhrv-c9v3",
+      "GHSA-85c8-ppgw-ccpr"
+    ],
+    "failures": 0
+  },
+  "licenseApproval": "HUMAN_EXTERNAL_APPROVAL_REQUIRED_NOT_GRANTED",
+  "remoteCi": "NOT_CONFIGURED",
+  "network": {
+    "methods": [
+      "GET official registry exact-version metadata",
+      "POST public OSV querybatch (read-only query)",
+      "GET public OSV advisory records"
+    ],
+    "concurrency": 6,
+    "timeoutMs": 15000,
+    "credentials": "None; browser/vault/npm auth not read",
+    "cache": "Immutable content-addressed evidence plus resumable validated indexes; no automatic process retry"
+  },
+  "mutationScope": "This command writes only dependency-provenance documentation/JSON evidence. No package/lock updates, installs, audit fix, virtual environments, Docker/WSL/native DB, cash activity, builds/dist or remote writes.",
+  "limits": [
+    "Metadata dist.integrity equality is not tarball byte verification or independent publisher authentication; tarballs are not downloaded.",
+    "All declarations are evidence, not license approval. Advisory triage, exception acceptance, compatibility changes and risk review remain human/external.",
+    "The repository has no configured executable remote CI at observation time; no push or remote action was attempted."
+  ]
+}

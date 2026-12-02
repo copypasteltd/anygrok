@@ -1,0 +1,230 @@
+{
+  "schema_version": "anygrok.round5.original-create-review.v1",
+  "reviewer": "key-original-review",
+  "started_at": "2026-12-02T17:39:09.000Z",
+  "source_review_finished_at": "2026-12-02T17:44:11.945Z",
+  "review_mode": "bounded-read-only-source",
+  "max_minutes": 10,
+  "findings_limit": 2,
+  "findings": [
+    {
+      "id": "R5-ORIGINAL-01",
+      "title": "Mapping-only transition can disagree with original-create native key identity",
+      "priority": "medium",
+      "confidence": "high",
+      "status": "source-confirmed-parent-remediation-in-progress",
+      "runtime_reproduced_by_reviewer": false,
+      "affected_boundary": "Original native create identity -> later independently registered mapping -> controlled revoke",
+      "preconditions": [
+        "A genuine pending create operation and current original owner/session/policy",
+        "An independently registered original receipt for native key 88",
+        "A separately registered complete mapping receipt for the same operation/consumer/native user/marker/command/dispatch but native key 89, with no existing native-key collision"
+      ],
+      "evidence": [
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "lines": [
+            369,
+            371,
+            372,
+            373,
+            418,
+            435,
+            436,
+            437,
+            438,
+            439
+          ],
+          "observation": "applyNativeKeyReadback returns into recordNativeKeyMapping before checking original receipt. Mapping does not compare original receipt; original recording leaves key.native_id unset."
+        },
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "lines": [
+            410,
+            415,
+            416,
+            417
+          ],
+          "observation": "Inverse ordering also permits conflicting original receipt after mapping: no comparison with the already mapped key native ID, and collision check excludes the same key reference."
+        },
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "lines": [
+            267,
+            268,
+            269,
+            270,
+            271,
+            272
+          ],
+          "observation": "Mapped result_unknown key can be admitted for controlled revoke using its mapping proof."
+        },
+        {
+          "path": "packages/db/src/native-key-source-validation.ts",
+          "lines": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "observation": "Independent original-receipt comparison applies only to succeeded readback, not mapping transition."
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "lines": [
+            32,
+            33
+          ],
+          "observation": "native_key_mapping proposal independently resolves mapping receipt then invokes the same domain mapping transition without checking recorded original receipt."
+        }
+      ],
+      "minimal_reproducer": "In existing native-key-original-replay.test.ts fixture: const f=fixture(),pending=f.claim(); f.advance(); capture(f,pending.operationId,original(f,pending.operationId).proof); f.advance(); const m=f.readback(pending.operationId,{native_key_id:\"89\"},\"native_key_mapping\"); f.register(m); applyNativeKeyReadback(f.state,f.deps,pending.operationId,m.evidence.id); Current pre-fix result binds native_id \"89\" despite recorded original \"88\". Inverse: apply mapping89 first, then record original88; pre-fix transition also accepts.",
+      "impact": "The aggregate can bind or permit controlled revoke of a different same-owner native key while retaining proof that the original POST created key88. Key remains result_unknown rather than fake active; this is an identity-integrity defect, not a demonstrated public endpoint/authentication bypass.",
+      "minimal_fix": [
+        "Share original-create identity checks across full readback and mapping transitions before mutation; compare native key ID, group, marker/name, command and dispatch.",
+        "Reject original receipt recording if an existing binding/mapping disagrees, including inverse ordering.",
+        "Have independent mapping source validation resolve/authenticate existing original proof and assert the same binding, then run exact pure transition.",
+        "Add both ordering regressions and require atomic rollback; parent owns test edits and execution."
+      ],
+      "limitations": [
+        "Reviewer did not execute target code or tests. Reproducer is source-derived using existing synthetic fixture helpers.",
+        "Current attestor emits native_key_readback and already compares original receipt identity; it does not issue native_key_mapping. Finding concerns handling of an existing independently registered mapping, not arbitrary unsigned input.",
+        "Concurrent source edits mean cited numbers describe reviewed pre-fix source. Parent is implementing and validating remediation separately."
+      ]
+    }
+  ],
+  "validated_by_source": [
+    {
+      "invariant": "Capture only after own real client create confirmed and fixed response matches",
+      "path": "apps/worker/src/native-key-original-executor.ts",
+      "lines": [
+        129,
+        150,
+        154,
+        155,
+        156,
+        160,
+        161,
+        162,
+        163
+      ]
+    },
+    {
+      "invariant": "Permanent journal reservation; duplicate never resends; commit before registry",
+      "path": "apps/worker/src/native-key-original-executor.ts",
+      "lines": [
+        129,
+        132,
+        133,
+        134,
+        135,
+        136,
+        165,
+        193,
+        195,
+        196,
+        197
+      ]
+    },
+    {
+      "invariant": "Signed receipt contains eight metadata fields and no plaintext secret",
+      "path": "apps/worker/src/native-key-original-executor.ts",
+      "lines": [
+        160,
+        161,
+        163,
+        165
+      ]
+    },
+    {
+      "invariant": "Policy and runtime binding copied privately",
+      "path": "apps/worker/src/native-key-original-executor.ts",
+      "lines": [
+        55,
+        56,
+        57,
+        76,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        96
+      ]
+    },
+    {
+      "invariant": "AES256GCM/AAD and bounded records; atomic rename; durable tombstone before return; original user/session/keyRef binding",
+      "path": "apps/worker/src/native-key-capture-journal.ts",
+      "lines": [
+        36,
+        37,
+        38,
+        129,
+        130,
+        131,
+        183,
+        198,
+        200,
+        202,
+        205,
+        284,
+        285,
+        303,
+        304,
+        305,
+        321,
+        331,
+        336,
+        337,
+        350,
+        355,
+        442,
+        444,
+        445,
+        446,
+        447
+      ]
+    },
+    {
+      "invariant": "Original domain receipt records operation provenance only; no activation or native group binding",
+      "path": "packages/domain/src/native-key-transitions.ts",
+      "lines": [
+        409,
+        410,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423
+      ]
+    }
+  ],
+  "excluded_or_known_gates": [
+    {
+      "id": "KNOWN-CLIENT-DISPATCH-AUTH",
+      "classification": "known-release-gate-not-new-finding",
+      "detail": "Passed NativeSub2ApiClient has an asynchronous dispatch store after executor admission. Owned production factory must check current authorization inside reserve/actual dispatch path. Factory is not configured and creation API remains closed; no CLI user secret-delivery workflow advertised."
+    },
+    {
+      "id": "FIXED-JOURNAL-TTL",
+      "classification": "excluded-current-source-corrected",
+      "detail": "Current captureMatches anchors secret expiry to signed original issued_at +300000; reserve-to-issue is bounded independently at600000. Earlier reserve-based five-minute mismatch is excluded."
+    }
+  ],
+  "validation": {
+    "reviewer_tests_run": [],
+    "reviewer_builds_run": [],
+    "network": false,
+    "database": false,
+    "install": false,
+    "virtualization": false,
+    "source_edits": false,
+    "test_edits": false,
+    "parent_reported_evidence": "Parent reported two integration tests PASS (297ms), original replay26 tests PASS. Those results were not run/independently inspected by this reviewer and do not establish closure of R5-ORIGINAL-01."
+  },
+  "handoff": "Most certain finding sent to lead before report; lead acknowledged omission and is implementing both-order binding fix and independent mapping proof validation. Parent owns final integration evidence. Source-only bounded review is not blanket security certification."
+}

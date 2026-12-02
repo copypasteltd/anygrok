@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "scope": "Only application and ops bundles after observed dialog focus and Accepted export reference defects; site was not rebuilt",
+  "checks": [
+    {
+      "name": "console tsc --noEmit",
+      "exitCode": 0
+    },
+    {
+      "name": "focused negative tests",
+      "passed": 52,
+      "failed": 0,
+      "maxWorkers": 1
+    },
+    {
+      "name": "console vite build",
+      "exitCode": 0,
+      "largest_js_chunk_kb": 279.73
+    },
+    {
+      "name": "ops vite build",
+      "exitCode": 0,
+      "largest_js_chunk_kb": 279.73
+    }
+  ],
+  "jobIds": [
+    "bash-64b9c34b1e3141a2",
+    "bash-c18d9eab3b734137"
+  ],
+  "collected": true
+}

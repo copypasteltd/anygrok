@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:41.923Z",
+  "sourceUrl": "https://registry.npmjs.org/pino-std-serializers/7.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:42 GMT",
+  "responseSha256": "24800e0a0255daad940d20c1423d79e4583735dbc77f9a1438cafd3d1ee69577",
+  "responseBytes": 1976,
+  "lockIdentity": {
+    "id": "pino-std-serializers@7.1.0",
+    "name": "pino-std-serializers",
+    "version": "7.1.0",
+    "integrity": "sha512-BndPH67/JxGExRgiX1dX0w1FvZck5Wa4aal9198SrRhZjH3GxKQUKIBnYJTdj2HDN3UQAS06HlfcSbQj2OHmaw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "pino-std-serializers",
+    "version": "7.1.0",
+    "dist": {
+      "integrity": "sha512-BndPH67/JxGExRgiX1dX0w1FvZck5Wa4aal9198SrRhZjH3GxKQUKIBnYJTdj2HDN3UQAS06HlfcSbQj2OHmaw==",
+      "tarball": "https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/pinojs/pino-std-serializers.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

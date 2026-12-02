@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:00.497Z",
+  "sourceUrl": "https://registry.npmjs.org/%40peculiar%2Fasn1-pfx/2.11.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:01 GMT",
+  "responseSha256": "95e4739fe787d6ea4e1a834fe7a7c7775893c8b57b806f429c3b8460c9c87380",
+  "responseBytes": 3347,
+  "lockIdentity": {
+    "id": "@peculiar/asn1-pfx@2.11.1",
+    "name": "@peculiar/asn1-pfx",
+    "version": "2.11.1",
+    "integrity": "sha512-2SN2z8qkc2hk/GgTYA8RN54wtsCDZShg9gI2Mq1vLhdj1adcv5fhTbiEmExZUaAMqlizxiEpULQDfHM5iYtn1g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@peculiar/asn1-pfx",
+    "version": "2.11.1",
+    "dist": {
+      "integrity": "sha512-2SN2z8qkc2hk/GgTYA8RN54wtsCDZShg9gI2Mq1vLhdj1adcv5fhTbiEmExZUaAMqlizxiEpULQDfHM5iYtn1g==",
+      "tarball": "https://registry.npmjs.org/@peculiar/asn1-pfx/-/asn1-pfx-2.11.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/PeculiarVentures/asn1-schema.git",
+      "directory": "packages/pfx"
+    },
+    "deprecated": null
+  }
+}

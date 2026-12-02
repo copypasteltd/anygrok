@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.440Z",
+  "sourceUrl": "https://registry.npmjs.org/foreground-child/3.3.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "2c45bea1082f8e69d0c16c7a8846c56a1d6daf0eef5291ef8a22f32db7fbce3d",
+  "responseBytes": 3212,
+  "lockIdentity": {
+    "id": "foreground-child@3.3.1",
+    "name": "foreground-child",
+    "version": "3.3.1",
+    "integrity": "sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "foreground-child",
+    "version": "3.3.1",
+    "dist": {
+      "integrity": "sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw==",
+      "tarball": "https://registry.npmjs.org/foreground-child/-/foreground-child-3.3.1.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tapjs/foreground-child.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

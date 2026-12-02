@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:49.197Z",
+  "sourceUrl": "https://registry.npmjs.org/tsyringe/4.10.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:50 GMT",
+  "responseSha256": "edd97840f401bbbe8a6175011a09c88a5ee22270c7618ebe67517b57274c29e4",
+  "responseBytes": 2697,
+  "lockIdentity": {
+    "id": "tsyringe@4.10.0",
+    "name": "tsyringe",
+    "version": "4.10.0",
+    "integrity": "sha512-axr3IdNuVIxnaK5XGEUFTu3YmAQ6lllgrvqfEoR16g/HGnYY/6We4oWENtAnzK6/LpJ2ur9PAb80RBt7/U4ugw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tsyringe",
+    "version": "4.10.0",
+    "dist": {
+      "integrity": "sha512-axr3IdNuVIxnaK5XGEUFTu3YmAQ6lllgrvqfEoR16g/HGnYY/6We4oWENtAnzK6/LpJ2ur9PAb80RBt7/U4ugw==",
+      "tarball": "https://registry.npmjs.org/tsyringe/-/tsyringe-4.10.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Microsoft/tsyringe.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

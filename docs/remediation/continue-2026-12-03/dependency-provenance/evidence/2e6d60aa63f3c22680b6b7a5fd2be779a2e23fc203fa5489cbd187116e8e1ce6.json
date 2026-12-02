@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.401Z",
+  "sourceUrl": "https://registry.npmjs.org/lightningcss/1.33.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "fded3512a5f9e80975826cb23a5101e55d6b6368f995adf974c8d7e192730476",
+  "responseBytes": 4266,
+  "lockIdentity": {
+    "id": "lightningcss@1.33.0",
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "integrity": "sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "dist": {
+      "integrity": "sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==",
+      "tarball": "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz"
+    },
+    "license": "MPL-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/parcel-bundler/lightningcss.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

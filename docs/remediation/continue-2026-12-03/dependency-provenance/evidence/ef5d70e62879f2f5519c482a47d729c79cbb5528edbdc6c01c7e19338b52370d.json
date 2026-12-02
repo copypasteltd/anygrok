@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:42.404Z",
+  "sourceUrl": "https://registry.npmjs.org/sonic-boom/4.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:43 GMT",
+  "responseSha256": "e8a5180ad05eee51ef02630565d74f0a90e34fcb6e10e01df23600edea1d7125",
+  "responseBytes": 1960,
+  "lockIdentity": {
+    "id": "sonic-boom@4.2.1",
+    "name": "sonic-boom",
+    "version": "4.2.1",
+    "integrity": "sha512-w6AxtubXa2wTXAUsZMMWERrsIRAdrK0Sc+FUytWvYAhBJLyuI4llrMIC1DtlNSdI99EI86KZum2MMq3EAZlF9Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "sonic-boom",
+    "version": "4.2.1",
+    "dist": {
+      "integrity": "sha512-w6AxtubXa2wTXAUsZMMWERrsIRAdrK0Sc+FUytWvYAhBJLyuI4llrMIC1DtlNSdI99EI86KZum2MMq3EAZlF9Q==",
+      "tarball": "https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/pinojs/sonic-boom.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

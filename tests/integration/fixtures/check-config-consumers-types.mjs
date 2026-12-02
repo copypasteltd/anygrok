@@ -1,0 +1,14 @@
+import ts from 'typescript';
+import path from 'node:path';
+const root = process.cwd();
+const configFile = ts.readConfigFile(path.join(root, 'tsconfig.base.json'), ts.sys.readFile);
+if (configFile.error) throw new Error(ts.flattenDiagnosticMessageText(configFile.error.messageText, '\n'));
+const parsed = ts.parseJsonConfigFileContent(configFile.config, ts.sys, root);
+const packages = ['domain', 'contracts', 'db', 'sub2api-adapter', 'payment-adapters'];
+const options = { ...parsed.options, noEmit: true, declaration: false, declarationMap: false, composite: false, incremental: false, types: ['node', '@fastify/cookie'], baseUrl: root, rootDir: root, paths: Object.fromEntries(packages.map(name => ['@anygrok/' + name, ['packages/' + name + '/src/index.ts']])) };
+const roots = ['apps/api/src/auth-lifecycle.ts', 'apps/api/src/auth-service.ts', 'apps/api/src/webauthn-service.ts', 'apps/api/src/identity-service.ts', 'apps/api/src/ops-auth.ts', 'apps/worker/src/local-task-runtime.ts', 'packages/db/src/local-maintenance-replay.ts', 'packages/domain/src/config-runtime.ts', 'packages/domain/src/governance.ts', 'packages/domain/src/export-service.ts', 'packages/domain/src/pagination.ts'].map(f => path.join(root, f));
+const program = ts.createProgram(roots, options);
+const diagnostics = ts.getPreEmitDiagnostics(program);
+if (diagnostics.length) console.error(ts.formatDiagnosticsWithColorAndContext(diagnostics, { getCanonicalFileName: f => f, getCurrentDirectory: () => root, getNewLine: () => '\n' }));
+console.log(JSON.stringify({ mode: 'source-alias-no-emit-strict', roots: roots.length, diagnostics: diagnostics.length, options: { strict: options.strict, noUncheckedIndexedAccess: options.noUncheckedIndexedAccess, exactOptionalPropertyTypes: options.exactOptionalPropertyTypes, noEmit: options.noEmit } }));
+process.exitCode = diagnostics.length ? 1 : 0;

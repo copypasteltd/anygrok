@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:46.290Z",
+  "sourceUrl": "https://registry.npmjs.org/shebang-regex/3.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:47 GMT",
+  "responseSha256": "cb7e026237b62e925eff3417060824dcce2c2553f30c8d41ba6885c81151f21c",
+  "responseBytes": 2447,
+  "lockIdentity": {
+    "id": "shebang-regex@3.0.0",
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "integrity": "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "dist": {
+      "integrity": "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==",
+      "tarball": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/shebang-regex.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

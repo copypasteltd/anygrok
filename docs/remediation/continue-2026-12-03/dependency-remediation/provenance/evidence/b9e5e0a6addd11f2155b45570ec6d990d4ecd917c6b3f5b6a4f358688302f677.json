@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:25.935Z",
+  "sourceUrl": "https://registry.npmjs.org/deep-is/0.1.4",
+  "responseDate": "Wed, 02 Dec 2026 22:53:26 GMT",
+  "responseSha256": "c95a45023adb6e27e44137d7080021b903e7d3f0f339ecce4b832a8c3ee7ca25",
+  "responseBytes": 2505,
+  "lockIdentity": {
+    "id": "deep-is@0.1.4",
+    "name": "deep-is",
+    "version": "0.1.4",
+    "integrity": "sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "deep-is",
+    "version": "0.1.4",
+    "dist": {
+      "integrity": "sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ==",
+      "tarball": "https://registry.npmjs.org/deep-is/-/deep-is-0.1.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/thlorenz/deep-is.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

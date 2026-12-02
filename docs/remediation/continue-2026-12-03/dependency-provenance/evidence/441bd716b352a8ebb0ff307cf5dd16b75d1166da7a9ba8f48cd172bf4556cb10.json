@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:39.387Z",
+  "sourceUrl": "https://registry.npmjs.org/prelude-ls/1.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "e7e8aa53a2b7db33c2e361a77277ae79da020a2b0539f80efb48f3bf53ac6532",
+  "responseBytes": 2613,
+  "lockIdentity": {
+    "id": "prelude-ls@1.2.1",
+    "name": "prelude-ls",
+    "version": "1.2.1",
+    "integrity": "sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "prelude-ls",
+    "version": "1.2.1",
+    "dist": {
+      "integrity": "sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==",
+      "tarball": "https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/gkz/prelude-ls.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

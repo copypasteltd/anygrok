@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:07.797Z",
+  "sourceUrl": "https://registry.npmjs.org/%40eslint-community%2Fregexpp/4.12.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:08 GMT",
+  "responseSha256": "16cc6739ed92e53e581fa12a97ee036f203506e38d6ea4e43dda5359cf1a8915",
+  "responseBytes": 3785,
+  "lockIdentity": {
+    "id": "@eslint-community/regexpp@4.12.4",
+    "name": "@eslint-community/regexpp",
+    "version": "4.12.4",
+    "integrity": "sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@eslint-community/regexpp",
+    "version": "4.12.4",
+    "dist": {
+      "integrity": "sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww==",
+      "tarball": "https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint-community/regexpp.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

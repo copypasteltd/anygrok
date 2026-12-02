@@ -1,0 +1,37 @@
+{
+  "schema_version": "anygrok.public-media-response.v1",
+  "scope": "Actual local memory DEMO ONLY; no native resource, provider or real money",
+  "captured_at": "2026-12-02T22:55:18.472Z",
+  "method": "GET",
+  "path": "/api/v1/consumer/balance",
+  "status": 200,
+  "source": "BrowserSkill observed completed response; credentials and headers excluded",
+  "body": {
+    "consumer_id": "1d9a0ff0-cb73-41d9-b0d5-76a77c9b6092",
+    "execution_balance": {
+      "amount": {
+        "amount": "0",
+        "currency_config_id": "00000000-0000-4000-8000-000000000001",
+        "monetary_scale_version_id": "00000000-0000-4000-8000-000000000002"
+      },
+      "source": "native_observation",
+      "observed_at": "2026-12-02T22:55:18.468Z",
+      "stale": false,
+      "overdraft_possible": true,
+      "hard_zero_overdraft_guaranteed": false
+    },
+    "platform_funds": {
+      "paid_prepaid_liability": {
+        "amount": "0",
+        "currency_config_id": "00000000-0000-4000-8000-000000000001",
+        "monetary_scale_version_id": "00000000-0000-4000-8000-000000000002"
+      },
+      "reconciliation_status": "held",
+      "as_of": "2026-12-02T22:55:18.468Z"
+    },
+    "financial_posting_enabled": false,
+    "blocking_reasons": [
+      "SIMULATION_ONLY"
+    ]
+  }
+}

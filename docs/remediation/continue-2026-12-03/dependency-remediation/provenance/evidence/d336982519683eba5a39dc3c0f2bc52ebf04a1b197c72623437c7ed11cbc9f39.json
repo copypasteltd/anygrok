@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:41.096Z",
+  "sourceUrl": "https://registry.npmjs.org/pino-abstract-transport/3.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:42 GMT",
+  "responseSha256": "6ca2656913c7a8f74d308c0b5fb5b4f9131083cf175a4f415bdb67b57f20338e",
+  "responseBytes": 1943,
+  "lockIdentity": {
+    "id": "pino-abstract-transport@3.0.0",
+    "name": "pino-abstract-transport",
+    "version": "3.0.0",
+    "integrity": "sha512-wlfUczU+n7Hy/Ha5j9a/gZNy7We5+cXp8YL+X+PG8S0KXxw7n/JXA3c46Y0zQznIJ83URJiwy7Lh56WLokNuxg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "pino-abstract-transport",
+    "version": "3.0.0",
+    "dist": {
+      "integrity": "sha512-wlfUczU+n7Hy/Ha5j9a/gZNy7We5+cXp8YL+X+PG8S0KXxw7n/JXA3c46Y0zQznIJ83URJiwy7Lh56WLokNuxg==",
+      "tarball": "https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/pinojs/pino-abstract-transport.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

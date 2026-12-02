@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:03.008Z",
+  "sourceUrl": "https://registry.npmjs.org/%40prisma%2Fengines/6.19.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:03 GMT",
+  "responseSha256": "afde956883408bea7627bd0537950a2b9db14d41cd1a7e747bf2761c266d5053",
+  "responseBytes": 2372,
+  "lockIdentity": {
+    "id": "@prisma/engines@6.19.3",
+    "name": "@prisma/engines",
+    "version": "6.19.3",
+    "integrity": "sha512-RSYxtlYFl5pJ8ZePgMv0lZ9IzVCOdTPOegrs2qcbAEFrBI1G33h6wyC9kjQvo0DnYEhEVY0X4LsuFHXLKQk88g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@prisma/engines",
+    "version": "6.19.3",
+    "dist": {
+      "integrity": "sha512-RSYxtlYFl5pJ8ZePgMv0lZ9IzVCOdTPOegrs2qcbAEFrBI1G33h6wyC9kjQvo0DnYEhEVY0X4LsuFHXLKQk88g==",
+      "tarball": "https://registry.npmjs.org/@prisma/engines/-/engines-6.19.3.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/prisma/prisma.git",
+      "directory": "packages/engines"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:43.050Z",
+  "sourceUrl": "https://registry.npmjs.org/rc9/2.1.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:44 GMT",
+  "responseSha256": "6e5e2a0af0c3af9f0b3884056da9abad262a32308332003c0470a2b547d07a46",
+  "responseBytes": 1899,
+  "lockIdentity": {
+    "id": "rc9@2.1.2",
+    "name": "rc9",
+    "version": "2.1.2",
+    "integrity": "sha512-btXCnMmRIBINM2LDZoEmOogIZU7Qe7zn4BpomSKZ/ykbLObuBdvG+mFq11DL6fjH1DRwHhrlgtYWG96bJiC7Cg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "rc9",
+    "version": "2.1.2",
+    "dist": {
+      "integrity": "sha512-btXCnMmRIBINM2LDZoEmOogIZU7Qe7zn4BpomSKZ/ykbLObuBdvG+mFq11DL6fjH1DRwHhrlgtYWG96bJiC7Cg==",
+      "tarball": "https://registry.npmjs.org/rc9/-/rc9-2.1.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/rc9.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

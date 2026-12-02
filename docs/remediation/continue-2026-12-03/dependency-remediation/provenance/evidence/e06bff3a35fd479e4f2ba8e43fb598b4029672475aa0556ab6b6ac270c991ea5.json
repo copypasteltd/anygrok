@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:58.685Z",
+  "sourceUrl": "https://registry.npmjs.org/%40jridgewell%2Fresolve-uri/3.1.3",
+  "responseDate": "Wed, 02 Dec 2026 22:52:59 GMT",
+  "responseSha256": "ce80aa7c4678c825d4fa276e8eeb6970b8902df166f23a3603e75359cd74602b",
+  "responseBytes": 2960,
+  "lockIdentity": {
+    "id": "@jridgewell/resolve-uri@3.1.3",
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "integrity": "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "dist": {
+      "integrity": "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==",
+      "tarball": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jridgewell/resolve-uri.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

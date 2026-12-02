@@ -1,0 +1,11 @@
+{
+  "schema": "anygrok.round2.source-check.v1",
+  "verifiedAt": "2026-12-02T13:23:45.999Z",
+  "exitCode": 0,
+  "command": "node scripts/check-boundaries.mjs && node scripts/verify-lock.mjs --source-check && git diff --check",
+  "stdout": "{\n  \"schema_version\": \"anygrok.boundary-check.v1\",\n  \"status\": \"pass\",\n  \"files_scanned\": 368,\n  \"findings\": [],\n  \"limitations\": [\n    \"Lightweight static source/import/literal rules; not an AST, secret-vault/history scan, runtime egress proof or security audit.\",\n    \"Tests/fixtures may contain negative strings. Generated/dependency/runtime/document trees are not scanned.\",\n    \"No commands, services, browser, DB, network or virtualization are invoked.\"\n  ]\n}\n{\"status\":\"PASS\",\"files\":300,\"findings\":[],\"scope\":\"read-only TypeScript AST syntax, eval, BOM, conflict and existing lexical import/source constraints; not full ESLint or a repository formatter\"}\n",
+  "limitations": [
+    "Static import/literal and TypeScript syntax checks; not a full security audit.",
+    "Git diff check covers tracked changes only; the source manifest separately hashes current source files."
+  ]
+}

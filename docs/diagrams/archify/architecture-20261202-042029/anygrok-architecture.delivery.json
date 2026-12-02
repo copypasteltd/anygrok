@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "76b8eeec-f3b8-4194-ab2e-2070dee1d9fc",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\architecture-20261202-042029\\candidate.json",
+  "output": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\architecture-20261202-042029\\anygrok-architecture.html",
+  "specification": {
+    "sha256": "8a0585b54e4f99ff9816d091111633d541f542d906ef339a9275f9be01e251c0",
+    "bytes": 4888
+  },
+  "artifact": {
+    "sha256": "aa0ca9fc93c33be66f44ee485ec37630316fd1873b0d37834164f56e7487b548",
+    "bytes": 846407
+  }
+}

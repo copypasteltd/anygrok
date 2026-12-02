@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:43.029Z",
+  "sourceUrl": "https://registry.npmjs.org/quick-format-unescaped/4.0.4",
+  "responseDate": "Wed, 02 Dec 2026 22:53:44 GMT",
+  "responseSha256": "2f75ef7d2b0421874b1e224f51138144039e6b74455bb18f56a7bbbca9bdf0f3",
+  "responseBytes": 2481,
+  "lockIdentity": {
+    "id": "quick-format-unescaped@4.0.4",
+    "name": "quick-format-unescaped",
+    "version": "4.0.4",
+    "integrity": "sha512-tYC1Q1hgyRuHgloV/YXs2w15unPVh8qfu/qCTfhTYamaw7fyhumKa2yGpdSo87vY32rIclj+4fWYQXUMs9EHvg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "quick-format-unescaped",
+    "version": "4.0.4",
+    "dist": {
+      "integrity": "sha512-tYC1Q1hgyRuHgloV/YXs2w15unPVh8qfu/qCTfhTYamaw7fyhumKa2yGpdSo87vY32rIclj+4fWYQXUMs9EHvg==",
+      "tarball": "https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/davidmarkclements/quick-format.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

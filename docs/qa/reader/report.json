@@ -1,0 +1,241 @@
+{
+  "method": "isolated native Edge CDP, injected local standalone document",
+  "businessTests": "NOT_RUN",
+  "checks": [
+    {
+      "type": "viewport",
+      "width": 1600,
+      "height": 1000,
+      "title": "AnyGrok · 范围与决策",
+      "chapterCount": 8,
+      "active": [
+        "scope"
+      ],
+      "pageWidth": 1585,
+      "viewport": 1600,
+      "bodyText": "跳到文档正文\nANYGROK\n需求评审工作册\n\nBASELINE v0.2 · DRAFT\n2026.12.02 / Asia・Taipei\n\n检索需求、章节、规则\n00范围与决策",
+      "noPageHorizontalOverflow": true
+    },
+    {
+      "type": "allChaptersOverflow",
+      "width": 1600,
+      "result": [
+        {
+          "doc": "scope",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "functions",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "journeys",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "finance",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "domain",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "contracts",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "quality",
+          "scroll": 1585,
+          "viewport": 1600
+        },
+        {
+          "doc": "trace",
+          "scroll": 1585,
+          "viewport": 1600
+        }
+      ]
+    },
+    {
+      "type": "viewport",
+      "width": 768,
+      "height": 1024,
+      "title": "AnyGrok · 范围与决策",
+      "chapterCount": 8,
+      "active": [
+        "scope"
+      ],
+      "pageWidth": 753,
+      "viewport": 768,
+      "bodyText": "跳到文档正文\nANYGROK\n需求评审工作册\n\nBASELINE v0.2 · DRAFT\n2026.12.02 / Asia・Taipei\n\n检索需求、章节、规则\n00范围与决策",
+      "noPageHorizontalOverflow": true
+    },
+    {
+      "type": "allChaptersOverflow",
+      "width": 768,
+      "result": [
+        {
+          "doc": "scope",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "functions",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "journeys",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "finance",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "domain",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "contracts",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "quality",
+          "scroll": 753,
+          "viewport": 768
+        },
+        {
+          "doc": "trace",
+          "scroll": 753,
+          "viewport": 768
+        }
+      ]
+    },
+    {
+      "type": "viewport",
+      "width": 390,
+      "height": 844,
+      "title": "AnyGrok · 范围与决策",
+      "chapterCount": 8,
+      "active": [
+        "scope"
+      ],
+      "pageWidth": 375,
+      "viewport": 390,
+      "bodyText": "跳到文档正文\nANYGROK\n需求评审工作册\n\nBASELINE v0.2 · DRAFT\n2026.12.02 / Asia・Taipei\n\n检索需求、章节、规则\n00范围与决策",
+      "noPageHorizontalOverflow": true
+    },
+    {
+      "type": "allChaptersOverflow",
+      "width": 390,
+      "result": [
+        {
+          "doc": "scope",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "functions",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "journeys",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "finance",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "domain",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "contracts",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "quality",
+          "scroll": 375,
+          "viewport": 390
+        },
+        {
+          "doc": "trace",
+          "scroll": 375,
+          "viewport": 390
+        }
+      ]
+    },
+    {
+      "type": "chapterNavigation",
+      "result": {
+        "title": "AnyGrok · 资金与结算规则",
+        "visible": [
+          "finance"
+        ],
+        "hash": "#finance"
+      }
+    },
+    {
+      "type": "search",
+      "result": {
+        "matches": 1,
+        "title": "FR-PAY-004｜出款结果未知与防止重复打款资金与结算规则",
+        "visible": [
+          "finance"
+        ],
+        "hash": "#finance-FR-PAY-004"
+      }
+    },
+    {
+      "type": "traceNavigation",
+      "result": {
+        "visible": [
+          "trace"
+        ],
+        "rows": 108
+      }
+    },
+    {
+      "type": "mobileMenu",
+      "result": {
+        "closedInitially": true,
+        "opened": true,
+        "closedAfterEscape": true,
+        "focusReturned": true
+      }
+    }
+  ],
+  "status": "pass",
+  "cleanup": {
+    "launcher_pid": 127664,
+    "actual_browser_pid": 91988,
+    "target_closed": true,
+    "launcher_exited": true,
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "cdp_endpoint_closed": true,
+    "profile_removed": true,
+    "user_browser_touched": false,
+    "no_sandbox_flag": false,
+    "log_tail": ""
+  }
+}

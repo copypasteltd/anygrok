@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "5f7221d9-730e-4825-9f51-713e4d03cefb",
+  "status": "current",
+  "command": "deliver",
+  "type": "dataflow",
+  "input": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\funds-20261202-042029\\candidate.json",
+  "output": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\funds-20261202-042029\\anygrok-funds.html",
+  "specification": {
+    "sha256": "52526cb662fc1f62def41bf5e0747032626fbdffcb95485cb6e9a88f868dfdb5",
+    "bytes": 4716
+  },
+  "artifact": {
+    "sha256": "9daaca337f0bde5e8313ce5f8bb0ca1fa594b5d9692fefd0479a4b707d9de82f",
+    "bytes": 842168
+  }
+}

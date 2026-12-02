@@ -1,0 +1,12 @@
+import type {DomainRecord,PlatformState} from './types.js';
+const record=(v:unknown):DomainRecord=>v&&typeof v==='object'&&!Array.isArray(v)?v as DomainRecord:{};
+function display(v:unknown,max:number):string|null{return typeof v==='string'&&v.length>0&&v.length<=max&&!/[\u0000-\u001f\u007f]/.test(v)&&!/(?:Bearer[ ]|-----BEGIN|access_token|refresh_token|password|cookie[:=])/i.test(v)?v:null;}
+function timestamp(v:unknown,now:string):string|null{return typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T/.test(v)&&Number.isFinite(Date.parse(v))&&Date.parse(v)<=Date.parse(now)?v:null;}
+/** Owner-only display facts. Unknown capabilities/times remain null; source hints never become financial authority. */
+export function supplyDisplayFields(state:PlatformState,row:DomainRecord,now:string):DomainRecord{
+ const identity=display(record(row.economic_subject).subject,512),auth=state.supplyAuthorizations[String(row.authorization_id)],proofs=Object.values(state.evidenceRecords).filter(e=>e.status==='verified'&&!e.revoked_at&&e.simulation===state.demo&&['native_http_verifier','provider_signature'].includes(String(e.verification_method))&&e.environment===record(row.native_namespace).environment&&e.instance===record(row.native_namespace).instance_id&&e.epoch===record(row.native_namespace).instance_epoch&&e.subject_id===row.resource_id&&e.kind==='resource_credential'&&String(e.issued_at)<=now&&String(e.expires_at)>now);
+ let capabilities:string[]|null=null;for(const e of proofs){const facts=record(e.payload);if(facts.binding_epoch!==row.binding_epoch)continue;if(Array.isArray(facts.allowed_capabilities)&&facts.allowed_capabilities.length<=100&&facts.allowed_capabilities.every(v=>display(v,100)!==null))capabilities=[...new Set(facts.allowed_capabilities as string[])].sort();}
+ const observedTimes=[timestamp(row.last_used_at,now),...Object.values(state.usage).filter(u=>u.resource_id===row.resource_id&&u.binding_epoch===row.binding_epoch).map(u=>timestamp(u.occurred_at,now))].filter((v):v is string=>v!==null).sort((a,b)=>Date.parse(b)-Date.parse(a));
+ const authorizationTimes=auth&&['authorized_quarantined','consumed'].includes(String(auth.state))?[auth.updated_at,auth.consumed_at,auth.authorized_at].map(v=>timestamp(v,now)).filter((v):v is string=>v!==null).sort((a,b)=>Date.parse(b)-Date.parse(a)):[];
+ return{alias:display(row.alias,80),masked_identity:identity?'••••'+identity.slice(-4):null,allowed_capabilities:capabilities,last_used_at:observedTimes[0]??null,authorization_updated_at:authorizationTimes[0]??null};
+}

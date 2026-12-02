@@ -1,0 +1,123 @@
+{
+  "format": "anygrok.final-validation.v1",
+  "version": "0.5.0",
+  "generatedAt": "2026-12-02T11:41:48.470Z",
+  "releaseStatus": "SOURCE_CANDIDATE_ONLY_PRODUCTION_HOLD",
+  "goalAchieved": false,
+  "checks": {
+    "typescript": {
+      "command": "node node_modules/typescript/bin/tsc -b --pretty false",
+      "exitCode": 0,
+      "jobId": "bash-35d6d723eb9444dd"
+    },
+    "vitest": {
+      "command": "node node_modules/vitest/vitest.mjs run --maxWorkers=1 --minWorkers=1 --reporter=json --outputFile=docs/remediation/integrated-tests-final.json",
+      "exitCode": 0,
+      "total": 1286,
+      "passed": 1284,
+      "failed": 0,
+      "skipped": 2,
+      "files": 70,
+      "jobId": "bash-7de188e7ca5f400f",
+      "evidence": "docs/remediation/integrated-tests-final.json"
+    },
+    "releaseToolchainArchiveGateway": {
+      "runner": "node:test",
+      "exitCode": 0,
+      "tests": 72,
+      "passed": 72,
+      "failed": 0,
+      "jobId": "bash-0c7b735b5be54eda"
+    },
+    "sourceSmoke": {
+      "exitCode": 0,
+      "jobId": "bash-b17aeacfa2e8467c",
+      "externalServices": "NOT_RUN"
+    },
+    "compiledSmoke": {
+      "exitCode": 0,
+      "jobId": "bash-d9c9d47738d84a2e",
+      "productionCondition": true,
+      "externalServices": "NOT_RUN"
+    },
+    "staticFrontendBuilds": {
+      "site": 0,
+      "app": 0,
+      "ops": 0,
+      "syntheticCanaryLeakCheck": 0,
+      "evidence": "docs/remediation/final-artifacts-validation.json"
+    },
+    "browser": {
+      "businessFlows": 9,
+      "status": "passed",
+      "widths": [
+        320,
+        768,
+        1440
+      ],
+      "evidence": "docs/remediation/browser-v05/report.json",
+      "scope": "owned isolated Edge + actual loopback memory API and built static UI, no mocked HTTP responses, no live external calls",
+      "cleanup": {
+        "launcher_pid": 103964,
+        "actual_browser_pid": 122948,
+        "target_closed": true,
+        "launcher_exited": true,
+        "exit": {
+          "code": 0,
+          "signal": null
+        },
+        "cdp_endpoint_closed": true,
+        "profile_removed": true,
+        "user_browser_touched": false,
+        "no_sandbox_flag": false,
+        "log_tail": "",
+        "actual_owned_processes_absent": true,
+        "forced_recorded_owned_tree": true,
+        "all_task_tabs_closed": true,
+        "profile_absent_verified": true
+      }
+    },
+    "boundaries": {
+      "status": "pass",
+      "filesScanned": 348,
+      "jobId": "bash-38c51bc2b32d4991"
+    },
+    "lock": {
+      "status": "PASS",
+      "jobId": "bash-4d88b9b62a3d427a"
+    },
+    "sourceAst": {
+      "status": "PASS",
+      "files": 284,
+      "jobId": "bash-f3a99afdd6034bf0"
+    },
+    "toolchainRepair": {
+      "status": "PASS",
+      "method": "exact pinned cached pnpm tarball re-extracted offline, previous directory preserved",
+      "evidence": "docs/remediation/toolchain-repair.json"
+    },
+    "workbook": {
+      "status": "content_and_structure_verified",
+      "workPackages": 65,
+      "sheets": 4,
+      "visualInspection": "NOT_PERFORMED"
+    },
+    "cleanup": {
+      "jobCountRunning": 0,
+      "subagentsRunning": 0,
+      "taskListeners": [],
+      "taskBrowserProcesses": [],
+      "userBrowserTouched": false,
+      "virtualizationStarted": false
+    }
+  },
+  "limits": [
+    "No real PostgreSQL migration/SQL privileges/concurrency/restore accepted. Two integration tests skipped.",
+    "No real X/OIDC/hardware WebAuthn/merchant/cash/native-model or upstream resource acceptance.",
+    "Fixture imports repeat baseline cases; counts do not represent distinct requirements and owner counts must not be added.",
+    "Key production writes remain release-held due to missing authoritative normalized Key transitions and source proof.",
+    "Other partial software work packages and external approval/native gaps are enumerated in final-status.json.",
+    "447 dependency packages inventoried offline; 75 missing local license metadata, legal/CVE/network audit not run.",
+    "Source archive verification is exact selection/hash/CRC/clean extraction, not a clean dependency installation on a new host."
+  ]
+}

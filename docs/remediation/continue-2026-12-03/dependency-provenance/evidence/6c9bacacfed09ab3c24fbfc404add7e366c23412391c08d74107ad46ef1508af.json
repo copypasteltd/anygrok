@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:06.648Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Flinux-riscv64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:07 GMT",
+  "responseSha256": "b27c623875b2d042f5eaab458635a27ff5141c3cc909e1f81e4b70284cf1859e",
+  "responseBytes": 1804,
+  "lockIdentity": {
+    "id": "@esbuild/linux-riscv64@0.28.2",
+    "name": "@esbuild/linux-riscv64",
+    "version": "0.28.2",
+    "integrity": "sha512-GeXCej4IQtU1B+QlDV8W/RRvbzI3O/Stss+/bCXv4lZls5WGRtu2a+3JkA3i4qIUlMXpcHebWpF8AkJhATowuA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/linux-riscv64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-GeXCej4IQtU1B+QlDV8W/RRvbzI3O/Stss+/bCXv4lZls5WGRtu2a+3JkA3i4qIUlMXpcHebWpF8AkJhATowuA==",
+      "tarball": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

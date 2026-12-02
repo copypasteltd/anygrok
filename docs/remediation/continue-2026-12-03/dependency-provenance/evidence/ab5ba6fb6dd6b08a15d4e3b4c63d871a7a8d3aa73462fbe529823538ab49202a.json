@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.487Z",
+  "sourceUrl": "https://registry.npmjs.org/dotenv/16.6.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:29 GMT",
+  "responseSha256": "ba4b8e2354ebddedca1b9ec806c0deb442f5d87d6f511e4cb6e201ce7fbd6704",
+  "responseBytes": 2489,
+  "lockIdentity": {
+    "id": "dotenv@16.6.1",
+    "name": "dotenv",
+    "version": "16.6.1",
+    "integrity": "sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "dotenv",
+    "version": "16.6.1",
+    "dist": {
+      "integrity": "sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow==",
+      "tarball": "https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz"
+    },
+    "license": "BSD-2-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/motdotla/dotenv.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

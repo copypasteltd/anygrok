@@ -1,0 +1,22 @@
+{
+  "schema_version": "anygrok.native-runtime.v1",
+  "base_url": "https://kernel.private.example",
+  "instance": "CHANGE_ME",
+  "epoch": "CHANGE_ME",
+  "evidence_ref": "NOT_VERIFIED_DO_NOT_ENABLE",
+  "reads_verified": false,
+  "key_writes_verified": false,
+  "strict_idempotency_verified": false,
+  "groups": {
+    "official": "101",
+    "market": "201",
+    "quarantine": "301",
+    "standard_groups_verified": false,
+    "no_ungrouped_keys": false,
+    "no_cross_group_fallback": false,
+    "supplier_official_only": false
+  },
+  "access_profiles": {},
+  "secret_directory": "/var/lib/anygrok/secrets",
+  "allow_private_http": false
+}

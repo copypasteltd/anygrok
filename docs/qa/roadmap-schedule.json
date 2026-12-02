@@ -1,0 +1,1380 @@
+{
+  "project": "AnyGrok",
+  "estimate_start": "2026-12-07",
+  "scenario_finish": "2027-02-11",
+  "mock_finish": "2027-02-02",
+  "working_day_span": 48,
+  "scheduled_count": 44,
+  "total_tasks": 48,
+  "post_mvp_count": 4,
+  "critical_paths": [
+    [
+      "K0",
+      "D01",
+      "D02",
+      "B0",
+      "M0",
+      "C02",
+      "S01",
+      "S02",
+      "S03",
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "MF",
+      "B1",
+      "F06",
+      "MVP"
+    ]
+  ],
+  "buffer_workdays": 5,
+  "finish_without_buffers": "2027-02-04",
+  "sensitivity": [
+    {
+      "id": "W01",
+      "placeholder_workdays": 10,
+      "total_float_workdays": 20,
+      "scenario_only_delays": [
+        {
+          "extra_workdays": 1,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        },
+        {
+          "extra_workdays": 5,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        },
+        {
+          "extra_workdays": 10,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        }
+      ],
+      "actual_wait": "unbounded; no completion promise"
+    },
+    {
+      "id": "W02",
+      "placeholder_workdays": 10,
+      "total_float_workdays": 21,
+      "scenario_only_delays": [
+        {
+          "extra_workdays": 1,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        },
+        {
+          "extra_workdays": 5,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        },
+        {
+          "extra_workdays": 10,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        }
+      ],
+      "actual_wait": "unbounded; no completion promise"
+    },
+    {
+      "id": "W03",
+      "placeholder_workdays": 10,
+      "total_float_workdays": 17,
+      "scenario_only_delays": [
+        {
+          "extra_workdays": 1,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        },
+        {
+          "extra_workdays": 5,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        },
+        {
+          "extra_workdays": 10,
+          "finish": "2027-02-11",
+          "shift_workdays": 0
+        }
+      ],
+      "actual_wait": "unbounded; no completion promise"
+    }
+  ],
+  "rows": [
+    {
+      "id": "K0",
+      "phase": "G0",
+      "title": "ESTIMATE 示例起点",
+      "duration_workdays": 0,
+      "after": [],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13",
+        "02 §6"
+      ],
+      "acceptance": "仅锚定依赖场景，不表示项目已启动",
+      "status": "not_started",
+      "d": 0,
+      "es": 0,
+      "ef": 0,
+      "lf": 0,
+      "ls": 0,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-07",
+      "finish": "2026-12-07",
+      "latest_start": "2026-12-07",
+      "latest_finish": "2026-12-07",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "D01",
+      "phase": "G0",
+      "title": "需求追踪与范围冻结草案",
+      "duration_workdays": 2,
+      "after": [
+        "K0"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §1–4,15"
+      ],
+      "acceptance": "user/account、消费/收益/容量分域及 MVP 范围可追溯",
+      "status": "not_started",
+      "d": 2,
+      "es": 0,
+      "ef": 2,
+      "lf": 2,
+      "ls": 0,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-07",
+      "finish": "2026-12-09",
+      "latest_start": "2026-12-07",
+      "latest_finish": "2026-12-09",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "D02",
+      "phase": "G0",
+      "title": "Sub2API 固定版本与 Adapter 契约",
+      "duration_workdays": 4,
+      "after": [
+        "D01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §3.1,10.3–10.4",
+        "02 §2,4"
+      ],
+      "acceptance": "明确 Key 委托、幂等、usage/attempt、补拉和最小补丁缺口",
+      "status": "not_started",
+      "d": 4,
+      "es": 2,
+      "ef": 6,
+      "lf": 6,
+      "ls": 2,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-09",
+      "finish": "2026-12-15",
+      "latest_start": "2026-12-09",
+      "latest_finish": "2026-12-15",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "D03",
+      "phase": "G0",
+      "title": "复式账本与支付状态契约",
+      "duration_workdays": 3,
+      "after": [
+        "D01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.2,6–8",
+        "02 §5 D"
+      ],
+      "acceptance": "消费唯一扣款者、资金来源、舍入、inbox/outbox 和未知出款规则成文",
+      "status": "not_started",
+      "d": 3,
+      "es": 2,
+      "ef": 5,
+      "lf": 6,
+      "ls": 3,
+      "float": 1,
+      "critical": false,
+      "start": "2026-12-09",
+      "finish": "2026-12-14",
+      "latest_start": "2026-12-10",
+      "latest_finish": "2026-12-15",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "D04",
+      "phase": "G0",
+      "title": "授权威胁模型与隐私安全计划",
+      "duration_workdays": 3,
+      "after": [
+        "D01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.5–5.6,9",
+        "02 §5 B,E"
+      ],
+      "acceptance": "state/PKCE、凭证保护、租户隔离、上游历史检查与撤销验收计划",
+      "status": "not_started",
+      "d": 3,
+      "es": 2,
+      "ef": 5,
+      "lf": 6,
+      "ls": 3,
+      "float": 1,
+      "critical": false,
+      "start": "2026-12-09",
+      "finish": "2026-12-14",
+      "latest_start": "2026-12-10",
+      "latest_finish": "2026-12-15",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "E01",
+      "phase": "G0",
+      "title": "合法供给及池化转售许可材料",
+      "duration_workdays": 3,
+      "after": [
+        "D01"
+      ],
+      "kind": "external_prep",
+      "requirements": [
+        "01 §3.2–3.3",
+        "02 §3.1,6"
+      ],
+      "acceptance": "列出商业模式、上游与开源许可的待确认事项，不宣称已获准",
+      "status": "not_started",
+      "d": 3,
+      "es": 2,
+      "ef": 5,
+      "lf": 25,
+      "ls": 22,
+      "float": 20,
+      "critical": false,
+      "start": "2026-12-09",
+      "finish": "2026-12-14",
+      "latest_start": "2027-01-06",
+      "latest_finish": "2027-01-11",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "E02",
+      "phase": "G0",
+      "title": "自有 OAuth 客户端资格材料",
+      "duration_workdays": 2,
+      "after": [
+        "D01"
+      ],
+      "kind": "external_prep",
+      "requirements": [
+        "01 §2.2,5.5",
+        "02 §4.3,5 B"
+      ],
+      "acceptance": "确认自有 client、回调、scope、托管服务端与后台使用边界",
+      "status": "not_started",
+      "d": 2,
+      "es": 2,
+      "ef": 4,
+      "lf": 25,
+      "ls": 23,
+      "float": 21,
+      "critical": false,
+      "start": "2026-12-09",
+      "finish": "2026-12-11",
+      "latest_start": "2027-01-07",
+      "latest_finish": "2027-01-11",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "E03",
+      "phase": "G0",
+      "title": "隐私及收款出款许可材料",
+      "duration_workdays": 3,
+      "after": [
+        "D04"
+      ],
+      "kind": "external_prep",
+      "requirements": [
+        "01 §3.2,8–9",
+        "02 §5 D,E"
+      ],
+      "acceptance": "上游内容可见性、地区、渠道/KYC/税务及拒付责任待确认清单",
+      "status": "not_started",
+      "d": 3,
+      "es": 5,
+      "ef": 8,
+      "lf": 25,
+      "ls": 22,
+      "float": 17,
+      "critical": false,
+      "start": "2026-12-14",
+      "finish": "2026-12-17",
+      "latest_start": "2027-01-06",
+      "latest_finish": "2027-01-11",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "W01",
+      "phase": "G0",
+      "title": "外部供给许可等待占位窗",
+      "duration_workdays": 10,
+      "after": [
+        "E01"
+      ],
+      "kind": "external_wait",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "10wd 仅图面占位，不是实际等待估计；真实等待无界，可拒绝或重排",
+      "status": "not_started",
+      "unbounded_actual": true,
+      "gate_id": "legal_supply",
+      "d": 10,
+      "es": 5,
+      "ef": 15,
+      "lf": 35,
+      "ls": 25,
+      "float": 20,
+      "critical": false,
+      "start": "2026-12-14",
+      "finish": "2026-12-28",
+      "latest_start": "2027-01-11",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "外部等待无界；仅情景占位"
+    },
+    {
+      "id": "W02",
+      "phase": "G0",
+      "title": "外部 OAuth 资格等待占位窗",
+      "duration_workdays": 10,
+      "after": [
+        "E02"
+      ],
+      "kind": "external_wait",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "10wd 仅图面占位，不是实际等待估计；真实等待无界，可拒绝或重排",
+      "status": "not_started",
+      "unbounded_actual": true,
+      "gate_id": "own_oauth",
+      "d": 10,
+      "es": 4,
+      "ef": 14,
+      "lf": 35,
+      "ls": 25,
+      "float": 21,
+      "critical": false,
+      "start": "2026-12-11",
+      "finish": "2026-12-25",
+      "latest_start": "2027-01-11",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "外部等待无界；仅情景占位"
+    },
+    {
+      "id": "W03",
+      "phase": "G0",
+      "title": "外部隐私支付许可等待占位窗",
+      "duration_workdays": 10,
+      "after": [
+        "E03"
+      ],
+      "kind": "external_wait",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "10wd 仅图面占位，不是实际等待估计；真实等待无界，可拒绝或重排",
+      "status": "not_started",
+      "unbounded_actual": true,
+      "gate_id": "privacy_payment",
+      "d": 10,
+      "es": 8,
+      "ef": 18,
+      "lf": 35,
+      "ls": 25,
+      "float": 17,
+      "critical": false,
+      "start": "2026-12-17",
+      "finish": "2026-12-31",
+      "latest_start": "2027-01-11",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "外部等待无界；仅情景占位"
+    },
+    {
+      "id": "GL",
+      "phase": "G0",
+      "title": "供给许可证据检查 · 未通过",
+      "duration_workdays": 0,
+      "after": [
+        "W01"
+      ],
+      "kind": "gate",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "需负责人核验肯定证据；日期仅假设检查点，绝不表示审批必定通过",
+      "status": "unverified",
+      "gate_id": "legal_supply",
+      "d": 0,
+      "es": 15,
+      "ef": 15,
+      "lf": 35,
+      "ls": 35,
+      "float": 20,
+      "critical": false,
+      "start": "2026-12-28",
+      "finish": "2026-12-28",
+      "latest_start": "2027-01-25",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "未核验 / 不得视为通过"
+    },
+    {
+      "id": "GO",
+      "phase": "G0",
+      "title": "自有客户端证据检查 · 未通过",
+      "duration_workdays": 0,
+      "after": [
+        "W02"
+      ],
+      "kind": "gate",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "需负责人核验肯定证据；日期仅假设检查点，绝不表示审批必定通过",
+      "status": "unverified",
+      "gate_id": "own_oauth",
+      "d": 0,
+      "es": 14,
+      "ef": 14,
+      "lf": 35,
+      "ls": 35,
+      "float": 21,
+      "critical": false,
+      "start": "2026-12-25",
+      "finish": "2026-12-25",
+      "latest_start": "2027-01-25",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "未核验 / 不得视为通过"
+    },
+    {
+      "id": "GP",
+      "phase": "G0",
+      "title": "隐私支付证据检查 · 未通过",
+      "duration_workdays": 0,
+      "after": [
+        "W03"
+      ],
+      "kind": "gate",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "需负责人核验肯定证据；日期仅假设检查点，绝不表示审批必定通过",
+      "status": "unverified",
+      "gate_id": "privacy_payment",
+      "d": 0,
+      "es": 18,
+      "ef": 18,
+      "lf": 35,
+      "ls": 35,
+      "float": 17,
+      "critical": false,
+      "start": "2026-12-31",
+      "finish": "2026-12-31",
+      "latest_start": "2027-01-25",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "未核验 / 不得视为通过"
+    },
+    {
+      "id": "B0",
+      "phase": "G0",
+      "title": "契约及安全修订缓冲",
+      "duration_workdays": 2,
+      "after": [
+        "D02",
+        "D03",
+        "D04"
+      ],
+      "kind": "buffer",
+      "requirements": [
+        "01 §10.3–10.4",
+        "02 §4"
+      ],
+      "acceptance": "显式修订窗口，不包含外部审批保障",
+      "status": "not_started",
+      "d": 2,
+      "es": 6,
+      "ef": 8,
+      "lf": 8,
+      "ls": 6,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-15",
+      "finish": "2026-12-17",
+      "latest_start": "2026-12-15",
+      "latest_finish": "2026-12-17",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "M0",
+      "phase": "G0",
+      "title": "Mock 契约评审检查点",
+      "duration_workdays": 0,
+      "after": [
+        "B0"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G0"
+      ],
+      "acceptance": "仅拟定评审，不是已完成或许可通过",
+      "status": "not_started",
+      "d": 0,
+      "es": 8,
+      "ef": 8,
+      "lf": 8,
+      "ls": 8,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-17",
+      "finish": "2026-12-17",
+      "latest_start": "2026-12-17",
+      "latest_finish": "2026-12-17",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "G0P",
+      "phase": "G0",
+      "title": "生产准入核验点 · 未通过",
+      "duration_workdays": 0,
+      "after": [
+        "GL",
+        "GO",
+        "GP",
+        "M0"
+      ],
+      "kind": "gate",
+      "requirements": [
+        "01 §3.2",
+        "02 §6"
+      ],
+      "acceptance": "合法供给、自有 OAuth、隐私与支付许可均有明确证据才可能准入",
+      "status": "unverified",
+      "gate_id": "production",
+      "d": 0,
+      "es": 18,
+      "ef": 18,
+      "lf": 35,
+      "ls": 35,
+      "float": 17,
+      "critical": false,
+      "start": "2026-12-31",
+      "finish": "2026-12-31",
+      "latest_start": "2027-01-25",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "未核验 / 不得视为通过"
+    },
+    {
+      "id": "C01",
+      "phase": "G1",
+      "title": "官网与控制台及 BFF 模拟骨架",
+      "duration_workdays": 3,
+      "after": [
+        "D01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §10–11"
+      ],
+      "acceptance": "React/Vite 官网、Dashboard；TS 控制面；全局估算/门禁提示",
+      "status": "not_started",
+      "d": 3,
+      "es": 2,
+      "ef": 5,
+      "lf": 8,
+      "ls": 5,
+      "float": 3,
+      "critical": false,
+      "start": "2026-12-09",
+      "finish": "2026-12-14",
+      "latest_start": "2026-12-14",
+      "latest_finish": "2026-12-17",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C02",
+      "phase": "G1",
+      "title": "X 身份与下游 user 同步模拟",
+      "duration_workdays": 4,
+      "after": [
+        "M0",
+        "C01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §2.3,5.1",
+        "02 §5 A"
+      ],
+      "acceptance": "稳定身份、重复回调、邮箱缺失和同步失败的 mock 验收",
+      "status": "not_started",
+      "d": 4,
+      "es": 8,
+      "ef": 12,
+      "lf": 12,
+      "ls": 8,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-17",
+      "finish": "2026-12-23",
+      "latest_start": "2026-12-17",
+      "latest_finish": "2026-12-23",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C03",
+      "phase": "G1",
+      "title": "Key 委托与权限模拟",
+      "duration_workdays": 3,
+      "after": [
+        "C02"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.3",
+        "02 §4.3"
+      ],
+      "acceptance": "受控委托创建/撤销、Key 仅一次展示、租户权限测试",
+      "status": "not_started",
+      "d": 3,
+      "es": 12,
+      "ef": 15,
+      "lf": 16,
+      "ls": 13,
+      "float": 1,
+      "critical": false,
+      "start": "2026-12-23",
+      "finish": "2026-12-28",
+      "latest_start": "2026-12-24",
+      "latest_finish": "2026-12-29",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C04",
+      "phase": "G1",
+      "title": "充值账本与幂等加额度模拟",
+      "duration_workdays": 5,
+      "after": [
+        "C02",
+        "D03"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.2,6",
+        "02 §5 D"
+      ],
+      "acceptance": "重复回调、加额度未知、赠金本金与冲正均只记一次",
+      "status": "not_started",
+      "d": 5,
+      "es": 12,
+      "ef": 17,
+      "lf": 24,
+      "ls": 19,
+      "float": 7,
+      "critical": false,
+      "start": "2026-12-23",
+      "finish": "2026-12-30",
+      "latest_start": "2027-01-01",
+      "latest_finish": "2027-01-08",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C05",
+      "phase": "G1",
+      "title": "用量扣费证据与对账模拟",
+      "duration_workdays": 4,
+      "after": [
+        "C03"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.4,7,10.4",
+        "02 §5 C,D"
+      ],
+      "acceptance": "唯一扣费、分页/水位、迟到及重复 usage 不多扣不丢失",
+      "status": "not_started",
+      "d": 4,
+      "es": 15,
+      "ef": 19,
+      "lf": 20,
+      "ls": 16,
+      "float": 1,
+      "critical": false,
+      "start": "2026-12-28",
+      "finish": "2027-01-01",
+      "latest_start": "2026-12-29",
+      "latest_finish": "2027-01-04",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C06",
+      "phase": "G1",
+      "title": "消费者控制台与 API 文档",
+      "duration_workdays": 4,
+      "after": [
+        "C01",
+        "M0"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §11.1–11.2"
+      ],
+      "acceptance": "价格、Key、日志、充值和同步时间以模拟数据可见",
+      "status": "not_started",
+      "d": 4,
+      "es": 8,
+      "ef": 12,
+      "lf": 31,
+      "ls": 27,
+      "float": 19,
+      "critical": false,
+      "start": "2026-12-17",
+      "finish": "2026-12-23",
+      "latest_start": "2027-01-13",
+      "latest_finish": "2027-01-19",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C07",
+      "phase": "G1",
+      "title": "消费故障链路模拟验收",
+      "duration_workdays": 4,
+      "after": [
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §13.1 1–5,12",
+        "02 §5 A,C,D"
+      ],
+      "acceptance": "并发余额、取消/SSE中断、支付重放与内核不可用模拟报告",
+      "status": "not_started",
+      "d": 4,
+      "es": 19,
+      "ef": 23,
+      "lf": 35,
+      "ls": 31,
+      "float": 12,
+      "critical": false,
+      "start": "2027-01-01",
+      "finish": "2027-01-07",
+      "latest_start": "2027-01-19",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "MC",
+      "phase": "G1",
+      "title": "消费 Mock 评审检查点",
+      "duration_workdays": 0,
+      "after": [
+        "C07"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G1"
+      ],
+      "acceptance": "模拟通过条件待执行；不是生产验收",
+      "status": "not_started",
+      "d": 0,
+      "es": 23,
+      "ef": 23,
+      "lf": 35,
+      "ls": 35,
+      "float": 12,
+      "critical": false,
+      "start": "2027-01-07",
+      "finish": "2027-01-07",
+      "latest_start": "2027-01-25",
+      "latest_finish": "2027-01-25",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "C08",
+      "phase": "G1",
+      "title": "获准环境消费链路验证",
+      "duration_workdays": 3,
+      "after": [
+        "MC",
+        "G0P"
+      ],
+      "kind": "production",
+      "requirements": [
+        "01 §13 G1",
+        "02 §5 A,C,D"
+      ],
+      "acceptance": "仅门禁满足后做真实开户/Key/支付/调用与对账证据",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 3,
+      "es": 23,
+      "ef": 26,
+      "lf": 38,
+      "ls": 35,
+      "float": 12,
+      "critical": false,
+      "start": "2027-01-07",
+      "finish": "2027-01-12",
+      "latest_start": "2027-01-25",
+      "latest_finish": "2027-01-28",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    },
+    {
+      "id": "G1M",
+      "phase": "G1",
+      "title": "消费受控验收检查点",
+      "duration_workdays": 0,
+      "after": [
+        "C08"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G1"
+      ],
+      "acceptance": "仅条件场景里程碑；当前未执行",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 0,
+      "es": 26,
+      "ef": 26,
+      "lf": 38,
+      "ls": 38,
+      "float": 12,
+      "critical": false,
+      "start": "2027-01-12",
+      "finish": "2027-01-12",
+      "latest_start": "2027-01-28",
+      "latest_finish": "2027-01-28",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    },
+    {
+      "id": "S01",
+      "phase": "G2",
+      "title": "供给归属与 OAuth 流程模拟",
+      "duration_workdays": 4,
+      "after": [
+        "M0",
+        "C02"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.5",
+        "02 §5 B"
+      ],
+      "acceptance": "多资源去重、串号、错 state、重复授权码与隔离建号模拟",
+      "status": "not_started",
+      "d": 4,
+      "es": 12,
+      "ef": 16,
+      "lf": 16,
+      "ls": 12,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-23",
+      "finish": "2026-12-29",
+      "latest_start": "2026-12-23",
+      "latest_finish": "2026-12-29",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "S02",
+      "phase": "G2",
+      "title": "暂停撤销与关联调度排除模拟",
+      "duration_workdays": 4,
+      "after": [
+        "S01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §5.6,7.3",
+        "02 §4.3,5 B"
+      ],
+      "acceptance": "未审核不调度、撤销不接新请求、本人/关联供给排除",
+      "status": "not_started",
+      "d": 4,
+      "es": 16,
+      "ef": 20,
+      "lf": 20,
+      "ls": 16,
+      "float": 0,
+      "critical": true,
+      "start": "2026-12-29",
+      "finish": "2027-01-04",
+      "latest_start": "2026-12-29",
+      "latest_finish": "2027-01-04",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "S03",
+      "phase": "G2",
+      "title": "容量及 attempt 归因证据模拟",
+      "duration_workdays": 4,
+      "after": [
+        "S02",
+        "C05"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §6.3,7.1",
+        "02 §5 B,C"
+      ],
+      "acceptance": "未知不当零、外部自用与超额现金隔离、失败尝试单独归因",
+      "status": "not_started",
+      "d": 4,
+      "es": 20,
+      "ef": 24,
+      "lf": 24,
+      "ls": 20,
+      "float": 0,
+      "critical": true,
+      "start": "2027-01-04",
+      "finish": "2027-01-08",
+      "latest_start": "2027-01-04",
+      "latest_finish": "2027-01-08",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "S04",
+      "phase": "G2",
+      "title": "供给控制台与匿名用量视图",
+      "duration_workdays": 3,
+      "after": [
+        "S01",
+        "C06"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §9.1,11.2"
+      ],
+      "acceptance": "只显示本人资源、匿名结算引用和数据来源时间",
+      "status": "not_started",
+      "d": 3,
+      "es": 16,
+      "ef": 19,
+      "lf": 34,
+      "ls": 31,
+      "float": 15,
+      "critical": false,
+      "start": "2026-12-29",
+      "finish": "2027-01-01",
+      "latest_start": "2027-01-19",
+      "latest_finish": "2027-01-22",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "S05",
+      "phase": "G2",
+      "title": "供给异常及隔离模拟验收",
+      "duration_workdays": 3,
+      "after": [
+        "S03",
+        "S04"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §13.1 6–7,10–11",
+        "02 §5 B,E"
+      ],
+      "acceptance": "重绑/解绑后补记、导出越权和历史归属不串号",
+      "status": "not_started",
+      "d": 3,
+      "es": 24,
+      "ef": 27,
+      "lf": 37,
+      "ls": 34,
+      "float": 10,
+      "critical": false,
+      "start": "2027-01-08",
+      "finish": "2027-01-13",
+      "latest_start": "2027-01-22",
+      "latest_finish": "2027-01-27",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "MS",
+      "phase": "G2",
+      "title": "供给 Mock 评审检查点",
+      "duration_workdays": 0,
+      "after": [
+        "S05"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G2"
+      ],
+      "acceptance": "模拟条件完成不等于真实供给已经获准",
+      "status": "not_started",
+      "d": 0,
+      "es": 27,
+      "ef": 27,
+      "lf": 38,
+      "ls": 38,
+      "float": 11,
+      "critical": false,
+      "start": "2027-01-13",
+      "finish": "2027-01-13",
+      "latest_start": "2027-01-28",
+      "latest_finish": "2027-01-28",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "S06",
+      "phase": "G2",
+      "title": "获准供给邀请试点验证",
+      "duration_workdays": 3,
+      "after": [
+        "MS",
+        "G1M",
+        "G0P"
+      ],
+      "kind": "production",
+      "requirements": [
+        "01 §13 G2",
+        "02 §5 B,E"
+      ],
+      "acceptance": "真实权益、上游历史可见性、撤销及容量须受控留证",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 3,
+      "es": 27,
+      "ef": 30,
+      "lf": 41,
+      "ls": 38,
+      "float": 11,
+      "critical": false,
+      "start": "2027-01-13",
+      "finish": "2027-01-18",
+      "latest_start": "2027-01-28",
+      "latest_finish": "2027-02-02",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    },
+    {
+      "id": "G2M",
+      "phase": "G2",
+      "title": "供给试点受控检查点",
+      "duration_workdays": 0,
+      "after": [
+        "S06"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G2"
+      ],
+      "acceptance": "不代表全量招商或广泛销售批准",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 0,
+      "es": 30,
+      "ef": 30,
+      "lf": 41,
+      "ls": 41,
+      "float": 11,
+      "critical": false,
+      "start": "2027-01-18",
+      "finish": "2027-01-18",
+      "latest_start": "2027-02-02",
+      "latest_finish": "2027-02-02",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    },
+    {
+      "id": "F01",
+      "phase": "G3",
+      "title": "收益分录与费率归属快照",
+      "duration_workdays": 5,
+      "after": [
+        "C04",
+        "C05",
+        "S03"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §6–7",
+        "02 §5 C,D"
+      ],
+      "acceptance": "净实付口径、赠金排除、归因权重与历史版本不可回写",
+      "status": "not_started",
+      "d": 5,
+      "es": 24,
+      "ef": 29,
+      "lf": 29,
+      "ls": 24,
+      "float": 0,
+      "critical": true,
+      "start": "2027-01-08",
+      "finish": "2027-01-15",
+      "latest_start": "2027-01-08",
+      "latest_finish": "2027-01-15",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "F02",
+      "phase": "G3",
+      "title": "周结保留与迟到调整模拟",
+      "duration_workdays": 4,
+      "after": [
+        "F01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §8.1",
+        "02 §5 D"
+      ],
+      "acceptance": "UTC/展示时区、左闭右开、水位、重复周结与原周期调整",
+      "status": "not_started",
+      "d": 4,
+      "es": 29,
+      "ef": 33,
+      "lf": 34,
+      "ls": 30,
+      "float": 1,
+      "critical": false,
+      "start": "2027-01-15",
+      "finish": "2027-01-21",
+      "latest_start": "2027-01-18",
+      "latest_finish": "2027-01-22",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "F03",
+      "phase": "G3",
+      "title": "提现占款与拒付冲正模拟",
+      "duration_workdays": 5,
+      "after": [
+        "F01"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §8.2",
+        "02 §5 D"
+      ],
+      "acceptance": "并发提现、result_unknown、不重付、退款拒付与准备金",
+      "status": "not_started",
+      "d": 5,
+      "es": 29,
+      "ef": 34,
+      "lf": 34,
+      "ls": 29,
+      "float": 0,
+      "critical": true,
+      "start": "2027-01-15",
+      "finish": "2027-01-22",
+      "latest_start": "2027-01-15",
+      "latest_finish": "2027-01-22",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "F04",
+      "phase": "G3",
+      "title": "财务复核后台与审计模拟",
+      "duration_workdays": 3,
+      "after": [
+        "F02",
+        "F03"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §9,11.3"
+      ],
+      "acceptance": "职责隔离、二次验证、结算及提现人工复核和审计轨迹",
+      "status": "not_started",
+      "d": 3,
+      "es": 34,
+      "ef": 37,
+      "lf": 37,
+      "ls": 34,
+      "float": 0,
+      "critical": true,
+      "start": "2027-01-22",
+      "finish": "2027-01-27",
+      "latest_start": "2027-01-22",
+      "latest_finish": "2027-01-27",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "F05",
+      "phase": "G3",
+      "title": "资金反刷与跨租户回归模拟",
+      "duration_workdays": 4,
+      "after": [
+        "F04",
+        "S05"
+      ],
+      "kind": "mock",
+      "requirements": [
+        "01 §13.1 8–12",
+        "02 §5 D,E"
+      ],
+      "acceptance": "不多加不多扣不多分不多付；关联自消费与凭证保护回归",
+      "status": "not_started",
+      "d": 4,
+      "es": 37,
+      "ef": 41,
+      "lf": 41,
+      "ls": 37,
+      "float": 0,
+      "critical": true,
+      "start": "2027-01-27",
+      "finish": "2027-02-02",
+      "latest_start": "2027-01-27",
+      "latest_finish": "2027-02-02",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "MF",
+      "phase": "G3",
+      "title": "完整模拟链路评审 · 非 GA",
+      "duration_workdays": 0,
+      "after": [
+        "F05"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G1–G3"
+      ],
+      "acceptance": "情景模拟检查点，不是业务已实测或上线承诺",
+      "status": "not_started",
+      "d": 0,
+      "es": 41,
+      "ef": 41,
+      "lf": 41,
+      "ls": 41,
+      "float": 0,
+      "critical": true,
+      "start": "2027-02-02",
+      "finish": "2027-02-02",
+      "latest_start": "2027-02-02",
+      "latest_finish": "2027-02-02",
+      "actual_readiness": "NOT STARTED · 模拟/准备"
+    },
+    {
+      "id": "B1",
+      "phase": "G3",
+      "title": "联调证据修复缓冲",
+      "duration_workdays": 3,
+      "after": [
+        "MF",
+        "G2M"
+      ],
+      "kind": "buffer",
+      "requirements": [
+        "01 §13.1",
+        "02 §6"
+      ],
+      "acceptance": "为缺陷/证据修订显式留窗；不是人力或审批保证",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 3,
+      "es": 41,
+      "ef": 44,
+      "lf": 44,
+      "ls": 41,
+      "float": 0,
+      "critical": true,
+      "start": "2027-02-02",
+      "finish": "2027-02-05",
+      "latest_start": "2027-02-02",
+      "latest_finish": "2027-02-05",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    },
+    {
+      "id": "F06",
+      "phase": "G3",
+      "title": "获准周结提现与恢复验证",
+      "duration_workdays": 4,
+      "after": [
+        "B1",
+        "G0P"
+      ],
+      "kind": "production",
+      "requirements": [
+        "01 §13 G3",
+        "02 §5 D,E,6"
+      ],
+      "acceptance": "仅许可及渠道允许后以受控金额验证结算出款/退款/恢复",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 4,
+      "es": 44,
+      "ef": 48,
+      "lf": 48,
+      "ls": 44,
+      "float": 0,
+      "critical": true,
+      "start": "2027-02-05",
+      "finish": "2027-02-11",
+      "latest_start": "2027-02-05",
+      "latest_finish": "2027-02-11",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    },
+    {
+      "id": "MVP",
+      "phase": "G3",
+      "title": "MVP 条件评审点 · 非 GA",
+      "duration_workdays": 0,
+      "after": [
+        "F06"
+      ],
+      "kind": "milestone",
+      "requirements": [
+        "01 §13 G3",
+        "02 §6"
+      ],
+      "acceptance": "全部验收和门禁证据后另行决策；情景日期不能触发生产",
+      "status": "not_started",
+      "requires_gates": [
+        "production"
+      ],
+      "d": 0,
+      "es": 48,
+      "ef": 48,
+      "lf": 48,
+      "ls": 48,
+      "float": 0,
+      "critical": true,
+      "start": "2027-02-11",
+      "finish": "2027-02-11",
+      "latest_start": "2027-02-11",
+      "latest_finish": "2027-02-11",
+      "actual_readiness": "BLOCKED · 门禁未通过"
+    }
+  ],
+  "source_sha256": "b27eb772b7cfd8ce90f8bc065d8b5ccd1f3790492470c6c91160e858cc784efd"
+}

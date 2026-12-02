@@ -1,0 +1,3668 @@
+{
+  "format": "anygrok.current-progress-review.v1",
+  "reviewedAt": "2026-12-02T18:18:33.653Z",
+  "timezone": "Asia/Taipei",
+  "scope": "All65 historical rows retained; current detailed source tasks updated from concrete batch02/03 implementations and publication preparation. Historical remaining text retained separately where changed; target acceptance is not inferred.",
+  "productionRelease": "HOLD",
+  "goalAchieved": false,
+  "workPackageCount": 65,
+  "historicalImplementationCounts": {
+    "implemented_local": 12,
+    "implemented": 28,
+    "partial": 23,
+    "external_authority_required": 2
+  },
+  "historicalCountsAreNotCompletionPercentage": true,
+  "localVerification": {
+    "latestRetainedFullReport": "docs/remediation/continue-2026-12-03/full-regression-complete-batch.json",
+    "passed": 2020,
+    "failed": 0,
+    "skipped": 2,
+    "files": 102,
+    "rerunThisReview": false,
+    "revalidatedByImplementationBatch": true,
+    "currentManifest": "docs/remediation/continue-2026-12-03/batch-01-status.json#sourceManifest",
+    "currentManifestMismatches": [],
+    "conclusion": "Batch01 fixed snapshot fully retested; original progress review retained for comparison. Subsequent changes need new evidence."
+  },
+  "classes": {
+    "开发": "确有待补代码/数据字段/规则，或完整产品闭环尚未完成。",
+    "接线": "已有机制，但实际caller、producer、独立来源或持久化闭环未完成。",
+    "验收": "已有代码/本地证据，真实服务、PG、负向/故障或完整矩阵未执行。",
+    "批准": "需现实商业/产品/财务/隐私等责任人权威批准。",
+    "上游": "当前已证明的native profile不提供或未证明所需能力，不能伪造保证。",
+    "交付": "当前实现与交付包/文档/干净重建验证尚未同步。"
+  },
+  "typeCountsOverlapping": {
+    "交付": 2,
+    "验收": 63,
+    "批准": 35,
+    "开发": 15,
+    "接线": 25,
+    "上游": 11
+  },
+  "coverage": {
+    "all65LedgerRowsCovered": true,
+    "deepSourceChecked": [
+      "W-05",
+      "W-18",
+      "W-28",
+      "W-33",
+      "W-39",
+      "W-40",
+      "W-43",
+      "W-44",
+      "W-51",
+      "W-53",
+      "W-54",
+      "W-55",
+      "W-58"
+    ],
+    "otherRows": "Reconciled retained baseline remaining/target acceptance against latest four-round progress; not individually re-audited on every route.",
+    "sourceMutationsThisReview": false,
+    "testsRun": false,
+    "servicesStarted": false,
+    "networkUsed": false,
+    "databaseUsed": false,
+    "virtualizationUsed": false
+  },
+  "rows": [
+    {
+      "id": "W-01",
+      "title": "源码包与交付",
+      "types": [
+        "交付",
+        "验收"
+      ],
+      "remaining": "打包和校验工具已实现；现有v0.5包未包含第1～4轮及其后的工作树改动。仍需固定新候选、重打包、CRC/成员集/哈希/干净解压及独立主机安装重建复验。",
+      "baselineTitle": "源码包补齐与干净解压复验",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "DEL-001"
+      ],
+      "baselineRemaining": "Archive validation checks source integrity and inventory, not clean dependency installation.",
+      "evidence": [
+        {
+          "path": "scripts/package-source.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/zip-source.py",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/tests/delivery-support.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "干净授权原生host重建、最终包验收"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-02",
+      "title": "真实X登录入口",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "按钮、后端和跳转契约已有；真实X client、scope、callback批准，以及真实登录/取消/回调旅程未完成目标验收。",
+      "baselineTitle": "正式X登录按钮、能力投影与跳转响应契约",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-001"
+      ],
+      "baselineRemaining": "root最终HTTP/浏览器整合复验，不能以单元测试代替完整旅程",
+      "evidence": [
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/settings.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/contracts/src/extended.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实X client/scope/callback批准与受控回调"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-03",
+      "title": "平台协议与接受历史",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "版本/摘要/接受历史已有；正式法律文本与同意政策批准、实库身份写入及历史分页核对未完成。",
+      "baselineTitle": "平台协议采集、版本和接受历史",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-001",
+        "FR-ID-006"
+      ],
+      "baselineRemaining": "最终PG身份lane和历史分页联验",
+      "evidence": [
+        {
+          "path": "apps/api/src/auth-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/personal.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/settings.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实法律文本/同意政策批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-04",
+      "title": "X异常与资料同步",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "state/PKCE/scope/终态机制已有；真实scope不足、交换结果未知、网络故障、重放及资料来源版本全出口验收未完成。",
+      "baselineTitle": "X scope/异常终态/配置冻结与资料同步",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-001",
+        "NFR-SEC-001"
+      ],
+      "baselineRemaining": "最终全部异常HTTP出口重跑与source版本绑定",
+      "evidence": [
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/security.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/config.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实X协议/网络异常验收"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-05",
+      "title": "首次consumer开户",
+      "types": [
+        "开发",
+        "接线",
+        "验收"
+      ],
+      "remaining": "provision intent缺actor、凭据版本、原幂等键和合同字段；冻结namespace与派发比较结构未统一，阻断规范化正链。开户worker/加密密码/独立GET已有，仍需补字段并验并发、崩溃及ready。",
+      "baselineTitle": "首次consumer开户、托管凭证及映射ready/查回",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "IR-003",
+        "FR-ID-002"
+      ],
+      "baselineRemaining": "Native operation mapper requires credential_version_ref/native_actor_ref/original idempotency_key/contract metadata; producer-to-mapper completeness is not established on a real PG lifecycle.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/consumer-provisioning.ts",
+          "line": 14,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/connector-dispatch.ts",
+          "line": 24,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "获准native开户/委托/并发与PG实例"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Approved immutable producer metadata, independent registry, atomicready/typedhold and actualproducer fullunitreplay now pass. RealPG/native acceptance remains."
+    },
+    {
+      "id": "W-06",
+      "title": "正式运营登录与入职",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "OIDC/MFA、分离ops会话和双审bootstrap已有；真实IdP人员入职、初始因子、撤权及实库bootstrap验收未完成。",
+      "baselineTitle": "正式运营认证、入职和ops会话签发",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-005",
+        "FR-OPS-001",
+        "NFR-SEC-001"
+      ],
+      "baselineRemaining": "最终正常人员撤权/初始因子/DBapply整合复核",
+      "evidence": [
+        {
+          "path": "apps/api/src/ops-auth.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/bootstrap-operations.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/access-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实IdP/MFA/人员入职/DBbootstrap批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-07",
+      "title": "真实WebAuthn与bootstrap",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "注册、挑战验证和意图绑定已有；HTTPS RP/硬件因子、双标签、异常回收及所有敏感动作的正反矩阵未完成。",
+      "baselineTitle": "正式WebAuthn UI及bootstrap审批创建/异常回收",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-002",
+        "FR-CONS-003",
+        "FR-CONS-008",
+        "FR-ID-004"
+      ],
+      "baselineRemaining": "最终真实浏览器RP/双标签/所有敏感动作matrix尚未执行",
+      "evidence": [
+        {
+          "path": "apps/api/src/webauthn-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/identity-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/passkeys.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/api.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "HTTPS RP/硬件因子及批准bootstrap政策"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-08",
+      "title": "账户恢复与备用因子",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "恢复复核、冷却、会话/因子撤销机制已有；批准的恢复标准、真实通知和完整恢复旅程/实库回写未完成验收。",
+      "baselineTitle": "账户恢复、备用因子、核验与恢复后处置",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-004"
+      ],
+      "baselineRemaining": "root对最终恢复全旅程与正常身份normalized回写复验",
+      "evidence": [
+        {
+          "path": "apps/api/src/identity-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/webauthn-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/ops-identity.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式恢复标准/因子/通知渠道批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-09",
+      "title": "会话与跨标签退出",
+      "types": [
+        "验收"
+      ],
+      "remaining": "本地活动/过期/撤销和跨标签清理已验部分；真实多设备、PG多实例会话过期/轮换/退出确认丢失未完成目标验收。",
+      "baselineTitle": "会话活动/过期/设备/单项撤销与跨标签清理",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "FR-ID-003"
+      ],
+      "baselineRemaining": "Real identity and PG multi-instance expiry/rotation remain untested.",
+      "evidence": [
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/personal.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/session.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/settings.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实多设备/浏览器策略验收"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-10",
+      "title": "凭据版本与缓存失效",
+      "types": [
+        "验收"
+      ],
+      "remaining": "版本/TTL/清理已有；凭据及来源秘密换版后所有委托缓存失效、旧JWT撤销传播及真实秘密ACL尚未逐路径联验。",
+      "baselineTitle": "会话/托管凭证版本化、TTL与轮换撤销",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-002",
+        "FR-ID-003",
+        "NFR-SEC-003"
+      ],
+      "baselineRemaining": "credential版本/源secret轮换后的所有委托缓存失效需逐路径整合复核",
+      "evidence": [
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-runner.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "进程/secret ACL与真实轮换/撤销"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-11",
+      "title": "冻结后的历史与申诉",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "受限历史/申诉与新业务拒绝已有；正式冻结政策及HTTP角色/对象/查询范围矩阵未完成目标验收。",
+      "baselineTitle": "账户级冻结后的受限历史与申诉访问",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-005"
+      ],
+      "baselineRemaining": "root最终HTTP角色/对象/受限查询matrix复验",
+      "evidence": [
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/access-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/identity-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "生产职责/冻结政策批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-12",
+      "title": "native角色撤销一致性",
+      "types": [
+        "验收"
+      ],
+      "remaining": "Key更新/撤销已补登记时重核；其余新route和service profile撤权后的执行/回读传播矩阵仍待验。",
+      "baselineTitle": "native门面消费角色撤销一致性",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-005",
+        "NFR-SEC-002"
+      ],
+      "baselineRemaining": "最终所有新route/serviceprofile撤权matrix复验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/access-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实委托/撤权传播"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-13",
+      "title": "运营细分职责",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "细分权限、对象grant、经办复核分离已有；正式IdP人员授权和全高风险动作/服务身份矩阵仍待验。",
+      "baselineTitle": "客服/财务/复核/风控/审计细分职责矩阵",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-005",
+        "FR-OPS-001",
+        "NFR-SEC-002"
+      ],
+      "baselineRemaining": "最终高风险动作全矩阵与服务身份作用域复核",
+      "evidence": [
+        {
+          "path": "packages/domain/src/access-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/capabilities.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "人员职责矩阵和正式IdP授权"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-14",
+      "title": "资格/地区风控屏障",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "本地冻结、独立解除审批和资源停止阶段已有；consumer级native risk_stop执行器及全入口stop/drain独立证明未接完整。",
+      "baselineTitle": "账户资格/地区屏障与受控解除",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-ID-005",
+        "FR-OPS-002"
+      ],
+      "baselineRemaining": "Consumer native risk_stop executor and independent complete stop/drain proof are not complete; actual native stop is held, never inferred from local flags.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/ops.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/risk-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/payout-risk-regression.test.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "地区/风险/申诉政策与native执行面证据"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-15",
+      "title": "联系验证与通知",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "联系秘密库、签名验证和通知worker已有；真实邮件/短信、隐私与分类批准、送达/核验及正常PG写回全链未验。",
+      "baselineTitle": "资料来源、联系渠道验证与通知真实投递",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-ID-006"
+      ],
+      "baselineRemaining": "生产PG正常identity/contact回写和真实factory配置仍需联验; 未把queued/accepted/delivered当verified或真实送达",
+      "evidence": [
+        {
+          "path": "apps/api/src/contact-secret-store.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/identity-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/notification-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/notification-secret-store.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/main.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实邮件/短信、providerkey/隐私/通知分类批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-16",
+      "title": "特权进程与网络隔离",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "凭据域和路径白名单已有；实际进程/secret ACL、egress、私网和公网隔离、真实轮换吊销负测尚未验。",
+      "baselineTitle": "特权凭据进程隔离及真正最小秘密权限",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "IR-011",
+        "NFR-SEC-003",
+        "NFR-SEC-008"
+      ],
+      "baselineRemaining": "运行进程/secret/network ACL不是应用allowlist可证明；root部署联验pending",
+      "evidence": [
+        {
+          "path": "apps/api/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/http.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实进程最小权限/egress/公网隔离"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-17",
+      "title": "模型/价格/币种目录",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "批准目录及报价政策消费者已有；真实适用模型、价格/币种/单位批准与多版本发布、旧订单冻结值联验未完成。",
+      "baselineTitle": "正式模型/价格/适用目录和币种单位政策",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-001",
+        "FR-CONS-008"
+      ],
+      "baselineRemaining": "最终catalog发布两版本/本人权限与HTTPresponse回归；高级字段效力不从目录推断",
+      "evidence": [
+        {
+          "path": "packages/domain/src/catalog-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/personal.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-policy.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/consumer.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实目录/价格/币种/商户政策批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-18",
+      "title": "Key创建/交付/轮换与限制",
+      "types": [
+        "开发",
+        "接线",
+        "上游",
+        "验收"
+      ],
+      "remaining": "更新/撤销正式链路已接；原创建回执绑定/replay也已有。独立原创建capture、正式create caller、可信一次性交付/重启恢复及轮换补偿仍未接通；UI撤销comment与领域契约不一致，expiry/IP编辑展示不齐；高级硬限制仍未证实。",
+      "baselineTitle": "Key未知查回、终局撤销/轮换与详情限制字段",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-CONS-002",
+        "FR-CONS-003",
+        "FR-CONS-004",
+        "IR-012"
+      ],
+      "baselineRemaining": "Production BFF Key writes remain explicitly NATIVE_KEY_REPLAY_UNAVAILABLE before dispatch. Capability-specific normalized Key claim/apply replay and independent Key proof persistence still require development; approved overlap and unsupported native limits are not fabricated.",
+      "evidence": [
+        {
+          "path": "apps/api/src/native-key-coordinator.ts",
+          "line": 14,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "apps/console/src/consumer.tsx",
+          "line": 49,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "line": 163,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实Keyexpiry/IP/cache/数据面负测及scope批准"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Reasoncomment+featurepublished expiry/IP editing and observed restrictions UI fixed; originalcapture/create/delivery/rotationstillclosed."
+    },
+    {
+      "id": "W-19",
+      "title": "模型/SSE边缘契约",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "精确路由模板已有；批准目录/native scope与实际edge运行绑定、Caddy adapt、真实SSE取消/断流/回压及计费解释/WAF负测未完成。",
+      "baselineTitle": "准确模型/SSE边缘路由与开发者契约示例",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-CONS-005",
+        "IR-010"
+      ],
+      "baselineRemaining": "Real Caddy adapt/SSE/cancellation/backpressure and approved catalog/native scope binding at the edge were not verified.",
+      "evidence": [
+        {
+          "path": "deploy/Caddyfile.production.example",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/site/src/developer-contract.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/catalog-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实批准模型路线/原生SSE/网络WAF验收"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-20",
+      "title": "用量过滤详情与分页",
+      "types": [
+        "接线",
+        "验收"
+      ],
+      "remaining": "过滤/详情/覆盖UI已有；已核实debit/request/attempt到用户日志投影的关联未闭合，真实模型映射和扫描同水位查询待验。",
+      "baselineTitle": "日志服务端过滤、详情、分页UI与覆盖字段",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-006",
+        "FR-SUP-009"
+      ],
+      "baselineRemaining": "最终源model映射、HTTP与扫描后同水位查询整合复验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/query-state.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/query-ui.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实源retention/usage正确性"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-21",
+      "title": "冻结游标与窗口续页",
+      "types": [
+        "验收"
+      ],
+      "remaining": "签名游标/固定snapshot已有；真实PG snapshot恢复、并发插删、到期和cursor签名密钥轮换未验。",
+      "baselineTitle": "冻结签名分页游标及默认native窗口续页",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-006",
+        "IR-005"
+      ],
+      "baselineRemaining": "真实PG snapshot hydration/并发/expiry及cursorKey轮换尚未验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/pagination.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/context.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "批准窗口/保留/生产签名key"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-22",
+      "title": "usage后台摄取",
+      "types": [
+        "开发",
+        "接线",
+        "验收"
+      ],
+      "remaining": "全页复扫/重叠/冲突机制已有；scanRun producer与逐consumer规范化字段/完成状态不匹配，独立来源持久化和scanner权威proposal装配待补；真实迟到/清理/Redis故障未验。",
+      "baselineTitle": "后台usage摄取、全页复扫、来源去重与覆盖水位",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-006",
+        "IR-007",
+        "IR-008"
+      ],
+      "baselineRemaining": "源receipt独立持久化和scan→normalized更正任务全链需root最终联验",
+      "evidence": [
+        {
+          "path": "apps/worker/src/usage-scanner.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/main.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实offset漂移/迟到/清理/Redis故障与nativecoverage"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Actual typed scan transitions, globalmapping, independentrawGET adapter, startupworker/verifier source config implemented andtested. RealPGmigration/sourceacceptance pending."
+    },
+    {
+      "id": "W-23",
+      "title": "汇总与未知金额",
+      "types": [
+        "接线",
+        "验收"
+      ],
+      "remaining": "窗口/币种/known subtotal/null处理已有；逐笔已核实扣费与汇总关联不足，保守proven_posted_amount仍为null；真实同水位明细与来源总额未核对。",
+      "baselineTitle": "汇总窗口/币种/未知金额正确性",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-007"
+      ],
+      "baselineRemaining": "proven_posted_amount保守null，缺逐笔关系不能当已确认消费总额",
+      "evidence": [
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/query-state.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实跨币种/receipt源一致性"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-24",
+      "title": "CSV/JSONL范围导出",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "冻结范围、可解析格式和公式安全已有；真实PG任务重启、存储到期、正式隐私保留政策及源明细/凭证一致性未验。",
+      "baselineTitle": "导出真实CSV/JSONL、窗口/周期及范围一致性",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-007",
+        "FR-SET-006"
+      ],
+      "baselineRemaining": "真实PG/export任务重启与受控存储到期联验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/export-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/local-tasks.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式导出保留/隐私政策"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-25",
+      "title": "正式导出worker与下载撤权",
+      "types": [
+        "验收"
+      ],
+      "remaining": "worker/UI/下载重鉴权已有；真实任务重启、撤权后旧文件访问、到期重建和下载审计全HTTP/PG链仍待验。",
+      "baselineTitle": "正式导出worker/UI和下载按职责撤权",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-CONS-007",
+        "FR-OPS-006"
+      ],
+      "baselineRemaining": "root最终HTTP撤权/下载审计/workerrestart集成；localPASS不代真实PG",
+      "evidence": [
+        {
+          "path": "packages/domain/src/export-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/local-tasks.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/main.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/downloads.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "生产文件存储/保留/权限"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-26",
+      "title": "正式支付和异常实收",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "通用签名托管支付/回执/异常实收机制已有；具体渠道adapter、商户认证/商业批准及真实sandbox→PG并发/乱序/崩溃验收未完成。",
+      "baselineTitle": "正式支付quote/托管URL/验签inbox/异常实收",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "FR-CONS-008",
+        "FR-BILL-001",
+        "FR-BILL-002",
+        "FR-PAY-001",
+        "FR-PAY-002",
+        "NFR-SEC-005",
+        "IR-006"
+      ],
+      "baselineRemaining": "The generic protocol requires an actual channel adapter/certification; real merchant/network/PG acceptance is pending.",
+      "evidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/receipt-ingress.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/trusted-receipt.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/payment-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/runtime-capability.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实获准provider/sandbox/商户/币种+并发PG验收"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-27",
+      "title": "credit入额与原单核实",
+      "types": [
+        "接线",
+        "上游",
+        "验收"
+      ],
+      "remaining": "单发、原lot和unknown保留已有；固定profile无充分原credit operation查询，独立原结果capture未装配，真实TTL/actor换版/崩溃和PG核对未验。",
+      "baselineTitle": "信用入额派发、原单核实、恢复及来源lot生效",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "IR-009",
+        "FR-BILL-003",
+        "FR-BILL-007",
+        "NFR-REL-003"
+      ],
+      "baselineRemaining": "Actual source does not expose a sufficient original-operation receipt in all cases; these cases remain held, and real PG/native execution is not accepted.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-runner.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/receipt-ingress.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-normalized-context.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-credit-context.test.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "固定native原receipt能力/TTL/actor旋转/崩溃"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-28",
+      "title": "NativeRunner与inbox/outbox",
+      "types": [
+        "开发",
+        "接线",
+        "上游",
+        "验收"
+      ],
+      "remaining": "生产profiles/轮询/回执入口已有；provision失败/恢复缺typed proposal，scanner及周结producer字段/上下文未齐；signed inbox缺instance/epoch维度及异载荷持久隔离；真实故障全集未验。",
+      "baselineTitle": "生产NativeRunner/resolver/outbox/inbox装配",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "IR-008",
+        "NFR-REL-002"
+      ],
+      "baselineRemaining": "Not every producer-to-normalized field and lifecycle has a positive production PG proof; exact MAPPING_REQUIRED guards remain.",
+      "evidence": [
+        {
+          "path": "apps/worker/src/usage-scanner.ts",
+          "line": 24,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/trusted-receipt.ts",
+          "line": 10,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实PG/Redis/私网服务身份与跨边界故障"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Provision failure/recovery typedhold andscanner/weekly proposal paths now wired. Inbox instance/epoch/conflictquarantine and upstream credit query stillpending."
+    },
+    {
+      "id": "W-29",
+      "title": "供给资格申请与协议",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "申请、同业务去重和复核机制已有；正式地区/许可/产品/协议批准及catalog→callback→qualification完整正链未验。",
+      "baselineTitle": "供给资格申请、正式协议及业务级重复归并",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-SUP-001"
+      ],
+      "baselineRemaining": "最终catalog选项到callback/qualification工件API正链复核",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式许可/地区/协议和资格批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-30",
+      "title": "Grok授权与隔离建号",
+      "types": [
+        "接线",
+        "上游",
+        "验收",
+        "批准"
+      ],
+      "remaining": "授权/交换/quarantine saga已有；auth-url、exchange、create的独立原响应capture未实现运行来源，相关阶段保持关闭；权益/paid隔离与丢回执恢复未验。",
+      "baselineTitle": "Grok授权exchange/隔离建号/映射saga与恢复",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-SUP-002",
+        "FR-SUP-003",
+        "IR-004"
+      ],
+      "baselineRemaining": "Independent original transport capture for auth-url/exchange/create remains unsupported by the shipped attestor. These stages are closed before dispatch unless a real authorized capture source is implemented.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-evidence-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-source-attestor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实Grokclient/隐私/现金隔离/原responseprovenance"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-31",
+      "title": "授权TTL后重新发起",
+      "types": [
+        "验收"
+      ],
+      "remaining": "到期重开与旧code拒绝已有；真实provider TTL、多实例同时reopen仅一新会话及PG事务约束未验。",
+      "baselineTitle": "授权TTL过期后可重新发起",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-SUP-002"
+      ],
+      "baselineRemaining": "真实PG多实例同时reopen由事务与唯一约束联验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式provider TTL语义"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-32",
+      "title": "稳定经济身份去重",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "稳定subject/team/product去重和namespace映射已有；真实身份来源、external claim实库唯一性/恢复未验；跨owner转移须独立治理，不能自动认领。",
+      "baselineTitle": "稳定经济身份跨owner去重与命名空间唯一性",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "IR-001",
+        "FR-SUP-003"
+      ],
+      "baselineRemaining": "跨ownertransfer刻意不支持，需独立治理不是自动claim; 规范化externalclaims实库约束未验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/normalized-operational-mapper.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/invariants.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实稳定subject/team/product证据及PG恢复"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-33",
+      "title": "健康/权益/容量刷新",
+      "types": [
+        "开发",
+        "接线",
+        "上游",
+        "验收"
+      ],
+      "remaining": "刷新/失败保留/观测时间机制已有；真实capacity/entitlement adapter缺失，worker直接hold；UI刷新只是GET重读，资源投影缺别名/脱敏身份/能力/最近使用等字段；真实来源映射与负测未验。",
+      "baselineTitle": "真实健康/权益/容量刷新与观测时间",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-SUP-004"
+      ],
+      "baselineRemaining": "A complete real capacity/entitlement source adapter remains unavailable; CAPACITY_AUTHORITY_UNAVAILABLE is not a healthy capacity result.",
+      "evidence": [
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "line": 61,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/public-fields.ts",
+          "line": 462,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "权威权益/剩余容量源与外部自用边界"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "UIrefresh POST andsafefields implemented; realcapacity/entitlementsource stillunavailable/held."
+    },
+    {
+      "id": "W-34",
+      "title": "审核激活与official迁组",
+      "types": [
+        "上游",
+        "验收",
+        "批准"
+      ],
+      "remaining": "关联主体停止、盘点、迁组及证明门禁已有；真实disabled-user委托、旧Key缓存/fallback、全路由drain传播及无官方供给时保持关闭未验。",
+      "baselineTitle": "审核激活、既有Key与关联主体official-only迁组",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "NFR-SEC-007",
+        "IR-001",
+        "FR-SUP-005"
+      ],
+      "baselineRemaining": "Disabled-user native delegation, all execution routes and cache/drain guarantees still require authorized native tests; no official capacity means consumers stay disabled.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-source-attestor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实relatedA/B/既有keys/路由隔离/drain/cache负测"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-35",
+      "title": "分享并发/窗口/范围",
+      "types": [
+        "上游",
+        "验收",
+        "批准"
+      ],
+      "remaining": "批准策略/窗口和并发子集已有；硬自用预留、模型/预算/窗口等执行保证仍未证实，需上游能力或批准收窄；实际超限/旧版本/失败保旧策略未验。",
+      "baselineTitle": "分享范围/并发/窗口/政策版本执行层生效",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-SUP-006"
+      ],
+      "baselineRemaining": "Hard self-reservation, model/budget/window guarantees unavailable from the reviewed native profile stay unsupported.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实模型/并发/窗口/paid硬边界"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-36",
+      "title": "暂停/恢复与排空",
+      "types": [
+        "验收"
+      ],
+      "remaining": "去重、停止/恢复复核和unknown状态已有；真实在途/缓存传播、排空上限、重启及所有资格重验未完成目标验收。",
+      "baselineTitle": "暂停/恢复stop-drain-readback与策略约束",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-OPS-002",
+        "FR-SUP-007"
+      ],
+      "baselineRemaining": "实际缓存/在途范围与保守排空上限仍非本地源码能证明",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实stop/resume传播/进程重启/故障负测"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-37",
+      "title": "上游撤权与凭据销毁",
+      "types": [
+        "接线",
+        "上游",
+        "验收"
+      ],
+      "remaining": "本地删除与新epoch重授权机制已有；生产executor对upstream revoke/native credential destroy直接unsupported，官方grant失效和凭据不可再用未证实。",
+      "baselineTitle": "正式撤权/凭证销毁与同主体重授权",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-SUP-008"
+      ],
+      "baselineRemaining": "Upstream grant revoke/native credential destruction without a verified native endpoint remain unsupported; local deletion is not upstream revocation.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "实际官方撤权/凭证不可再用和删除语义"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-38",
+      "title": "历史epoch迟到归因",
+      "types": [
+        "验收"
+      ],
+      "remaining": "按发生时刻选择历史所有权已有；真实跨epoch迟到来源、attempt/receipt与PG历史约束核对未验，未知仍held。",
+      "baselineTitle": "历史epoch迟到归因不拒绝/不转现owner",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-SET-001"
+      ],
+      "baselineRemaining": "真实source发生时间/attempt/receipt独立链仍要求证据，未知held",
+      "evidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实迟到跨epoch与PG历史约束"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-39",
+      "title": "attempt/扣费与实际贡献",
+      "types": [
+        "开发",
+        "接线",
+        "上游",
+        "验收"
+      ],
+      "remaining": "receipt/builder和历史归属机制已有；完整attempt/原子debit来源不足；attempt结果/完成门禁、乱序依赖补齐自动恢复、后续补证合并及用户日志/导出关联未闭合。",
+      "baselineTitle": "实际供给归因、logical request/attempt与扣费核实",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-BILL-005",
+        "FR-SET-001",
+        "FR-SET-005",
+        "FR-SET-006",
+        "NFR-REL-004",
+        "FR-SUP-009"
+      ],
+      "baselineRemaining": "The native usage log is best-effort, not an atomic debit receipt or complete attempt ledger; no fabricated original facts are supplied.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "line": 56,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "line": 112,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "权威逐笔扣费/完整attempt与覆盖证明"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Successfulattempt/native/metering gate implemented/domain+independentpersistence. Outoforder/completion/query projections/source facts stillpending."
+    },
+    {
+      "id": "W-40",
+      "title": "实付/赠金与正常分润",
+      "types": [
+        "开发",
+        "上游",
+        "验收",
+        "批准"
+      ],
+      "remaining": "paid/bonus消费FIFO、净实付算法和调整已有；正式赠金发行/到期/来源转换、独立补贴预算批准支出链缺失，正常收益未强制成功完成attempt门禁；真实来源和并发财务链未验。",
+      "baselineTitle": "实付/赠金来源分配及正式净实付分润builder",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-BILL-004",
+        "FR-BILL-008",
+        "FR-SET-002",
+        "IR-010",
+        "FR-SUP-010"
+      ],
+      "baselineRemaining": "Formal bonus issue/subsidy-budget lifecycle is not fully open; source attribution and real normalized lifecycle require further acceptance.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "line": 87,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 109,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实paid/bonus来源与收益授权/PG并发"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Successonlynormalrevenue andrefundinteraction closed; formalbonus/subsidylifecycle andsources stillpending."
+    },
+    {
+      "id": "W-41",
+      "title": "精度/费税/量化余差",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "多层scale、余差归集和复核释放已有；财务政策批准、跨服务Decimal/SQL及大规模余额守恒、释放调度目标验收未完成。",
+      "baselineTitle": "生产多层scale/费税/换算/量化与余差",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "FR-BILL-006",
+        "FR-PAY-002"
+      ],
+      "baselineRemaining": "Real cross-service decimal/SQL behavior and correction/release scheduling need target testing.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-policy.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "财务量化/币种政策和大规模真实余额对照"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-42",
+      "title": "三方对账与差异修复",
+      "types": [
+        "接线",
+        "验收"
+      ],
+      "remaining": "全页扫描、差异冻结/case已有；真实三方来源、独立核验提案到补证修复提交闭环未验，相等不能代替逐笔现金/debit凭证。",
+      "baselineTitle": "三方对账执行器、差异冻结与补证修复",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "FR-BILL-007"
+      ],
+      "baselineRemaining": "Matching pages produce only a proposal requiring an independent verifier. No aggregate equality is promoted to a cash/debit proof or automatic correction.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/trusted-receipt.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/ops.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/reconciliation-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/reconciliation-runtime.test.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/reconciliation-diagnostic.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实三方余额/流水和原单补证"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-43",
+      "title": "退款/已消费退款/拒付",
+      "types": [
+        "开发",
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "责任builder和现金runtime已有；退款全入口stop/drain、native_subtract调度/原回执来源未接；已消费退款被错误要求subtract证明而阻持久化。原单退款/拒付交叉核查及赔付政策待完善，真实并发恢复未验。",
+      "baselineTitle": "真实退款/已消费退款/拒付责任追溯",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-BILL-008"
+      ],
+      "baselineRemaining": "Actual all-entrypoint native stop/drain/subtract sources and complete production worker/PG transitions are not fully accepted.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 290,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/db/src/normalized-source-validation.ts",
+          "line": 40,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实退款/拒付provider/原生subtract/并发PG"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Consumed source/linkedadjustment conflict and independentfreshsend checks fixed; failed/lateearnings refundedbasis fixed. Native stopdrain/subtractsource/cashpolicy+realacceptancepending."
+    },
+    {
+      "id": "W-44",
+      "title": "自动周结与重启幂等",
+      "types": [
+        "开发",
+        "接线",
+        "验收"
+      ],
+      "remaining": "真实自动准备/周期去重/待审批批次已有；local/read准备和发布未装配权威proposal/确定时点ID重演，weekly outbox字段未齐；真实scheduler/崩溃/并发未验。",
+      "baselineTitle": "按批准周界的自动周结与重启幂等",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-SET-003"
+      ],
+      "baselineRemaining": "Weekly source tests pass, but local worker publication/preparation changes are not all wrapped in an authenticated authoritative PG proposal; remaining integration must be completed before production scheduling.",
+      "evidence": [
+        {
+          "path": "apps/worker/src/local-tasks.ts",
+          "line": 45,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "line": 54,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实水位/等待期/可靠scheduler重启"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Actual weeklyprepare/publish serviceproposals, currentidentity+independentcoverage, deterministicreplay implemented. No-opstore revisionchurnfixed. Real scheduler/PGrecoverynotrun."
+    },
+    {
+      "id": "W-45",
+      "title": "关账manifest与迟到调整",
+      "types": [
+        "验收"
+      ],
+      "remaining": "manifest复核、冻结digest和独立增量调整已有；真实多item、晚到/退款、已paid负调整及PG并发跨服务核对未验。",
+      "baselineTitle": "关账manifest重核、冻结单据摘要和迟到调整",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-BILL-008",
+        "FR-SET-004",
+        "FR-SET-003",
+        "FR-SET-006"
+      ],
+      "baselineRemaining": "旧closed与多item/late正delta跨服务PG联验仍待运行",
+      "evidence": [
+        {
+          "path": "packages/domain/src/settlement-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实PG并发/退款/迟到源证明"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-46",
+      "title": "preview不冒充释放收益",
+      "types": [
+        "验收"
+      ],
+      "remaining": "预览不推可用收益、未知保留已有；真实ledger read model与HTTP投影的资金位置一致性未验。",
+      "baselineTitle": "未发布preview不得显示已释放收益",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-SUP-010"
+      ],
+      "baselineRemaining": "最终HTTP响应/真实ledgerreadmodel联验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/settlement-view.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/query-state.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实资金权威桥接"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-47",
+      "title": "准备金与实时风险",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "创建/部分释放/风险和批准复核已有；正式准备金合同/风控来源/现金证明、解除后资格及PG并发释放未验。",
+      "baselineTitle": "风险准备金创建/部分释放及实时资格复核",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "FR-SET-003",
+        "FR-SET-005"
+      ],
+      "baselineRemaining": "risk实时source/账户解除与normalized释放跨服务PG未验",
+      "evidence": [
+        {
+          "path": "packages/domain/src/settlement-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-evidence.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式准备金/风控/现金证明与PG并发"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-48",
+      "title": "真实Evidence/Approval",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "不可变对象、原文绑定和payout当前reviewer重核已有；其余高风险执行/释放边界的当前权限与scope矩阵、真实authority信任根尚未全覆盖验收。",
+      "baselineTitle": "真实Evidence/Approval对象与范围版本有效性",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "FR-SET-003",
+        "FR-SET-005",
+        "FR-PAY-001",
+        "FR-PAY-003",
+        "FR-OPS-001"
+      ],
+      "baselineRemaining": "Current-authority checks for all other high-risk approval/release boundaries are not proven equivalent; full duties/target matrix remains a release condition.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/evidence-registry.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/normalized-source-port.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/payout-risk-regression.test.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实authority信任根/独立复核与政策批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-49",
+      "title": "正式出款/原ref/退汇",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "通用签名出款/原单查询/unknown保留/退汇builder已有；具名processor adapter、商户/KYC/目的地认证与真实出款/退汇/PG核销未验。",
+      "baselineTitle": "正式出款provider、原ref查询/回调与最终归并",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "FR-PAY-003",
+        "FR-PAY-004",
+        "FR-PAY-005",
+        "FR-PAY-006"
+      ],
+      "baselineRemaining": "No named processor is claimed supported without its adapter and commercial approval. Real payout/return and PG acceptance remain pending.",
+      "evidence": [
+        {
+          "path": "packages/payment-adapters/src/connector.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/payment-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/receipt-ingress.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/payout-account-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实获准payoutsandbox/商户destination/KYC/PG现金核销"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-50",
+      "title": "工单与敏感内容处理",
+      "types": [
+        "开发",
+        "验收",
+        "批准"
+      ],
+      "remaining": "工单归属、关联、内外回复、分派已有；Cookie/OAuth code等秘密的完整检测/脱敏/事件处置覆盖不足，附件政策和正式最小权限通知保密未验。",
+      "baselineTitle": "工单关联、客服回复分派与秘密受控处理",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-OPS-003"
+      ],
+      "baselineRemaining": "Sensitive-content pattern coverage is limited; full Cookie/OAuth-code/other secret detection and incident response are not complete.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/support-service.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/ops.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/src/settings.tsx",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式客服最小权限/附件政策/通知保密"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-51",
+      "title": "配置发布/执行/回退",
+      "types": [
+        "开发",
+        "接线",
+        "验收"
+      ],
+      "remaining": "schema/工件/审批/diff/版本化回退入口已有；pricing、sharing_rule、currency、feature_flag、data_retention、identity_policy仍backend_pending，执行与回退回执未闭环；真实维护窗回读未验。",
+      "baselineTitle": "配置强schema、影响diff/回退与运行消费者",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-OPS-004"
+      ],
+      "baselineRemaining": "Some config kinds remain backend_pending; data-retention execution, rollback and native configuration confirmation are not complete for every kind.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/governance.ts",
+          "line": 61,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实配置发布/回退/内核维护窗回读"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-52",
+      "title": "紧急开关实际执行",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "本地gate及edge forward_auth停止路径已有；全process/scope实际停止、缓存/在途排空和带证明的恢复未闭合验收，不能由local stopped直接称全局完成。",
+      "baselineTitle": "紧急开关/维护屏障真正作用到执行面",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "NFR-OPS-003",
+        "FR-OPS-005"
+      ],
+      "baselineRemaining": "All process scopes, in-flight drain/cache and confirmed recovery are not proven merely by local gate state; exact route/capability authority remains a release condition.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "deploy/Caddyfile.production.example",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "实际edge/native/API/worker停止/恢复/在途边界"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-53",
+      "title": "监控/告警送达与受理",
+      "types": [
+        "接线",
+        "验收"
+      ],
+      "remaining": "指标/incident/签名送达/Pino和OTLP JSON已有；实际依赖探针只采business_store，worker默认遥测export禁用；受理API未接统一owner/政策/状态/通知runtime规则；collector及故障演练未验。",
+      "baselineTitle": "业务监控、OTel/Pino、告警责任/送达/受理",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "NFR-OPS-001",
+        "FR-OPS-005"
+      ],
+      "baselineRemaining": "No OpenTelemetry SDK is claimed; not all dependency probes or owner-ack endpoint paths use the same runtime policy handler.",
+      "evidence": [
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "line": 52,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "line": 75,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "正式collector/轮值阈值/channel/依赖失流演练"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-54",
+      "title": "完整业务审计",
+      "types": [
+        "开发",
+        "验收"
+      ],
+      "remaining": "append-only和部分成功/下载审计已有；通用理由/角色/request_id/业务前后差异、权限拒绝及部分终局审计不全；独立审计锚及PG负向权限未验。",
+      "baselineTitle": "审计完整事件/理由/拒绝与append-only强制",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "FR-OPS-006"
+      ],
+      "baselineRemaining": "Context.audit remains sparse: comprehensive reasons/roles/request-before-after diffs, denied and terminal-event coverage are not complete.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/context.ts",
+          "line": 48,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "line": 156,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "独立审计锚/PG权限/全高风险拒绝与终局证据"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-55",
+      "title": "66表与同事务规范化",
+      "types": [
+        "开发",
+        "接线",
+        "验收"
+      ],
+      "remaining": "typed/prepared/CAS和Key真实producer已接；provision/scanner/weekly字段及权威replay未齐；实库DDL/角色/FK/锁/唯一性/并发恢复未执行，aggregate替代边界仍需确认。",
+      "baselineTitle": "66表设计或等强替代的审批、约束及存储拆分",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "IR-002",
+        "NFR-REL-001",
+        "NFR-SEC-007"
+      ],
+      "baselineRemaining": "Compatibility aggregate/CAS remains; missing producer source fields and Key/local-worker typed transitions still require development. Real PG DDL/roles/concurrency/recovery are not executed.",
+      "evidence": [
+        {
+          "path": "packages/db/src/normalized-operational-mapper.ts",
+          "line": 16,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "packages/db/src/normalized-evidence-mapper.ts",
+          "line": 14,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实PG17migrations/角色/FK/locks/永久唯一/并发/恢复"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "Provision/scanner/weekly producer-mapper+replay gaps locallyfixed; realPGDDL/roles/constraints/concurrency/recoveryNOT_RUN."
+    },
+    {
+      "id": "W-56",
+      "title": "manifest与版本scope绑定",
+      "types": [
+        "验收",
+        "批准"
+      ],
+      "remaining": "签名绑定commit/artifact/config/epoch/profile/expiry机制已有；真实来源issuer、配置变更失效、原生NC/升级灰度重验仍待执行与批准。",
+      "baselineTitle": "能力manifest与commit/artifact/config/epoch绑定",
+      "baselineSourceStatus": "implemented",
+      "baselineRequirements": [
+        "IR-003",
+        "IR-012"
+      ],
+      "baselineRemaining": "签名证明仅所述scope；originalcapture不支持kind明确不advertise，不能自动升级生产",
+      "evidence": [
+        {
+          "path": "packages/sub2api-adapter/src/runtime-config.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/native-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-evidence-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-source-attestor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/release-executor.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实NC/来源issuerkey/配置变更/升级重验"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-57",
+      "title": "全操作请求响应契约",
+      "types": [
+        "验收"
+      ],
+      "remaining": "严格输出schema及部分真实HTTP回归已有；每个操作的成功/错误/异步、非法enum/精度/超长/URL/proxy编码完整矩阵尚未全覆盖。",
+      "baselineTitle": "统一输出schema、错误与异步响应契约",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "IR-005",
+        "NFR-SEC-004"
+      ],
+      "baselineRemaining": "A complete every-operation success/error/async response matrix is not claimed.",
+      "evidence": [
+        {
+          "path": "packages/contracts/src/extended.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/contracts/src/catalog.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/exception-filter.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "真实兼容sourceDTO/部署proxy编码负测"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-58",
+      "title": "CI/lint/供应链",
+      "types": [
+        "开发",
+        "验收",
+        "批准"
+      ],
+      "remaining": "锁/pin/SBOM/本地元数据/CI接线已有；ESLint flat config完整门禁未闭合；447包中75个本地metadata缺口、许可/CVE及例外批准未完成，远程CI未运行。",
+      "baselineTitle": "CI/lint/供应链SBOM/漏洞许可与bootstrap pin核验",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "DEL-004",
+        "DEL-005",
+        "NFR-SEC-008"
+      ],
+      "baselineRemaining": "75 of 447 locked packages lack local license metadata. Legal/CVE/network audit and remote CI were not run.",
+      "evidence": [
+        {
+          "path": "scripts/verify-lock.mjs",
+          "line": 120,
+          "basis": "current bounded source verification"
+        },
+        {
+          "path": "docs/remediation/supply-chain-final/supply-chain-status.json",
+          "line": 5,
+          "basis": "current bounded source verification"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "获准runner/供应链审计/许可例外批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-59",
+      "title": "备份/归档/恢复闭环",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "加密、manifest和只读restore plan已有；实际多域快照采集/独立保管/恢复runner落地、责任逐笔核对、删除政策及实测RPO/RTO演练未完成。",
+      "baselineTitle": "加密分权备份/归档与恢复核对工作流",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "NFR-REL-005",
+        "NFR-OPS-002"
+      ],
+      "baselineRemaining": "Live backup capture, independent custody/failure domains and measured restore/RPO/RTO drill are not accepted; a dry plan is not a successful restore.",
+      "evidence": [
+        {
+          "path": "packages/db/src/backup.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/observability-restore-plan.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/release-executor.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "获准备份/密钥分权/保留删除/恢复演练"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-60",
+      "title": "自动升级与恢复执行",
+      "types": [
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "固定候选、阶段围栏和maintenance executor已有；配套可信host helper落地、Linux切换、真实迁移/备份恢复/canary及人工批准演练未完成。",
+      "baselineTitle": "自动升级执行器、排空/迁移/canary及授权",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "NFR-OPS-003",
+        "IR-012"
+      ],
+      "baselineRemaining": "Trusted host helper implementation/installation, Linux atomic switch, DB migration/restore and actual rollout remain authorized target acceptance.",
+      "evidence": [
+        {
+          "path": "scripts/release-controller.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/release-executor.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/release-executor.test.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "独立Linuxhostsystemctl/迁移/backuprestore/canary/人工批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-61",
+      "title": "部署文档与干净重建",
+      "types": [
+        "交付",
+        "验收"
+      ],
+      "remaining": "部署模板及source/compiled合成smoke已有；当前新增入口的runbook/env/artifact同步和独立干净主机安装重建、真实服务启动未验。",
+      "baselineTitle": "部署运行文档漂移与干净环境重建",
+      "baselineSourceStatus": "implemented_local",
+      "baselineRequirements": [
+        "DEL-008",
+        "DEL-007"
+      ],
+      "baselineRemaining": "Clean dependency installation/rebuild on an independent host and real services remain unverified.",
+      "evidence": [
+        {
+          "path": "scripts/tests/runtime-smoke.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/package.json",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/package.json",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "deploy/systemd/anygrok-api.service",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "deploy/systemd/anygrok-worker.service",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/console/vite.config.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "docs/remediation/v05-runbook.md",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "获准干净nativehost部署重建"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-62",
+      "title": "逐TC/AC/ND证据闭合",
+      "types": [
+        "验收"
+      ],
+      "remaining": "已有历史测试/浏览器/交付证据；当前源码与旧哈希快照有漂移，新增代码需重验并绑定。逐条TC/AC/ND、性能、故障、恢复、真人复核及生产依赖证据未齐。",
+      "baselineTitle": "逐TC/AC/ND的版本化验收与生产依赖证据",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "IR-011",
+        "DEL-003",
+        "FR-CONS-001",
+        "FR-CONS-002",
+        "FR-CONS-003",
+        "FR-CONS-004",
+        "FR-CONS-007",
+        "NFR-REL-005",
+        "NFR-SEC-004",
+        "DEL-002",
+        "FR-BILL-003",
+        "FR-BILL-005",
+        "FR-BILL-006",
+        "FR-SET-003",
+        "FR-PAY-001",
+        "FR-PAY-002",
+        "FR-PAY-003",
+        "FR-PAY-004",
+        "FR-PAY-005",
+        "FR-PAY-006",
+        "NFR-REL-001",
+        "ND-001",
+        "ND-002",
+        "ND-003",
+        "ND-004",
+        "ND-005",
+        "ND-006",
+        "ND-007",
+        "ND-008",
+        "ND-009",
+        "ND-010",
+        "ND-011",
+        "ND-012",
+        "ND-013",
+        "ND-014",
+        "NFR-PERF-001",
+        "NFR-PERF-002",
+        "NFR-PERF-003",
+        "NFR-PERF-004",
+        "NFR-OPS-001",
+        "NFR-OPS-002",
+        "NFR-OPS-003",
+        "NFR-OPS-004",
+        "DEL-006",
+        "FR-OPS-001",
+        "FR-OPS-005",
+        "IR-002",
+        "NFR-SEC-006",
+        "NFR-SEC-001",
+        "NFR-SEC-002",
+        "NFR-SEC-003",
+        "FR-SUP-003",
+        "FR-SUP-007",
+        "FR-SUP-008",
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-016",
+        "TC-017",
+        "TC-018",
+        "TC-019",
+        "TC-020",
+        "TC-021",
+        "TC-022",
+        "TC-023",
+        "TC-024",
+        "TC-025",
+        "TC-026",
+        "TC-027",
+        "TC-028",
+        "TC-029",
+        "TC-030",
+        "TC-031",
+        "TC-032",
+        "TC-033",
+        "TC-034",
+        "TC-035",
+        "TC-036",
+        "TC-037",
+        "TC-038",
+        "TC-039",
+        "TC-040",
+        "TC-041",
+        "TC-042",
+        "TC-043",
+        "TC-044",
+        "TC-045",
+        "TC-046",
+        "TC-047"
+      ],
+      "baselineRemaining": "1284 passing tests are not 1284 distinct requirements. Full per-AC/TC/ND target/performance/restore evidence remains incomplete.",
+      "evidence": [
+        {
+          "path": "scripts/observability-evidence-report.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/collect-validation.mjs",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "docs/remediation/integrated-tests-current.json",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "全部被批准真实依赖/性能/安全/灾备验收"
+        ]
+      },
+      "acceptanceComplete": false,
+      "latestImplementationProgress": "New batchfull2020pass2PGskip +manifest +build/compiledsmoke; not fullAC/TC/NDtargetacceptance."
+    },
+    {
+      "id": "W-63",
+      "title": "商业/OAuth/隐私/KYC批准",
+      "types": [
+        "批准"
+      ],
+      "remaining": "现实商业许可、OAuth应用、跨用户共享隐私、收付/KYC、地区、价格分润、准备金及留存删除政策未完成逐DEC责任人签认；审批机制不能替代批准。",
+      "baselineTitle": "人类商业/OAuth/隐私/收付/KYC/政策批准",
+      "baselineSourceStatus": "external_authority_required",
+      "baselineRequirements": [
+        "FR-CONS-005",
+        "FR-CONS-008",
+        "DEL-009",
+        "NFR-SEC-007",
+        "FR-ID-001",
+        "FR-ID-002",
+        "FR-ID-004",
+        "NFR-SEC-008",
+        "NFR-OPS-002",
+        "NFR-OPS-003",
+        "NFR-OPS-004",
+        "IR-004",
+        "FR-OPS-002",
+        "FR-OPS-003",
+        "FR-OPS-004",
+        "NFR-SEC-006",
+        "NFR-SEC-005",
+        "FR-SUP-001",
+        "FR-SUP-002",
+        "FR-SUP-005",
+        "FR-SUP-010",
+        "IR-006"
+      ],
+      "baselineRemaining": "软件机制不是实际商业/OAuth/隐私/资金/KYC签认；不能JSONverified自证; 最终逐DEC责任人与权威材料绑定待用户/owner提供",
+      "evidence": [
+        {
+          "path": "packages/domain/src/evidence-registry.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/governance.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "scripts/bootstrap-operations.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/api/src/auth-lifecycle.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "全部人类商业/客户端/隐私/收付/KYC/地区/留存政策批准"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-64",
+      "title": "Native-first硬保证裁定",
+      "types": [
+        "上游",
+        "批准"
+      ],
+      "remaining": "完整attempt/原子debit、零透支、硬预算、自用预留、上游撤权等不能由当前已证profile直接保证；须取得可核上游能力或产品/财务正式收窄需求，不改内核或二扣伪补齐。",
+      "baselineTitle": "Native-first无法直接提供的硬保证与需求裁定",
+      "baselineSourceStatus": "external_authority_required",
+      "baselineRequirements": [
+        "NFR-REL-004",
+        "FR-CONS-004",
+        "FR-CONS-005",
+        "FR-CONS-006",
+        "IR-009",
+        "FR-BILL-004",
+        "FR-BILL-005",
+        "FR-BILL-008",
+        "FR-SET-001",
+        "FR-SET-002",
+        "FR-SET-005",
+        "DEL-009",
+        "IR-004",
+        "IR-007",
+        "FR-SUP-004",
+        "FR-SUP-006",
+        "FR-SUP-009"
+      ],
+      "baselineRemaining": "完整attempt/原子debit/零透支/硬预算/selfreserve/撤权native保证不能从当前源码补成事实; 正式收窄需求或等待上游可核原生能力仍须产品财务批准",
+      "evidence": [
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/domain/src/supply-jobs.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/native-source-attestor.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/payment-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "原生强保证来源或正式需求裁定"
+        ]
+      },
+      "acceptanceComplete": false
+    },
+    {
+      "id": "W-65",
+      "title": "完整商业端到端放行",
+      "types": [
+        "开发",
+        "接线",
+        "验收",
+        "批准"
+      ],
+      "remaining": "G1/G2/G3技术、商业和人类验收未齐；真实登录→开户→Key→调用→扣费→分润→周结→出款/退款闭环未获整体放行，新版源码交付也尚待生成。",
+      "baselineTitle": "完整产品端到端商业闭环的放行",
+      "baselineSourceStatus": "partial",
+      "baselineRequirements": [
+        "DEL-009"
+      ],
+      "baselineRemaining": "Commercial end-to-end release is NOT accepted; remaining code gaps and external authority/native evidence prevent comprehensive completion.",
+      "evidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/main.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        },
+        {
+          "path": "packages/db/src/postgres-store.ts",
+          "basis": "baseline-source-path; scoped source verification or retained target evidence required"
+        }
+      ],
+      "externalAcceptance": {
+        "status": "NOT_RUN",
+        "required": [
+          "G1/G2/G3商业/技术/人类验收全部齐备"
+        ]
+      },
+      "acceptanceComplete": false
+    }
+  ],
+  "detailedSourceTasks": [
+    {
+      "id": "U-01",
+      "workPackages": [
+        "W-05"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "开户intent补齐native actor、credential版本、原幂等键和contract metadata。",
+      "evidence": [
+        {
+          "path": "packages/domain/src/consumer-provisioning.ts",
+          "line": 14
+        },
+        {
+          "path": "packages/db/src/normalized-operational-mapper.ts",
+          "line": 16
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-02",
+      "workPackages": [
+        "W-05"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "统一开户冻结namespace与实际claim完整配置namespace的摘要口径。",
+      "evidence": [
+        {
+          "path": "packages/domain/src/consumer-provisioning.ts",
+          "line": 14
+        },
+        {
+          "path": "packages/domain/src/connector-dispatch.ts",
+          "line": 24
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-03",
+      "workPackages": [
+        "W-18"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "apps/api/src/native-key-coordinator.ts",
+          "line": 14
+        },
+        {
+          "path": "apps/worker/src/native-source-attestor.ts",
+          "line": 53
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-key-caller.md",
+      "historicalRemaining": "独立原创建响应capture→registry→正式create caller；已有receipt绑定/replay不能替代真实原响应。"
+    },
+    {
+      "id": "U-04",
+      "workPackages": [
+        "W-18"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "apps/api/src/native-control.ts",
+          "line": 436
+        },
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "line": 398
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-key-delivery.md",
+      "historicalRemaining": "原session绑定的持久化加密一次性交付及重启恢复接入权威生命周期。"
+    },
+    {
+      "id": "U-05",
+      "workPackages": [
+        "W-18"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "apps/api/src/native-runtime.ts",
+          "line": 28
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "line": 486
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch03-rotation.md",
+      "historicalRemaining": "轮换/失败补偿接入已核创建及秘密交付闭环；批准overlap窗口另需执行能力。"
+    },
+    {
+      "id": "U-06",
+      "workPackages": [
+        "W-18"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "修正UI撤销发送comment但typed revoke仅允许reason_code的输入契约冲突。",
+      "evidence": [
+        {
+          "path": "apps/console/src/consumer.tsx",
+          "line": 49
+        },
+        {
+          "path": "packages/domain/src/native-key-transitions.ts",
+          "line": 163
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-07",
+      "workPackages": [
+        "W-18"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "补Key expiry/IP编辑、实际已生效IP规则详情；预算等不支持项须明确能力边界。",
+      "evidence": [
+        {
+          "path": "apps/console/src/consumer.tsx",
+          "line": 40
+        },
+        {
+          "path": "apps/console/src/consumer.tsx",
+          "line": 82
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-08",
+      "workPackages": [
+        "W-18"
+      ],
+      "types": [
+        "批准"
+      ],
+      "remaining": "Approved current-state idle/pins now enforced; authentic expired original proofs remain held until an independently approved recovery/mapping protocol.",
+      "evidence": [
+        {
+          "path": "apps/api/src/native-key-coordinator.ts",
+          "line": 16
+        },
+        {
+          "path": "apps/worker/src/native-key-source.ts",
+          "line": 54
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "partial_external_approval_required",
+      "latestProgress": "Fixed source idle limitation documented; not changed as part of this batch.",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/final-session-policy.md",
+      "historicalRemaining": "30分钟source idle与配置TTL对齐；历史binding证据过期后恢复策略批准及实现。"
+    },
+    {
+      "id": "U-09",
+      "workPackages": [
+        "W-28"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "NativeRunner失败apply和provision未决恢复hold补typed proposal上下文。",
+      "evidence": [
+        {
+          "path": "apps/worker/src/native-runner.ts",
+          "line": 258
+        },
+        {
+          "path": "apps/worker/src/native-runtime.ts",
+          "line": 90
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-10",
+      "workPackages": [
+        "W-22",
+        "W-28",
+        "W-55"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "scanner按consumer分区、计数、证据、完成状态字段与mapper对齐，并补权威scanner proposal/replay。",
+      "evidence": [
+        {
+          "path": "apps/worker/src/usage-scanner.ts",
+          "line": 24
+        },
+        {
+          "path": "packages/db/src/normalized-evidence-mapper.ts",
+          "line": 14
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-11",
+      "workPackages": [
+        "W-28"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/trusted-receipt.ts",
+          "line": 10
+        },
+        {
+          "path": "apps/api/src/receipt-ingress.ts",
+          "line": 31
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-receipt-review.md",
+      "historicalRemaining": "signed receipt inbox加入instance/epoch命名域；同ID异payload拒绝后还须持久化隔离证据。"
+    },
+    {
+      "id": "U-12",
+      "workPackages": [
+        "W-33"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "真实capacity/entitlement adapter及独立健康/权益来源正向接入；当前refresh直接hold。",
+      "evidence": [
+        {
+          "path": "apps/worker/src/supply-executor.ts",
+          "line": 61
+        },
+        {
+          "path": "packages/domain/src/supply-lifecycle.ts",
+          "line": 325
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "open"
+    },
+    {
+      "id": "U-13",
+      "workPackages": [
+        "W-33"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "界面应触发刷新POST而非只重读GET，刷新结果仍以来源新观测为准。",
+      "evidence": [
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 20
+        },
+        {
+          "path": "packages/contracts/src/extended.ts",
+          "line": 50
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-14",
+      "workPackages": [
+        "W-33"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Supply公开投影补别名、脱敏身份、允许能力、最近使用和授权/探测更新时间。",
+      "evidence": [
+        {
+          "path": "packages/domain/src/public-fields.ts",
+          "line": 462
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 18
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-15",
+      "workPackages": [
+        "W-39",
+        "W-40"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "attempt强制校验实际account/身份、结果、完成时刻与计量证据，正常收益须成功合格履约；失败成本另列。",
+      "evidence": [
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "line": 56
+        },
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "line": 87
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-16",
+      "workPackages": [
+        "W-39"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/revenue.ts",
+          "line": 22
+        },
+        {
+          "path": "packages/domain/src/trusted-receipt.ts",
+          "line": 14
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-receipt-review.md",
+      "historicalRemaining": "新event补全已有request/item计量、覆盖及补证引用；依赖齐全后重放held事件，兼容attempt先于debit。"
+    },
+    {
+      "id": "U-17",
+      "workPackages": [
+        "W-20",
+        "W-23",
+        "W-39"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "line": 112
+        },
+        {
+          "path": "packages/domain/src/query-projections.ts",
+          "line": 129
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-usage.md",
+      "historicalRemaining": "已核debit/request/attempt与消费者日志、供应商状态、汇总和导出投影关联。"
+    },
+    {
+      "id": "U-18",
+      "workPackages": [
+        "W-40"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Bonus/subsidy request, approvals, typed persistence and exact-original recovery are implemented locally; native writer and real target effect not configured/accepted.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 109
+        },
+        {
+          "path": "docs/requirements/03-financial-rules.md",
+          "line": 140
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "partial_external_native_writer_required",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/final-bonus-recovery.md",
+      "historicalRemaining": "正式bonus发放、到期/转换来源链及独立补贴预算—审批—支出生命周期。"
+    },
+    {
+      "id": "U-19",
+      "workPackages": [
+        "W-43"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Standalone restricted refund writer and independent signer source are implemented; real all-entrypoint drain, original native subtract and target PG acceptance remain unexecuted.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 156
+        },
+        {
+          "path": "apps/worker/src/native-runtime.ts",
+          "line": 78
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_external_drain_acceptance_required",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch03-refund.md",
+      "historicalRemaining": "退款专用全入口stop/drain、native_subtract调度与独立原subtract回执来源。"
+    },
+    {
+      "id": "U-20",
+      "workPackages": [
+        "W-43"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "区分已消费服务退款与未消费额度撤回，修正consumed_refund_control被强制要求subtract来源的持久化冲突。",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 290
+        },
+        {
+          "path": "packages/db/src/normalized-source-validation.ts",
+          "line": 40
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-21",
+      "workPackages": [
+        "W-43"
+      ],
+      "types": [
+        "开发",
+        "批准"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 187
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "line": 302
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "partial_external_financial_policy_required",
+      "latestProgress": "Fresh consumed-refund first send independently rechecks original received payment/approved plan/current holds, but original-payment cross-refund/chargeback cash policy remains unresolved.",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch03-refund.md",
+      "historicalRemaining": "补原支付在途/unknown退款与新增拒付交叉核查；合法服务退款与强制拒付的共享上限及平台损失政策须明确，不武断认定总gross超原款就是双赔。"
+    },
+    {
+      "id": "U-22",
+      "workPackages": [
+        "W-44",
+        "W-55"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "周结准备/审批后发布补服务权威proposal、确定时点及ID序列；weekly outbox补aggregate_type。",
+      "evidence": [
+        {
+          "path": "apps/worker/src/local-tasks.ts",
+          "line": 45
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "line": 54
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+    },
+    {
+      "id": "U-23",
+      "workPackages": [
+        "W-51"
+      ],
+      "types": [
+        "开发",
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/governance.ts",
+          "line": 61
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 265
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "historicalRemaining": "六类pending配置执行与回退回执：pricing/sharing_rule/currency/feature_flag/data_retention/identity_policy。"
+    },
+    {
+      "id": "U-24",
+      "workPackages": [
+        "W-53"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "line": 52
+        },
+        {
+          "path": "apps/worker/src/service-runtime.ts",
+          "line": 22
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch03-probes.md",
+      "historicalRemaining": "接native_read/queue/audit等实际探针与worker遥测出口，不能只采business_store。"
+    },
+    {
+      "id": "U-25",
+      "workPackages": [
+        "W-53"
+      ],
+      "types": [
+        "接线"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/governance.ts",
+          "line": 75
+        },
+        {
+          "path": "apps/worker/src/telemetry-runtime.ts",
+          "line": 175
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "historicalRemaining": "acknowledgeIncident API接统一owner/政策/状态/受理通知规则。"
+    },
+    {
+      "id": "U-26",
+      "workPackages": [
+        "W-54"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/context.ts",
+          "line": 48
+        },
+        {
+          "path": "packages/db/src/relational.ts",
+          "line": 103
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-audit.md",
+      "historicalRemaining": "审计补真实role/request_id/reason/evidence及业务前后差异，而非只记accepted和摘要链。"
+    },
+    {
+      "id": "U-27",
+      "workPackages": [
+        "W-54"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/engine.ts",
+          "line": 37
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "line": 156
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/audit-http-fix.md",
+      "historicalRemaining": "权限拒绝及已读部分原生终局路径补持久化审计事件。"
+    },
+    {
+      "id": "U-28",
+      "workPackages": [
+        "W-58"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "docs/technical/02-repository-and-modules.md",
+          "line": 103
+        },
+        {
+          "path": "scripts/verify-lock.mjs",
+          "line": 120
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch03-eslint-findings.json",
+      "historicalRemaining": "按规范补完整ESLint flat-config门禁；已有AST/词法和import边界检查仍保留。"
+    },
+    {
+      "id": "U-29",
+      "workPackages": [
+        "W-58"
+      ],
+      "types": [
+        "批准",
+        "验收"
+      ],
+      "remaining": "494 exact metadata/advisory queries completed with no returned current matches; legal/risk approval remains external. Remote CI setup/execution not accepted.",
+      "evidence": [
+        {
+          "path": "docs/remediation/supply-chain-final/supply-chain-status.json",
+          "line": 5
+        },
+        {
+          "path": ".github/workflows/native-validation.yml",
+          "line": 25
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "local_metadata_advisories_remediated_external_legal_and_ci_acceptance_pending",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/dependency-remediation/README.md",
+      "historicalRemaining": "补75个本地metadata缺口、447包许可/CVE复核及例外批准，并执行远程CI。"
+    },
+    {
+      "id": "U-30",
+      "workPackages": [
+        "W-50"
+      ],
+      "types": [
+        "开发"
+      ],
+      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "evidence": [
+        {
+          "path": "packages/domain/src/support-service.ts",
+          "line": 8
+        },
+        {
+          "path": "docs/remediation/final-status.json",
+          "line": 4090
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch03-secret.md",
+      "historicalRemaining": "补Cookie/OAuth code等秘密内容检测、脱敏及事件处置覆盖。"
+    },
+    {
+      "id": "U-31",
+      "workPackages": [
+        "W-01",
+        "W-61",
+        "W-62"
+      ],
+      "types": [
+        "交付",
+        "验收"
+      ],
+      "remaining": "Bilingual docs, actual media, sync tooling, source selection and local checks prepared; final commit/remote refs must be verified.",
+      "evidence": [
+        {
+          "path": "docs/remediation/goal-round4-source-manifest.json",
+          "line": 1
+        },
+        {
+          "path": "docs/remediation/goal-round4-progress.json",
+          "line": 153
+        }
+      ],
+      "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
+      "currentCodeStatus": "publication_prepared_remote_verification_pending",
+      "latestProgress": "Currentsource drift resolved by new full regression+manifest and frontend builds; new source package not yet produced.",
+      "historicalRemaining": "冻结当前源码并重验新original-create机制；更新测试与source manifest，再打包新版并独立干净解压/重建。"
+    }
+  ],
+  "refutation": {
+    "W43SourceBranch": {
+      "verdict": "confirmed-static-code-conflict",
+      "evidence": [
+        "packages/domain/src/financial-jobs.ts:290",
+        "packages/db/src/normalized-source-validation.ts:40",
+        "packages/db/src/normalized-unit.ts:48"
+      ],
+      "executed": false
+    },
+    "W43OriginalPaymentGross": {
+      "verdict": "policy-uncertain; static cross-recheck gap only",
+      "note": "Legitimate service refund and mandatory chargeback may be explained platform losses. No absolute original-payment cash cap inferred; no real cash double-payment claimed.",
+      "executed": false
+    }
+  },
+  "staleCorrections": [
+    "Do not say production Key update/revoke is all held; configured actual caller/source/replay now exists.",
+    "Original create receipt domain/replay mechanisms now exist, but independent capture/caller/secret/rotation remain closed.",
+    "Do not say weekly preparation is only a reminder; actual prepare and database uniqueness mechanisms exist, proposal assembly still missing.",
+    "Do not say all financial builders or normalized persistence are absent; builders/receipt ingress/source validation exist, specific producer paths remain incomplete.",
+    "Do not call observation time a query time; capacityView separates observation/as_of, real source positive path still missing.",
+    "Do not say append-only, export download audit, configuration rollback UI or incident ACK API do not exist; remaining gaps are specific fields/call paths/activation."
+  ],
+  "updatedAt": "2026-12-02T23:31:39.673Z",
+  "updatedByImplementationBatch": "02+03+publication"
+}

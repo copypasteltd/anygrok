@@ -1,0 +1,22 @@
+// Owned, isolated Edge only. No user profile, no --no-sandbox, no virtualization.
+import {spawn} from 'node:child_process';
+import {mkdir,rm,readFile} from 'node:fs/promises';
+import path from 'node:path';
+export class CDP {
+ constructor(ws){this.ws=ws;this.n=0;this.pending=new Map();ws.addEventListener('message',e=>{const x=JSON.parse(e.data);if(x.id){const q=this.pending.get(x.id);if(q){this.pending.delete(x.id);clearTimeout(q.timer);x.error?q.reject(new Error(JSON.stringify(x.error))):q.resolve(x.result)}}});}
+ static async connect(url){const ws=new WebSocket(url);await new Promise((resolve,reject)=>{ws.addEventListener('open',resolve,{once:true});ws.addEventListener('error',reject,{once:true})});return new CDP(ws)}
+ send(method,params={}){const id=++this.n;return new Promise((resolve,reject)=>{const timer=setTimeout(()=>{this.pending.delete(id);reject(new Error('CDP timeout '+method))},60000);this.pending.set(id,{resolve,reject,timer});this.ws.send(JSON.stringify({id,method,params}))})}
+ async evaluate(expression){const r=await this.send('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value}
+ close(){this.ws.close()}
+}
+export async function launchOwnedEdge(root){
+ const profile=path.join(root,'docs/qa/roadmap-edge-profile-'+process.pid);await mkdir(profile,{recursive:true});
+ const exe='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+ const args=['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-component-update','--remote-debugging-address=127.0.0.1','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'];
+ const child=spawn(exe,args,{stdio:['ignore','ignore','pipe'],windowsHide:true});let log='';
+ let exitResolve;const exited=new Promise(r=>exitResolve=r);child.once('exit',(code,signal)=>exitResolve({code,signal}));
+ const url=await new Promise((resolve,reject)=>{let settled=false;const finish=(err,value)=>{if(settled)return;settled=true;clearTimeout(t);clearInterval(poll);err?reject(err):resolve(value)};const t=setTimeout(()=>finish(new Error('Owned Edge startup deadline: '+log)),45000);const poll=setInterval(async()=>{try{const x=(await readFile(path.join(profile,'DevToolsActivePort'),'utf8')).trim().split('\n');if(x[0]&&x[1])finish(null,'ws://127.0.0.1:'+x[0] + x[1])}catch{}},150);child.once('error',e=>finish(e));child.stderr.on('data',b=>{log=(log+b.toString()).slice(-12000);const m=log.match(new RegExp('DevTools listening on (ws:'+'//[^\\s]+)'));if(m)finish(null,m[1])});}).catch(async e=>{child.kill();await rm(profile,{recursive:true,force:true,maxRetries:3,retryDelay:200}).catch(()=>{});throw e});
+ const browser=await CDP.connect(url);const processInfo=await browser.send('SystemInfo.getProcessInfo').catch(()=>({processInfo:[]}));const actualBrowserPid=processInfo.processInfo?.find(x=>x.type==='browser')?.id;const {targetId}=await browser.send('Target.createTarget',{url:'about:blank'});const {targetInfos}=await browser.send('Target.getTargets');const info=targetInfos.find(t=>t.targetId===targetId);const port=new URL(url).port;const list=await fetch('http://127.0.0.1:'+port+'/json/list').then(r=>r.json());const target=list.find(t=>t.id===info.targetId);const page=await CDP.connect(target.webSocketDebuggerUrl);
+ const cleanup=async()=>{let closed=false,exit;try{await browser.send('Target.closeTarget',{targetId});page.close();await browser.send('Browser.close');closed=true}catch(e){log+='\ncleanup '+String(e)}browser.close();exit=await Promise.race([exited,new Promise(r=>setTimeout(()=>r(null),10000))]);if(!exit){child.kill();exit=await Promise.race([exited,new Promise(r=>setTimeout(()=>r(null),5000))])}let removed=false;for(let n=0;n<3;n++){try{await rm(profile,{recursive:true,force:true,maxRetries:3,retryDelay:200});removed=true;break}catch{}}let endpointClosed=false;for(let n=0;n<12;n++){try{await fetch('http://127.0.0.1:'+port+'/json/version',{signal:AbortSignal.timeout(700)})}catch{endpointClosed=true;break}await new Promise(r=>setTimeout(r,150))}return {launcher_pid:child.pid,actual_browser_pid:actualBrowserPid,target_closed:closed,launcher_exited:!!exit,exit,cdp_endpoint_closed:endpointClosed,profile_removed:removed,user_browser_touched:false,no_sandbox_flag:false,log_tail:log.slice(-1500)}};
+ return {page,browser,child,profile,cleanup};
+}

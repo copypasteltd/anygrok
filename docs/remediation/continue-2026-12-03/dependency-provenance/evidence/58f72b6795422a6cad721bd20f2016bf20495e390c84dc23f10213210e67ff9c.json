@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:19.481Z",
+  "sourceUrl": "https://registry.npmjs.org/%40tailwindcss%2Foxide-linux-arm-gnueabihf/4.3.5",
+  "responseDate": "Wed, 02 Dec 2026 22:08:20 GMT",
+  "responseSha256": "fa9b0aae3b3c060983fd88546efaace0943d748cdab1d9549e2269dede27af47",
+  "responseBytes": 1856,
+  "lockIdentity": {
+    "id": "@tailwindcss/oxide-linux-arm-gnueabihf@4.3.5",
+    "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+    "version": "4.3.5",
+    "integrity": "sha512-WmeVjtJhZlr+smpqcdR2kQkkn6arHIJnUIBxTO2EJcTLGY1ecVXNo2hbSn8xc0IH2aEtys936iMWKGyj0GaKnA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+    "version": "4.3.5",
+    "dist": {
+      "integrity": "sha512-WmeVjtJhZlr+smpqcdR2kQkkn6arHIJnUIBxTO2EJcTLGY1ecVXNo2hbSn8xc0IH2aEtys936iMWKGyj0GaKnA==",
+      "tarball": "https://registry.npmjs.org/@tailwindcss/oxide-linux-arm-gnueabihf/-/oxide-linux-arm-gnueabihf-4.3.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tailwindlabs/tailwindcss.git",
+      "directory": "crates/node/npm/linux-arm-gnueabihf"
+    },
+    "deprecated": null
+  }
+}

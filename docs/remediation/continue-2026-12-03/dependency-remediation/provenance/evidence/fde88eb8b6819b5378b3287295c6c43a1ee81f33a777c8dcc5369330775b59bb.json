@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:16.986Z",
+  "sourceUrl": "https://registry.npmjs.org/%40tailwindcss%2Foxide-linux-x64-musl/4.3.5",
+  "responseDate": "Wed, 02 Dec 2026 22:53:17 GMT",
+  "responseSha256": "d721bfede95b957dbf0a072f9e2b345ea78a27b2e1aa4eb65ad70d9322308324",
+  "responseBytes": 1832,
+  "lockIdentity": {
+    "id": "@tailwindcss/oxide-linux-x64-musl@4.3.5",
+    "name": "@tailwindcss/oxide-linux-x64-musl",
+    "version": "4.3.5",
+    "integrity": "sha512-0JQAzs7jwbA7O6+z/adU+Jk3AXwsu3npAhtr5escXS7TqEqWcaDV7qHuI+0Vy/KQRuVGnLQREcSJWYauyV3oqg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@tailwindcss/oxide-linux-x64-musl",
+    "version": "4.3.5",
+    "dist": {
+      "integrity": "sha512-0JQAzs7jwbA7O6+z/adU+Jk3AXwsu3npAhtr5escXS7TqEqWcaDV7qHuI+0Vy/KQRuVGnLQREcSJWYauyV3oqg==",
+      "tarball": "https://registry.npmjs.org/@tailwindcss/oxide-linux-x64-musl/-/oxide-linux-x64-musl-4.3.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tailwindlabs/tailwindcss.git",
+      "directory": "crates/node/npm/linux-x64-musl"
+    },
+    "deprecated": null
+  }
+}

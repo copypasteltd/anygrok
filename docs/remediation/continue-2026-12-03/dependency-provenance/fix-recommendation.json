@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "anygrok.fix-candidate-recommendation.v1",
+  "createdAt": "2026-12-02T22:27:22.879Z",
+  "originalLockSha256": "21ed805edc37c9764c6b858c97f584240e2dee7c727e4d49b4117fa1275e2ebc",
+  "boundedTask": {
+    "registryExactRequests": 30,
+    "concurrency": 6,
+    "timeoutMs": 15000,
+    "automaticRetries": 0,
+    "full533Rerun": false,
+    "install": false,
+    "packageOrLockEdits": false
+  },
+  "preferredControlledChange": {
+    "manifestPins": {
+      "vitest": "4.1.12",
+      "@vitest/coverage-v8": "4.1.12"
+    },
+    "reasons": [
+      "3.2.8 exact metadata for Vitest and coverage returned HTTP404; no 3.x patch candidate was observed.",
+      "Vitest4.1.12 pins @vitest/mocker4.1.12, clearing both original source affected ranges.",
+      "Vitest4.1.12 has no tinypool dependency; selected runner/utils/snapshot metadata likewise have none. Current lock has only Vitest3 as tinypool parent.",
+      "Coverage4.1.12 removes test-exclude dependency; current original glob10/minimatch9+10 paths are all exclusively under test-exclude7.0.2.",
+      "Current Node24.21.0 satisfies Vitest4 Node^20||^22||>=24; current Vite7.3.8 satisfies Vitest4 Vite^6||^7||^8.",
+      "Coverage and Vitest peers require exact4.1.12 alignment."
+    ],
+    "expectedOriginalPairsRemoved": 10,
+    "remainingOriginalPackages": [
+      "effect@3.21.0",
+      "deepmerge-ts@7.1.5"
+    ],
+    "limits": [
+      "Expected dependency-path removal must be verified in regenerated lock and current exact-version audit; metadata is not a tested install closure.",
+      "Vitest3->4 is major. Review worker CLI flags (--minWorkers etc.), mocks, reporter/coverage behavior and full tests. Do not label compatible before tests."
+    ]
+  },
+  "remainingCandidates": [
+    {
+      "package": "effect",
+      "current": "3.21.0",
+      "candidate": "3.22.1",
+      "candidateEvidence": {
+        "file": "evidence/8be70c3fbccb974d3c3d2023e0d83cd15a37de6ff95418f7e2a2973db4e03251.json",
+        "sha256": "8be70c3fbccb974d3c3d2023e0d83cd15a37de6ff95418f7e2a2973db4e03251"
+      },
+      "constraints": {
+        "prismaConfig": "@prisma/config6.19.3 pins effect3.21.0 exact; candidate does NOT satisfy that declaration",
+        "hookformResolvers": "@hookform/resolvers5.9.2 peer effect^3.10.3 accepts3.22.1",
+        "metadataDependencyEquality": true,
+        "metadataExportsUsedRetained": {
+          "root": true,
+          "Function": true,
+          "Schema": true
+        }
+      },
+      "recommendation": "Smallest source-declared fixed3.x candidate. This is a minor update (3.21->3.22), not patch-safe by assertion. Root may choose a narrowly scoped override only after config/parser/resolver smoke and full tests; a root devDependency alone cannot replace the Prisma exact transitive pin."
+    },
+    {
+      "package": "deepmerge-ts",
+      "current": "7.1.5",
+      "candidate": "8.0.0",
+      "candidateEvidence": {
+        "file": "evidence/008c0fedd2b6fe9f4637ba012f846d8a20ec4d122734cfc6e57c0dddfc23f5b8.json",
+        "sha256": "008c0fedd2b6fe9f4637ba012f846d8a20ec4d122734cfc6e57c0dddfc23f5b8"
+      },
+      "constraints": {
+        "prismaConfig": "@prisma/config6.19.3 pins deepmerge-ts7.1.5 exact; candidate is a major out-of-range override",
+        "engine": {
+          "node": ">=16.0.0"
+        },
+        "dependencies": {},
+        "exportsMetadataEqual": true,
+        "observedCallSurface": "Installed Prisma config dynamically imports named deepmerge and passes it as c12 merger; lines892..917. API behavior remains unverified."
+      },
+      "recommendation": "No same-major source-declared patched candidate. Do not upgrade Prisma/client major just to move this tooling-only dependency without schema/client/adapter migration review. Root may choose a targeted @prisma/config6.19.3>deepmerge-ts8.0.0 override only after dedicated merger/config loading/validate/generate compatibility checks; no native DB or migration needed for metadata research."
+    }
+  ],
+  "rejectAlternatives": [
+    {
+      "candidate": "vitest3.2.8 / coverage3.2.8",
+      "reason": "Exact official registry HTTP404; cannot recommend imaginary patch."
+    },
+    {
+      "candidate": "tinypool1.1.2",
+      "reason": "Exact official registry HTTP404; original affected ranges introduce0 and fix2.1.1/2.1.2. Tinypool2.1.2 is outside Vitest3 ^1.1.1."
+    },
+    {
+      "candidate": "prisma6.19.4 / @prisma/config6.19.4",
+      "reason": "Exact official registry HTTP404; no observed6.x patch parent upgrade."
+    },
+    {
+      "candidate": "test-exclude8.0.0",
+      "reason": "Still depends minimatch^10.2.2 and glob^13.0.6; resolving glob13.0.7 fixes cancellation only but minimatch10 remains affected."
+    },
+    {
+      "candidate": "glob13.0.7",
+      "reason": "Keeps minimatch^10.2.2; cancellation fixed but original minimatch advisories remain."
+    },
+    {
+      "candidate": "global minimatch11 override",
+      "reason": "Would also force current unaffected minimatch3 consumers in ESLint across major boundaries; unnecessary when coverage4 removes original9/10 paths."
+    },
+    {
+      "candidate": "Vitest5.0.3",
+      "reason": "Published and fixed candidate with Node24/Vite7 support, but4.1.12 already meets original fix ranges and is a smaller major transition."
+    }
+  ],
+  "notGranted": [
+    "Compatibility approval",
+    "License approval",
+    "Local exploitability or absence of new advisories",
+    "Risk acceptance"
+  ],
+  "sourceFile": "fix-candidates.json"
+}

@@ -1,0 +1,32 @@
+{
+  "recordedAt": "2026-12-02T09:58:50.760Z",
+  "scope": "Local synthetic generated Ed25519 keypairs, temporary local config, injected fetch Response; no real resource/credential/provider/network",
+  "tests": {
+    "command": "node node_modules/vitest/vitest.mjs run apps/worker/src/alert-delivery.test.ts apps/api/src/telemetry.test.ts --maxWorkers=1",
+    "exitCode": 0,
+    "status": "completed",
+    "stdout": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ apps/worker/src/alert-delivery.test.ts (30 tests) 3016ms\n ✓ apps/api/src/telemetry.test.ts (33 tests) 826ms\n   ✓ W59/W62 readonly recovery and layered evidence checks > restore preview computes actual artifact SHA/size and never writes or restores even when ready for an authorized drill  626ms\n\n Test Files  2 passed (2)\n      Tests  63 passed (63)\n   Start at  17:58:36\n   Duration  10.12s (transform 688ms, setup 0ms, collect 5.25s, tests 3.84s, environment 0ms, prepare 304ms)\n\n",
+    "stderr": "",
+    "truncated": false
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc -p apps/worker/tsconfig.json --noEmit --incremental false --composite false",
+    "exitCode": 0,
+    "status": "completed",
+    "stdout": "",
+    "stderr": "",
+    "truncated": false
+  },
+  "adapterTests": 30,
+  "sourceFrozen": true,
+  "telemetryRuntimeModified": false,
+  "realProviderTested": false,
+  "wholeW53W60Closed": false,
+  "externalRequired": [
+    "approved alert channel/provider contract and Ed25519 receipt authority",
+    "activateAlertDelivery independent registry approval bound to complete config digest",
+    "authorized fixed production HTTPS endpoint and owner/channel/runbook routing",
+    "actual delivery and on-call acceptance external trial",
+    "W60 authorized operational verification not replaced by these tests"
+  ]
+}

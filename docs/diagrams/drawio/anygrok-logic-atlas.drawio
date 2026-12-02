@@ -1,0 +1,806 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="AnyGrok requirements atlas" version="26.0.0" agent="docs/tools/drawio-build-atlas.py" type="device">
+  <diagram id="p01" name="01 系统与信任边界">
+    <mxGraphModel dx="1920" dy="1160" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1160" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p01_title" value="01 系统与信任边界" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1840" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1840" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_source" value="来源：docs/01-product-and-architecture.md#L349-L412  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1060" width="1840" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1100" width="1840" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_public" value="用户端 / 不受信任输入" style="swimlane;startSize=40;container=1;pointerEvents=0;collapsible=0;horizontal=1;html=1;whiteSpace=wrap;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#666666;dashed=1;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="boundary" data-boundary="public" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="180" width="300" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_edge" value="公开接入边界" style="swimlane;startSize=40;container=1;pointerEvents=0;collapsible=0;horizontal=1;html=1;whiteSpace=wrap;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;dashed=1;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="boundary" data-boundary="edge" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="420" y="180" width="300" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_control" value="AnyGrok 私有控制面" style="swimlane;startSize=40;container=1;pointerEvents=0;collapsible=0;horizontal=1;html=1;whiteSpace=wrap;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;dashed=1;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="boundary" data-boundary="control" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="800" y="180" width="340" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_core" value="中台私网 / 独立权限" style="swimlane;startSize=40;container=1;pointerEvents=0;collapsible=0;horizontal=1;html=1;whiteSpace=wrap;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#d79b00;dashed=1;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="boundary" data-boundary="core" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="1230" y="640" width="300" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_upstream" value="外部服务 / 独立信任域" style="swimlane;startSize=40;container=1;pointerEvents=0;collapsible=0;horizontal=1;html=1;whiteSpace=wrap;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#666666;dashed=1;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="boundary" data-boundary="upstream" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="1600" y="180" width="280" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_human" value="消费方 / 供给方&#10;X 登录的个人" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_public" data-object-ref="platform.person" data-owner="User" data-kind="node" data-boundary="public" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="100" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_client" value="客户应用&#10;API Key 仅用于 API" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_public" data-object-ref="consumer.application" data-owner="Customer" data-kind="node" data-boundary="public" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="590" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_react" value="官网 + Dashboard&#10;React / Vite" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_edge" data-object-ref="platform.web" data-owner="AnyGrok" data-kind="node" data-boundary="edge" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="100" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_api" value="API 边缘 / 反代&#10;调用数据面" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_edge" data-object-ref="platform.api-edge" data-owner="AnyGrok" data-kind="node" data-boundary="edge" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="590" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_bff" value="业务后端 + Worker&#10;身份 / 支付 / 分润 / 提现" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_control" data-object-ref="platform.control-api" data-owner="AnyGrok" data-kind="node" data-boundary="control" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="100" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_adapter" value="Sub2API Adapter&#10;受限内部接口 / 禁通用代理" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_control" data-object-ref="platform.gateway-adapter" data-owner="AnyGrok" data-kind="node" data-boundary="control" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="350" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_ledger" value="业务 PostgreSQL&#10;资金账本 / 归属 / outbox" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_control" data-object-ref="platform.ledger" data-owner="AnyGrok" data-kind="node" data-boundary="control" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="40" y="590" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_kernel" value="Sub2API 内核&#10;运行时扣款唯一执行者&#10;独立 DB / Redis" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_core" data-object-ref="gateway.kernel" data-owner="Sub2API" data-kind="node" data-boundary="core" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="110" width="260" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_x" value="X OAuth&#10;仅身份 scopes" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_upstream" data-object-ref="external.x-identity" data-owner="X" data-kind="node" data-boundary="upstream" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="100" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_psp" value="支付 / 出款渠道&#10;服务端验签与查询" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_upstream" data-object-ref="external.payment-provider" data-owner="PaymentProvider" data-kind="node" data-boundary="upstream" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="350" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_grok" value="Grok 上游&#10;合格资源 / OAuth 待确认" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="p01_upstream" data-object-ref="external.grok" data-owner="xAI" data-kind="node" data-boundary="upstream" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry x="20" y="590" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e1" value="HTTPS 登录 / 操作" edge="1" parent="1" source="p01_human" target="p01_react" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="User" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e2" value="HTTPS + 用户会话" edge="1" parent="1" source="p01_react" target="p01_bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e3" value="正式 OAuth / PKCE" edge="1" parent="1" source="p01_bff" target="p01_x" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e4" value="内部控制" edge="1" parent="1" source="p01_bff" target="p01_adapter" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e5" value="业务事务" edge="1" parent="1" source="p01_bff" target="p01_ledger" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.75;entryX=0;entryY=0.25;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="355" />
+              <mxPoint x="760" y="795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e6" value="HTTPS 订单 / 回调验签" edge="1" parent="1" source="p01_bff" target="p01_psp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.75;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="355" />
+              <mxPoint x="1190" y="470" />
+              <mxPoint x="1740" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e7" value="私网管理 / 归属校验" edge="1" parent="1" source="p01_adapter" target="p01_kernel" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0.25;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="580" />
+              <mxPoint x="1180" y="680" />
+              <mxPoint x="1315" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e8" value="计量证据" edge="1" parent="1" source="p01_kernel" target="p01_ledger" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e9" value="HTTPS API 请求" edge="1" parent="1" source="p01_client" target="p01_api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="Customer" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e10" value="仅数据面 / 不经 NestJS" edge="1" parent="1" source="p01_api" target="p01_kernel" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.25;entryY=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="1010" />
+              <mxPoint x="1315" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e11" value="TLS" edge="1" parent="1" source="p01_kernel" target="p01_grok" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L349-L412" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p02" name="02 身份与资源映射 · 概念 ER">
+    <mxGraphModel dx="1780" dy="1280" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1780" pageHeight="1280" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p02_title" value="02 身份与资源映射 · 概念 ER" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1700" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1700" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_source" value="来源：docs/01-product-and-architecture.md#L34-L57  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1180" width="1700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1220" width="1700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_disclaimer" value="概念 ER：基数与归属语义，不是物理表、DDL 或已部署 schema；外部映射含环境 / 内核实例 / 对象类型 / 外部 ID。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="40" y="140" width="1700" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_identity" value="X Identity&#10;provider + stable subject" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="identity.x" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="160" y="260" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_user" value="平台 User&#10;一个人可同时消费 + 供给" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="platform.user" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="730" y="260" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_consumer" value="Consumer 主体&#10;MVP 个人 / 后续组织" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="consumer.account" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="260" y="520" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_supplier" value="Supplier Profile&#10;合同 / 受益人 / 身份核验" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supplier.profile" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="1130" y="520" width="340" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_downuser" value="Sub2API user&#10;下游消费余额 / Key 归属" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.consumer-user" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="260" y="780" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_supply" value="Supply Account&#10;稳定资源身份 / 归属版本" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supplier.supply-account" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="1130" y="780" width="340" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_key" value="API Key 引用&#10;1 个 user 可有多个 Key" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="consumer.api-key-ref" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="260" y="1020" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_upaccount" value="Sub2API account&#10;上游凭证 / 调度状态" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.upstream-account" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="1130" y="1020" width="340" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e1" value="1 : 1（MVP）" edge="1" parent="1" source="p02_identity" target="p02_user" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;startArrow=ERmandOne;endArrow=ERmandOne;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e2" value="1 : 1（MVP）" edge="1" parent="1" source="p02_user" target="p02_consumer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.25;exitY=1;entryX=0.5;entryY=0;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="440" />
+              <mxPoint x="410" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_e3" value="1 : 0..1" edge="1" parent="1" source="p02_user" target="p02_supplier" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.75;exitY=1;entryX=0.5;entryY=0;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="440" />
+              <mxPoint x="1300" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_e4" value="1 : 1 / ready 后" edge="1" parent="1" source="p02_consumer" target="p02_downuser" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e5" value="1 : 0..N" edge="1" parent="1" source="p02_downuser" target="p02_key" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;startArrow=ERmandOne;endArrow=ERmany;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e6" value="1 : 0..N" edge="1" parent="1" source="p02_supplier" target="p02_supply" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;startArrow=ERmandOne;endArrow=ERmany;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e7" value="1 : 1 / 授权通过" edge="1" parent="1" source="p02_supply" target="p02_upaccount" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_ownership" value="历史归属按生效时间冻结；解绑不转移历史收益。&#10;消费余额 ≠ 供应收益 ≠ 上游容量；充值本金不能直接提现。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L34-L57" data-data-class="metadata-only">
+          <mxGeometry x="650" y="760" width="390" height="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p03" name="03 Grok 授权与隔离入池">
+    <mxGraphModel dx="1840" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1840" pageHeight="1040" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p03_title" value="03 Grok 授权与隔离入池" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1760" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1760" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_source" value="来源：docs/01-product-and-architecture.md#L168-L201  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="940" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="980" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_gate" value="G0 门禁&#10;客户端资格 / 商业供给许可&#10;尚待确认" style="rhombus;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gate.oauth-client" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="80" y="260" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_apply" value="供给者申请&#10;接受协议 / 分享范围" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.application" data-owner="User" data-kind="node" data-boundary="external" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="520" y="280" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_session" value="AnyGrok 授权会话&#10;绑定 user / 一次性 / TTL" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.oauth-session" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="960" y="280" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_official" value="官方授权页&#10;Sub2API 生成 URL&#10;用户在官方完成授权" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.official-consent" data-owner="xAI" data-kind="node" data-boundary="external" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1400" y="280" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_verify" value="后端校验授权结果&#10;state / PKCE / 身份&#10;不 fetch 任意回传 URL" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.authorization-verification" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1400" y="580" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_isolated" value="建立中台 account&#10;原子不可调度 / 隔离池&#10;凭证仅留受控中台" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.quarantined-account" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="960" y="580" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_review" value="继续：权益核验 + 审核&#10;见第 04 页&#10;此时仍不可调度" style="rounded=1;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.pending-review" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="520" y="580" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_rejected" value="门禁 / 授权失败&#10;拒绝 / 过期 / 串号 / 重放&#10;不入池、不产生收益" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.authorization-rejected" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="80" y="580" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e1" value="仅许可明确后" edge="1" parent="1" source="p03_gate" target="p03_apply" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e2" value="申请" edge="1" parent="1" source="p03_apply" target="p03_session" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="User" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e3" value="授权链接（会话留后端）" edge="1" parent="1" source="p03_session" target="p03_official" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e4" value="允许的回调 / 手工结果" edge="1" parent="1" source="p03_official" target="p03_verify" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="xAI" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e5" value="校验通过" edge="1" parent="1" source="p03_verify" target="p03_isolated" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e6" value="保存资源归属" edge="1" parent="1" source="p03_isolated" target="p03_review" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e7" value="未通过：停止" edge="1" parent="1" source="p03_gate" target="p03_rejected" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e8" value="校验失败" edge="1" parent="1" source="p03_verify" target="p03_rejected" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1550" y="820" />
+              <mxPoint x="220" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_guard" value="禁止收集用户密码 / Cookie；默认 loopback 回调 ≠ 托管 SaaS 回调资格。授权结果不进入埋点或日志。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="80" y="890" width="1620" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p04" name="04 审核、调度与撤销生命周期">
+    <mxGraphModel dx="1900" dy="1160" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1160" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p04_title" value="04 审核、调度与撤销生命周期" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1820" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1820" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_source" value="来源：docs/01-product-and-architecture.md#L168-L201  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1060" width="1820" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1100" width="1820" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_isolated" value="verifying / 隔离资源&#10;schedulable = false" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.quarantined-account" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="80" y="240" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_entitlement" value="权益 / 归属 / 隐私核验&#10;不消费额外付费余额&#10;prepaid / on-demand" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.eligibility-check" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="520" y="240" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_approval" value="运营审核&#10;许可 + 证据齐备？" style="rhombus;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.review-gate" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1000" y="220" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_active" value="active&#10;确认分享范围后开启调度" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.active-account" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1480" y="240" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_denied" value="pending_review / suspended&#10;不满足条件：保持不可调度" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.review-hold" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1000" y="500" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_paused" value="paused / quota_exhausted&#10;reauth / rate_limited&#10;恢复需重新验证条件" style="rounded=1;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.unavailable-account" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1480" y="500" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_request" value="供给者撤销申请&#10;revoking（不立即声称完成）" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.revoke-request" data-owner="User" data-kind="node" data-boundary="external" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1480" y="800" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_halt" value="停止新调度&#10;等待内核与缓存确认" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.scheduling-stop" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="800" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_drain" value="在途请求&#10;按政策结束 / 中止" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.inflight-drain" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="600" y="800" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_revoke" value="撤销上游授权&#10;删除 / 失效相应凭证" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.upstream-revoke" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="160" y="800" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_done" value="revoked / 确认完成&#10;历史归属、结算和债务保留" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.revoked" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="160" y="500" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_unknown" value="撤销失败 / 未确认&#10;本地仍禁调度&#10;提示去官方撤销并核查" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="supply.revocation-pending" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="600" y="500" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e1" value="只读 / 低成本探测" edge="1" parent="1" source="p04_isolated" target="p04_entitlement" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e2" value="核验结果" edge="1" parent="1" source="p04_entitlement" target="p04_approval" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e3" value="通过" edge="1" parent="1" source="p04_approval" target="p04_active" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e4" value="否" edge="1" parent="1" source="p04_approval" target="p04_denied" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e5" value="暂停 / 失效 / 限额" edge="1" parent="1" source="p04_active" target="p04_paused" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e6" value="随时申请撤销" edge="1" parent="1" source="p04_paused" target="p04_request" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e7" value="active 也可撤销" edge="1" parent="1" source="p04_active" target="p04_request" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="290" />
+              <mxPoint x="1830" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e8" value="发出禁调度指令" edge="1" parent="1" source="p04_request" target="p04_halt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="User" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e9" value="停止确认后" edge="1" parent="1" source="p04_halt" target="p04_drain" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e10" value="收尾完成" edge="1" parent="1" source="p04_drain" target="p04_revoke" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e11" value="成功回执" edge="1" parent="1" source="p04_revoke" target="p04_done" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e12" value="失败 / 超时" edge="1" parent="1" source="p04_revoke" target="p04_unknown" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=0;entryY=0.5;dashed=1;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="855" />
+              <mxPoint x="80" y="730" />
+              <mxPoint x="540" y="730" />
+              <mxPoint x="540" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_guard" value="暂停和撤销不同：先控制真实调度，再确认上游授权失效；不得因解除绑定删除已发生的计量或收益。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L168-L201" data-data-class="metadata-only">
+          <mxGeometry x="80" y="970" width="1720" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p05" name="05 充值到账时序">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2140" pageHeight="1460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p05_customer" value="客户&#10;User" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1" data-owner="User" data-kind="node" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="customer">
+          <mxGeometry x="80" y="200.0" width="240" height="990" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_bff" value="AnyGrok&#10;业务后端" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="node" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="bff">
+          <mxGeometry x="480" y="200.0" width="240" height="990" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_psp" value="支付渠道&#10;External" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1" data-owner="PaymentProvider" data-kind="node" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="psp">
+          <mxGeometry x="880" y="200.0" width="240" height="990" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_ledger" value="账本 / Outbox&#10;AnyGrok" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="node" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="ledger">
+          <mxGeometry x="1280" y="200.0" width="240" height="990" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_core" value="Sub2API&#10;执行余额" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1" data-owner="Sub2API" data-kind="node" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="core">
+          <mxGeometry x="1680" y="200.0" width="240" height="990" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m0" value="01 创建订单（金额 / 币种未定）" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.1111;entryX=0.5;entryY=0.1111;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_customer" target="p05_bff" data-owner="User" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m1" value="02 建立托管支付订单" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.1818;entryX=0.5;entryY=0.1818;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_bff" target="p05_psp" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m2" value="03 托管支付页；用户付款" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.2525;entryX=0.5;entryY=0.2525;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_psp" target="p05_customer" data-owner="PaymentProvider" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m3" value="04 服务端支付通知（可重复）" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;exitX=0.5;exitY=0.3232;entryX=0.5;entryY=0.3232;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_psp" target="p05_bff" data-owner="PaymentProvider" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m4" value="05 验签 + 必要查询 / 订单金额币种归属" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.3939;entryX=0.5;entryY=0.3939;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_bff" target="p05_psp" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m5" value="06 已核实支付状态" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.4646;entryX=0.5;entryY=0.4646;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_psp" target="p05_bff" data-owner="PaymentProvider" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m6" value="07 事务：支付去重 + 预付负债 + outbox" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.5354;entryX=0.5;entryY=0.5354;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_bff" target="p05_ledger" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m7" value="08 待执行加额度指令；固定业务键" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.6061;entryX=0.5;entryY=0.6061;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_ledger" target="p05_bff" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m8" value="09 add 额度 / Idempotency-Key 固定" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.6768;entryX=0.5;entryY=0.6768;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_bff" target="p05_core" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m9" value="10 确认回执 / 原操作结果" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.7475;entryX=0.5;entryY=0.7475;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_core" target="p05_bff" data-owner="Sub2API" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m10" value="11 记录额度到账回执 + 对账关联" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.8182;entryX=0.5;entryY=0.8182;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_bff" target="p05_ledger" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_m11" value="12 已确认可用；未确认则显示到账中" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.8889;entryX=0.5;entryY=0.8889;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="p05_bff" target="p05_customer" data-owner="AnyGrok" data-kind="relationship" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only" data-object-ref="m11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_title" value="05 充值到账时序" vertex="1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;" data-owner="AnyGrok" data-kind="annotation" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="2050" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_status" value="DRAFT v0.2 · 拟建非部署 · 门禁待验证 · 金额 / 费率未定 · 本地不用虚拟化" vertex="1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#243447;" data-owner="AnyGrok" data-kind="annotation" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="2050" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_safety" value="超时：查询同一原操作；未知结果不重复加款。幂等 TTL 到期或协调器不可用必须人工核查。充值本金不能直接提现。" vertex="1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;" data-owner="AnyGrok" data-kind="annotation" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1320" width="2050" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_source" value="来源：docs/01-product-and-architecture.md#L121-L166  |  seqlayout.py 自动几何；实线请求，虚线通知 / 回执；无凭证值或支付卡号。" vertex="1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#243447;" data-owner="AnyGrok" data-kind="annotation" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1390" width="2050" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p06" name="06 调用、重试与唯一执行扣费">
+    <mxGraphModel dx="1840" dy="1260" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1840" pageHeight="1260" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p06_title" value="06 调用、重试与唯一执行扣费" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1760" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1760" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_source" value="来源：docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1160" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1200" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_request" value="客户逻辑请求 R&#10;租户 / Key / 请求模型" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.logical-request" data-owner="Customer" data-kind="node" data-boundary="external" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="80" y="260" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_validate" value="Sub2API 鉴权 / 预算&#10;并发约束需实测" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.request-admission" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="520" y="260" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_select" value="选择合格供给&#10;排除本人 / 关联受益人" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="gateway.supply-selection" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="960" y="260" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_a" value="Attempt A&#10;记录真实 account / 结果" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.attempt-a" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="1400" y="260" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_b" value="Attempt B&#10;仅响应开始前允许的重试" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.attempt-b" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="1400" y="550" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_confirmed" value="最终计量确认&#10;actual account + usage&#10;缺证据不作零用量" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.confirmed-metering" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="960" y="550" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_debit" value="Sub2API 最终消费扣费&#10;唯一运行时执行者&#10;内部重试不重复扣整单" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.final-debit" data-owner="Sub2API" data-kind="node" data-boundary="Sub2API" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="520" y="550" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_evidence" value="稳定扣费 / usage 证据&#10;AnyGrok inbox 去重摄取&#10;见第 07 页收益归因" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.billing-evidence" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="80" y="550" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_pending" value="billing_pending / 异常核查&#10;无最终 usage / 中断 / 超时&#10;不释放可提现收益" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.billing-pending" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="740" y="850" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e1" value="HTTPS / 元数据" edge="1" parent="1" source="p06_request" target="p06_validate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="Customer" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e2" value="通过" edge="1" parent="1" source="p06_validate" target="p06_select" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e3" value="选择 A" edge="1" parent="1" source="p06_select" target="p06_a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e4" value="A 失败：允许重试" edge="1" parent="1" source="p06_a" target="p06_b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e5" value="B 成功" edge="1" parent="1" source="p06_b" target="p06_confirmed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e6" value="A 成功 / 不走 B" edge="1" parent="1" source="p06_a" target="p06_confirmed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.75;entryX=0.5;entryY=0;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="335" />
+              <mxPoint x="1330" y="470" />
+              <mxPoint x="1100" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p06_e7" value="实际计量" edge="1" parent="1" source="p06_confirmed" target="p06_debit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e8" value="已扣费事实" edge="1" parent="1" source="p06_debit" target="p06_evidence" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p06_e9" value="未确认 / 部分输出待核实" edge="1" parent="1" source="p06_confirmed" target="p06_pending" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.75;entryY=0;dashed=1;" data-owner="Sub2API" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="760" />
+              <mxPoint x="995" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p06_guard" value="首版不在 SSE 已输出后透明跨账号续接。每次尝试独立保留账号归属；失败重试成本不能伪装第二份客户收入。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L121-L166 ; docs/01-product-and-architecture.md#L250-L290" data-data-class="metadata-only">
+          <mxGeometry x="80" y="1010" width="1660" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p07" name="07 计费证据到供给收益归因">
+    <mxGraphModel dx="1840" dy="1260" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1840" pageHeight="1260" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p07_title" value="07 计费证据到供给收益归因" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1760" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1760" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_source" value="来源：docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1160" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1200" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_evidence" value="已核实扣费证据&#10;稳定事件 ID / 请求 / 账号" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="usage.billing-evidence" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="80" y="260" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_join" value="关联历史归属 + 规则快照&#10;请求发生时的受益人 / 费率" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="earning.attribution-snapshot" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="550" y="260" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_gate" value="合格收益门禁&#10;实付 / 归因 / 非关联 / 有证据？" style="rhombus;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="earning.eligibility-gate" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="240" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_hold" value="排除 / 待核实&#10;赠金、关联自消费、缺失证据&#10;平台整响应缓存：无本次供给" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="earning.excluded-or-pending" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="1490" y="260" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_basis" value="合格净额（金额未定）&#10;实付核销 - 已公示费用/调整" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="earning.qualified-net" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="580" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_earning" value="收益 = 净额 × 分成 × 权重&#10;分成费率未定 / 权重和 ≤ 1&#10;总收益 ≤ 合格净额" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="earning.pending-line" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="550" y="580" width="320" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_settle" value="待结算收益条目&#10;唯一键 / 原交易关联&#10;不是即时可提现余额" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="earning.pending-settlement" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="80" y="580" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_views" value="双视图隔离&#10;客户：自己的消费账单&#10;供给者：匿名资源用量 + 收益" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="privacy.role-separated-views" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="550" y="850" width="320" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e1" value="核验后摄取" edge="1" parent="1" source="p07_evidence" target="p07_join" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e2" value="归属 / 价格 / 资金来源" edge="1" parent="1" source="p07_join" target="p07_gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e3" value="否 / 排除" edge="1" parent="1" source="p07_gate" target="p07_hold" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e4" value="是" edge="1" parent="1" source="p07_gate" target="p07_basis" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e5" value="冻结规则版本" edge="1" parent="1" source="p07_basis" target="p07_earning" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e6" value="幂等入收益账" edge="1" parent="1" source="p07_earning" target="p07_settle" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_e7" value="最少必要元数据" edge="1" parent="1" source="p07_earning" target="p07_views" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p07_guard" value="上游前缀缓存 ≠ 平台整响应缓存。供应商不得看到客户身份、IP、提示词或输出；上游账号历史可见性仍是上线门禁。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L250-L290 ; docs/01-product-and-architecture.md#L323-L348" data-data-class="metadata-only">
+          <mxGeometry x="80" y="1010" width="1660" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p08" name="08 周结、风险保留与调整">
+    <mxGraphModel dx="1840" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1840" pageHeight="1100" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p08_title" value="08 周结、风险保留与调整" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1760" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1760" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_source" value="来源：docs/01-product-and-architecture.md#L291-L322  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1000" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1040" width="1760" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_usage" value="已核验待结算条目&#10;去重 / 归属 / 规则快照" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="settlement.eligible-lines" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="250" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_watermark" value="周期水位 + 对账截止&#10;Asia/Taipei 周一 00:00&#10;左闭右开 / 日程待定" style="rounded=1;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="settlement.period-watermark" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="550" y="250" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_close" value="周结确认&#10;冻结证据 / 结算单唯一&#10;不是资金风险立即结束" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="settlement.closed-batch" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="250" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_risk" value="风控 / 准备金规则&#10;比例、释放条件未定" style="rhombus;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="settlement.release-gate" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1490" y="250" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_reserve" value="风险保留余额&#10;拒付风险可能跨周&#10;不可提现" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="wallet.risk-held" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1490" y="600" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_available" value="已释放可提现余额&#10;仅收益，非充值本金&#10;见第 09 页" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="wallet.withdrawable-earnings" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="600" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_statement" value="发布结算单 / 申诉入口&#10;按资源、周期追溯" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="settlement.statement" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="550" y="600" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_adjust" value="迟到计量 / 退款 / 拒付&#10;新调整单关联原交易/原周期&#10;不静默修改已关账结算单" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="settlement.adjustment" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="600" width="320" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e1" value="周期归集" edge="1" parent="1" source="p08_usage" target="p08_watermark" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e2" value="数据与对账齐备" edge="1" parent="1" source="p08_watermark" target="p08_close" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e3" value="确认收益" edge="1" parent="1" source="p08_close" target="p08_risk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e4" value="保留部分" edge="1" parent="1" source="p08_risk" target="p08_reserve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e5" value="释放部分" edge="1" parent="1" source="p08_risk" target="p08_available" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.75;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="347" />
+              <mxPoint x="1410" y="470" />
+              <mxPoint x="1190" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p08_e6" value="条件满足再释放" edge="1" parent="1" source="p08_reserve" target="p08_available" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e7" value="已释放 / 保留分别展示" edge="1" parent="1" source="p08_available" target="p08_statement" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e8" value="后续事件 / 争议" edge="1" parent="1" source="p08_statement" target="p08_adjust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p08_e9" value="进入后续周期核验" edge="1" parent="1" source="p08_adjust" target="p08_watermark" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="470" />
+              <mxPoint x="625" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p08_guard" value="周结任务可重放但不能重复入账。七天不是拒付风险上限；保留额及追索责任需经营、渠道和合同共同确认。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="890" width="1640" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p09" name="09 提现与 result_unknown 处理">
+    <mxGraphModel dx="1900" dy="1160" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1160" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p09_title" value="09 提现与 result_unknown 处理" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#243447;fontStyle=1;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="20" width="1820" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_status" value="DRAFT v0.2 · 拟建逻辑，非部署现状 · 上线门禁待验证 · 金额 / 费率未定 · 本地不用 Docker / WSL / 虚拟化" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="80" width="1820" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_source" value="来源：docs/01-product-and-architecture.md#L291-L322  |  图中不含提示词正文或凭证值" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1060" width="1820" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_legend" value="归属 / 语义：蓝 AnyGrok　橙 Sub2API　灰 外部　紫 授权　黄 门禁　绿 已核验状态　红 异常 / 冻结；实线业务流，虚线回执 / 待验证控制。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="40" y="1100" width="1820" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_available" value="已释放可提现收益&#10;≠ 充值本金 / 赠金 / 容量" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="wallet.withdrawable-earnings" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="240" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_request" value="用户随时申请&#10;KYC / 地区 / 收款账户&#10;最低额、费率未定" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.request" data-owner="User" data-kind="node" data-boundary="external" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="550" y="240" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_reserve" value="原子占款&#10;available → payout_inflight&#10;并发申请不能重复使用" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.funds-reserved" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="240" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_review" value="审核与风控&#10;首版人工复核" style="rhombus;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.review-gate" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1490" y="240" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_submit" value="渠道出款 processing&#10;固定出款业务键 / 单一原单" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.processing" data-owner="PaymentProvider" data-kind="node" data-boundary="external" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1490" y="580" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_unknown" value="result_unknown&#10;超时 ≠ 失败&#10;继续占款，不解冻 / 不重付" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.result-unknown" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1040" y="580" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_query" value="查询 / 验签原出款&#10;只核查同一原单" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.original-operation-query" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="550" y="580" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_decision" value="结果已明确？" style="rhombus;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.confirmation-gate" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="560" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_paid" value="paid&#10;核销收益应付 / 保存凭证" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.paid" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="850" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_failed" value="failed / cancelled 已确认&#10;释放占款回收益钱包&#10;不能错误增加消费余额" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.confirmed-failure" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="550" y="850" width="320" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_hold" value="审核拒绝 / 未决&#10;拒绝按政策释放；未决保持占款&#10;可审计，不删除原单" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;convertToSvg=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#243447;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1" data-object-ref="payout.review-hold" data-owner="AnyGrok" data-kind="node" data-boundary="AnyGrok" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="1490" y="850" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e1" value="仅该余额可申请" edge="1" parent="1" source="p09_available" target="p09_request" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e2" value="权限 / 幂等校验" edge="1" parent="1" source="p09_request" target="p09_reserve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="User" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e3" value="已占款" edge="1" parent="1" source="p09_reserve" target="p09_review" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e4" value="通过" edge="1" parent="1" source="p09_review" target="p09_submit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e5" value="拒绝 / 未决" edge="1" parent="1" source="p09_review" target="p09_hold" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="305" />
+              <mxPoint x="1830" y="915" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p09_e6" value="超时 / 结果不确定" edge="1" parent="1" source="p09_submit" target="p09_unknown" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="PaymentProvider" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e7" value="查询原操作" edge="1" parent="1" source="p09_unknown" target="p09_query" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e8" value="已核验回执" edge="1" parent="1" source="p09_query" target="p09_decision" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e9" value="成功" edge="1" parent="1" source="p09_decision" target="p09_paid" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p09_e10" value="确定失败 / 撤销" edge="1" parent="1" source="p09_decision" target="p09_failed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.75;exitY=1;entryX=0.5;entryY=0;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="305" y="770" />
+              <mxPoint x="710" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p09_e11" value="仍未知：不释放" edge="1" parent="1" source="p09_decision" target="p09_unknown" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=1.6;strokeColor=#536b80;fontColor=#243447;fontFamily=Microsoft YaHei;fontSize=16;labelBackgroundColor=#ffffff;spacing=5;exitX=0.5;exitY=0;entryX=0.5;entryY=0;dashed=1;" data-owner="AnyGrok" data-kind="relationship" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="450" />
+              <mxPoint x="1190" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p09_guard" value="可随时申请 ≠ 即时到账。支付渠道时效、税费、风控和审核以正式规则为准；结果未知时禁止再发新款。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#243447;" vertex="1" parent="1" data-owner="AnyGrok" data-kind="annotation" data-boundary="platform" data-authority="proposed-draft-v0.2" data-source-ref="docs/01-product-and-architecture.md#L291-L322" data-data-class="metadata-only">
+          <mxGeometry x="80" y="1020" width="1720" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

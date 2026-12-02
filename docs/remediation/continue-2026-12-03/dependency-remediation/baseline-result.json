@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "anygrok.dependency-remediation-baseline.v1",
+  "command": "node docs/remediation/continue-2026-12-03/dependency-remediation/baseline-config.mjs",
+  "jobId": "bash-47595552b479483a",
+  "exitCode": 0,
+  "output": {
+    "status": "BASELINE_CONFIG_MERGE_PASS",
+    "node": "v24.21.0",
+    "prisma": "6.19.3",
+    "config": "6.19.3",
+    "deepmerge": "7.1.5"
+  },
+  "limitations": [
+    "Synthetic authored inert config only; no database or seed command execution.",
+    "Earlier uncompleted baseline job did not survive harness rebind; no success claimed for it."
+  ]
+}

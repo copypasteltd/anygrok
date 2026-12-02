@@ -1,0 +1,81 @@
+{
+  "began": "2026-12-02T09:09:52.710Z",
+  "finished": "2026-12-02T09:14:12.964Z",
+  "passed": false,
+  "scope": "Local synthetic unit/transport and static production builds; no browser, real credentials, resources, payments or providers tested",
+  "results": [
+    {
+      "name": "console-noemit",
+      "command": [
+        "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "node_modules/typescript/bin/tsc",
+        "--project",
+        "apps/console/tsconfig.json",
+        "--noEmit",
+        "--pretty",
+        "false"
+      ],
+      "cwd": "D:\\dev\\copypaste\\anygrok\\",
+      "started": "2026-12-02T09:09:52.712Z",
+      "finished": "2026-12-02T09:10:04.702Z",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "name": "site-noemit",
+      "command": [
+        "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "node_modules/typescript/bin/tsc",
+        "--project",
+        "apps/site/tsconfig.json",
+        "--noEmit",
+        "--pretty",
+        "false"
+      ],
+      "cwd": "D:\\dev\\copypaste\\anygrok\\",
+      "started": "2026-12-02T09:10:04.772Z",
+      "finished": "2026-12-02T09:10:06.684Z",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "name": "local-negative-tests",
+      "command": [
+        "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "apps/console/src/frontend.test.ts",
+        "apps/console/src/remediation.test.ts",
+        "apps/console/src/passkeys.test.ts",
+        "apps/console/src/governance-state.test.ts",
+        "apps/site/src/developer-contract.test.ts",
+        "--maxWorkers=1",
+        "--minWorkers=1",
+        "--reporter=json",
+        "--outputFile=docs/remediation/frontend-v05-phase2-tests.json"
+      ],
+      "cwd": "D:\\dev\\copypaste\\anygrok\\",
+      "started": "2026-12-02T09:10:06.687Z",
+      "finished": "2026-12-02T09:10:10.914Z",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "name": "console-production-build",
+      "command": [
+        "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "D:\\dev\\copypaste\\anygrok\\node_modules\\vite\\bin\\vite.js",
+        "build"
+      ],
+      "cwd": "D:\\dev\\copypaste\\anygrok\\apps\\console",
+      "started": "2026-12-02T09:10:10.922Z",
+      "finished": "2026-12-02T09:14:12.958Z",
+      "exitCode": null,
+      "signal": "SIGTERM",
+      "error": "spawnSync C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe ETIMEDOUT"
+    }
+  ]
+}

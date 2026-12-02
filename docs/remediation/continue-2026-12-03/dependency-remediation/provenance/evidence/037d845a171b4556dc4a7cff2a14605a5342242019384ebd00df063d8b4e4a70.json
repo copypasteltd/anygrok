@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:45.710Z",
+  "sourceUrl": "https://registry.npmjs.org/shebang-command/2.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:46 GMT",
+  "responseSha256": "b0181b869517aead3f1d6537e9f5e862895d56d01244806079f7bceac0ade01b",
+  "responseBytes": 2430,
+  "lockIdentity": {
+    "id": "shebang-command@2.0.0",
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "integrity": "sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "dist": {
+      "integrity": "sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==",
+      "tarball": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/kevva/shebang-command.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

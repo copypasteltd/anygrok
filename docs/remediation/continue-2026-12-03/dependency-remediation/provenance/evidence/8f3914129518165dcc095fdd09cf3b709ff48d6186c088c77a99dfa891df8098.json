@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:51.049Z",
+  "sourceUrl": "https://registry.npmjs.org/%40bcoe%2Fv8-coverage/1.0.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:51 GMT",
+  "responseSha256": "a689e00615f7ade93dcd334d72840a4d772fda5d6b6f7dd90591bde675b84040",
+  "responseBytes": 1578,
+  "lockIdentity": {
+    "id": "@bcoe/v8-coverage@1.0.2",
+    "name": "@bcoe/v8-coverage",
+    "version": "1.0.2",
+    "integrity": "sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@bcoe/v8-coverage",
+    "version": "1.0.2",
+    "dist": {
+      "integrity": "sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==",
+      "tarball": "https://registry.npmjs.org/@bcoe/v8-coverage/-/v8-coverage-1.0.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/bcoe/v8-coverage.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:21.414Z",
+  "sourceUrl": "https://registry.npmjs.org/%40types%2Freact/19.3.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:22 GMT",
+  "responseSha256": "fd255226b250022a8b5909526c21fa08f64a21b85dee7f271b5584624de13e7c",
+  "responseBytes": 4681,
+  "lockIdentity": {
+    "id": "@types/react@19.3.3",
+    "name": "@types/react",
+    "version": "19.3.3",
+    "integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@types/react",
+    "version": "19.3.3",
+    "dist": {
+      "integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==",
+      "tarball": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "directory": "types/react"
+    },
+    "deprecated": null
+  }
+}

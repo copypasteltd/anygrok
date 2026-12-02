@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:32.976Z",
+  "sourceUrl": "https://registry.npmjs.org/html-escaper/2.0.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:33 GMT",
+  "responseSha256": "0e101a9ff5a56c8d1b933c57b50442284db08e5b16cdf0a64dfb10ddc698acd1",
+  "responseBytes": 2868,
+  "lockIdentity": {
+    "id": "html-escaper@2.0.2",
+    "name": "html-escaper",
+    "version": "2.0.2",
+    "integrity": "sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "html-escaper",
+    "version": "2.0.2",
+    "dist": {
+      "integrity": "sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==",
+      "tarball": "https://registry.npmjs.org/html-escaper/-/html-escaper-2.0.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/WebReflection/html-escaper.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

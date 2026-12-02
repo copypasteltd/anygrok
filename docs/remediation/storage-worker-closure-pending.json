@@ -1,0 +1,87 @@
+{
+  "phase": "final-worker-source-freeze",
+  "implemented": [
+    {
+      "port": "withOriginalReceiptProposal",
+      "module": "packages/db/src/normalized-proposal-context.ts",
+      "authority": "ALS-only; independent original raw receipt registry + shared trusted receipt replay",
+      "tested": "exact captured IDs/fixed clock + raw metadata substitution rejection"
+    },
+    {
+      "lane": "passive worker observations",
+      "kinds": [
+        "business_health_snapshot",
+        "observability_sources",
+        "worker_readiness"
+      ],
+      "behavior": "skip financial unit only when no enabled:true/stopped/requested_action/policy_id/approval_id; financial gate label spoof rejected"
+    },
+    {
+      "lane": "safe dispatch scheduling",
+      "module": "packages/db/src/normalized-dispatch.ts",
+      "behavior": "existing scheduling-only fields; immutable original intent/connector namespace; cannot mark remote verified/confirmed/succeeded; native_operations minimal scheduling UPDATE columns only",
+      "migration": "202612020011_dispatch_runtime_columns"
+    },
+    {
+      "handler": "payment_claim",
+      "transition": "claimApprovedConnectorDispatch",
+      "authority": "original operation + independently approved connector/financial policy + exact namespace/binding",
+      "caller": "root payment runtime composition"
+    },
+    {
+      "handler": "native_claim",
+      "transition": "claimApprovedNativeDispatch",
+      "authority": "single original queued provision operation + approved integration namespace; no cash truth from scheduling"
+    },
+    {
+      "handler": "supply_claim",
+      "transition": "claimSupplyJob",
+      "authority": "persisted original policy/ownership/plan, deterministic generated IDs"
+    },
+    {
+      "handler": "native_provision",
+      "transition": "applyProvisioningReceipt",
+      "authority": "independent DB native_user_provision receipt; original persisted native-plan password reference; exact intent/namespace/send fence; no caller after-state"
+    },
+    {
+      "handler": "supply_stage",
+      "transition": "applySupplyJobOutcome",
+      "authority": "before.stage_command + independent main/page/enforcement proof registry; exact dispatch/namespace/epoch/target/send fence; outcome facts only from original DB receipt",
+      "caller": "apps/worker native owner confirmed real wrapper wiring"
+    }
+  ],
+  "sourceTests": [
+    {
+      "report": "docs/remediation/storage-worker-proposal-tests.json",
+      "result": "6 passed"
+    },
+    {
+      "report": "docs/remediation/storage-worker-final-tests.json",
+      "result": "9 passed"
+    },
+    {
+      "report": "docs/remediation/storage-native-replay-final-tests.json",
+      "result": "4 passed; actual provisioning/supply source replay and negative fences"
+    }
+  ],
+  "remaining": [
+    {
+      "scope": "unknown/hold/custom resolver scheduling writes",
+      "behavior": "Conservative remaining non-whitelisted transitions may reject/hold if required original proposal/source fields absent; do not infer successful remote effect"
+    },
+    {
+      "scope": "root all-domain compile",
+      "behavior": "new domain pure helper source exports are present; final aggregate typecheck/build refresh is root-owned, not a reason to bypass source guard"
+    },
+    {
+      "scope": "real PostgreSQL",
+      "behavior": "no authorized URL; migrations/role/FK/locks/concurrency integration not executed"
+    }
+  ],
+  "notExternalPass": [
+    "No native or payment resource used",
+    "No real credentials read or saved",
+    "No migrations or database connect executed",
+    "No true backup or restore performed"
+  ]
+}

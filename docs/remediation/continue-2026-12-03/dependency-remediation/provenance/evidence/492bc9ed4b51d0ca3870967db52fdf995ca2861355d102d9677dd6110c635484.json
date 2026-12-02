@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:37.632Z",
+  "sourceUrl": "https://registry.npmjs.org/luxon/3.7.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:38 GMT",
+  "responseSha256": "9a366ce6edd93f5d61a66d455b1b9f6aa9102adf034c5b46800690ee423105c0",
+  "responseBytes": 3183,
+  "lockIdentity": {
+    "id": "luxon@3.7.2",
+    "name": "luxon",
+    "version": "3.7.2",
+    "integrity": "sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "luxon",
+    "version": "3.7.2",
+    "dist": {
+      "integrity": "sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==",
+      "tarball": "https://registry.npmjs.org/luxon/-/luxon-3.7.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/moment/luxon.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

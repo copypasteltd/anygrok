@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:47.059Z",
+  "sourceUrl": "https://registry.npmjs.org/strip-json-comments/3.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:48 GMT",
+  "responseSha256": "ba0030f0d2f4c64e47f94dc6a1213c09b693e2cc118b0abad676fcb079b3b3ca",
+  "responseBytes": 2717,
+  "lockIdentity": {
+    "id": "strip-json-comments@3.1.1",
+    "name": "strip-json-comments",
+    "version": "3.1.1",
+    "integrity": "sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "strip-json-comments",
+    "version": "3.1.1",
+    "dist": {
+      "integrity": "sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==",
+      "tarball": "https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/strip-json-comments.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

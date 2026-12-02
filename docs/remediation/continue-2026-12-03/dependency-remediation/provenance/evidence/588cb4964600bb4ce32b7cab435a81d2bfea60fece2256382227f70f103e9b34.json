@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:54.188Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Fwin32-arm64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:55 GMT",
+  "responseSha256": "fa7236ec2336265c8ccc05a3301d78ecb0f083e83e04f4766821033eafe5301d",
+  "responseBytes": 1788,
+  "lockIdentity": {
+    "id": "@esbuild/win32-arm64@0.28.2",
+    "name": "@esbuild/win32-arm64",
+    "version": "0.28.2",
+    "integrity": "sha512-PIhhEkE9uPBleRBrQEJpUn7MBnibZzbGzYWPmY3x+YoVg/95zbjB4CxPPOQ8l5tYYM4mMaCthF8/1DIfBQQyWQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/win32-arm64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-PIhhEkE9uPBleRBrQEJpUn7MBnibZzbGzYWPmY3x+YoVg/95zbjB4CxPPOQ8l5tYYM4mMaCthF8/1DIfBQQyWQ==",
+      "tarball": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

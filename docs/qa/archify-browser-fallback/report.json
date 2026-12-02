@@ -1,0 +1,51 @@
+{
+  "method": "Independent Edge dump-dom and screenshot; not official Archify browser-check",
+  "officialBrowserCheck": "failed: Windows DevTools pipe startup",
+  "results": [
+    {
+      "name": "architecture",
+      "artifact": "docs/diagrams/archify/architecture-20261202-042029/anygrok-architecture.html",
+      "sha256": "aa0ca9fc93c33be66f44ee485ec37630316fd1873b0d37834164f56e7487b548",
+      "screenshot": null,
+      "dom": "docs\\qa\\archify-browser-fallback\\architecture.dom.html",
+      "domBytes": 0,
+      "svgCount": 0,
+      "scriptFailureText": false,
+      "exitCode": 0,
+      "cleanupTermination": false,
+      "elapsedSeconds": 0.84,
+      "pid": 98964,
+      "sandboxDisabled": false
+    },
+    {
+      "name": "funds",
+      "artifact": "docs/diagrams/archify/funds-20261202-042029/anygrok-funds.html",
+      "sha256": "9daaca337f0bde5e8313ce5f8bb0ca1fa594b5d9692fefd0479a4b707d9de82f",
+      "screenshot": null,
+      "dom": "docs\\qa\\archify-browser-fallback\\funds.dom.html",
+      "domBytes": 0,
+      "svgCount": 0,
+      "scriptFailureText": false,
+      "exitCode": 0,
+      "cleanupTermination": false,
+      "elapsedSeconds": 1.01,
+      "pid": 138632,
+      "sandboxDisabled": false
+    },
+    {
+      "name": "payout",
+      "artifact": "docs/diagrams/archify/payout-20261202-042029/anygrok-payout.html",
+      "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9",
+      "screenshot": null,
+      "dom": "docs\\qa\\archify-browser-fallback\\payout.dom.html",
+      "domBytes": 0,
+      "svgCount": 0,
+      "scriptFailureText": false,
+      "exitCode": 0,
+      "cleanupTermination": false,
+      "elapsedSeconds": 1.99,
+      "pid": 137688,
+      "sandboxDisabled": false
+    }
+  ]
+}

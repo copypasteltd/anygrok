@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:54.928Z",
+  "sourceUrl": "https://registry.npmjs.org/%40eslint%2Fjs/9.39.5",
+  "responseDate": "Wed, 02 Dec 2026 22:52:55 GMT",
+  "responseSha256": "9c2a3d31270ea3a634385a60a7e551c330fc2ad5f8b66579c7a1d8cb0825e5cf",
+  "responseBytes": 1565,
+  "lockIdentity": {
+    "id": "@eslint/js@9.39.5",
+    "name": "@eslint/js",
+    "version": "9.39.5",
+    "integrity": "sha512-QywQuszQh77pIXCsq998c8hbhSTI/azTty1Z6N53dmAudKHhy573j3yvRLsX2BSp8YpLtoCEG8E9DJe+8zUh4A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@eslint/js",
+    "version": "9.39.5",
+    "dist": {
+      "integrity": "sha512-QywQuszQh77pIXCsq998c8hbhSTI/azTty1Z6N53dmAudKHhy573j3yvRLsX2BSp8YpLtoCEG8E9DJe+8zUh4A==",
+      "tarball": "https://registry.npmjs.org/@eslint/js/-/js-9.39.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/eslint.git",
+      "directory": "packages/js"
+    },
+    "deprecated": null
+  }
+}

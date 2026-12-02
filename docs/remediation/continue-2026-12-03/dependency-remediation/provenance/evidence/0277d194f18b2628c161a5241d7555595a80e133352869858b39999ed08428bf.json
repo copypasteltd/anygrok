@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:39.482Z",
+  "sourceUrl": "https://registry.npmjs.org/nypm/0.6.12",
+  "responseDate": "Wed, 02 Dec 2026 22:53:40 GMT",
+  "responseSha256": "8cb859e5fae0d19e5c48a714de356d1224a0d16c7e4fb416f9a747ea7fb123de",
+  "responseBytes": 2057,
+  "lockIdentity": {
+    "id": "nypm@0.6.12",
+    "name": "nypm",
+    "version": "0.6.12",
+    "integrity": "sha512-4AhWntz+ds/P5kz1rN25yGegTPYsO5ffOy+8S0TeuXKZrgjlmgcEBLA1xubzcP/dWX4zYfNybv4TQERlL9Z0LQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "nypm",
+    "version": "0.6.12",
+    "dist": {
+      "integrity": "sha512-4AhWntz+ds/P5kz1rN25yGegTPYsO5ffOy+8S0TeuXKZrgjlmgcEBLA1xubzcP/dWX4zYfNybv4TQERlL9Z0LQ==",
+      "tarball": "https://registry.npmjs.org/nypm/-/nypm-0.6.12.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": null,
+    "deprecated": null
+  }
+}

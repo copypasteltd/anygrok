@@ -1,0 +1,109 @@
+{
+  "format": "anygrok.current-progress.v1",
+  "updatedAt": "2026-12-02T23:31:39.673Z",
+  "latestGoalRound": 4,
+  "latestReport": "docs/releases/verification.md",
+  "goalAchieved": false,
+  "productionRelease": "HOLD",
+  "historical65Status": "docs/remediation/final-status.json",
+  "currentWorkPackages": [
+    {
+      "id": "W-05",
+      "status": "implemented_local_not_target_accepted",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-18",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-22",
+      "status": "implemented_local_not_target_accepted",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-28",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-33",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-39",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-40",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-43",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-44",
+      "status": "implemented_local_not_target_accepted",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    },
+    {
+      "id": "W-55",
+      "status": "partial",
+      "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
+    }
+  ],
+  "releaseArchive": "releases/AnyGrok-source-v0.5.0.zip",
+  "archiveIncludesLatest": false,
+  "next": [
+    {
+      "priority": 1,
+      "work": "Verify latest core/disk regression reports, commit fixed source and bilingual media/docs; publish main/docs/app/admin/plugins and verify remote refs."
+    },
+    {
+      "priority": 2,
+      "work": "Real PG/native/IdP/payment/backup/host acceptance and commercial/legal/privacy/financial approvals; upstream capacity/entitlement and native bonus execution evidence remain external."
+    }
+  ],
+  "verificationState": "SOURCE_PUBLICATION_CHECKS_ACTIVE_TARGET_ACCEPTANCE_NOT_RUN",
+  "priorVerifiedFullRegression": {
+    "passed": 1459,
+    "failed": 0,
+    "skipped": 2,
+    "files": 79,
+    "path": "docs/remediation/goal-round2-final-full-regression.json"
+  },
+  "finalRegression": {
+    "path": "docs/remediation/continue-2026-12-03/full-regression-complete-batch.json",
+    "success": true,
+    "total": 2022,
+    "passed": 2020,
+    "failed": 0,
+    "skipped": 2,
+    "files": 102,
+    "startedAt": "2026-12-02T19:33:35.774Z",
+    "jobId": "bash-a917082ea3374d06"
+  },
+  "activeGoalId": "goal-92d973d5-4820-45d4-a609-317f351bf55c",
+  "latestImplementationBatch": "02+03+publication",
+  "latestRemainingWork": "docs/remediation/continue-2026-12-03/remaining-work-current.json",
+  "publication": {
+    "repository": "git@github.com:copypasteltd/anygrok.git",
+    "branches": [
+      "main",
+      "docs",
+      "app",
+      "admin",
+      "plugins"
+    ],
+    "status": "preparing_commit",
+    "media": "docs/media/manifest.json",
+    "documentation": "README.md",
+    "english": "README.en.md"
+  }
+}

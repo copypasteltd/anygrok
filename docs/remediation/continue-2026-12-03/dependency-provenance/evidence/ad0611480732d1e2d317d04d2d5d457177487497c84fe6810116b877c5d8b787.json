@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:09.256Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Fmerge-json-schemas/0.2.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:10 GMT",
+  "responseSha256": "32c19e9f224abf47335a68fd4d3cabe9a03cd8de6fa39596c938f3b01c73a0f6",
+  "responseBytes": 2627,
+  "lockIdentity": {
+    "id": "@fastify/merge-json-schemas@0.2.2",
+    "name": "@fastify/merge-json-schemas",
+    "version": "0.2.2",
+    "integrity": "sha512-d/gx9sRbUCVgGRGzma46wLcwiY8noTqO2Nmjg/vbTARxHRE5bdh5PIL8s97Lt1X7ScRWRW52eVYxwIoPwIdVUA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/merge-json-schemas",
+    "version": "0.2.2",
+    "dist": {
+      "integrity": "sha512-d/gx9sRbUCVgGRGzma46wLcwiY8noTqO2Nmjg/vbTARxHRE5bdh5PIL8s97Lt1X7ScRWRW52eVYxwIoPwIdVUA==",
+      "tarball": "https://registry.npmjs.org/@fastify/merge-json-schemas/-/merge-json-schemas-0.2.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/merge-json-schemas.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

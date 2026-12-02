@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/test-exclude/8.0.0",
+  "fetchedAt": "2026-12-02T22:23:59.646Z",
+  "responseDate": "Wed, 02 Dec 2026 22:24:00 GMT",
+  "responseSha256": "3b02690f0e38a11679cf97d40e12f41e78ee724c87c331074b3330d173cf4160",
+  "responseBytes": 1689,
+  "record": {
+    "name": "test-exclude",
+    "version": "8.0.0",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/test-exclude/-/test-exclude-8.0.0.tgz",
+      "integrity": "sha512-ZOffsNrXYggvU1mDGHk54I96r26P8SyMjO5slMKSc7+IWmtB/MQKnEC2fP51imB3/pT6YK5cT5E8f+Dd9KdyOQ=="
+    },
+    "dependencies": {
+      "glob": "^13.0.6",
+      "minimatch": "^10.2.2",
+      "@istanbuljs/schema": "^0.1.2"
+    },
+    "peerDependencies": {},
+    "peerDependenciesMeta": {},
+    "optionalDependencies": {},
+    "engines": {
+      "node": "20 || >=22"
+    },
+    "exports": null,
+    "license": "ISC",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

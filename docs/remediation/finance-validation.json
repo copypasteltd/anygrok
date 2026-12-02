@@ -1,0 +1,120 @@
+{
+  "scope": "financial-remediation local synthetic only",
+  "recordedAt": "2026-12-02T16:30:00+08:00",
+  "externalResourcesUsed": false,
+  "dependenciesInstalled": false,
+  "maxWorkers": 1,
+  "minWorkers": 1,
+  "test": {
+    "exitCode": 1,
+    "timedOut": false,
+    "timeoutMs": 120000,
+    "stdout": {
+      "text": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ packages/domain/src/projections-remediation.test.ts (43 tests) 479ms\n   ✓ additional canonical-boundary regressions > snapshot membership survives arbitrary insertions and deletions in between pages  379ms\n ✓ packages/domain/src/financial-remediation.test.ts (38 tests) 282ms\n ✓ packages/domain/src/supply-lifecycle.test.ts (33 tests) 177ms\n ❯ packages/domain/src/evidence-registry.test.ts (5 tests | 1 failed) 18ms\n   ✓ evidence and independent approvals > requires trusted verifier and exact receipt namespace/digest 7ms\n   ✓ evidence and independent approvals > does not allow simulation evidence in real state or as implicit production proof 1ms\n   ✓ evidence and independent approvals > approver cannot self-approve or approve a changed digest 2ms\n   × evidence and independent approvals > does not make operator a finance or audit wildcard 7ms\n     → expected [Function] to throw an error\n   ✓ evidence and independent approvals > allows scoped frozen history and support but not new business 1ms\n\n Test Files  1 failed | 3 passed (4)\n      Tests  1 failed | 118 passed (119)\n   Start at  16:30:07\n   Duration  6.82s (transform 594ms, setup 0ms, collect 3.39s, tests 956ms, environment 1ms, prepare 637ms)\n\n",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "\n⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  packages/domain/src/evidence-registry.test.ts > evidence and independent approvals > does not make operator a finance or audit wildcard\nAssertionError: expected [Function] to throw an error\n\n- Expected: \nnull\n\n+ Received: \nundefined\n\n ❯ packages/domain/src/evidence-registry.test.ts:13:276\n\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯\n\n",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    },
+    "status": "failed",
+    "failure": {
+      "code": "EXIT_CODE",
+      "message": "Command exited with 1.",
+      "effectState": "unknown",
+      "retry": "after-input-change",
+      "nextAction": "Inspect the exit code and output, then correct the command or its inputs before retrying. Prior side effects may remain."
+    },
+    "kind": "foreground",
+    "signal": null,
+    "aborted": false,
+    "resolvedFrom": "D:\\dev\\copypaste\\anygrok",
+    "cwdSource": "workingDirectory"
+  },
+  "typecheck": {
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutMs": 120000,
+    "stdout": {
+      "text": "",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    },
+    "status": "completed",
+    "kind": "foreground",
+    "signal": null,
+    "aborted": false,
+    "resolvedFrom": "D:\\dev\\copypaste\\anygrok",
+    "cwdSource": "workingDirectory"
+  },
+  "reruns": [
+    {
+      "observedAt": "2026-12-02T16:38:00+08:00",
+      "description": "Root corrected explicit demoStaffGrant test fixture. Final added approval-to-send race regressions.",
+      "test": {
+        "exitCode": 1,
+        "timedOut": false,
+        "timeoutMs": 120000,
+        "stdout": {
+          "text": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ packages/domain/src/projections-remediation.test.ts (43 tests) 5950ms\n   ✓ additional canonical-boundary regressions > snapshot membership survives arbitrary insertions and deletions in between pages  5018ms\n ❯ packages/domain/src/financial-remediation.test.ts (41 tests | 1 failed) 4146ms\n   ✓ payout and refund original operation lifecycle > payout review reserves first, unknown and first not_found never release or resend  764ms\n   ✓ payout and refund original operation lifecycle > paid plus same transaction new event and old failed never undo original paid 261ms\n   ✓ payout and refund original operation lifecycle > definitive unpaid requires finality; unsupported or ambiguous failed cannot release  304ms\n   ✓ payout and refund original operation lifecycle > send marker wins cancellation and destination/risk changes revoke unsent dispatch 138ms\n   ✓ payout and refund original operation lifecycle > refund requires original stop/drain and subtract receipts before any cash refund 117ms\n   ✓ payout and refund original operation lifecycle > refund reclaim unknown keeps paid lots reserved, original query only 24ms\n   ✓ payout and refund original operation lifecycle > late settled correction posts signed loss once while freezing original paid statement 77ms\n   ✓ financial invariants across proof changes and late completions > changing a complete revenue attempt set cannot issue another full net share 24ms\n   ✓ financial invariants across proof changes and late completions > partial attribution may complete the same economic earning once, not create a second earning 51ms\n   × financial invariants across proof changes and late completions > mixed paid and bonus allocations never convert bonus into customer-paid supply revenue 499ms\n     → expected '0' to be '4' // Object.is equality\n   ✓ financial invariants across proof changes and late completions > cash refund runs only after same original subtract proof and consumes lot reservation once 94ms\n   ✓ financial invariants across proof changes and late completions > known zero net earning closes without forging a positive journal or native write 41ms\n   ✓ financial invariants across proof changes and late completions > weekly prepare is restart-idempotent and left-closed/right-open at Taipei Monday 25ms\n   ✓ approval-to-send race regressions > changed payout funds snapshot cannot reuse review signature before send 97ms\n   ✓ approval-to-send race regressions > revoked refund approval cannot send native subtract after funds were reserved  582ms\n   ✓ approval-to-send race regressions > a corrected earning cannot exceed the frozen customer net paid basis 48ms\n   ✓ approved money policy and typed receipts (synthetic only) > rejects unapproved altered and expired policy instead of removing demo guard 6ms\n   ✓ approved money policy and typed receipts (synthetic only) > exact quantization preserves raw=amount+remainder across tiny fees 78ms\n   ✓ approved money policy and typed receipts (synthetic only) > separates native unit conversion and fee/tax rounding remainders 5ms\n   ✓ approved money policy and typed receipts (synthetic only) > quote acceptance alone creates neither cash nor credit 6ms\n   ✓ approved money policy and typed receipts (synthetic only) > rejects client money precision and mismatched scale policy 53ms\n   ✓ approved money policy and typed receipts (synthetic only) > manual approval and usage observation cannot create a debit receipt 21ms\n   ✓ approved money policy and typed receipts (synthetic only) > distinct events for the same transaction create exactly one cash lot and credit intent 90ms\n   ✓ approved money policy and typed receipts (synthetic only) > second paid transaction and late receipt preserve unapplied cash without second credit 22ms\n   ✓ approved money policy and typed receipts (synthetic only) > expired quote cash is a controlled liability not silently discarded or credited 10ms\n   ✓ approved money policy and typed receipts (synthetic only) > wrong merchant verified receipt cannot post platform cash or allocate customer value 6ms\n   ✓ approved money policy and typed receipts (synthetic only) > unknown credit never resends and not_found does not activate same lot 23ms\n   ✓ approved money policy and typed receipts (synthetic only) > trusted original credit proof activates only its original lot without another cash journal 98ms\n   ✓ source allocation and actual attempt attribution > posted debit mirrors cash once without changing native execution balance 72ms\n   ✓ source allocation and actual attempt attribution > insufficient lots preserve known debit held, not zero and not negative funds 37ms\n   ✓ source allocation and actual attempt attribution > duplicate economic item changed amount conflicts atomically 26ms\n   ✓ source allocation and actual attempt attribution > paid net and actual weight cap revenue; current owner does not replace historical supplier 48ms\n   ✓ source allocation and actual attempt attribution > weights over one and negative/unknown deductions never overpay 25ms\n   ✓ source allocation and actual attempt attribution > probe and response cache earn zero while unknown related-party evidence remains null 29ms\n   ✓ source allocation and actual attempt attribution > incomplete metering does not hide committed cash but incomplete attempts hold earnings 43ms\n   ✓ source allocation and actual attempt attribution > pre-existing later allocation prevents silent FIFO historical reorder 29ms\n   ✓ frozen settlement manifests and financial release controls > preview never projects released money, and closed supplier digest is stable 44ms\n   ✓ frozen settlement manifests and financial release controls > new earning between preview/review and publish rejects stale manifest without releasing any 50ms\n   ✓ frozen settlement manifests and financial release controls > random wrong-scope expired approvals and requester self review are rejected 61ms\n   ✓ frozen settlement manifests and financial release controls > reserve supports approved partial release and rechecks newly added risk 46ms\n   ✓ frozen settlement manifests and financial release controls > aggregate reconciliation matched is not individual proof; continuation remains partial 26ms\n ✓ packages/domain/src/supply-lifecycle.test.ts (33 tests) 75ms\n ✓ packages/domain/src/evidence-registry.test.ts (5 tests) 9ms\n\n Test Files  1 failed | 3 passed (4)\n      Tests  1 failed | 121 passed (122)\n   Start at  16:39:05\n   Duration  36.97s (transform 8.59s, setup 0ms, collect 20.94s, tests 10.18s, environment 1ms, prepare 1.76s)\n\n",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "\n⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  packages/domain/src/financial-remediation.test.ts > financial invariants across proof changes and late completions > mixed paid and bonus allocations never convert bonus into customer-paid supply revenue\nAssertionError: expected '0' to be '4' // Object.is equality\n\nExpected: \"4\"\nReceived: \"0\"\n\n ❯ packages/domain/src/financial-remediation.test.ts:63:1398\n\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯\n\n",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        },
+        "status": "failed",
+        "failure": {
+          "code": "EXIT_CODE",
+          "message": "Command exited with 1.",
+          "effectState": "unknown",
+          "retry": "after-input-change",
+          "nextAction": "Inspect the exit code and output, then correct the command or its inputs before retrying. Prior side effects may remain."
+        },
+        "kind": "foreground",
+        "signal": null,
+        "aborted": false,
+        "resolvedFrom": "D:\\dev\\copypaste\\anygrok",
+        "cwdSource": "workingDirectory"
+      },
+      "typecheck": {
+        "exitCode": 0,
+        "timedOut": false,
+        "timeoutMs": 120000,
+        "stdout": {
+          "text": "",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        },
+        "status": "completed",
+        "kind": "foreground",
+        "signal": null,
+        "aborted": false,
+        "resolvedFrom": "D:\\dev\\copypaste\\anygrok",
+        "cwdSource": "workingDirectory"
+      }
+    }
+  ]
+}

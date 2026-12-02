@@ -1,0 +1,1167 @@
+{
+  "schemaVersion": "1.0",
+  "reviewer": "review-supply",
+  "date": "2026-12-02",
+  "target": "D:/dev/copypaste/anygrok",
+  "result": "不是100%满足；10FR全部partial。真实供给fail-closed正确但不能算功能已实现。",
+  "assignedIds": [
+    "FR-SUP-001",
+    "FR-SUP-002",
+    "FR-SUP-003",
+    "FR-SUP-004",
+    "FR-SUP-005",
+    "FR-SUP-006",
+    "FR-SUP-007",
+    "FR-SUP-008",
+    "FR-SUP-009",
+    "FR-SUP-010"
+  ],
+  "summary": {
+    "total": 10,
+    "partial": 10,
+    "implemented": 0,
+    "gaps": 30
+  },
+  "method": {
+    "role": "独立需求符合性复核者，非实现作者",
+    "specFirst": "已读01功能161-260、技术04/05/10的native隔离，再沿API→domain→worker→adapter→console核验",
+    "execution": "只读业务源码与现有历史证据；未安装、未运行target测试/build/服务/browser，未联网/读runtime真实secret，未用Docker/WSL。",
+    "workflow": "SDK等价独立复核；不声称官方slash checker/插件脚本执行；当前子代理无再委派额度。"
+  },
+  "sharedEvidence": [
+    {
+      "path": "docs/technical/04-identity-keys-and-authorization.md",
+      "line": 91,
+      "endLine": 104,
+      "summary": "quarantine不可生产调度；official-only迁组需stop/drain/Key回读。"
+    },
+    {
+      "path": "docs/technical/04-identity-keys-and-authorization.md",
+      "line": 128,
+      "endLine": 150,
+      "summary": "ungrouped隔离非原子，credential与停止撤销条件。"
+    },
+    {
+      "path": "docs/technical/05-business-algorithms-and-workers.md",
+      "line": 144,
+      "endLine": 162,
+      "summary": "可信subject、epoch、paid与隐私隔离硬前置。"
+    },
+    {
+      "path": "docs/technical/10-implementation-and-traceability.md",
+      "line": 11,
+      "endLine": 24,
+      "summary": "NG差异不取消FR，不因关闭算PASS。"
+    },
+    {
+      "path": "packages/domain/src/context.ts",
+      "line": 12,
+      "endLine": 24,
+      "summary": "demo拒真实写；本人对象鉴权与仅本地official_only。"
+    },
+    {
+      "path": "apps/api/src/app.ts",
+      "line": 89,
+      "endLine": 112,
+      "summary": "服务入口503，native facade回退domain，c.demo拒供给写。"
+    },
+    {
+      "path": "apps/worker/src/main.ts",
+      "line": 18,
+      "endLine": 29,
+      "summary": "native入口未构造runner/resolver。"
+    }
+  ],
+  "testsHistory": [
+    {
+      "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+      "line": 24,
+      "endLine": 41,
+      "summary": "既有357PASS/1PG SKIP；domain58/adapter46/runner19等文件曾通过；本轮不重跑，不代表真实native。"
+    },
+    {
+      "path": "docs/delivery/validation/verified-regressions.json",
+      "line": 2,
+      "endLine": 15,
+      "summary": "既有命令exitCode0。"
+    },
+    {
+      "path": "docs/delivery/validation/final-api-regression.json",
+      "line": 2,
+      "endLine": 17,
+      "summary": "既有API命令exitCode0，本轮未执行。"
+    }
+  ],
+  "items": [
+    {
+      "id": "FR-SUP-001",
+      "title": "供给申请、资格与协议同意",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 165,
+        "quote": "按要求提供必要资格资料并明确同意版本；创建申请后展示待补充/待审核/可继续授权的服务端状态。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 10,
+          "endLine": 23,
+          "summary": "仅demo，核对DEMO_IDS地区/产品/协议摘要；每次新申请且直接approved_to_authorize，留服务端同意时间。"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "line": 54,
+          "endLine": 66,
+          "summary": "同一幂等key回原结果；不同key未按申请业务唯一键去重。"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 10,
+          "endLine": 10,
+          "summary": "说明/非预勾同意/版本引用存在；真实入口禁用。"
+        },
+        {
+          "path": "packages/domain/src/personal.ts",
+          "line": 52,
+          "endLine": 52,
+          "summary": "本人历史同意分页存在。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 33,
+          "endLine": 35,
+          "summary": "合成申请fixture",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-001-A",
+          "title": "真实申请资格与协议接线未实现",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "native所有供给写拒绝，不能只称等待批准。",
+          "fix": "接获批地区/资格/协议全文版本和资金规则。",
+          "acceptance": "缺同意/不支持地区拒绝，返回真实待补充/待审状态，历史文本可查。"
+        },
+        {
+          "key": "SUP-001-B",
+          "title": "重复申请只同key幂等",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "同用户同产品换key仍新增申请，可进入多个演示授权；未证明真实重复奖励。",
+          "fix": "建立本人/范围/周期唯一申请键并查回进度。",
+          "acceptance": "不同key同业务申请返回原引用且不重复入池。"
+        },
+        {
+          "key": "SUP-001-C",
+          "title": "商业、地区、隐私及协议批准未核验",
+          "priority": "P0",
+          "kind": "external_approval",
+          "impact": "真实池前置不能由demo通过替代。",
+          "fix": "取得有范围/版本/有效期的正式证据。",
+          "acceptance": "许可有效且绑定当前配置，失效关闭入口。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "createSupplyApplication|consent",
+          "path": "packages/domain/src/supply.ts",
+          "result": "实读仅DEMO_IDS及摘要/时间，无正式资格状态机。"
+        }
+      ],
+      "unknowns": [
+        "未读真实许可/runtime配置，缺证据不推定用户绝无许可。"
+      ]
+    },
+    {
+      "id": "FR-SUP-002",
+      "title": "生成独立Grok授权会话与链接",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 175,
+        "quote": "内部 Adapter 请求 Sub2API 生成授权链接；前端展示官方目标域、授权目的、过期/有效状态以及打开/复制授权链接动作。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 24,
+          "endLine": 40,
+          "summary": "仅生成simulation.invalid URL，固定callback；本人一次性会话，完成仅demo-code。"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 248,
+          "endLine": 268,
+          "summary": "有auth-url/exchange底层HTTP原语和origin/redirect保护。"
+        },
+        {
+          "path": "apps/api/src/native-runtime.ts",
+          "line": 10,
+          "endLine": 47,
+          "summary": "policy不含grok/quarantine且client构造未传；不是已接通正式OAuth。"
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "line": 119,
+          "endLine": 122,
+          "summary": "live facade仅balance/keys/consumer usage。"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 11,
+          "endLine": 13,
+          "summary": "demo组件state保存引用；明确不打开真实授权页。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.test.ts",
+          "line": 48,
+          "endLine": 50,
+          "summary": "mock交换和隔离前置",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-002-A",
+          "title": "正式OAuth业务链未接线",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "原语存在不等于用户能真实授权；刷新后原向导引用恢复未接。",
+          "fix": "接正式配置、平台owner/application与native session映射、恢复引用及UI。",
+          "acceptance": "正式本人链接、非法redirect/scope拒绝，刷新恢复原会话，未知不重复建会话。"
+        },
+        {
+          "key": "SUP-002-B",
+          "title": "TTL过期后原申请不能重新授权",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "awaiting超过expires_at后complete拒绝；begin按state检查仍AUTHORIZATION_ALREADY_EXISTS；无过期转态路径。当前demo可达。",
+          "fix": "按权威时间原子expired旧会话，允许新会话并冻结旧code。",
+          "acceptance": "fake clock过期后可新建，旧code不可消费，并发只一新会话。"
+        },
+        {
+          "key": "SUP-002-C",
+          "title": "正式client/scope/redirect资格未验",
+          "priority": "P0",
+          "kind": "external_approval",
+          "impact": "native默认client不能冒充SaaS获准身份。",
+          "fix": "取得正式注册/许可及协议测试。",
+          "acceptance": "批准范围与当前服务配置一致。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "supplyAuthorizations|expired",
+          "path": "packages/domain/src",
+          "result": "仅supply.ts:29/31/35/39和worker:154-159；无时间驱动expired转态。"
+        },
+        {
+          "pattern": "generateGrokAuthUrl|resolver",
+          "path": "apps/api/src; apps/worker/src",
+          "result": "无供给API调用；runner unsupported，main无native装配。"
+        }
+      ],
+      "unknowns": [
+        "正式PKCE/native session共享及过期机制未实测。"
+      ]
+    },
+    {
+      "id": "FR-SUP-003",
+      "title": "授权结果校验、身份去重与绑定",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 185,
+        "quote": "核验实际上游稳定身份和权益；创建本地资源及不可调度内核 account 映射，进入验证/审核。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 36,
+          "endLine": 45,
+          "summary": "demo owner/state/code/callback/TTL校验及单次转exchanging。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 153,
+          "endLine": 164,
+          "summary": "直接合成resource，无native映射。"
+        },
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 148,
+          "endLine": 148,
+          "summary": "未存上游稳定身份或凭证映射。"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 278,
+          "endLine": 323,
+          "summary": "subject/team可选；credentialRef按operation生成；claim仅防同handle重建；account native创建仍schedulable=true。"
+        },
+        {
+          "path": "apps/worker/src/native-runner.ts",
+          "line": 183,
+          "endLine": 209,
+          "summary": "supply_authorize不支持，无生产resolver。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 81,
+          "endLine": 84,
+          "summary": "demo待审和epoch拒绝",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/client.test.ts",
+          "line": 49,
+          "endLine": 53,
+          "summary": "mock同credentialRef并发与unknown保护",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-003-A",
+          "title": "稳定经济身份跨owner去重缺失",
+          "priority": "P0",
+          "kind": "code_missing",
+          "impact": "不同授权产生不同credentialRef时无法识别同subject/team/product；不宣称当前已发生重复真实分润。",
+          "fix": "强制可信稳定主体并唯一约束，异主冲突单独审核。",
+          "acceptance": "A/B同上游身份只一资源，无subject拒绝，不按邮箱认领。"
+        },
+        {
+          "key": "SUP-003-B",
+          "title": "exchange到隔离映射saga未接线",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "无逐阶段建号/停调度/回读/持久映射及未知恢复。",
+          "fix": "实现single-dispatch分阶段意图、短期加密秘密、binding marker查询和能力verifier。",
+          "acceptance": "任意点丢回执不重交换/重建，unknown保持barrier，确认后才待审。"
+        },
+        {
+          "key": "SUP-003-C",
+          "title": "ungrouped/quarantine全路径未实证",
+          "priority": "P0",
+          "kind": "verification_missing",
+          "impact": "config布尔assert不是原生数据面不可达证明。",
+          "fix": "固定版本测试全部model/alias/fallback/缓存/创建窗口。",
+          "acceptance": "延迟BindGroups时生产Key仍选不到ungrouped/quarantine，缺证据不创建。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "upstream_subject|provider_subject|credential_ref|rebind",
+          "path": "packages/domain/src",
+          "result": "未见资源稳定主体唯一映射；state.identities是登录，不是供给资源。"
+        },
+        {
+          "pattern": "grokClaims|createQuarantinedAccount",
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "result": "读296-309只credential handle claim，不是subject去重。"
+        }
+      ],
+      "unknowns": [
+        "真实身份和权益响应未取得；可选sub不能当权威核验完成。"
+      ]
+    },
+    {
+      "id": "FR-SUP-004",
+      "title": "资源列表、生命周期与健康/容量快照",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 195,
+        "quote": "列出资源别名、脱敏身份、审核/授权/调度状态、允许能力、最近使用、授权/探测更新时间及必要原因。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 47,
+          "endLine": 53,
+          "summary": "本人scope和多轴状态；capacity unknown/null但observed_at每次为c.now，无probe。"
+        },
+        {
+          "path": "packages/domain/src/public-fields.ts",
+          "line": 461,
+          "endLine": 480,
+          "summary": "不泄team/token；也没有alias/脱敏身份/lastUsed。"
+        },
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 148,
+          "endLine": 148,
+          "summary": "合成health healthy、paid verified、native_sync observed为固定值。"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 16,
+          "endLine": 21,
+          "summary": "页面分轴，本地状态刷新，不是native观察。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 81,
+          "endLine": 84,
+          "summary": "仅demo资源状态",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-004-A",
+          "title": "实际健康权益容量刷新缺接线",
+          "priority": "P1",
+          "kind": "wiring_missing",
+          "impact": "不能观察429/耗尽/reauth/上游自用变化。",
+          "fix": "接权威观察/状态映射并保留旧值与stale。",
+          "acceptance": "失败不抹历史时间、不自动active，各原因分轴准确。"
+        },
+        {
+          "key": "SUP-004-B",
+          "title": "查询时间冒充容量观测时间且元数据不足",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "没有探测却每次显示当前observed_at；缺必要资源字段。",
+          "fix": "区分as_of/source_observed_at，补必要安全元数据。",
+          "acceptance": "无新观察时间不变，未知source时间null，别名/身份/最近使用可查。"
+        },
+        {
+          "key": "SUP-004-C",
+          "title": "精准剩余与外部自用观察未确证",
+          "priority": "P1",
+          "kind": "native_limitation",
+          "impact": "不可编0/100或恢复时间。",
+          "fix": "保留未知与来源覆盖，无法取得则显式产品差异。",
+          "acceptance": "实际来源/单位/时间可追溯，不承诺未经证实容量。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "capacity|readAccount|health",
+          "path": "packages/domain/src/supply.ts; apps/api/src/native-control.ts; apps/worker/src/main.ts",
+          "result": "仅unknown/合成state，live入口无供给刷新。"
+        }
+      ],
+      "unknowns": [
+        "原生精准剩余/权益字段未实测。"
+      ]
+    },
+    {
+      "id": "FR-SUP-005",
+      "title": "权益审核、明确激活与调度资格",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 205,
+        "quote": "审核实际权益、供给归属、分享规则和额外现金保护；用户确认将其资源用于约定分享范围后，批准开启调度并确认内核生效。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/ops.ts",
+          "line": 11,
+          "endLine": 25,
+          "summary": "仅demo审核；noSelf/epoch检查，approve仅查合成paid状态及new_supply stop。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 174,
+          "endLine": 195,
+          "summary": "模拟批准直接active/enabled，无probe/readback。"
+        },
+        {
+          "path": "packages/domain/src/context.ts",
+          "line": 14,
+          "endLine": 23,
+          "summary": "新supplier仅置本地consumer.official_only。"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 326,
+          "endLine": 343,
+          "summary": "只有schedulable/user allowed-groups单原语，无全Key迁组编排。"
+        },
+        {
+          "path": "apps/worker/src/main.ts",
+          "line": 18,
+          "endLine": 29,
+          "summary": "main只demo tick。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 81,
+          "endLine": 83,
+          "summary": "demo批准后enabled，不是权益证据",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-005-A",
+          "title": "真实probe/审核/激活确认未接线",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "合成paid verified不能证明现金/隐私保护。",
+          "fix": "装配运维来源probe、权益证据、本人确认与market绑定/enable/readback。",
+          "acceptance": "缺证据不激活，probe不作付费贡献，unknown保持pending。"
+        },
+        {
+          "key": "SUP-005-B",
+          "title": "official-only旧Key及关联主体stop/drain迁组缺失",
+          "priority": "P0",
+          "kind": "code_missing",
+          "impact": "本地flag不迁移旧market Key，不处理已识别关联主体；真实pool关闭，未证明可利用自成交。",
+          "fix": "持久barrier→原生停user/Key→drain→旧Key official及权限回读→激活。",
+          "acceptance": "旧market缓存与新Key竞争均拒market；无官方资源保持消费关闭。"
+        },
+        {
+          "key": "SUP-005-C",
+          "title": "商业隐私paid许可未核验",
+          "priority": "P0",
+          "kind": "external_approval",
+          "impact": "许可前置与软件缺口不能混为一个等待批准项。",
+          "fix": "取得有效许可和独立hard-boundary/隐私实证。",
+          "acceptance": "按contract/config版本有效，失效执行层拒调。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "official_only|related|barrier",
+          "path": "packages/domain/src",
+          "result": "仅context:20/state:37本地flag，无供给关联主体迁组工作流。"
+        },
+        {
+          "pattern": "configureUserGroups|setSchedulable",
+          "path": "packages/sub2api-adapter/src/client.ts; apps/worker/src/native-runner.ts",
+          "result": "单原语未装配，没有完整停止/排空/全Key迁移。"
+        }
+      ],
+      "unknowns": [
+        "所有native调度分支生产行为未实测。"
+      ]
+    },
+    {
+      "id": "FR-SUP-006",
+      "title": "分享范围、并发/用量限制与现金保护",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 215,
+        "quote": "后端确认执行层生效，失败时旧规则继续作为已生效值；额外现金默认不允许使用。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 55,
+          "endLine": 91,
+          "summary": "demo策略需paused/blocked/epoch；校验演示profile并发1-10，window UUID直接存。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 214,
+          "endLine": 225,
+          "summary": "合成换policy/new epoch即native_sync observed，无执行层调用。"
+        },
+        {
+          "path": "packages/domain/src/concurrency.ts",
+          "line": 13,
+          "endLine": 26,
+          "summary": "If-Match防旧revision覆盖。"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 27,
+          "endLine": 27,
+          "summary": "明确演示范围，不提供硬预留。"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/types.ts",
+          "line": 232,
+          "endLine": 255,
+          "summary": "无policy/窗口/paid保护命令。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 84,
+          "endLine": 84,
+          "summary": "epoch mismatch；没有限制执行测试",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-006-A",
+          "title": "分享限制无执行层接线",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "保存并发/开关不改变真实调度。",
+          "fix": "只开放有真实执行契约的模型/并发/平台用量限制，pending/effective分开。",
+          "acceptance": "超限新调度拒绝；失败保旧规则；未确认不observed。"
+        },
+        {
+          "key": "SUP-006-B",
+          "title": "窗口批准与策略版本处理不足",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "任意window_policy_version_id被拷贝；changes保留旧policy_version_id后替换policy。",
+          "fix": "不支持则拒非null窗口；变更生成新完整政策快照。",
+          "acceptance": "任意窗口UUID拒绝，新版本可追溯，旧页面412。"
+        },
+        {
+          "key": "SUP-006-C",
+          "title": "paid硬边界与精细自用预留未证",
+          "priority": "P0",
+          "kind": "native_limitation",
+          "impact": "滞后本地quota不能代替上游收费源隔离。",
+          "fix": "证明上游hard boundary，否则不接纳该资源，不承诺硬预留。",
+          "acceptance": "外部自用/并发/耗尽不消耗额外现金，证据不足继续off。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "supply_policy|window_policy_version_id",
+          "path": "packages/domain/src/supply.ts; packages/domain/src/worker.ts",
+          "result": "仅保存与epoch更新。"
+        },
+        {
+          "pattern": "supply_policy|supply_resume",
+          "path": "apps/worker/src/native-runner.ts",
+          "result": "183 unsupported，dispatch无实现。"
+        }
+      ],
+      "unknowns": [
+        "上游paid硬阻断能力是否可合法取得未实测。"
+      ]
+    },
+    {
+      "id": "FR-SUP-007",
+      "title": "暂停分享、恢复与操作进度",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 225,
+        "quote": "平台先阻止新调度、提交内核开关并查询传播结果；确认后显示 paused。用户申请恢复时重新检查授权、权益、资格、限制和风控，成功才 active。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 58,
+          "endLine": 91,
+          "summary": "demo请求状态/epoch/并发操作守卫。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 197,
+          "endLine": 205,
+          "summary": "模拟pause即simulated_drained；resume只查生命周期/risk。"
+        },
+        {
+          "path": "apps/worker/src/native-runner.ts",
+          "line": 259,
+          "endLine": 262,
+          "summary": "pause只有setSchedulable(false)，resume无命令。"
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "line": 149,
+          "endLine": 165,
+          "summary": "native confirmed也保持manual_hold，安全但未完成业务。"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 21,
+          "endLine": 26,
+          "summary": "操作UI/native禁用。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 84,
+          "endLine": 84,
+          "summary": "错误epoch拒绝",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        },
+        {
+          "path": "apps/worker/src/native-runner.test.ts",
+          "line": 38,
+          "endLine": 45,
+          "summary": "合成unknown/confirmed held不自动重发",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-007-A",
+          "title": "真实暂停/恢复传播与drain缺接线",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "不能证实停止新调度和追踪在途。",
+          "fix": "装配executor/resolver，持久barrier、readback、缓存上界和drain。",
+          "acceptance": "超时pending告警，重启查原操作，所有资格重验后恢复。"
+        },
+        {
+          "key": "SUP-007-B",
+          "title": "不同key重复暂停及恢复条件不足",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "已paused换key仍新operation；policy sharing_enabled=false亦可恢复enabled。均为demo范围。",
+          "fix": "按资源目标状态幂等，恢复检查policy/token/paid全部资格轴。",
+          "acceptance": "重复暂停一份业务操作，false策略/reauth/suspended不可恢复。"
+        },
+        {
+          "key": "SUP-007-C",
+          "title": "真实缓存与在途界限未验",
+          "priority": "P0",
+          "kind": "verification_missing",
+          "impact": "mock不能证明实际停止时间。",
+          "fix": "固定native版本故障场景形成传播和保守排空证据。",
+          "acceptance": "批准上限后无新分配，无法证明则maintenance而非假paused。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "supply_pause|supply_resume|simulated_drained_at",
+          "path": "packages/domain/src/worker.ts; apps/worker/src/native-runner.ts; apps/worker/src/main.ts",
+          "result": "只有demo状态与未装配单原语。"
+        }
+      ],
+      "unknowns": [
+        "全attempt缺失时真实排空需保守策略，本轮未验。"
+      ]
+    },
+    {
+      "id": "FR-SUP-008",
+      "title": "撤销、解绑、重新授权与历史归属",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 234,
+        "quote": "先停止新调度、确认缓存/在途规则，再撤销上游授权或安全删除对应凭证；需重授权时重新创建独立会话，重新验证同一资源归属，保留旧周期计量/收益。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 61,
+          "endLine": 87,
+          "summary": "demo撤销请求进入revoking，epoch/terminal守卫。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 207,
+          "endLine": 220,
+          "summary": "模拟直接revoked；新epoch只用于policy，不是重授权。"
+        },
+        {
+          "path": "apps/worker/src/native-runner.ts",
+          "line": 259,
+          "endLine": 262,
+          "summary": "revoke只有setSchedulable(false)，非销毁credential。"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/types.ts",
+          "line": 248,
+          "endLine": 255,
+          "summary": "无供给account删除/credential销毁/上游revoke接口。"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 299,
+          "endLine": 320,
+          "summary": "交换秘密只成功建号时删除，过期仅拒用；353是全量clearSecrets。"
+        },
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 137,
+          "endLine": 141,
+          "summary": "摄取只接受当前epoch/ownership，旧epoch迟到无历史核验入口。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 84,
+          "endLine": 84,
+          "summary": "只错误epoch；无真实销毁/同主体重绑",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-008-A",
+          "title": "停止不等于撤权/凭证销毁",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "当前关闭未假报官方撤销，但缺完整最终状态条件。",
+          "fix": "stop/readback/drain后删凭证/account或正式revoke；未知提示官方撤权和工单。",
+          "acceptance": "最终凭证不可再用；未知仍revoking/barrier，不声称官方已撤销。"
+        },
+        {
+          "key": "SUP-008-B",
+          "title": "同主体重授权和旧epoch迟到缺失",
+          "priority": "P0",
+          "kind": "code_missing",
+          "impact": "新会话仅新合成resource；旧epoch摄取被当前epoch拒绝。",
+          "fix": "稳定主体归并credential版本，immutable区间归属，迟到核验/held。",
+          "acceptance": "不重建历史收益；异身份新审；迟到仍归原受益人。"
+        },
+        {
+          "key": "SUP-008-C",
+          "title": "秘密TTL清理与删除保留语义未验",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "impact": "过期内存秘密无主动清理；native删account对usage影响未知。",
+          "fix": "实现短期秘密清理，验证删除语义并归档必要证据。",
+          "acceptance": "异常/到期秘密清理；撤销不删财务，不承诺私人内容全删除。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "rebind|reauthor|credential_ref|upstream_subject",
+          "path": "packages/domain/src",
+          "result": "无供给归并流程。"
+        },
+        {
+          "pattern": "revoke|delete|clearSecrets",
+          "path": "packages/sub2api-adapter/src/client.ts; apps/worker/src/native-runner.ts",
+          "result": "key revoke/缓存清理存在，supply只有停调度，无credential销毁。"
+        }
+      ],
+      "unknowns": [
+        "正式revoke能力、usage删除语义与保留政策未实测。"
+      ]
+    },
+    {
+      "id": "FR-SUP-009",
+      "title": "本人资源用量、匿名请求记录与争议引用",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 244,
+        "quote": "按资源、时间、模型、贡献/计量状态查询归属范围内记录；区分最终服务、失败尝试和平台探测，不把每次尝试当完整销售额。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 102,
+          "endLine": 104,
+          "summary": "本人resource匿名投影，无买方ID/Prompt/IP，未做时间/模型/状态过滤。"
+        },
+        {
+          "path": "packages/domain/src/public-fields.ts",
+          "line": 482,
+          "endLine": 491,
+          "summary": "匿名DTO白名单不含禁止客户标识。"
+        },
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 127,
+          "endLine": 143,
+          "summary": "event_id+digest去重，source held且不post；仅当前epoch。"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 90,
+          "summary": "service/webhook入口503，无真实摄取身份装配。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 379,
+          "endLine": 384,
+          "summary": "仅demo seed来源观察和待核验收益。"
+        },
+        {
+          "path": "apps/console/src/supply.tsx",
+          "line": 28,
+          "endLine": 28,
+          "summary": "匿名UI，只有资源选择，无时间/模型控件。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 85,
+          "endLine": 86,
+          "summary": "source held不二扣/不伪造应付",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        },
+        {
+          "path": "tests/integration/api.test.ts",
+          "line": 35,
+          "endLine": 35,
+          "summary": "浏览器内部摄取503",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-009-A",
+          "title": "真实供给归因摄取链缺失",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "consumer usage读取不是供给资源贡献流水。",
+          "fix": "装配可信服务/轮询、资源历史epoch、事件去重及probe/cache识别。",
+          "acceptance": "A失败B成功正确归因或held；重复乱序不重复收益；禁止字段原API/导出无泄漏。"
+        },
+        {
+          "key": "SUP-009-B",
+          "title": "过滤与贡献明细信息不足",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "仅resource过滤+分页，缺模型/alias/attempt区分。",
+          "fix": "实现安全时间/模型/状态过滤与匿名争议引用。",
+          "acceptance": "查询范围断言通过，双身份不能反查买方。"
+        },
+        {
+          "key": "SUP-009-C",
+          "title": "完整attempt/扣费证据不可由usage推断",
+          "priority": "P0",
+          "kind": "native_limitation",
+          "impact": "真实净实付/失败消耗覆盖不足，继续held合理但非完整功能。",
+          "fix": "保留NG-004/005差异，获取可信证据或批准缩小承诺。",
+          "acceptance": "不从最终成功account编前次失败，不把probe/cache当盈利。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "listSupplyUsage|ingestGatewayObservation|attempt_coverage",
+          "path": "packages/domain/src/supply.ts",
+          "result": "resource-only投影与held摄取。"
+        },
+        {
+          "pattern": "service|gateway-events",
+          "path": "apps/api/src/app.ts; tests/integration/api.test.ts",
+          "result": "入口统一关闭。"
+        }
+      ],
+      "unknowns": [
+        "匿名引用关联强度/全部导出未专项攻击验证。"
+      ]
+    },
+    {
+      "id": "FR-SUP-010",
+      "title": "收益概览、周结记录与提现进度入口",
+      "verdict": "partial",
+      "fullySatisfied": false,
+      "specEvidence": {
+        "path": "docs/requirements/01-functional-requirements.md",
+        "line": 254,
+        "quote": "分别查看预计、待结算、风险冻结、可提现、提现中及已出款状态；进入本人结算单/调整凭证与提现入口；规则页显示实际适用版本。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "line": 106,
+          "endLine": 125,
+          "summary": "六bucket/本人scope有；固定DEMO_IDS币种、自动释放false。"
+        },
+        {
+          "path": "packages/domain/src/settlement-view.ts",
+          "line": 6,
+          "endLine": 17,
+          "summary": "本人聚合隔离，但未发布也gross填available，held/adjustments固定0。"
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "line": 342,
+          "endLine": 361,
+          "summary": "eligible来源是显式demo seed及simulation_supply_cost，不是真实盈利。"
+        },
+        {
+          "path": "packages/domain/src/commerce.ts",
+          "line": 166,
+          "endLine": 185,
+          "summary": "demo提现从payable_available占款，quote不可重复消费。"
+        },
+        {
+          "path": "apps/console/src/finance.tsx",
+          "line": 53,
+          "endLine": 60,
+          "summary": "六分区/结算/提现UI；未发布available仍标已释放金额。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 85,
+          "endLine": 91,
+          "summary": "合成收益/结算/占款/unknown",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        },
+        {
+          "path": "packages/domain/src/domain.test.ts",
+          "line": 106,
+          "endLine": 109,
+          "summary": "本人结算聚合明细隔离",
+          "execution": "历史日志列该文件通过；本轮未执行",
+          "executionEvidence": {
+            "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+            "line": 24,
+            "endLine": 41
+          },
+          "limitation": "demo/mock/合成断言，不是生产native验收"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "SUP-010-A",
+          "title": "真实盈利来源与资金服务未接线",
+          "priority": "P0",
+          "kind": "wiring_missing",
+          "impact": "可见收益为合成fixture，不是净实付与贡献闭环。",
+          "fix": "接合格贡献/净付/owner规则证据及资金权威投影/provider。",
+          "acceptance": "预计不available，真实来源可追溯，更正独立凭证，unknown原单不重付。"
+        },
+        {
+          "key": "SUP-010-B",
+          "title": "未发布预览误标已释放/未知hold置0",
+          "priority": "P1",
+          "kind": "code_missing",
+          "impact": "eligible进入未发布preview，view.available=gross，UI已释放；提现账本仍守卫，非已证明可提取漏洞。",
+          "fix": "按权威资金位置投影，未知用null，不从gross推出released。",
+          "acceptance": "未发布preview无已释放额，hold未知不置0；已发布与账本一致。"
+        },
+        {
+          "key": "SUP-010-C",
+          "title": "币种分润等待期及渠道资格未核验",
+          "priority": "P0",
+          "kind": "external_approval",
+          "impact": "演示币种不能充正式规则。",
+          "fix": "取得正式资金政策/渠道/KYC批准并开发provider。",
+          "acceptance": "前端规则/报价/延期原因来自权威当前版本。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "seedSimulatedEarning|evidence_pending|eligible",
+          "path": "packages/domain/src/worker.ts",
+          "result": "eligible仅合成seed，source保持待核验。"
+        },
+        {
+          "pattern": "supplierSettlement|available",
+          "path": "packages/domain/src/settlement-view.ts; apps/console/src/finance.tsx",
+          "result": "本人scope正确；未发布available与已释放标注不符。"
+        }
+      ],
+      "unknowns": [
+        "资金20FR+62AC专项由其他复核者覆盖，未重复审全部算法。"
+      ]
+    }
+  ],
+  "notChecked": [
+    "真实OAuth、runtime、许可、secret（按约束不访问）",
+    "固定native生产全model/alias/fallback/ungrouped/缓存/inflight/paid与隐私实测",
+    "真实PG/Redis/队列/灾难恢复部署，仅阅读历史日志",
+    "资金20FR+62AC、payment/KYC全算法与渠道专项（其他分工）",
+    "native vendor源码全量审计",
+    "console视觉/响应式/a11y浏览器验证；长JSX行有工具显示截断，结论限于已读动作和状态路径",
+    "本子代理未执行第二独立反驳，lead可复核所列路径/条件"
+  ],
+  "unknowns": [
+    "无真实证据不判生产通过；缺批准材料不推定法律许可永远不存在。",
+    "当前真实pool关闭降低可达风险，不等于未来启用后所有安全和需求均完成。"
+  ]
+}

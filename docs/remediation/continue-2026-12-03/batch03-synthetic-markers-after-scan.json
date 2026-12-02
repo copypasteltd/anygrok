@@ -1,0 +1,615 @@
+{
+  "ok": false,
+  "filesScanned": 45,
+  "findings": [
+    {
+      "path": "apps/api/src/key-rotation-coordinator.test.ts",
+      "line": 35,
+      "rule": "token_assignment",
+      "digest": "sha256:33eda13d2a43d4496a4f026b0273a40100a77a9bfd44c152a064f892ca479f0a"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.js",
+      "line": 5,
+      "rule": "token_assignment",
+      "digest": "sha256:178e217223168f57e7e66e05f3b428f9bbb1d5f2c43ccb70e271b0b14dc2f54f"
+    }
+  ],
+  "syntheticFindings": [
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 23,
+      "rule": "token_assignment",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 28,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 29,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 30,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 30,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 31,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 32,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/denied-audit-http.test.ts",
+      "line": 13,
+      "rule": "token_assignment",
+      "digest": "sha256:0841784c02ceaa671431b72ac8df77f2da5b084d612860dd93b82e635c5cd561"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 9,
+      "rule": "token_assignment",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 34,
+      "rule": "token_assignment",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 34,
+      "rule": "oauth_parameter",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 34,
+      "rule": "token_assignment",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 30,
+      "rule": "recognized_token",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 34,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 38,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 38,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 41,
+      "rule": "recognized_token",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 53,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 53,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 81,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 147,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 147,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 148,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 148,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-runtime.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92"
+    },
+    {
+      "path": "apps/api/src/native-key-create-runtime.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92"
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.test.ts",
+      "line": 40,
+      "rule": "token_assignment",
+      "digest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5"
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.test.ts",
+      "line": 40,
+      "rule": "token_assignment",
+      "digest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 12,
+      "rule": "recognized_token",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 13,
+      "rule": "token_assignment",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 13,
+      "rule": "recognized_token",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 21,
+      "rule": "recognized_token",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 21,
+      "rule": "recognized_token",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 27,
+      "rule": "recognized_token",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 27,
+      "rule": "recognized_token",
+      "digest": "sha256:bad482678822b3d1b0835f9b415880912bc6aeea792cae9d35d50f971bf41dec"
+    },
+    {
+      "path": "apps/api/src/native-runtime.test.ts",
+      "line": 9,
+      "rule": "oauth_parameter",
+      "digest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54"
+    },
+    {
+      "path": "apps/api/src/native-runtime.test.ts",
+      "line": 11,
+      "rule": "oauth_parameter",
+      "digest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 25,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 25,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 26,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 27,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 28,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/console/src/supply.tsx",
+      "line": 15,
+      "rule": "oauth_parameter",
+      "digest": "sha256:dce5f41a95abd27ca1a87e624ac3a971d4c868f1a3b426e72ccfe4615032b62b"
+    },
+    {
+      "path": "apps/worker/src/fixtures/supply-domain.ts",
+      "line": 67,
+      "rule": "oauth_parameter",
+      "digest": "sha256:50110bff93daa56af0ec205fe84f15d936d94ccb356538bf9c8c518cc421e65a"
+    },
+    {
+      "path": "apps/worker/src/native-evidence.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4"
+    },
+    {
+      "path": "apps/worker/src/native-evidence.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "line": 37,
+      "rule": "recognized_token",
+      "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "line": 43,
+      "rule": "token_assignment",
+      "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "line": 50,
+      "rule": "token_assignment",
+      "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "line": 14,
+      "rule": "recognized_token",
+      "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-journal.test.ts",
+      "line": 12,
+      "rule": "recognized_token",
+      "digest": "sha256:8395ea9598124c740b890dc2cc9315b7324e37f7cf4956f880cc5df7db3db3e3"
+    },
+    {
+      "path": "apps/worker/src/native-key-create-executor.test.ts",
+      "line": 65,
+      "rule": "token_assignment",
+      "digest": "sha256:b698305c9378d1b0a90f5606af0fe17683ad615aeeeaad5ce27fe8d07cdf2154"
+    },
+    {
+      "path": "apps/worker/src/native-key-integration.test.ts",
+      "line": 14,
+      "rule": "token_assignment",
+      "digest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090"
+    },
+    {
+      "path": "apps/worker/src/native-key-integration.test.ts",
+      "line": 16,
+      "rule": "token_assignment",
+      "digest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090"
+    },
+    {
+      "path": "apps/worker/src/native-key-original-executor.test.ts",
+      "line": 73,
+      "rule": "token_assignment",
+      "digest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3"
+    },
+    {
+      "path": "apps/worker/src/native-key-original-executor.test.ts",
+      "line": 85,
+      "rule": "token_assignment",
+      "digest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 33,
+      "rule": "recognized_token",
+      "digest": "sha256:ee976757d9d65f5233a232eb0a41f78d90baefc4e53686d56d513c103962c642"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 39,
+      "rule": "token_assignment",
+      "digest": "sha256:ee976757d9d65f5233a232eb0a41f78d90baefc4e53686d56d513c103962c642"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 46,
+      "rule": "token_assignment",
+      "digest": "sha256:ee976757d9d65f5233a232eb0a41f78d90baefc4e53686d56d513c103962c642"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 84,
+      "rule": "recognized_token",
+      "digest": "sha256:ee976757d9d65f5233a232eb0a41f78d90baefc4e53686d56d513c103962c642"
+    },
+    {
+      "path": "apps/worker/src/native-source-attestor.test.ts",
+      "line": 38,
+      "rule": "authorization",
+      "digest": "sha256:a7abb5a9729259a50596cb27b62f0089fe744c02ace121a179fff7a13d1ff349"
+    },
+    {
+      "path": "apps/worker/src/receipt-recovery-composition.test.ts",
+      "line": 22,
+      "rule": "token_assignment",
+      "digest": "sha256:197bd525525beb141da8701d37e70f9134f6809480f6502897575e822bb4634e"
+    },
+    {
+      "path": "apps/worker/src/supply-isolation-http.test.ts",
+      "line": 14,
+      "rule": "token_assignment",
+      "digest": "sha256:8da0a69411cf367f7f31514aed384c6cf8e701aa3ef58ed3f98911ef7b3a6908"
+    },
+    {
+      "path": "apps/worker/src/worker-telemetry-exporter.test.ts",
+      "line": 28,
+      "rule": "token_assignment",
+      "digest": "sha256:778322f7497304ea4b079ae4b9fbfee4d734f1504aa401c03dbc21490efe0151"
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "line": 12,
+      "rule": "token_assignment",
+      "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "line": 47,
+      "rule": "token_assignment",
+      "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "line": 47,
+      "rule": "token_assignment",
+      "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+    },
+    {
+      "path": "packages/db/src/original-receipt-http.test.ts",
+      "line": 16,
+      "rule": "token_assignment",
+      "digest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428"
+    },
+    {
+      "path": "packages/db/src/original-receipt-http.test.ts",
+      "line": 29,
+      "rule": "authorization",
+      "digest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428"
+    },
+    {
+      "path": "packages/db/tests/audit-mapper.test.ts",
+      "line": 16,
+      "rule": "token_assignment",
+      "digest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee"
+    },
+    {
+      "path": "packages/db/tests/audit-mapper.test.ts",
+      "line": 39,
+      "rule": "token_assignment",
+      "digest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.ts",
+      "line": 6,
+      "rule": "token_assignment",
+      "digest": "sha256:dacf513f3592b1fd3491e4877b1f145f8f16395885ee1f6c8f00ae6d409db4e9"
+    },
+    {
+      "path": "packages/db/tests/native-key-replay.test.ts",
+      "line": 18,
+      "rule": "authorization",
+      "digest": "sha256:a735ece3a2530110292d578482fe1142dbf5b6e27766f20da14899aedb5da37c"
+    },
+    {
+      "path": "packages/db/tests/normalized-mapping.test.ts",
+      "line": 31,
+      "rule": "token_assignment",
+      "digest": "sha256:04032efc742612b61fd2f27a6a96a59f8a36c2c07d2e13f3f515cb5a1d81116c"
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "line": 7,
+      "rule": "token_assignment",
+      "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "line": 10,
+      "rule": "authorization",
+      "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+    },
+    {
+      "path": "packages/db/tests/receipt-registry-http.test.ts",
+      "line": 18,
+      "rule": "token_assignment",
+      "digest": "sha256:c8e78db86d2adc7c06198fba3ad371e4d80a1a630a7277eba0b2b0b0cf11705a"
+    },
+    {
+      "path": "packages/domain/src/audit-service.test.ts",
+      "line": 86,
+      "rule": "token_assignment",
+      "digest": "sha256:1262587834e9fdeadd5439616c3f963e522226362c91f15f8dda2f8bc1362c52"
+    },
+    {
+      "path": "packages/domain/src/domain.test.ts",
+      "line": 45,
+      "rule": "oauth_parameter",
+      "digest": "sha256:9478a6f081100ae8d1aeea06d6bd2d746524e9fce0abdd51aa6d6d8bf426f842"
+    },
+    {
+      "path": "packages/domain/src/incident-service.test.ts",
+      "line": 89,
+      "rule": "token_assignment",
+      "digest": "sha256:013bb6512227cde98616df7509a6a9d3385322d55de78b8a1b7b4e3351d4d8ff"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "line": 66,
+      "rule": "oauth_parameter",
+      "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "line": 124,
+      "rule": "oauth_parameter",
+      "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "line": 136,
+      "rule": "oauth_parameter",
+      "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+    },
+    {
+      "path": "packages/payment-adapters/src/connector.test.ts",
+      "line": 80,
+      "rule": "token_assignment",
+      "digest": "sha256:0af458aceececce3939a5885b8b2933edf21525fa69872b4aef2c650c420d63d"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 7,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 8,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 9,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 9,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "scripts/seed-demo.ts",
+      "line": 131,
+      "rule": "oauth_parameter",
+      "digest": "sha256:ae1e6a908e8c075ed9ae622c7eceb8e254f461beb08b353d8e7a9529509fa767"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 31,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 31,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 135,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 152,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 168,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 195,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    }
+  ],
+  "nonTextFiles": []
+}

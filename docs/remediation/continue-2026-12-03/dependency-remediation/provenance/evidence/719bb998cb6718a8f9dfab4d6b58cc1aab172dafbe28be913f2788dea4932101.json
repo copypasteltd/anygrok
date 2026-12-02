@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:03.793Z",
+  "sourceUrl": "https://registry.npmjs.org/%40radix-ui%2Freact-dismissable-layer/1.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:04 GMT",
+  "responseSha256": "023c542683c153fa73c8a3cf3ca70f9ec520b5a095be8dc99a5ebe6ab42165ee",
+  "responseBytes": 2992,
+  "lockIdentity": {
+    "id": "@radix-ui/react-dismissable-layer@1.2.1",
+    "name": "@radix-ui/react-dismissable-layer",
+    "version": "1.2.1",
+    "integrity": "sha512-KIfDcAsx+oVylFZ4xryVKusJUrLLhTQmfnJW4kwk4Km5myvhHCrj04hnWWUC166+xD4DHdH8tQGylwYX1h6+Pg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@radix-ui/react-dismissable-layer",
+    "version": "1.2.1",
+    "dist": {
+      "integrity": "sha512-KIfDcAsx+oVylFZ4xryVKusJUrLLhTQmfnJW4kwk4Km5myvhHCrj04hnWWUC166+xD4DHdH8tQGylwYX1h6+Pg==",
+      "tarball": "https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.2.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/radix-ui/primitives.git",
+      "directory": "packages/react/dismissable-layer"
+    },
+    "deprecated": null
+  }
+}

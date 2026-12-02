@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:05.143Z",
+  "sourceUrl": "https://registry.npmjs.org/%40radix-ui%2Freact-slot/1.5.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:06 GMT",
+  "responseSha256": "57f7c981a8eea1e73f31cf7c74095d30cb6ef0f7cbf0e7813f310843efa02d36",
+  "responseBytes": 2569,
+  "lockIdentity": {
+    "id": "@radix-ui/react-slot@1.5.0",
+    "name": "@radix-ui/react-slot",
+    "version": "1.5.0",
+    "integrity": "sha512-tyYd9ddPXAysAbdbD9eYxgwpCSv6f3PncqVSNKQFSR5lcJVLz3cb/pANDoYrLiHBpXv7skortyUgGUWsYuPPFQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@radix-ui/react-slot",
+    "version": "1.5.0",
+    "dist": {
+      "integrity": "sha512-tyYd9ddPXAysAbdbD9eYxgwpCSv6f3PncqVSNKQFSR5lcJVLz3cb/pANDoYrLiHBpXv7skortyUgGUWsYuPPFQ==",
+      "tarball": "https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.5.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/radix-ui/primitives.git",
+      "directory": "packages/react/slot"
+    },
+    "deprecated": null
+  }
+}

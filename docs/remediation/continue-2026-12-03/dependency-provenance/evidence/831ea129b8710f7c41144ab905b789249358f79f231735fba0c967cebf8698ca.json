@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:44.717Z",
+  "sourceUrl": "https://registry.npmjs.org/tinyexec/0.3.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:45 GMT",
+  "responseSha256": "c633af70d1f5037e08a6b8a59d12b3e7f248215860407a1beb68d05788c90cfd",
+  "responseBytes": 2238,
+  "lockIdentity": {
+    "id": "tinyexec@0.3.2",
+    "name": "tinyexec",
+    "version": "0.3.2",
+    "integrity": "sha512-KQQR9yN7R5+OSwaK0XQoj22pwHoTlgYqmUscPYoknOoWCWfj/5/ABTMRi69FrKU5ffPVh5QcFikpWJI/P1ocHA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tinyexec",
+    "version": "0.3.2",
+    "dist": {
+      "integrity": "sha512-KQQR9yN7R5+OSwaK0XQoj22pwHoTlgYqmUscPYoknOoWCWfj/5/ABTMRi69FrKU5ffPVh5QcFikpWJI/P1ocHA==",
+      "tarball": "https://registry.npmjs.org/tinyexec/-/tinyexec-0.3.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tinylibs/tinyexec.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

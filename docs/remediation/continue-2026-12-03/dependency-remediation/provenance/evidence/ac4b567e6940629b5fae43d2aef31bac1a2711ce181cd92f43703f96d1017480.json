@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:44.695Z",
+  "sourceUrl": "https://registry.npmjs.org/reflect-metadata/0.2.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:45 GMT",
+  "responseSha256": "ee5195271cb659d5fdd8b5ab329a4b747f75c95a42409f4105f167afa8f18e39",
+  "responseBytes": 2205,
+  "lockIdentity": {
+    "id": "reflect-metadata@0.2.2",
+    "name": "reflect-metadata",
+    "version": "0.2.2",
+    "integrity": "sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "reflect-metadata",
+    "version": "0.2.2",
+    "dist": {
+      "integrity": "sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q==",
+      "tarball": "https://registry.npmjs.org/reflect-metadata/-/reflect-metadata-0.2.2.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rbuckton/reflect-metadata.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

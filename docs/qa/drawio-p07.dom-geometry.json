@@ -1,0 +1,139 @@
+{
+  "page": "p07",
+  "path_segments": [
+    {
+      "d": "M 1190 240 L 1340 315 L 1190 390 L 1040 315 Z",
+      "stroke": "#d6b656",
+      "fill": "#fff2cc",
+      "transform": null
+    },
+    {
+      "d": "M 380 315 L 540.61 315",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 380 315 L 540.61 315",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 548.21 315 L 540.61 317.53 L 540.61 312.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 850 315 L 1030.61 315",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 850 315 L 1030.61 315",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1038.21 315 L 1030.61 317.53 L 1030.61 312.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1340 315 L 1405 315 Q 1415 315 1415 322.5 L 1415 326.25 Q 1415 330 1425 330 L 1480.61 330",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1340 315 L 1405 315 Q 1415 315 1415 322.5 L 1415 326.25 Q 1415 330 1425 330 L 1480.61 330",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1488.21 330 L 1480.61 332.53 L 1480.61 327.47 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1190 390 L 1190 570.61",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1190 390 L 1190 570.61",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1190 578.21 L 1187.47 570.61 L 1192.53 570.61 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 1040 640 L 965 640 Q 955 640 955 645 L 955 647.5 Q 955 650 945 650 L 879.39 650",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1040 640 L 965 640 Q 955 640 955 645 L 955 647.5 Q 955 650 945 650 L 879.39 650",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 871.79 650 L 879.39 647.47 L 879.39 652.53 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 550 650 L 389.39 650",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 550 650 L 389.39 650",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 381.79 650 L 389.39 647.47 L 389.39 652.53 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    },
+    {
+      "d": "M 710 720 L 710 840.61",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 710 720 L 710 840.61",
+      "stroke": "#536b80",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 710 848.21 L 707.47 840.61 L 712.53 840.61 Z",
+      "stroke": "#536b80",
+      "fill": "#536b80",
+      "transform": null
+    }
+  ],
+  "label_anchors": [],
+  "coverage": "actual viewer SVG paths and foreignObject anchors retained; geometric matching to XML reported separately"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:39.497Z",
+  "sourceUrl": "https://registry.npmjs.org/node-releases/2.0.67",
+  "responseDate": "Wed, 02 Dec 2026 22:53:40 GMT",
+  "responseSha256": "c2c6918bd319b636e013ed701f5692820d6700ca0b44bd565bfea2604eb7c295",
+  "responseBytes": 1877,
+  "lockIdentity": {
+    "id": "node-releases@2.0.67",
+    "name": "node-releases",
+    "version": "2.0.67",
+    "integrity": "sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "node-releases",
+    "version": "2.0.67",
+    "dist": {
+      "integrity": "sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==",
+      "tarball": "https://registry.npmjs.org/node-releases/-/node-releases-2.0.67.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/chicoxyzzy/node-releases.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

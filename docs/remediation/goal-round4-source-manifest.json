@@ -1,0 +1,109 @@
+{
+  "format": "anygrok.source-manifest.v1",
+  "generatedAt": "2026-12-02T17:21:18.930Z",
+  "scope": "Actual round3 Key wiring and round4 dispatch repair; does not certify deployed behavior.",
+  "files": [
+    {
+      "path": "apps/api/src/app.ts",
+      "bytes": 22050,
+      "sha256": "e5031d54083f5172a9acf5e980d129c4b5b0e69d17c3bf31a13af6031095f17d"
+    },
+    {
+      "path": "apps/api/src/native-control.ts",
+      "bytes": 67654,
+      "sha256": "2173bde0b00512f193896a437f1d4ccb539ea6aadfe70fcf277ed27c73b03278"
+    },
+    {
+      "path": "apps/api/src/native-runtime.ts",
+      "bytes": 11636,
+      "sha256": "898c5a87656740a15f606654489beb879a3ad5dd2151ca5771f57fd3e7821ec7"
+    },
+    {
+      "path": "apps/api/src/action-capabilities.ts",
+      "bytes": 3787,
+      "sha256": "a46fe60d37b2e5bcb2d697cbc0ef6cca305d8ffafcf44ddca5a71b48a01fea76"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.ts",
+      "bytes": 13294,
+      "sha256": "46fff5f37549c3a553341fc0e84bb0ce93849c412ec3e9cc7b629d093b040603"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "bytes": 30892,
+      "sha256": "b00ec34e1511885723dfa6da7aeada18ce78ee3eed9c6da9a7c2f3c7ec6f8819"
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.ts",
+      "bytes": 16705,
+      "sha256": "8ac2f78139feebdd8035baf08122916a716656fec28033016ddf6912e411c5eb"
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.test.ts",
+      "bytes": 30998,
+      "sha256": "27450437362f9fbcad326f0a24467e39718df8ecbbf85cfe840249936a70d1ba"
+    },
+    {
+      "path": "apps/worker/src/native-source-attestor.ts",
+      "bytes": 17844,
+      "sha256": "de9b48f06d79ff5305a4883ebff3984b8f908c732c02cf77c00206739cdc99eb"
+    },
+    {
+      "path": "apps/worker/src/native-source-attestor-main.ts",
+      "bytes": 9711,
+      "sha256": "33bddc59a89881a7c58af44d2be05fd7481aec58d9cc8a4432b9bb4b2c7d5350"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "bytes": 28752,
+      "sha256": "a66deaccc759e4fa2f9354612c4b300e1a9597043fe42267c5b3d0f5adf06eeb"
+    },
+    {
+      "path": "packages/domain/src/native-key-transitions.ts",
+      "bytes": 41916,
+      "sha256": "4c2781716f33ae73141183fd4efbc279d0cc5ecb2eb84f178ee30549f89d649b"
+    },
+    {
+      "path": "packages/db/src/native-key-policy-config.ts",
+      "bytes": 9196,
+      "sha256": "d5128f71eaa5080b1c38aed75289582ae2fb271aaae722c9d2e36ebe22acc8db"
+    },
+    {
+      "path": "packages/db/tests/native-key-policy-config.test.ts",
+      "bytes": 26627,
+      "sha256": "b2451f4808cc13bdae5d1a320e717ac78c5aecac2090d1a37ac5192638d3d2ee"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-normalized-fixture.ts",
+      "bytes": 15679,
+      "sha256": "ced3048dff4d80add3dbca9679e16670e3cfc67f49b7d33a3e0f32c4f61eebac"
+    },
+    {
+      "path": "packages/db/src/index.ts",
+      "bytes": 2455,
+      "sha256": "b23738eeb4cf6bda3b03b3d30aba9b08ab703b86c7d33f92b46b6661630c64f2"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/http.ts",
+      "bytes": 12744,
+      "sha256": "2613d7266e4e3fbd9acd3e2ae3aeae14acbb62a7ead8c80c2c9af74253828bc9"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/dispatch-cancellation.test.ts",
+      "bytes": 4609,
+      "sha256": "5954db09ef87ae2d4ad577eee162d735c40579e0b70e0b629ca69b6f639c437a"
+    },
+    {
+      "path": "scripts/normalized-verifier.mjs",
+      "bytes": 9667,
+      "sha256": "42ff8ae285a047f3771bd284ebf6ece2a075af2425388d727517cd80a989a9cc"
+    }
+  ],
+  "historicalArchive": {
+    "path": "releases/AnyGrok-source-v0.5.0.zip",
+    "bytes": 16893279,
+    "sha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+    "containsCurrentWorkingTreeChanges": false
+  },
+  "verificationSnapshot": "Final source, including optional synthetic HTTP diagnostic timings; no business changes after repair."
+}

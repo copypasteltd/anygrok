@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.167Z",
+  "sourceUrl": "https://registry.npmjs.org/lightningcss-darwin-x64/1.33.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "6cf2078a08e590ebf4f89c0c69e76fbd6fe97092fe690fe63df121a135dfb0e3",
+  "responseBytes": 1634,
+  "lockIdentity": {
+    "id": "lightningcss-darwin-x64@1.33.0",
+    "name": "lightningcss-darwin-x64",
+    "version": "1.33.0",
+    "integrity": "sha512-Z5UPAxzrjlWNNyGy6i65cJzzvgJ5D3T6wMvs+gWpY9d7qRhANrxqAp6LhxIgZhWEw18RfJTGcRxjuLIBr+m8XQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lightningcss-darwin-x64",
+    "version": "1.33.0",
+    "dist": {
+      "integrity": "sha512-Z5UPAxzrjlWNNyGy6i65cJzzvgJ5D3T6wMvs+gWpY9d7qRhANrxqAp6LhxIgZhWEw18RfJTGcRxjuLIBr+m8XQ==",
+      "tarball": "https://registry.npmjs.org/lightningcss-darwin-x64/-/lightningcss-darwin-x64-1.33.0.tgz"
+    },
+    "license": "MPL-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/parcel-bundler/lightningcss.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

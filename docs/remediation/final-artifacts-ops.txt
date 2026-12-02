@@ -1,0 +1,44 @@
+vite v7.3.8 building client environment for ops...
+transforming...
+✓ 2004 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-ops/index.html                              0.95 kB │ gzip:  0.52 kB
+dist-ops/assets/index-DeEI87Td.css              29.96 kB │ gzip:  7.31 kB
+dist-ops/assets/plus-D06Or5qE.js                 0.16 kB │ gzip:  0.15 kB
+dist-ops/assets/arrow-right-OvrhFRzF.js          0.18 kB │ gzip:  0.17 kB
+dist-ops/assets/passkeys-DIT-Ke5q.js             1.97 kB │ gzip:  0.90 kB
+dist-ops/assets/query-state-DtQRvlp_.js          2.25 kB │ gzip:  1.03 kB
+dist-ops/assets/governance-state-CAKkjKYT.js     4.31 kB │ gzip:  1.95 kB
+dist-ops/assets/query-ui-BH18J9NM.js             6.31 kB │ gzip:  3.16 kB
+dist-ops/assets/ops-identity-C9HcpRDa.js         7.44 kB │ gzip:  3.17 kB
+dist-ops/assets/passkey-browser-xMvotxKb.js      8.87 kB │ gzip:  2.91 kB
+dist-ops/assets/governance-Bn0XkO3I.js           9.86 kB │ gzip:  3.87 kB
+dist-ops/assets/supply-OfpE-3CF.js              20.36 kB │ gzip:  7.44 kB
+dist-ops/assets/finance-B5M67pJl.js             21.91 kB │ gzip:  7.54 kB
+dist-ops/assets/consumer-BZznw6NB.js            22.75 kB │ gzip:  8.48 kB
+dist-ops/assets/ops-BXrbg1eI.js                 23.71 kB │ gzip:  8.13 kB
+dist-ops/assets/settings-CNGGPZPh.js            28.73 kB │ gzip:  9.66 kB
+dist-ops/assets/query-runtime-DWZGckC6.js       34.01 kB │ gzip: 10.27 kB
+dist-ops/assets/forms-TE-ZL0rD.js               39.16 kB │ gzip: 14.11 kB
+dist-ops/assets/accessible-dialog-x8TnFAKg.js   39.95 kB │ gzip: 13.54 kB
+dist-ops/assets/router-DwQgA4eO.js              40.01 kB │ gzip: 14.51 kB
+dist-ops/assets/index-CRk8-rOO.js               53.96 kB │ gzip: 18.89 kB
+dist-ops/assets/schema-runtime-Dru1WDvc.js      96.16 kB │ gzip: 27.39 kB
+dist-ops/assets/react-dom-fAgXxJ0N.js          221.30 kB │ gzip: 68.85 kB
+dist-ops/assets/wire-contracts-Zd_ySBjV.js     279.99 kB │ gzip: 37.79 kB
+✓ built in 4.66s
+
+STDERR
+../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.

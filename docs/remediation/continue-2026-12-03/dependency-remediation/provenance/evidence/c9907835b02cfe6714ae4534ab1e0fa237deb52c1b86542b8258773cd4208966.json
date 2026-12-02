@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:32.162Z",
+  "sourceUrl": "https://registry.npmjs.org/fsevents/2.3.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:33 GMT",
+  "responseSha256": "b9f892b7d399e73de65849e3647094e648ff91c0a03e4460ac0fdcd335df2704",
+  "responseBytes": 1959,
+  "lockIdentity": {
+    "id": "fsevents@2.3.3",
+    "name": "fsevents",
+    "version": "2.3.3",
+    "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fsevents",
+    "version": "2.3.3",
+    "dist": {
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+      "tarball": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fsevents/fsevents.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

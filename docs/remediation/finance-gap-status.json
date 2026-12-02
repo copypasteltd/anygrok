@@ -1,0 +1,44 @@
+{
+  "scope": "W-26,W-27,W-39..W-49",
+  "stage": "phase2-source-and-local-synthetic",
+  "closedSourceDefects": [
+    "GAP-057",
+    "GAP-225",
+    "GAP-072",
+    "GAP-055"
+  ],
+  "fullyVerifiedExternalGaps": [],
+  "localFinanceTests": {
+    "passed": 59,
+    "failed": 0,
+    "command": "node node_modules/vitest/vitest.mjs run packages/domain/src/financial-remediation.test.ts --maxWorkers=1 --minWorkers=1"
+  },
+  "jointRegression": {
+    "passed": 155,
+    "failed": 0,
+    "exitCode": 0,
+    "rootNotified": true
+  },
+  "externalStatus": "NOT_TESTED_NO_AUTHORIZATION",
+  "remainingSourceWork": [
+    "storage-owned normalized mapper alignment and restricted journal source validation integration; no real PostgreSQL acceptance executed"
+  ],
+  "stateCollectionsAddedBy": "lead",
+  "stateCollections": [
+    "financialPolicies",
+    "logicalRequests",
+    "attempts",
+    "billingItems",
+    "roundingAccruals",
+    "roundingReleases",
+    "allocationProposals",
+    "cashReturns"
+  ],
+  "backgroundJobs": [],
+  "sourceImplementedAwaitingExternal": [
+    "GAP-070",
+    "GAP-067"
+  ],
+  "phase2Report": "docs/remediation/finance-phase2.md",
+  "finalEvidence": "docs/remediation/finance-phase2-final-validation.json"
+}

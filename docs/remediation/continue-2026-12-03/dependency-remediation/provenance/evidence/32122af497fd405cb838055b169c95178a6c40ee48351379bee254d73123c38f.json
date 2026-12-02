@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:44.694Z",
+  "sourceUrl": "https://registry.npmjs.org/resolve-from/4.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:45 GMT",
+  "responseSha256": "b3a3ad08059f40d60898afeaf7364fc8404ab7cfdf18f131b711873829c256a7",
+  "responseBytes": 1498,
+  "lockIdentity": {
+    "id": "resolve-from@4.0.0",
+    "name": "resolve-from",
+    "version": "4.0.0",
+    "integrity": "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "resolve-from",
+    "version": "4.0.0",
+    "dist": {
+      "integrity": "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g==",
+      "tarball": "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/resolve-from.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

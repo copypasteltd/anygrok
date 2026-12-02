@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:32.944Z",
+  "sourceUrl": "https://registry.npmjs.org/is-fullwidth-code-point/3.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:33 GMT",
+  "responseSha256": "4167ab79be4acd5ab043a81e252fb8b6df3a9dafdc31ca5bbd98f3c0ee898fa2",
+  "responseBytes": 2639,
+  "lockIdentity": {
+    "id": "is-fullwidth-code-point@3.0.0",
+    "name": "is-fullwidth-code-point",
+    "version": "3.0.0",
+    "integrity": "sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "is-fullwidth-code-point",
+    "version": "3.0.0",
+    "dist": {
+      "integrity": "sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg==",
+      "tarball": "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/is-fullwidth-code-point.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

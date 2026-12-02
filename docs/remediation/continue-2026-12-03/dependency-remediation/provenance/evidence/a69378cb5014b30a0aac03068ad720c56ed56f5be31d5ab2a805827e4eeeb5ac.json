@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:26.959Z",
+  "sourceUrl": "https://registry.npmjs.org/empathic/2.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:27 GMT",
+  "responseSha256": "52f0267c48f85124bd42cdcf6255ec05ed92bafacdeeb40443554d0e23341963",
+  "responseBytes": 2075,
+  "lockIdentity": {
+    "id": "empathic@2.0.0",
+    "name": "empathic",
+    "version": "2.0.0",
+    "integrity": "sha512-i6UzDscO/XfAcNYD75CfICkmfLedpyPDdozrLMmQc5ORaQcdMoc21OnlEylMIqI7U8eniKrPMxxtj8k0vhmJhA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "empathic",
+    "version": "2.0.0",
+    "dist": {
+      "integrity": "sha512-i6UzDscO/XfAcNYD75CfICkmfLedpyPDdozrLMmQc5ORaQcdMoc21OnlEylMIqI7U8eniKrPMxxtj8k0vhmJhA==",
+      "tarball": "https://registry.npmjs.org/empathic/-/empathic-2.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/lukeed/empathic.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

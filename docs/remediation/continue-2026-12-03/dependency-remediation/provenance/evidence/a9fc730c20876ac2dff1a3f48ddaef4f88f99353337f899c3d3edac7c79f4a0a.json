@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:45.271Z",
+  "sourceUrl": "https://registry.npmjs.org/safe-stable-stringify/2.5.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:46 GMT",
+  "responseSha256": "2d33c27633ddea72add67319bfe06731e007a5e5eeb94a59e48f341cce617cd4",
+  "responseBytes": 2336,
+  "lockIdentity": {
+    "id": "safe-stable-stringify@2.5.0",
+    "name": "safe-stable-stringify",
+    "version": "2.5.0",
+    "integrity": "sha512-b3rppTKm9T+PsVCBEOUR46GWI7fdOs00VKZ1+9c1EWDaDMvjQc6tUwuFyIprgGgTcWoVHSKrU8H31ZHA2e0RHA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "safe-stable-stringify",
+    "version": "2.5.0",
+    "dist": {
+      "integrity": "sha512-b3rppTKm9T+PsVCBEOUR46GWI7fdOs00VKZ1+9c1EWDaDMvjQc6tUwuFyIprgGgTcWoVHSKrU8H31ZHA2e0RHA==",
+      "tarball": "https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/BridgeAR/safe-stable-stringify.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "scope": "final-credit-and-key-release-guard",
+  "tests": {
+    "files": 4,
+    "total": 92,
+    "passed": 92,
+    "failed": 0,
+    "exitCode": 0,
+    "maxWorkers": 1,
+    "minWorkers": 1,
+    "report": "docs/remediation/native-final-credit-tests.json"
+  },
+  "typecheck": {
+    "nativeKey": 0,
+    "nativeSupply": 0,
+    "noEmit": true
+  },
+  "creditProposalKinds": [
+    "financial_claim",
+    "financial_unknown",
+    "native_credit_receipt"
+  ],
+  "actualInjectedHTTP": true,
+  "creditDispatchesBeforeAndAfterReceipt": 1,
+  "balanceBusinessTransactions": 0,
+  "productionKeyWrites": false,
+  "keyReleaseReason": "NATIVE_KEY_REPLAY_UNAVAILABLE",
+  "sourceIntegrationOpen": [
+    "capability-specific pure native Key claim/apply replay",
+    "independent verified Key source proof persistence in production PG path"
+  ],
+  "realPostgres": false,
+  "realNative": false,
+  "realPayment": false,
+  "credentials": false,
+  "install": false,
+  "docker": false,
+  "wsl": false
+}

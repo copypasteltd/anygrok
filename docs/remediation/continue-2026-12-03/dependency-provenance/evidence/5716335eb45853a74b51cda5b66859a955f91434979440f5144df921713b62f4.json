@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:40.497Z",
+  "sourceUrl": "https://registry.npmjs.org/react-hook-form/7.92.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:41 GMT",
+  "responseSha256": "a5c818797bca7a0588201e4e527181d8b94c89b21ae569dd07676ab3f53c944f",
+  "responseBytes": 4927,
+  "lockIdentity": {
+    "id": "react-hook-form@7.92.0",
+    "name": "react-hook-form",
+    "version": "7.92.0",
+    "integrity": "sha512-O5ILyY5fYHN7N13Pfxpe55KboyNFsJdM03BHpshQkClJd8raugiAUGY7VjifITrfhVxyx81ko25azXCoayhf1w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "react-hook-form",
+    "version": "7.92.0",
+    "dist": {
+      "integrity": "sha512-O5ILyY5fYHN7N13Pfxpe55KboyNFsJdM03BHpshQkClJd8raugiAUGY7VjifITrfhVxyx81ko25azXCoayhf1w==",
+      "tarball": "https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.92.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/react-hook-form/react-hook-form.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

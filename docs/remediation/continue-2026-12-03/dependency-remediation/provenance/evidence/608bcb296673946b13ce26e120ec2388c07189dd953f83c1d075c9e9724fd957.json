@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:46.478Z",
+  "sourceUrl": "https://registry.npmjs.org/source-map-js/1.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:47 GMT",
+  "responseSha256": "155dfe61bd547dc0bdc8755c285a47aa8601c2690ebfbb4456e77a2fa54cdb5e",
+  "responseBytes": 4539,
+  "lockIdentity": {
+    "id": "source-map-js@1.3.0",
+    "name": "source-map-js",
+    "version": "1.3.0",
+    "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "source-map-js",
+    "version": "1.3.0",
+    "dist": {
+      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+      "tarball": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz"
+    },
+    "license": "BSD-3-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/7rulnik/source-map-js.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

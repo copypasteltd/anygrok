@@ -1,0 +1,30 @@
+
+ RUN  v3.2.7 D:/dev/copypaste/anygrok
+
+ ✓ tests/integration/api.test.ts > contract driven API security > returns public health and explicit simulation context 114ms
+ ✓ tests/integration/api.test.ts > contract driven API security > requires session for private balance 20ms
+ ✓ tests/integration/api.test.ts > contract driven API security > rejects login without CSRF or unapproved Origin 13ms
+ ✓ tests/integration/api.test.ts > contract driven API security > authenticates opaque cookie without exposing native credentials 17ms
+ ✓ tests/integration/api.test.ts > contract driven API security > does not let browser choose ops audience on app origin 10ms
+ ✓ tests/integration/api.test.ts > contract driven API security > requires independent ops origin and ops cookie 17ms
+ ✓ tests/integration/api.test.ts > contract driven API security > blocks app-origin reads using an existing ops cookie 8ms
+ ✓ tests/integration/api.test.ts > contract driven API security > rejects a CSRF token from another user 10ms
+ ✓ tests/integration/api.test.ts > contract driven API security > does not expose kernel management routes 8ms
+ ✓ tests/integration/api.test.ts > contract driven API security > fails closed for unconfigured X OAuth 15ms
+ ✓ tests/integration/api.test.ts > contract driven API security > fails closed for raw payment webhooks without configured provider 6ms
+ ✓ tests/integration/api.test.ts > contract driven API security > fails closed for internal observation ingestion from a browser 8ms
+ ✓ tests/integration/api.test.ts > contract driven API security > supports authenticated logout and rejects old cookie afterwards 9ms
+ ✓ tests/integration/api.test.ts > contract driven API security > rejects unknown body properties before side effects 10ms
+ ✓ tests/integration/api.test.ts > contract driven API security > catalog has service-supplied demo configuration ids 7ms
+ ✓ tests/integration/api.test.ts > contract driven API security > records no secret in audit or normal operation listing 9ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects initial enrollment without explicit independent approval 5ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects consumed or revoked approval before reserving a ceremony 2ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > allows only one concurrent reservation for the same approval 3ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects self-approval and wrong subject 1ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects authentication challenge with no enrolled authenticator 1ms
+
+ Test Files  2 passed (2)
+      Tests  21 passed (21)
+   Start at  13:26:39
+   Duration  3.27s (transform 499ms, setup 0ms, collect 2.35s, tests 295ms, environment 0ms, prepare 150ms)
+

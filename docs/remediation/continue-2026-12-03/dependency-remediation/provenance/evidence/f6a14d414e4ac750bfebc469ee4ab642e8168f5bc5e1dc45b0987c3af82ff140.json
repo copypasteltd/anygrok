@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:36.448Z",
+  "sourceUrl": "https://registry.npmjs.org/lightningcss-linux-arm64-gnu/1.33.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:37 GMT",
+  "responseSha256": "f3fd14f4a9e8f41c632aa2b4a5ae2cf408cdda0cf9c8172884005c9c2b2e31ca",
+  "responseBytes": 1682,
+  "lockIdentity": {
+    "id": "lightningcss-linux-arm64-gnu@1.33.0",
+    "name": "lightningcss-linux-arm64-gnu",
+    "version": "1.33.0",
+    "integrity": "sha512-j2v/itmy4HlNxlc6voKXYgBqNi0Ng2LShg4z7GufpEgs05P+2suBVyi9I6YHq5uoVFx9ETin3eCEhLVyXGQnKg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lightningcss-linux-arm64-gnu",
+    "version": "1.33.0",
+    "dist": {
+      "integrity": "sha512-j2v/itmy4HlNxlc6voKXYgBqNi0Ng2LShg4z7GufpEgs05P+2suBVyi9I6YHq5uoVFx9ETin3eCEhLVyXGQnKg==",
+      "tarball": "https://registry.npmjs.org/lightningcss-linux-arm64-gnu/-/lightningcss-linux-arm64-gnu-1.33.0.tgz"
+    },
+    "license": "MPL-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/parcel-bundler/lightningcss.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

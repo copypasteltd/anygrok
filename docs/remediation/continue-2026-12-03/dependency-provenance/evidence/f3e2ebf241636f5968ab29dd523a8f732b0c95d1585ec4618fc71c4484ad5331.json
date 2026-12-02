@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:47.045Z",
+  "sourceUrl": "https://registry.npmjs.org/yallist/3.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:47 GMT",
+  "responseSha256": "08770f6296f9c6dcbfb4e9833720337927dd022688b46a395b03800429cd8c1f",
+  "responseBytes": 2371,
+  "lockIdentity": {
+    "id": "yallist@3.1.1",
+    "name": "yallist",
+    "version": "3.1.1",
+    "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "yallist",
+    "version": "3.1.1",
+    "dist": {
+      "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==",
+      "tarball": "https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/isaacs/yallist.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

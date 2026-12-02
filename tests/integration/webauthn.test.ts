@@ -1,0 +1,17 @@
+import { describe, it, expect } from 'vitest';
+import { createStore } from '@anygrok/db';
+import { WebAuthnService } from '../../apps/api/src/webauthn-service.js';
+import { IdentityService } from '../../apps/api/src/identity-service.js';
+import { identityFixtureState, receipt, signedStepUp, clock } from '../../apps/api/src/auth-lifecycle.test-fixtures.js';
+async function fixture() {
+    const f = identityFixtureState(); const store = await createStore({ driver: 'memory', seed: f.state, demo: true }); const service = new WebAuthnService(store, f.config, () => clock), identity = new IdentityService(store, f.config, () => clock);
+    const approve = async () => { const request = await identity.requestAuthenticatorBootstrap(f.actor,{reason_code:'first_factor'}); const evidence = await store.transaction(s=>receipt(s,'identity_bootstrap',f.actor.userId,String(request.target_digest))); const body={decision:'approve' as const,expected_digest:request.target_digest,reason_code:'fixture_approval',evidence_refs:[evidence.evidence_id]};const grant=await signedStepUp(store,f.config,f.ops,'reviewAuthenticatorBootstrap',String(request.bootstrap_request_id),body);await identity.reviewAuthenticatorBootstrap(f.ops,String(request.bootstrap_request_id),body,grant); return String(request.bootstrap_request_id); };
+    return {...f,store,service,approve};
+}
+describe('WebAuthn bootstrap isolation', () => {
+    it('rejects initial enrollment without explicit independent approval', async () => { const f=await fixture(); await expect(f.service.beginEnrollment(f.actor,{device_label:'test'})).rejects.toThrow('BOOTSTRAP_APPROVAL_REQUIRED'); await f.store.close(); });
+    it('rejects consumed or revoked approval before reserving a ceremony', async () => { const f=await fixture(); const id=await f.approve(); await f.store.transaction(s=>{s.gates[id]!.consumed_at=clock;}); await expect(f.service.beginEnrollment(f.actor,{device_label:'test',bootstrap_approval_id:id})).rejects.toThrow('BOOTSTRAP_APPROVAL_REQUIRED'); expect(Object.values((await f.store.read()).authCeremonies).filter(c=>c.kind==='registration'&&c.user_id===f.actor.userId)).toHaveLength(0); await f.store.close(); });
+    it('allows only one concurrent reservation for the same independently approved policy-bound request', async () => { const f=await fixture(); const id=await f.approve(); const out=await Promise.allSettled([f.service.beginEnrollment(f.actor,{device_label:'one',bootstrap_approval_id:id}),f.service.beginEnrollment(f.actor,{device_label:'two',bootstrap_approval_id:id})]); expect(out.filter(r=>r.status==='fulfilled')).toHaveLength(1); expect(Object.values((await f.store.read()).authCeremonies).filter(c=>c.kind==='registration'&&c.user_id===f.actor.userId)).toHaveLength(1); await f.store.close(); });
+    it('rejects self-approval and wrong subject', async () => { const f=await fixture(); const id=await f.approve(); await f.store.transaction(s=>{s.gates[id]!.approved_by=f.actor.userId;}); await expect(f.service.beginEnrollment(f.actor,{bootstrap_approval_id:id})).rejects.toThrow('BOOTSTRAP_APPROVAL_REQUIRED'); await f.store.close(); });
+    it('rejects authentication challenge with no enrolled authenticator', async () => { const f=await fixture(); await expect(f.service.beginStepUp(f.actor,{action:'createKey',intent_digest:'sha256:'+'a'.repeat(64),target_id:null})).rejects.toThrow('AUTHENTICATOR_REQUIRED'); await f.store.close(); });
+});

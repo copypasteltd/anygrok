@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:18.629Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-openharmony-arm64/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:19 GMT",
+  "responseSha256": "dc7461f6d0e71fe3d12f1b68874e2dad6c52b25a5f701ed255bc1e1b1d608d1d",
+  "responseBytes": 2017,
+  "lockIdentity": {
+    "id": "@rollup/rollup-openharmony-arm64@4.69.2",
+    "name": "@rollup/rollup-openharmony-arm64",
+    "version": "4.69.2",
+    "integrity": "sha512-Iy+0E2dlt1bZh5EDGJYvutlw7xCebpLXSj4UcioF22atlZAGeBK1mzU87sKPACiK7E5i24MyCvYnOh9dYlYaCA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-openharmony-arm64",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-Iy+0E2dlt1bZh5EDGJYvutlw7xCebpLXSj4UcioF22atlZAGeBK1mzU87sKPACiK7E5i24MyCvYnOh9dYlYaCA==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

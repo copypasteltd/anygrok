@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:25.415Z",
+  "sourceUrl": "https://registry.npmjs.org/consola/3.4.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:26 GMT",
+  "responseSha256": "2c795fb04e0dfb3d70bfcda87ef2aecfce16788245940b078ec5e1a5f1d9d5d1",
+  "responseBytes": 3278,
+  "lockIdentity": {
+    "id": "consola@3.4.2",
+    "name": "consola",
+    "version": "3.4.2",
+    "integrity": "sha512-5IKcdX0nnYavi6G7TtOhwkYzyjfJlatbjMjuLSfE2kYT5pMDOilZ4OvMhi637CcDICTmz3wARPoyhqyX1Y+XvA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "consola",
+    "version": "3.4.2",
+    "dist": {
+      "integrity": "sha512-5IKcdX0nnYavi6G7TtOhwkYzyjfJlatbjMjuLSfE2kYT5pMDOilZ4OvMhi637CcDICTmz3wARPoyhqyX1Y+XvA==",
+      "tarball": "https://registry.npmjs.org/consola/-/consola-3.4.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/consola.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.281Z",
+  "sourceUrl": "https://registry.npmjs.org/emoji-regex/9.2.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:29 GMT",
+  "responseSha256": "a24a4a0c906ff715dafc11640d149d8ecd40e093c209b14fb8a6123ba1480b28",
+  "responseBytes": 2868,
+  "lockIdentity": {
+    "id": "emoji-regex@9.2.2",
+    "name": "emoji-regex",
+    "version": "9.2.2",
+    "integrity": "sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "emoji-regex",
+    "version": "9.2.2",
+    "dist": {
+      "integrity": "sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==",
+      "tarball": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-9.2.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/mathiasbynens/emoji-regex.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

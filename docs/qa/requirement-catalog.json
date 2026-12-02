@@ -1,0 +1,2107 @@
+{
+  "version": "draft v0.2",
+  "requirements": [
+    {
+      "id": "FR-ID-001",
+      "title": "X 登录、回调与稳定身份关联",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 20,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/login; /auth/x/callback",
+      "state": "Identity / Session",
+      "gate": "G1",
+      "tests": [
+        "TC-001",
+        "TC-002",
+        "TC-003"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-004",
+        "IR-005"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-ID-002",
+      "title": "平台开户与 Sub2API 消费主体同步",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 30,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/onboarding",
+      "state": "ConsumerAccount / GatewayMapping",
+      "gate": "G1",
+      "tests": [
+        "TC-001",
+        "TC-004",
+        "TC-008",
+        "TC-016",
+        "TC-046"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-003",
+        "IR-009"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-ID-003",
+      "title": "会话查看、退出与失效",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 40,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/settings/security",
+      "state": "Session",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-037"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-ID-004",
+      "title": "敏感操作二次验证与账户恢复",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 50,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/settings/security; 恢复流程",
+      "state": "StepUpEvidence",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-025",
+        "TC-037"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-ID-005",
+      "title": "角色、资格与账户状态门禁",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 60,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app; 资格提示",
+      "state": "角色 / 资格 / account status",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-035",
+        "TC-037"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-ID-006",
+      "title": "本人资料、规则记录与通知偏好",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 70,
+      "priority": "P1",
+      "kind": "FR",
+      "pages": "/app/settings/profile; notifications",
+      "state": "User / ConsentVersion",
+      "gate": "G1-P1",
+      "tests": [
+        "TC-038",
+        "TC-039"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-001",
+      "title": "消费总览、模型能力与价格",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 82,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/consume; /app/models",
+      "state": "Catalog / BalanceObservation",
+      "gate": "G1",
+      "tests": [
+        "TC-020",
+        "TC-035",
+        "TC-041"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-005",
+        "IR-007"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-002",
+      "title": "创建 API Key 与首次明文交付",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 92,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/keys",
+      "state": "ApiKeyRef / KeyOperation",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-005",
+        "TC-040"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-003",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-003",
+      "title": "Key 查询、停用、撤销与轮换",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 102,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/keys/:keyId",
+      "state": "ApiKeyRef",
+      "gate": "G1",
+      "tests": [
+        "TC-005",
+        "TC-029",
+        "TC-040"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-004",
+      "title": "Key 模型、有效期和预算/访问限制",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 111,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/keys/:keyId",
+      "state": "KeyPolicyVersion",
+      "gate": "G1",
+      "tests": [
+        "TC-010",
+        "TC-034",
+        "TC-040"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-005",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-005",
+      "title": "API 接入、调用生命周期与错误说明",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 120,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/models; API数据面",
+      "state": "LogicalRequest / RequestAttempt",
+      "gate": "G1",
+      "tests": [
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-031",
+        "TC-040"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-007",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-006",
+      "title": "本人调用日志、详情与扣费凭证",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 130,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/usage/:requestRef",
+      "state": "UsageEvidence / DebitEvidence",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-012",
+        "TC-014",
+        "TC-015",
+        "TC-041"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-007",
+        "IR-008"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-007",
+      "title": "用量聚合、筛选与受控导出",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 140,
+      "priority": "P1",
+      "kind": "FR",
+      "pages": "/app/analytics",
+      "state": "UsageProjection / ExportOperation",
+      "gate": "G1-P1",
+      "tests": [
+        "TC-004",
+        "TC-015",
+        "TC-032",
+        "TC-039",
+        "TC-041"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-007",
+        "IR-008"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-CONS-008",
+      "title": "充值入口、订单状态与财务服务入口",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 149,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing/top-up; orders",
+      "state": "PaymentOrder / CreditOperation",
+      "gate": "G1",
+      "tests": [
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-006",
+        "IR-009",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-001",
+      "title": "供给申请、资格与协议同意",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 161,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/apply",
+      "state": "SupplierProfile / Application",
+      "gate": "G2",
+      "tests": [
+        "TC-002",
+        "TC-003",
+        "TC-017",
+        "TC-035"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-004",
+        "IR-005"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-002",
+      "title": "生成独立 Grok 授权会话与链接",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 171,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/connect",
+      "state": "SupplyAuthorizationSession",
+      "gate": "G2",
+      "tests": [
+        "TC-002",
+        "TC-003",
+        "TC-017"
+      ],
+      "integration": [
+        "IR-004",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-003",
+      "title": "授权结果校验、身份去重与绑定",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 181,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/connect",
+      "state": "SupplyResource / GatewayMapping",
+      "gate": "G2",
+      "tests": [
+        "TC-002",
+        "TC-004",
+        "TC-017",
+        "TC-019",
+        "TC-046"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-003",
+        "IR-004"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-004",
+      "title": "资源列表、生命周期与健康/容量快照",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 191,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/accounts/:resourceId",
+      "state": "CapacityObservation / 多轴状态",
+      "gate": "G2",
+      "tests": [
+        "TC-018",
+        "TC-020",
+        "TC-035"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-004",
+        "IR-005"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-005",
+      "title": "权益审核、明确激活与调度资格",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 201,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/accounts/:resourceId; /ops",
+      "state": "verifying / approval / schedulable",
+      "gate": "G2",
+      "tests": [
+        "TC-017",
+        "TC-020",
+        "TC-026",
+        "TC-035"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-004",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-006",
+      "title": "分享范围、并发/用量限制与现金保护",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 211,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/accounts/:resourceId/sharing",
+      "state": "SharePolicyVersion / included isolation",
+      "gate": "G2",
+      "tests": [
+        "TC-020",
+        "TC-021",
+        "TC-040"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-004",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-007",
+      "title": "暂停分享、恢复与操作进度",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 221,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/accounts/:resourceId",
+      "state": "暂停操作 / 调度确认",
+      "gate": "G2",
+      "tests": [
+        "TC-018",
+        "TC-033",
+        "TC-043"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-004",
+        "IR-005"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-008",
+      "title": "撤销、解绑、重新授权与历史归属",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 230,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/accounts/:resourceId",
+      "state": "revoking / revoked / 凭证版本",
+      "gate": "G2",
+      "tests": [
+        "TC-002",
+        "TC-018",
+        "TC-019",
+        "TC-028"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-004",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-009",
+      "title": "本人资源用量、匿名请求记录与争议引用",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 240,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/usage",
+      "state": "匿名UsageProjection",
+      "gate": "G2",
+      "tests": [
+        "TC-004",
+        "TC-011",
+        "TC-014",
+        "TC-019",
+        "TC-026"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-007",
+        "IR-008"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-SUP-010",
+      "title": "收益概览、周结记录与提现进度入口",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 250,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/earnings; settlements; payouts",
+      "state": "EarningLine / Statement / WithdrawalOrder",
+      "gate": "G2估算-G3真实",
+      "tests": [
+        "TC-022",
+        "TC-023",
+        "TC-024",
+        "TC-039",
+        "TC-044"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-OPS-001",
+      "title": "运营入口、职责授权与最小数据访问",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 262,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops",
+      "state": "RBAC / ApprovalEvidence",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-025",
+        "TC-042",
+        "TC-043"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-OPS-002",
+      "title": "资格审核、风险暂停及受控解除",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 271,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops/supply; risk",
+      "state": "RiskCase / 审核",
+      "gate": "G2",
+      "tests": [
+        "TC-017",
+        "TC-020",
+        "TC-021",
+        "TC-035",
+        "TC-043"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-004",
+        "IR-005"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-OPS-003",
+      "title": "用户工单、计费争议与申诉升级",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 280,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/support; /ops/tickets",
+      "state": "SupportCase / DisputeRef",
+      "gate": "G1",
+      "tests": [
+        "TC-004",
+        "TC-042"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-OPS-004",
+      "title": "模型、价格、分润及业务规则版本管理",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 289,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops/configuration",
+      "state": "PricingVersion / RuleVersion",
+      "gate": "G1-G3",
+      "tests": [
+        "TC-019",
+        "TC-030",
+        "TC-041",
+        "TC-043",
+        "TC-047"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-007",
+        "IR-012"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-OPS-005",
+      "title": "告警、故障态与紧急控制",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 299,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops/alerts; incidents",
+      "state": "Incident / CapabilityFlag",
+      "gate": "G1-G3",
+      "tests": [
+        "TC-027",
+        "TC-030",
+        "TC-033",
+        "TC-043"
+      ],
+      "integration": [
+        "IR-002",
+        "IR-008",
+        "IR-011",
+        "IR-012"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-OPS-006",
+      "title": "管理审计、查询与受控导出",
+      "source": "requirements/01-functional-requirements.md",
+      "line": 309,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops/audit",
+      "state": "AuditLog / AdjustmentRef",
+      "gate": "G1-G3",
+      "tests": [
+        "TC-004",
+        "TC-025",
+        "TC-036",
+        "TC-042",
+        "TC-043"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-008",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "FR-BILL-001",
+      "title": "支付订单与 quote 快照",
+      "source": "requirements/03-financial-rules.md",
+      "line": 80,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing/top-up",
+      "state": "FinancialQuote / PaymentOrder",
+      "gate": "G1",
+      "tests": [
+        "TC-006",
+        "TC-007",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-006",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-001-A",
+        "AC-BILL-001-B",
+        "AC-BILL-001-C"
+      ]
+    },
+    {
+      "id": "FR-BILL-002",
+      "title": "支付服务端确认与重复通知",
+      "source": "requirements/03-financial-rules.md",
+      "line": 98,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing/orders",
+      "state": "PaymentAttempt / ProviderPaymentEvent",
+      "gate": "G1",
+      "tests": [
+        "TC-006",
+        "TC-007",
+        "TC-009",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-006",
+        "IR-008"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-002-A",
+        "AC-BILL-002-B",
+        "AC-BILL-002-C"
+      ]
+    },
+    {
+      "id": "FR-BILL-003",
+      "title": "充值入额度、outbox 与跨系统幂等",
+      "source": "requirements/03-financial-rules.md",
+      "line": 116,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing/orders; onboarding",
+      "state": "CreditOperation / Outbox",
+      "gate": "G1",
+      "tests": [
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-016",
+        "TC-046"
+      ],
+      "integration": [
+        "IR-008",
+        "IR-009",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-003-A",
+        "AC-BILL-003-B",
+        "AC-BILL-003-C"
+      ]
+    },
+    {
+      "id": "FR-BILL-004",
+      "title": "实付、赠金与 bonus provenance",
+      "source": "requirements/03-financial-rules.md",
+      "line": 135,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing; earnings",
+      "state": "CreditLot / FundingAllocation",
+      "gate": "G1",
+      "tests": [
+        "TC-013",
+        "TC-021",
+        "TC-022",
+        "TC-023"
+      ],
+      "integration": [
+        "IR-007",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-004-A",
+        "AC-BILL-004-B",
+        "AC-BILL-004-C"
+      ]
+    },
+    {
+      "id": "FR-BILL-005",
+      "title": "计费镜像、logical request 与 attempt",
+      "source": "requirements/03-financial-rules.md",
+      "line": 154,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/usage",
+      "state": "LogicalRequest / Attempt / DebitEvidence",
+      "gate": "G1",
+      "tests": [
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-046",
+        "TC-047"
+      ],
+      "integration": [
+        "IR-007",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-005-A",
+        "AC-BILL-005-B",
+        "AC-BILL-005-C",
+        "AC-BILL-005-D",
+        "AC-BILL-005-E"
+      ]
+    },
+    {
+      "id": "FR-BILL-006",
+      "title": "金额、费率、quote 精度与舍入",
+      "source": "requirements/03-financial-rules.md",
+      "line": 177,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing; /app/payouts",
+      "state": "Money / Rate / QuoteSnapshot",
+      "gate": "G1",
+      "tests": [
+        "TC-014",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-007",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-006-A",
+        "AC-BILL-006-B",
+        "AC-BILL-006-C"
+      ]
+    },
+    {
+      "id": "FR-BILL-007",
+      "title": "三方对账、差异与补偿",
+      "source": "requirements/03-financial-rules.md",
+      "line": 195,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops/reconciliation",
+      "state": "ReconciliationRun / Case",
+      "gate": "G1-G3",
+      "tests": [
+        "TC-008",
+        "TC-009",
+        "TC-015",
+        "TC-016",
+        "TC-027",
+        "TC-028",
+        "TC-046"
+      ],
+      "integration": [
+        "IR-008",
+        "IR-009",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-007-A",
+        "AC-BILL-007-B",
+        "AC-BILL-007-C"
+      ]
+    },
+    {
+      "id": "FR-BILL-008",
+      "title": "退款、拒付与已消费资金追溯",
+      "source": "requirements/03-financial-rules.md",
+      "line": 214,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/billing/orders; /ops/refunds",
+      "state": "RefundCase / ChargebackCase",
+      "gate": "G1-G3",
+      "tests": [
+        "TC-006",
+        "TC-010",
+        "TC-022",
+        "TC-024",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-006",
+        "IR-009",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-BILL-008-A",
+        "AC-BILL-008-B",
+        "AC-BILL-008-C"
+      ]
+    },
+    {
+      "id": "FR-SET-001",
+      "title": "实际供给归因与历史所有权",
+      "source": "requirements/03-financial-rules.md",
+      "line": 235,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/supply/usage",
+      "state": "OwnershipVersion / RequestAttempt",
+      "gate": "G2-G3",
+      "tests": [
+        "TC-011",
+        "TC-015",
+        "TC-017",
+        "TC-019",
+        "TC-046",
+        "TC-047"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-007",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-SET-001-A",
+        "AC-SET-001-B",
+        "AC-SET-001-C"
+      ]
+    },
+    {
+      "id": "FR-SET-002",
+      "title": "净实付分润、缓存与专项补贴",
+      "source": "requirements/03-financial-rules.md",
+      "line": 253,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/earnings",
+      "state": "EarningLine / FundingAllocation",
+      "gate": "G2-G3",
+      "tests": [
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-021",
+        "TC-022",
+        "TC-046"
+      ],
+      "integration": [
+        "IR-007",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-SET-002-A",
+        "AC-SET-002-B",
+        "AC-SET-002-C"
+      ]
+    },
+    {
+      "id": "FR-SET-003",
+      "title": "周结周期、关账与重复执行",
+      "source": "requirements/03-financial-rules.md",
+      "line": 272,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/settlements; /ops/settlements",
+      "state": "SettlementBatch / Statement",
+      "gate": "G3",
+      "tests": [
+        "TC-015",
+        "TC-016",
+        "TC-022",
+        "TC-032"
+      ],
+      "integration": [
+        "IR-007",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-SET-003-A",
+        "AC-SET-003-B",
+        "AC-SET-003-C"
+      ]
+    },
+    {
+      "id": "FR-SET-004",
+      "title": "迟到记录、退款与结算调整",
+      "source": "requirements/03-financial-rules.md",
+      "line": 290,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/settlements/:id",
+      "state": "Adjustment / CreditLot追溯",
+      "gate": "G3",
+      "tests": [
+        "TC-019",
+        "TC-022",
+        "TC-024",
+        "TC-044",
+        "TC-047"
+      ],
+      "integration": [
+        "IR-007",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-SET-004-A",
+        "AC-SET-004-B",
+        "AC-SET-004-C"
+      ]
+    },
+    {
+      "id": "FR-SET-005",
+      "title": "风险保留、自买自卖与释放",
+      "source": "requirements/03-financial-rules.md",
+      "line": 308,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/earnings; /ops/risk",
+      "state": "RiskCase / pending-held-available",
+      "gate": "G3",
+      "tests": [
+        "TC-020",
+        "TC-021",
+        "TC-022",
+        "TC-023",
+        "TC-025"
+      ],
+      "integration": [
+        "IR-003",
+        "IR-007",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-SET-005-A",
+        "AC-SET-005-B",
+        "AC-SET-005-C"
+      ]
+    },
+    {
+      "id": "FR-SET-006",
+      "title": "账单、结算报表与隐私",
+      "source": "requirements/03-financial-rules.md",
+      "line": 327,
+      "priority": "P1",
+      "kind": "FR",
+      "pages": "/app/settlements; 受控导出",
+      "state": "Statement / 匿名凭证",
+      "gate": "G3",
+      "tests": [
+        "TC-004",
+        "TC-019",
+        "TC-022",
+        "TC-026",
+        "TC-032",
+        "TC-036",
+        "TC-041"
+      ],
+      "integration": [
+        "IR-001",
+        "IR-005",
+        "IR-007",
+        "IR-008"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-SET-006-A",
+        "AC-SET-006-B",
+        "AC-SET-006-C"
+      ]
+    },
+    {
+      "id": "FR-PAY-001",
+      "title": "提现资格、收款主体与 quote",
+      "source": "requirements/03-financial-rules.md",
+      "line": 347,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/payout-accounts; payouts",
+      "state": "FinancialQuote / BeneficiaryRef",
+      "gate": "G3",
+      "tests": [
+        "TC-023",
+        "TC-025",
+        "TC-035",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-010",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-PAY-001-A",
+        "AC-PAY-001-B",
+        "AC-PAY-001-C"
+      ]
+    },
+    {
+      "id": "FR-PAY-002",
+      "title": "提现占款与并发控制",
+      "source": "requirements/03-financial-rules.md",
+      "line": 365,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/payouts",
+      "state": "available → reserved",
+      "gate": "G3",
+      "tests": [
+        "TC-023",
+        "TC-024",
+        "TC-044"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-PAY-002-A",
+        "AC-PAY-002-B",
+        "AC-PAY-002-C"
+      ]
+    },
+    {
+      "id": "FR-PAY-003",
+      "title": "提现审核与受控提交",
+      "source": "requirements/03-financial-rules.md",
+      "line": 383,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/ops/payouts; /app/payouts",
+      "state": "review / ApprovalEvidence",
+      "gate": "G3",
+      "tests": [
+        "TC-023",
+        "TC-025",
+        "TC-043",
+        "TC-044",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-010",
+        "IR-011"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-PAY-003-A",
+        "AC-PAY-003-B",
+        "AC-PAY-003-C"
+      ]
+    },
+    {
+      "id": "FR-PAY-004",
+      "title": "出款结果未知与防止重复打款",
+      "source": "requirements/03-financial-rules.md",
+      "line": 401,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/payouts/:payoutId",
+      "state": "PayoutAttempt / result_unknown",
+      "gate": "G3",
+      "tests": [
+        "TC-009",
+        "TC-016",
+        "TC-024",
+        "TC-028",
+        "TC-044"
+      ],
+      "integration": [
+        "IR-006",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-PAY-004-A",
+        "AC-PAY-004-B",
+        "AC-PAY-004-C"
+      ]
+    },
+    {
+      "id": "FR-PAY-005",
+      "title": "出款回调、最终结果与乱序冲突",
+      "source": "requirements/03-financial-rules.md",
+      "line": 420,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/payouts/:payoutId",
+      "state": "ProviderPayoutEvent / paid",
+      "gate": "G3",
+      "tests": [
+        "TC-007",
+        "TC-024",
+        "TC-025",
+        "TC-029",
+        "TC-044"
+      ],
+      "integration": [
+        "IR-006",
+        "IR-008",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-PAY-005-A",
+        "AC-PAY-005-B",
+        "AC-PAY-005-C"
+      ]
+    },
+    {
+      "id": "FR-PAY-006",
+      "title": "撤销、取消与释放占款",
+      "source": "requirements/03-financial-rules.md",
+      "line": 438,
+      "priority": "P0",
+      "kind": "FR",
+      "pages": "/app/payouts/:payoutId",
+      "state": "cancel_requested / cancelled",
+      "gate": "G3",
+      "tests": [
+        "TC-018",
+        "TC-023",
+        "TC-024",
+        "TC-044",
+        "TC-045"
+      ],
+      "integration": [
+        "IR-005",
+        "IR-006",
+        "IR-010"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "acceptanceCriteria": [
+        "AC-PAY-006-A",
+        "AC-PAY-006-B",
+        "AC-PAY-006-C"
+      ]
+    },
+    {
+      "id": "IR-001",
+      "title": "身份、资源与数据所有权命名空间",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 12,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-001",
+        "TC-004",
+        "TC-017",
+        "TC-019",
+        "TC-046"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-002",
+      "title": "技术栈与原生 Windows 开发边界",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 25,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-027",
+        "TC-028",
+        "TC-031",
+        "TC-036"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-003",
+      "title": "能力声明、adapter 契约与不可用行为",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 65,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-004",
+        "TC-005",
+        "TC-017",
+        "TC-020",
+        "TC-021",
+        "TC-040"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-004",
+      "title": "OAuth 与供给生命周期契约",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 85,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-002",
+        "TC-003",
+        "TC-017",
+        "TC-018",
+        "TC-020",
+        "TC-035"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-005",
+      "title": "公共契约、权限、幂等和错误",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 98,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-023",
+        "TC-025",
+        "TC-034",
+        "TC-037",
+        "TC-038",
+        "TC-039",
+        "TC-042",
+        "TC-043",
+        "TC-045"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-006",
+      "title": "Webhook 验签、来源绑定与重放防护",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 174,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-006",
+        "TC-007",
+        "TC-024",
+        "TC-029"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-007",
+      "title": "归一化用量事件、时间与未知值",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 187,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-019",
+        "TC-046",
+        "TC-047"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-008",
+      "title": "Outbox、Inbox 与回补对账",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 303,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-009",
+        "TC-015",
+        "TC-016",
+        "TC-022",
+        "TC-027",
+        "TC-028",
+        "TC-046"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-009",
+      "title": "Credit operation 的查询和不确定效果",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 317,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-016"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-010",
+      "title": "跨系统唯一扣费职责与财务事实",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 340,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-021",
+        "TC-022",
+        "TC-023",
+        "TC-024",
+        "TC-044",
+        "TC-045"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-011",
+      "title": "密钥管理、部署隔离与最小权限",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 355,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-025",
+        "TC-026",
+        "TC-029",
+        "TC-034",
+        "TC-035"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "IR-012",
+      "title": "集成策略、升级与兼容性门禁",
+      "source": "requirements/05-system-and-api-contracts.md",
+      "line": 366,
+      "priority": "P0-target",
+      "kind": "IR",
+      "tests": [
+        "TC-030",
+        "TC-031",
+        "TC-035",
+        "TC-036",
+        "TC-041",
+        "TC-043"
+      ],
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "NFR-SEC-001",
+      "title": "身份会话、X 登录与 Grok 资源授权独立；state/PKCE、适用 OIDC 验证、精确回调、会话单次性、过期和跨主体绑定正确；Web 会话 HttpOnly/Secure，写操作 CSRF 防护",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 24,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-037"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-002",
+      "title": "所有 API、日志详情、导出、下载、异步任务与服务委托均执行租户/对象归属和 RBAC；高风险资金操作 step-up、职责分离和双人复核",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 25,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-004",
+        "TC-023",
+        "TC-025",
+        "TC-037",
+        "TC-038",
+        "TC-042",
+        "TC-043"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-003",
+      "title": "凭证分域、安全存储、最小权限、轮换和撤销；浏览器产物/代码/日志/错误/普通测试数据不含秘密；核实内核凭证与备份的真实加密路径",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 26,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-005",
+        "TC-018",
+        "TC-029"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-004",
+      "title": "输入和输出按 schema 白名单验证，参数化数据库查询、受控 HTML/CSP、CORS、请求大小/速率限制；OAuth/文件/URL 不产生 SSRF 或任意重定向",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 27,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-002",
+        "TC-003",
+        "TC-034",
+        "TC-042"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-005",
+      "title": "Webhook 以原始字节按渠道正式协议验签，绑定环境、收款主体、订单、金额与币种，持久化防重放；来源签名有效但业务不匹配仍拒绝",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 28,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-006",
+        "TC-007",
+        "TC-024",
+        "TC-029"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-006",
+      "title": "默认不保留请求正文，消费者/供应商/运营分层视图；缓存、线程、文件和导出隔离；上游自有账号可见性经人类验证，不能仅凭本平台脱敏宣称私密",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 29,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-004",
+        "TC-013",
+        "TC-026"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-007",
+      "title": "金融及反滥用控制覆盖永久业务唯一性、不可改账、实付/赠金/收益分域、自关联消费、恶意重试和提现占款；正式费率与币种需批准版本",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 30,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-009",
+        "TC-014",
+        "TC-021",
+        "TC-022",
+        "TC-023",
+        "TC-025",
+        "TC-045"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-SEC-008",
+      "title": "供应链、依赖和服务边界安全；生产/测试、内核管理面/公开数据面隔离；OAuth/商业/支付许可均有明确人类确认与变更失效机制",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 31,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-003",
+        "TC-020",
+        "TC-026",
+        "TC-029",
+        "TC-035"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-REL-001",
+      "title": "单次业务效果由数据库唯一约束和事务保证；Sub2API 唯一执行消费扣款，平台仅记录核实过的消费镜像；同键异载荷冲突",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 37,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-001",
+        "TC-006",
+        "TC-009",
+        "TC-010",
+        "TC-016",
+        "TC-017",
+        "TC-023",
+        "TC-024",
+        "TC-044",
+        "TC-046"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-REL-002",
+      "title": "Outbox/inbox 可重放、可恢复、去重且带证据；乱序、迟到、分页和回补水位不丢记录；不宣称天然 exactly-once",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 38,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-007",
+        "TC-015",
+        "TC-016",
+        "TC-027",
+        "TC-030",
+        "TC-046"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-REL-003",
+      "title": "网络超时和依赖故障保留 unknown；原 credit/payout 操作查询不触发新效果；缺少权威查询时人工核验，不按余额差推断",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 39,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-008",
+        "TC-009",
+        "TC-012",
+        "TC-016",
+        "TC-018",
+        "TC-024",
+        "TC-027",
+        "TC-044"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-REL-004",
+      "title": "用量来源和 known/partial/estimated/unknown 明确；归属、费率、规则按发生时版本冻结；迟到和退款用关联调整，不静默改已关账周期",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 40,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-019",
+        "TC-020",
+        "TC-022",
+        "TC-047"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-REL-005",
+      "title": "故障降级、恢复与灾备不得丢弃财务责任；故障时停止不安全操作，恢复后重放/渠道核对并标出证据缺口",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 41,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-027",
+        "TC-028"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-PERF-001",
+      "title": "候选 profile 下，自有控制面普通查询与本地受理动作 P95≤500ms、P99≤1,500ms；外部 OAuth/支付等待不并入本地处理时间",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 49,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-031"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-PERF-002",
+      "title": "固定模拟上游响应时，网关引入的首字节额外延迟 P95≤100ms；SSE 附加帧延迟 P95≤100ms",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 50,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-031"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-PERF-003",
+      "title": "常态内部投递链中，已持久化计费事实到 Dashboard 可见 P95≤60 秒；建议在积压恢复演练中，处理速率至少达到测试持续事件产生速率的 2 倍",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 51,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-032"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-PERF-004",
+      "title": "候选记录规模下单页明细查询 P95≤1 秒，异步导出受理 P95≤500ms；建议试跑周期结算批次≤30分钟",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 52,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-032"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-OPS-001",
+      "title": "脱敏结构日志、指标和 trace 贯穿请求/attempt/订单/credit/事件/结算/提现；展示 observed_at、pending/unknown 和对账差异；告警有责任人与处理手册",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 60,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-027",
+        "TC-032",
+        "TC-033"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-OPS-002",
+      "title": "数据库、证据、配置和必要秘密备份分权加密；版本化保留、删除与归档策略由财务/法务批准；恢复后核对资金及授权状态",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 61,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-028",
+        "TC-036"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-OPS-003",
+      "title": "固定版本、变更审批、迁移/前滚/回退、能力开关和紧急停机；升级不默默扩大模型、scope、地区、支付或供给范围",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 62,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-030",
+        "TC-033",
+        "TC-043"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    },
+    {
+      "id": "NFR-OPS-004",
+      "title": "原生 Windows 开发和隔离测试可复现；禁止本地 Docker/WSL/其他虚拟化；构建/测试依赖和配置可审查，许可与操作人工审批可追踪",
+      "source": "requirements/06-quality-and-acceptance.md",
+      "line": 63,
+      "kind": "NFR",
+      "priority": "P0-target",
+      "tests": [
+        "TC-036"
+      ],
+      "status": "SPECIFIED_NOT_TESTED"
+    }
+  ],
+  "financialAC": [
+    "AC-BILL-001-A",
+    "AC-BILL-001-B",
+    "AC-BILL-001-C",
+    "AC-BILL-002-A",
+    "AC-BILL-002-B",
+    "AC-BILL-002-C",
+    "AC-BILL-003-A",
+    "AC-BILL-003-B",
+    "AC-BILL-003-C",
+    "AC-BILL-004-A",
+    "AC-BILL-004-B",
+    "AC-BILL-004-C",
+    "AC-BILL-005-A",
+    "AC-BILL-005-B",
+    "AC-BILL-005-C",
+    "AC-BILL-005-D",
+    "AC-BILL-005-E",
+    "AC-BILL-006-A",
+    "AC-BILL-006-B",
+    "AC-BILL-006-C",
+    "AC-BILL-007-A",
+    "AC-BILL-007-B",
+    "AC-BILL-007-C",
+    "AC-BILL-008-A",
+    "AC-BILL-008-B",
+    "AC-BILL-008-C",
+    "AC-SET-001-A",
+    "AC-SET-001-B",
+    "AC-SET-001-C",
+    "AC-SET-002-A",
+    "AC-SET-002-B",
+    "AC-SET-002-C",
+    "AC-SET-003-A",
+    "AC-SET-003-B",
+    "AC-SET-003-C",
+    "AC-SET-004-A",
+    "AC-SET-004-B",
+    "AC-SET-004-C",
+    "AC-SET-005-A",
+    "AC-SET-005-B",
+    "AC-SET-005-C",
+    "AC-SET-006-A",
+    "AC-SET-006-B",
+    "AC-SET-006-C",
+    "AC-PAY-001-A",
+    "AC-PAY-001-B",
+    "AC-PAY-001-C",
+    "AC-PAY-002-A",
+    "AC-PAY-002-B",
+    "AC-PAY-002-C",
+    "AC-PAY-003-A",
+    "AC-PAY-003-B",
+    "AC-PAY-003-C",
+    "AC-PAY-004-A",
+    "AC-PAY-004-B",
+    "AC-PAY-004-C",
+    "AC-PAY-005-A",
+    "AC-PAY-005-B",
+    "AC-PAY-005-C",
+    "AC-PAY-006-A",
+    "AC-PAY-006-B",
+    "AC-PAY-006-C"
+  ],
+  "testCases": {
+    "TC-001": {
+      "title": "同一稳定 X 身份并发授权回调、变更用户名；内核开户已成功但回执丢失",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-002": {
+      "title": "X 或 Grok 错 state、过期/重放 code、跨用户 session、伪造 token 声明",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-003": {
+      "title": "未批准 OAuth client/scope/redirect；输入任意 URL、loopback/私网或重定向链",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-004": {
+      "title": "使用他人 ID 访问 Key、订单、资源、日志、导出、下载、异步操作；服务身份越权代建 Key",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-005": {
+      "title": "Key 创建结果丢失、轮换/撤销、秘密 canary 搜索",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-006": {
+      "title": "重复/乱序支付回调、浏览器伪造成功；通知金额/币种/商户不匹配",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-007": {
+      "title": "Webhook 原始 body 被改序列化/篡改、签名失效、旧密钥、重放、同 event_id 异 payload",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-008": {
+      "title": "加额度成功后断开回执；查询暂时 404/超时/无查询能力，发生并发消费",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-009": {
+      "title": "幂等 key 同载荷并发、同键异载荷、响应缓存 TTL 到期或 coordinator 不可用",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-010": {
+      "title": "充值加款/退款扣回与两笔消费争抢最后执行余额",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-011": {
+      "title": "一次客户逻辑请求：attempt A 失败后 B 成功",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-012": {
+      "title": "SSE 已输出后断流、客户端取消、上游已处理但结果丢失、usage 缺失",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-013": {
+      "title": "平台整响应缓存与上游前缀缓存分别命中；另一租户尝试同输入",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-014": {
+      "title": "unknown/partial/estimated 用量、显式零、非法 decimal/float、epoch 秒混入毫秒",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-015": {
+      "title": "同事件多次、乱序、迟到投递，同 ID 不同 payload；新事件 ID 补全原扣款；轮询页间插入新记录",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-016": {
+      "title": "在本地事务提交/outbox 发出/远端成功/接收提交/ack 前后逐点终止 worker",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-017": {
+      "title": "同上游身份被两人绑定；归属审核期间有请求流量",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-018": {
+      "title": "资源暂停/撤销时缓存尚未失效、已有在途请求、上游撤权失败",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-019": {
+      "title": "供给解绑/重新绑定、请求期间归属或价格/规则变更、迟到历史事件",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-020": {
+      "title": "套餐容量未知、用户平台外自用、included 消耗完进入 prepaid/on-demand 风险",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-021": {
+      "title": "本人/关联受益人消费自己的供给；赠金、邀请奖励或探测产生用量",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-022": {
+      "title": "同周期周结重复执行、关闭前摄取有缺口、迟到记录/周结后退款拒付",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-023": {
+      "title": "待结算或风险冻结金额被用于提现；并发提交两笔超可用余额出款",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-024": {
+      "title": "出款渠道已成功后回执丢失/超时；重复/乱序成功回调",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-025": {
+      "title": "收款账户变更、本人审批自身受益出款、运营越权调账/删账",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-026": {
+      "title": "经授权使用内容 canary，检查供给者上游历史/文件/持久会话和平台多租户视图",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-027": {
+      "title": "数据库/Redis/内核短暂不可用、队列积压、存储满或 outbox/inbox 写失败",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-028": {
+      "title": "原生测试环境备份恢复，故障窗口内已有支付/用量/提现事件",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-029": {
+      "title": "凭证/签名密钥轮换、旧秘密撤销、生产配置误指向测试实例",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-030": {
+      "title": "内核/adapter 升级、schema 新主版本、未知状态枚举、数据库不兼容回退",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-031": {
+      "title": "执行经批准候选 profile 的控制面延迟与模型 SSE 对照压测",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-032": {
+      "title": "用量持续产生并制造积压，执行大日志查询/导出及周期结算",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-033": {
+      "title": "注入异常计量、结果未知、签名存储失效、凭证失效；触发紧急开关",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-034": {
+      "title": "Web/API 注入、恶意 URL/HTML、超大导出参数、未授权跨域、高成本请求",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-035": {
+      "title": "新套餐/模型/地区/渠道或客户端资格未有人类批准；隐私检查未定",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-036": {
+      "title": "检查开发/测试可复现性、财务证据归档后原日志清理、测试数据删除",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-037": {
+      "title": "登录后查看/撤销其他会话、退出、会话到期、权限被收回",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-038": {
+      "title": "修改资料、通知偏好、未验证联系渠道、查看已同意协议版本",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-039": {
+      "title": "键盘全流程、屏幕阅读标签、焦点顺序、错误关联、320/768/1440px 页面与低运动偏好",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-040": {
+      "title": "Key模型/期限/IP/预算约束、轮换重叠窗口、无合格模型或资源",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-041": {
+      "title": "查询目录、价格变更、模型停用、陈旧能力缓存、总览及统计口径",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-042": {
+      "title": "提交本人计费/供给工单、附恶意/敏感材料、越权工单访问、运营升级",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-043": {
+      "title": "配置草案/审核/未来生效、经办复核冲突、审核后规则变更、紧急停机",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-044": {
+      "title": "提现cancel_requested与worker发送竞争，未知后取消失败；已paid后收到失败/退汇",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-045": {
+      "title": "quote 金额/币种/digest/收款版本被篡改、接受后过期、已占款未发、过期后迟到实收",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-046": {
+      "title": "同 operation 两个合法 billing_item；补全事件更换event_id；内核数据重建后外部ID重用",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    },
+    "TC-047": {
+      "title": "请求接收后价格更新，attempt接纳后归属/分享更新，计量known但覆盖不全或多源冲突",
+      "source": "06-quality-and-acceptance.md",
+      "status": "NOT_RUN"
+    }
+  },
+  "decisionCount": 22,
+  "businessTests": "NOT_RUN"
+}

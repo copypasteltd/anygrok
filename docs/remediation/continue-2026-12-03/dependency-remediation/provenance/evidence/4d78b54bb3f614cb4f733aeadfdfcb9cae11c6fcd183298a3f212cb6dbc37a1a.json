@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:20.430Z",
+  "sourceUrl": "https://registry.npmjs.org/%40typescript-eslint%2Ftypescript-estree/8.73.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:21 GMT",
+  "responseSha256": "002dd92febe005a5ae08ab742c17dc6e4f7cfad1ec9a60c0316d162c6c839418",
+  "responseBytes": 3484,
+  "lockIdentity": {
+    "id": "@typescript-eslint/typescript-estree@8.73.0",
+    "name": "@typescript-eslint/typescript-estree",
+    "version": "8.73.0",
+    "integrity": "sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@typescript-eslint/typescript-estree",
+    "version": "8.73.0",
+    "dist": {
+      "integrity": "sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ==",
+      "tarball": "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.73.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "directory": "packages/typescript-estree"
+    },
+    "deprecated": null
+  }
+}

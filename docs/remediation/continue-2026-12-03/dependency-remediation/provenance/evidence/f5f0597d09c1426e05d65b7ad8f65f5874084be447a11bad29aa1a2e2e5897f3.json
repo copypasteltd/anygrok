@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:23.159Z",
+  "sourceUrl": "https://registry.npmjs.org/ast-v8-to-istanbul/1.0.8",
+  "responseDate": "Wed, 02 Dec 2026 22:53:24 GMT",
+  "responseSha256": "3d30d4fbe107c6688dffe68a92421b3828afdd97483f0d99f72c564077920dc2",
+  "responseBytes": 3025,
+  "lockIdentity": {
+    "id": "ast-v8-to-istanbul@1.0.8",
+    "name": "ast-v8-to-istanbul",
+    "version": "1.0.8",
+    "integrity": "sha512-lPdpagk13ANXV+HClJEpCZM7kUsl5XcvgqKzZhaj6Ve1ZFICcY2sGhAN1n1vT0tML6EclT7bfVgTxqL57Gkpow=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ast-v8-to-istanbul",
+    "version": "1.0.8",
+    "dist": {
+      "integrity": "sha512-lPdpagk13ANXV+HClJEpCZM7kUsl5XcvgqKzZhaj6Ve1ZFICcY2sGhAN1n1vT0tML6EclT7bfVgTxqL57Gkpow==",
+      "tarball": "https://registry.npmjs.org/ast-v8-to-istanbul/-/ast-v8-to-istanbul-1.0.8.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AriPerkkio/ast-v8-to-istanbul.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

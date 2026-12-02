@@ -1,0 +1,415 @@
+{
+  "format": "anygrok.implementation-batch.v1",
+  "batch": 1,
+  "updatedAt": "2026-12-02T19:37:27.010Z",
+  "goalId": "goal-92d973d5-4820-45d4-a609-317f351bf55c",
+  "goalAchieved": false,
+  "productionRelease": "HOLD",
+  "scope": "Complete priority producer/replay/persistence code paths and confirmed financial/UI gaps from the65-work-package progress review; not full platform completion.",
+  "localCodeClosed": [
+    "U-01",
+    "U-02",
+    "U-06",
+    "U-07",
+    "U-09",
+    "U-10",
+    "U-13",
+    "U-14",
+    "U-15",
+    "U-20",
+    "U-22"
+  ],
+  "localCodeClosedCount": 11,
+  "partialTaskProgress": {
+    "U-08": "Fixed source idle limitation documented; not changed as part of this batch.",
+    "U-21": "Fresh consumed-refund first send independently rechecks original received payment/approved plan/current holds, but original-payment cross-refund/chargeback cash policy remains unresolved.",
+    "U-31": "Currentsource drift resolved by new full regression+manifest and frontend builds; new source package not yet produced."
+  },
+  "verification": {
+    "full": {
+      "path": "docs/remediation/continue-2026-12-03/full-regression-complete-batch.json",
+      "success": true,
+      "total": 2022,
+      "passed": 2020,
+      "failed": 0,
+      "skipped": 2,
+      "files": 102,
+      "startedAt": "2026-12-02T19:33:35.774Z",
+      "jobId": "bash-a917082ea3374d06"
+    },
+    "projectTypecheck": {
+      "command": "node node_modules/typescript/bin/tsc -b --pretty false",
+      "exitCode": 0,
+      "jobId": "bash-6fd5eb4be07742ab"
+    },
+    "strictTests": {
+      "command": "node scripts/check-current-repair-types.mjs",
+      "roots": 13,
+      "sourceFiles": 494,
+      "diagnostics": 0,
+      "exitCode": 0,
+      "jobId": "bash-aae40afd87104efe"
+    },
+    "frontendBuilds": {
+      "command": "node scripts/pnpm.mjs --filter @anygrok/console build && node scripts/pnpm.mjs --filter @anygrok/console build:ops && node scripts/pnpm.mjs --filter @anygrok/site build",
+      "exitCode": 0,
+      "jobId": "bash-ea785da0ab3347ba",
+      "warning": "Dependency PURE comment annotations removed by Rollup; artifacts built successfully."
+    },
+    "compiledSmoke": {
+      "command": "node --conditions=production scripts/tests/runtime-smoke.mjs compiled",
+      "exitCode": 0,
+      "jobId": "bash-92a1eda5a7e04c41",
+      "scope": "Synthetic memory app init, healthdemo, private read denied, CSRF-less login denied; no listening socket or external services."
+    },
+    "sourceChecks": {
+      "boundaryFiles": 416,
+      "boundaryFindings": 0,
+      "syntaxFiles": 347,
+      "syntaxFindings": 0,
+      "diffCheckExit": 0,
+      "jobId": "bash-d019dabbf8334332",
+      "scope": "Staticboundary+AST constraints only, not comprehensive audit or ESLint."
+    },
+    "reviewRepairs": {
+      "serviceReview": "docs/remediation/continue-2026-12-03/service-review.json",
+      "financeReview": "docs/remediation/continue-2026-12-03/finance-review.json",
+      "rootDisposition": "docs/remediation/continue-2026-12-03/review-fixes.md",
+      "refundBefore": "docs/remediation/continue-2026-12-03/refund-interaction-before.json",
+      "refundAfter": "docs/remediation/continue-2026-12-03/review-fix-retest.json"
+    },
+    "counting": "Owner/focused/full tests overlap and some fixtures import prior baseline cases. Do not sum or call each case a distinct requirement."
+  },
+  "implemented": [
+    "Frozen approved provisioning process identity, original idempotency/contract metadata, full namespace, UUID credential and exact source capability facts.",
+    "Atomic ready/readback binds originaloperation; all unverified runner/recovery outcomes use typed original-hold transition. Independent registry is required at dispatch/replay, including projected facts.",
+    "Operational scanner start/claim/apply/fail actual producer+global partition typed mapper, dedicated independent original-byte reader, runtime and verifier startup configuration. Only adapter makes fixed native GET.",
+    "Approved weekly one-purpose runtime commands, original publication operation/manifest/watermark/currentreviewer/sourcevalidation. No ordinary-session service fallback.",
+    "Normal revenue requires a current original successful attempt with native account/subject/time/metering scope; failed/non-normal0, unknown/missingnull. Independentfinancial persistence rechecks original facts.",
+    "Consumed refund and exact linked earnings-adjustment sources correctly distinguish service refunds from subtract; fresh cash sends reload independent original receipt and plan. Unknown staysqueryoriginal.",
+    "Failed/excluded earnings remain0 during refunds; late first/becamecomplete revenue subtracts consumed reversals without rewriting historical native debit/paid mirror or original earnings.",
+    "Key comment input now matches publicReason, freezes in original intent, and rejects obvious secret payloads. UI uses actual capability-published expiry/IP controls and conservative observation details.",
+    "Supplyrefresh UI sends POST; exact operation response accepted, safe optional fields and actualhold reasons projected.",
+    "Canonical whole-state no-op detection avoids empty nativeStore revision churn; real auth/operational/financial writes still commit and CAS-check."
+  ],
+  "remainingDevelopment": [
+    "Independent original Key creation capture, creationcaller, durable session-bound one-time encrypted secretdelivery/recovery, rotation and compensation.",
+    "Held/late receipt dependency replay, request/item evidence completion and consumer/supplier query/export projections.",
+    "Signed receipt inbox full instance/epoch dimensions and persisted mismatched-event quarantine.",
+    "Bonus issuance/expiry/conversion plus approved independent subsidy budget/expense lifecycle.",
+    "Refund/risk all-entrypoint stop/drain/subtract orchestration and independent original nativeproof, original-payment refund/chargeback crosscheck policy.",
+    "Six pending config kinds runtime activation/rollback receipts; actual dependency probes and unified incidentack rules.",
+    "Complete structured reasons/roles/request/beforeafter/denied/terminal audit coverage; secretcontent handling/ESLint/supplychain gaps.",
+    "Real PG migration, roles/triggers, concurrency/recovery, sources/native/IdP/payment/backuprestore/CI/host acceptance and external commercial/financial/privacy approvals.",
+    "New complete source candidate package and clean independent reconstruction after remaining code is complete."
+  ],
+  "targetAcceptance": {
+    "realPostgresMigrations": "NOT_RUN",
+    "realPostgresRolesTriggers": "NOT_RUN",
+    "realPostgresConcurrencyRecovery": "NOT_RUN",
+    "realNative": "NOT_RUN",
+    "realCashTransactions": "NOT_RUN",
+    "realExternalIdentity": "NOT_RUN",
+    "liveCapacitySource": "NOT_RUN",
+    "backupRestoreDrill": "NOT_RUN"
+  },
+  "constraints": {
+    "workspace": "D:/dev/copypaste/anygrok",
+    "nativeKernelModified": false,
+    "nativeDatabaseAccess": false,
+    "localVirtualization": false,
+    "realCredentialsUsed": false,
+    "realCashOrResourcesUsed": false,
+    "browserUsed": false,
+    "taskProcessesCollected": true,
+    "subagentResultsCollected": true
+  },
+  "historicalArchive": {
+    "path": "releases/AnyGrok-source-v0.5.0.zip",
+    "bytes": 16893279,
+    "sha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+    "containsLatest": false,
+    "reverifiedUnchanged": true
+  },
+  "sourceManifest": {
+    "format": "anygrok.source-manifest.v1",
+    "scope": "Production/source entry points changed in batch01; tests referenced separately by verification reports.",
+    "files": [
+      {
+        "path": "packages/domain/src/consumer-provisioning.ts",
+        "bytes": 12877,
+        "sha256": "9c7d9de2383866d759dd91f7e61f250090867b67e6b2bc6bcda16609079f33eb"
+      },
+      {
+        "path": "packages/domain/src/connector-dispatch.ts",
+        "bytes": 5387,
+        "sha256": "6e7d8119a290605e14ed95df72201702771c7b2add90aba21e4bacb238c5a75c"
+      },
+      {
+        "path": "packages/domain/src/governance.ts",
+        "bytes": 23268,
+        "sha256": "4c28cec19b42944059b31872f8c26320f0793fee09c414bbee7e24036be6b911"
+      },
+      {
+        "path": "packages/domain/src/usage-scan-transitions.ts",
+        "bytes": 18811,
+        "sha256": "a435c6d6bce798217c119b76c96bd572dca2a714cda1dba4b8addef911c1dba0"
+      },
+      {
+        "path": "packages/domain/src/weekly-transitions.ts",
+        "bytes": 18038,
+        "sha256": "d2d6ec07fb570d31de13b2a854f60f19b39984a2a54a196579ce01881c3270f5"
+      },
+      {
+        "path": "packages/domain/src/revenue.ts",
+        "bytes": 48474,
+        "sha256": "28701be6a7ae59f7a3ffd9b46cd77164b422dce87a4799d77908011c8b18cb73"
+      },
+      {
+        "path": "packages/domain/src/financial-jobs.ts",
+        "bytes": 66324,
+        "sha256": "cd5f31ce6246092e483a9374b6b91565faf68ae58a0a30d4939917a28fd974a4"
+      },
+      {
+        "path": "packages/domain/src/native-key-transitions.ts",
+        "bytes": 45925,
+        "sha256": "0aa0c14cb2eb8cd727026278847e0715c94656022c548ba11b70b38e4faf6763"
+      },
+      {
+        "path": "packages/domain/src/supply-public.ts",
+        "bytes": 2542,
+        "sha256": "1108d7862a168b43f36fd7a5f00390ae1392dd96d15f29416e7abcc1523baf11"
+      },
+      {
+        "path": "packages/domain/src/supply-lifecycle.ts",
+        "bytes": 37791,
+        "sha256": "82ff0363bd30ee53dac6c39a73ae8ca6a738669bc268078b9602f7579a265637"
+      },
+      {
+        "path": "packages/domain/src/context.ts",
+        "bytes": 8049,
+        "sha256": "651d6d0df392f19d410c26b818a8965e1bad632e6a368fe278d48640fca6022a"
+      },
+      {
+        "path": "packages/domain/src/public-fields.ts",
+        "bytes": 17231,
+        "sha256": "04d9ce4ca4c991da84be484750abdc5b0c480f93d6fe9d12bfeda0108bf6bd9c"
+      },
+      {
+        "path": "packages/domain/src/index.ts",
+        "bytes": 1838,
+        "sha256": "f307284bdc4941f282d14fa2c9fd0682bb032ccbebee771927040d843b8d4897"
+      },
+      {
+        "path": "packages/db/src/provision-source-validation.ts",
+        "bytes": 3763,
+        "sha256": "209ab33421e2ecf4a7c49df12f32a57601d08ff8268b804597d858b7771619c1"
+      },
+      {
+        "path": "packages/db/src/payment-claim-source.ts",
+        "bytes": 3716,
+        "sha256": "401bde01b2ea1ad46e3df7658599f7a29bd50410e2e4625894091f4b1bf7cf1f"
+      },
+      {
+        "path": "packages/db/src/usage-scan-replay.ts",
+        "bytes": 11223,
+        "sha256": "10737aff9105e6ed3a796f73a59a1d89013ac39d4cef4633d241e85391f6efb4"
+      },
+      {
+        "path": "packages/db/src/usage-scan-mapper.ts",
+        "bytes": 4345,
+        "sha256": "b7e966b472d33ada42e13cfb983b274cf03cd0d68f528853e50519b2398372d8"
+      },
+      {
+        "path": "packages/db/src/usage-scan-source.ts",
+        "bytes": 2510,
+        "sha256": "c9f9ed72e422f2230ba1cbc2dd0656b846c5bd982840042797288d3d06c5138e"
+      },
+      {
+        "path": "packages/db/src/usage-scan-config.ts",
+        "bytes": 1894,
+        "sha256": "e1d8a2ceff66b04fa0f2d2560057c39ee0da1b343f4fda64f88ec0b1c7c3955b"
+      },
+      {
+        "path": "packages/db/src/weekly-replay.ts",
+        "bytes": 9958,
+        "sha256": "8ac35a99f9d2a0756d74a7fe95476690760c6f1c0fc6adcbbc9eb486995dccd5"
+      },
+      {
+        "path": "packages/db/src/normalized-verifier-service.ts",
+        "bytes": 29195,
+        "sha256": "e3bcd4d6b5f0987ff232551192dd81e1929fd580c4efbcdeae7c8f38498bd983"
+      },
+      {
+        "path": "packages/db/src/normalized-source-validation.ts",
+        "bytes": 25566,
+        "sha256": "8a6beac9bad345624988dcba60773482a8481c56375570b8211143c9cdad0bfa"
+      },
+      {
+        "path": "packages/db/src/normalized-plan.ts",
+        "bytes": 1133,
+        "sha256": "e2ef27ce449c252c744e2dfdf9258c0f9b32859c361bbbf6a05d782a11846b8f"
+      },
+      {
+        "path": "packages/db/src/normalized-operational-mapper.ts",
+        "bytes": 11586,
+        "sha256": "2987f46b63bf9086c7c6cf8944ffbbd20a10e0eee7380409545be44ad61d3d4a"
+      },
+      {
+        "path": "packages/db/src/normalized-evidence-mapper.ts",
+        "bytes": 8796,
+        "sha256": "40a9ab6d1fa51f7cd0d2e249c6d389b67972abd29fedaceb0c474df04e06cc20"
+      },
+      {
+        "path": "packages/db/src/normalized-schema.ts",
+        "bytes": 103180,
+        "sha256": "eb4b3ff9120381cad70a945d4a7290011a805d9ca34ceaa483392734d4535971"
+      },
+      {
+        "path": "packages/db/src/postgres-store.ts",
+        "bytes": 19219,
+        "sha256": "c19aad1b9e359fa389d49dfcf59e40e53854faef679658628c1368b102618945"
+      },
+      {
+        "path": "packages/db/src/index.ts",
+        "bytes": 2651,
+        "sha256": "26dc03cb08f32e4b164674682a448e11706c1dbf5ef75c89f47e9ff887ea8476"
+      },
+      {
+        "path": "packages/db/prisma/migrations/202612030001_operational_scan/migration.sql",
+        "bytes": 1637,
+        "sha256": "e242ad225be1c8d26e049b066d38d7a3bd8d4516f469f595a9fc671db980770a"
+      },
+      {
+        "path": "packages/sub2api-adapter/src/usage-read-source.ts",
+        "bytes": 3521,
+        "sha256": "b01c05c21a91eef177b95dada4ec5913464058d835c5c69de7cf0c2f844ef028"
+      },
+      {
+        "path": "packages/sub2api-adapter/src/index.ts",
+        "bytes": 478,
+        "sha256": "8b933aacedc53e0d48f50ba37f3c2bf7ebf73f7127511d8f1663f1bce028bd3c"
+      },
+      {
+        "path": "packages/contracts/src/extended.ts",
+        "bytes": 24038,
+        "sha256": "b6064f44e68d37125f1a935cf96f0a6a82ae1e40d43b102cc0c0dc4d3feb9f4d"
+      },
+      {
+        "path": "apps/worker/src/native-runner.ts",
+        "bytes": 18657,
+        "sha256": "4db0019eefba26d3f42e82bf2cb8b20e1879d0eea1400591af14e649d5495d26"
+      },
+      {
+        "path": "apps/worker/src/native-runtime.ts",
+        "bytes": 22120,
+        "sha256": "09973ef889c8c5db162cfe056d15fba6d61f3cf84a9ced83927de860716a2b7d"
+      },
+      {
+        "path": "apps/worker/src/native-source-attestor.ts",
+        "bytes": 17886,
+        "sha256": "a38c1db4950175b37e1d03dee44751d64782baa95eb4dc0a2768837705f5d2a1"
+      },
+      {
+        "path": "apps/worker/src/usage-scanner.ts",
+        "bytes": 6691,
+        "sha256": "9e855a6821ae7442300eb1aef5c34c36fd0eaf44f04ebccdf102ffa27dca525c"
+      },
+      {
+        "path": "apps/worker/src/usage-scan-source-runtime.ts",
+        "bytes": 199,
+        "sha256": "8c58f259a47941e42eda6a8bf46b3d93cf1ab3a46dd1c211c1b14387d3d58924"
+      },
+      {
+        "path": "apps/worker/src/local-tasks.ts",
+        "bytes": 7827,
+        "sha256": "2454e13e8ca88ff0c9f44021ae5bb7ee83ec48cc594311c9fec218b64675308a"
+      },
+      {
+        "path": "apps/worker/src/local-task-runtime.ts",
+        "bytes": 2128,
+        "sha256": "4add610c07928ece7d63d517f20bf0c6d5ebbc6d18a5e456bc8ccd9b5b00c300"
+      },
+      {
+        "path": "apps/worker/src/main.ts",
+        "bytes": 4095,
+        "sha256": "d39c3b41da7ae169fd1d18d73618f8cf968ca2254451c80ba4f75c854985e9f9"
+      },
+      {
+        "path": "apps/worker/src/service-runtime.ts",
+        "bytes": 9574,
+        "sha256": "db475759d18fca88711b3758a220359bfd92c6ab82b1857885a6d2e181cf81a0"
+      },
+      {
+        "path": "apps/worker/src/fixtures/runtime.ts",
+        "bytes": 10365,
+        "sha256": "f34e2d147f2074d11e9a0bec402a5d947bfad5006e74ea7fcb8ad0b245c63019"
+      },
+      {
+        "path": "apps/worker/tsconfig.json",
+        "bytes": 619,
+        "sha256": "60fa1a2172e8dd5f33179c59670299cc3a6c8c674864237628eb7cc91eb84467"
+      },
+      {
+        "path": "apps/api/src/app.ts",
+        "bytes": 22201,
+        "sha256": "87f6ac1a4a2a06630605b0d3943fd1d1aed626847bae6e557ffef29987a5f56a"
+      },
+      {
+        "path": "apps/api/src/native-runtime.ts",
+        "bytes": 11702,
+        "sha256": "0da04685079c0eed792812e976f47277e772f969eac19966d2b8ea2ddc98aeba"
+      },
+      {
+        "path": "apps/api/src/native-control.ts",
+        "bytes": 67995,
+        "sha256": "2e9bc964e95b29c212fe14ce4e158857e6be3b0dd57184cd5bee5862cbb41027"
+      },
+      {
+        "path": "apps/console/src/consumer.tsx",
+        "bytes": 37391,
+        "sha256": "d9736bea6ddffdc586facf9ee66a3a9a8357c79eceecd6a58292e8e9828753b6"
+      },
+      {
+        "path": "apps/console/src/supply.tsx",
+        "bytes": 25496,
+        "sha256": "fd92824f08f9317869f340703b00122527292596389df102b4b7ff668412cbae"
+      },
+      {
+        "path": "scripts/normalized-verifier.mjs",
+        "bytes": 10789,
+        "sha256": "7f0be016808a5a16ff415b5e9e2e6b8d2cb2601295e8b3d7ad319c5d15e5220c"
+      },
+      {
+        "path": "scripts/check-current-repair-types.mjs",
+        "bytes": 1835,
+        "sha256": "1a5974639c73c1ee7660b871df34c40c971317badb043b9ae3f35896cee751cb"
+      },
+      {
+        "path": "vitest.config.ts",
+        "bytes": 391,
+        "sha256": "4bd51f6f1456dab05ff1774614ad33d1d85a5a81418f750a9d92be9394586176"
+      },
+      {
+        "path": ".env.example",
+        "bytes": 2131,
+        "sha256": "38de8dbb448da4014b4f214e90d05a6ec72c2c1ab521eea41c8e851bdf07f29c"
+      },
+      {
+        "path": "deploy/env.production.example",
+        "bytes": 1392,
+        "sha256": "e53cfa8e4c9620ffc50ecbbb1f01816ff666d600b1c98d66f36f44c471fa6668"
+      },
+      {
+        "path": "deploy/env.worker-read.example",
+        "bytes": 584,
+        "sha256": "07088897c3cf14e3e1a0e61671f640bb9f3b12c66f2b6c0bb7164fa7d2959ae5"
+      },
+      {
+        "path": "deploy/env.worker-provision.example",
+        "bytes": 664,
+        "sha256": "3550b7caee37ee1b25b368b336d1eab6e02bd58f773fc9c1c45cc1ccdb51f51a"
+      }
+    ]
+  }
+}

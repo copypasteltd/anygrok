@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:46.627Z",
+  "sourceUrl": "https://registry.npmjs.org/vitest/3.2.7",
+  "responseDate": "Wed, 02 Dec 2026 22:08:47 GMT",
+  "responseSha256": "72a1b42d023fc9a2858b2aeba95c8024cd95d13d3b8835c539f662df420742da",
+  "responseBytes": 5104,
+  "lockIdentity": {
+    "id": "vitest@3.2.7",
+    "name": "vitest",
+    "version": "3.2.7",
+    "integrity": "sha512-KrxIJ62Fd89gfysR4WotlgZABiz2dqFPgqGzX7s+CwsqLFomRH7777ZcrOD6+WVAh7khPQP41A+BKbpcJFrdEg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "vitest",
+    "version": "3.2.7",
+    "dist": {
+      "integrity": "sha512-KrxIJ62Fd89gfysR4WotlgZABiz2dqFPgqGzX7s+CwsqLFomRH7777ZcrOD6+WVAh7khPQP41A+BKbpcJFrdEg==",
+      "tarball": "https://registry.npmjs.org/vitest/-/vitest-3.2.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "directory": "packages/vitest"
+    },
+    "deprecated": null
+  }
+}

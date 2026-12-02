@@ -1,0 +1,1375 @@
+{
+  "status": "complete",
+  "sourceFrozen": true,
+  "scope": {
+    "originalFindings": 106,
+    "originalReportedPaths": 45,
+    "ownedPaths": 41,
+    "ownedTestFiles": 36,
+    "ownedFixtureFiles": 2,
+    "ownedSeedFiles": 1,
+    "ownedDocFiles": 2,
+    "originalReportPath": "docs/remediation/continue-2026-12-03/final-secret-scan.json",
+    "originalReportNowReplacedByRoot": true,
+    "coverageWarning": "Original 106-finding JSON was read at task start but replaced by root before final report assembly. Preserved before hashes exist for 14 files only. Missing hashes are explicitly null; no claims are made about current root scan contents."
+  },
+  "result": {
+    "ownedBeforeFindings": 101,
+    "ownedAfterFindings": 0,
+    "ownedSyntheticFindings": 99,
+    "reportedSnapshotFiles": 45,
+    "reportedSnapshotUnclassified": 2,
+    "reportedSnapshotSynthetic": 99,
+    "wholeRepositoryCleanClaim": false
+  },
+  "constraints": {
+    "noProductionHelperScannerSchemaVendorEdits": true,
+    "noGeneratedArtifactEditsOrDeletes": true,
+    "noNetworkDatabaseCashVirtualizationInstallBuildDistActions": true,
+    "noBroadTestIgnoreOrCredentialGuardRemoval": true,
+    "replacements": "Exact fake literals only; same-value assertions synchronized; root-approved key-shaped invalid marker pattern preserves sk_ syntax; docs use symbolic Bearer reference",
+    "runtimeControls": {
+      "controls": 3,
+      "unsafe": 3,
+      "redacted": 3,
+      "keySyntaxPreserved": true
+    },
+    "negativePrefixCase": "Existing key mismatch matrix retained. For key patch, explicit wrong visible prefix forces KEY_SOURCE_NATIVE_KEY_MISMATCH; exactly one GET read and no extra native writes. No case deleted."
+  },
+  "validation": {
+    "eslint": {
+      "files": 39,
+      "errors": 0,
+      "warnings": 0
+    },
+    "vitest": {
+      "sourceAliases": true,
+      "configFile": false,
+      "workers": 1,
+      "files": 6,
+      "passed": 86,
+      "failed": 0,
+      "unhandledErrors": 0,
+      "durationSeconds": 56.27,
+      "cases": [
+        {
+          "path": "apps/worker/src/native-key-source.test.ts",
+          "tests": 20
+        },
+        {
+          "path": "apps/api/src/denied-audit.test.ts",
+          "tests": 7
+        },
+        {
+          "path": "packages/db/src/denied-audit-replay.test.ts",
+          "tests": 6
+        },
+        {
+          "path": "packages/domain/src/audit-service.test.ts",
+          "tests": 21
+        },
+        {
+          "path": "packages/domain/src/incident-service.test.ts",
+          "tests": 18
+        },
+        {
+          "path": "packages/payment-adapters/src/connector.test.ts",
+          "tests": 14
+        }
+      ]
+    },
+    "typecheck": "not run; full workspace/typecheck remains root-owned",
+    "fullSuite": "not run; root-owned",
+    "fsExpensiveCases": "not rerun; retained runtime unknown/prior proof remains root-owned",
+    "jobsOutstanding": 0
+  },
+  "diffReview": {
+    "gitHeadAvailable": false,
+    "gitDiffReason": "Checkout has no HEAD and all project paths are untracked; no meaningful tracked diff exists.",
+    "method": "Read-before-edit exact literal replacement with expected readback; negative-case patch independently reviewed and executed in targeted 20-test source file; 39-file ESLint syntax/correctness validation.",
+    "limitations": "Some initial legacy read results truncated >2000-character lines; recovered affected long lines using full bounded read API before final owned scan. Original literal-occurrence total is not completely retained, so not invented."
+  },
+  "remainingAtSnapshot": [
+    {
+      "path": "apps/api/src/key-rotation-coordinator.test.ts",
+      "line": 35,
+      "rule": "token_assignment",
+      "digest": "sha256:33eda13d2a43d4496a4f026b0273a40100a77a9bfd44c152a064f892ca479f0a",
+      "disposition": "Reserved NEW rotation test owned by key-rotation-lifecycle; untouched"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.js",
+      "line": 5,
+      "rule": "token_assignment",
+      "digest": "sha256:178e217223168f57e7e66e05f3b428f9bbb1d5f2c43ccb70e271b0b14dc2f54f",
+      "disposition": "Root-owned generated rootDir emission cleanup; untouched"
+    }
+  ],
+  "generatedArtifacts": [
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.js",
+      "digest": "sha256:178e217223168f57e7e66e05f3b428f9bbb1d5f2c43ccb70e271b0b14dc2f54f",
+      "line": 5,
+      "rule": "token_assignment",
+      "action": "report only; root cleans exact generated artifact"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.d.ts",
+      "digest": "sha256:907363175a36ea3c2cc483aaba6fa8c6dcb752c3ab0762419b78b8b5f94cad9c",
+      "action": "report only; root cleans generated sibling after review"
+    }
+  ],
+  "originalPathList": [
+    "apps/api/src/auth-service.test.ts",
+    "apps/api/src/denied-audit-http.test.ts",
+    "apps/api/src/denied-audit.test.ts",
+    "apps/api/src/key-rotation-coordinator.test.ts",
+    "apps/api/src/native-key-coordinator.test.ts",
+    "apps/api/src/native-key-create-coordinator.test.ts",
+    "apps/api/src/native-key-create-runtime.test.ts",
+    "apps/api/src/native-key-evidence-runtime.test.ts",
+    "apps/api/src/native-key-saga.test.ts",
+    "apps/api/src/native-runtime.test.ts",
+    "apps/api/src/ops-auth.test.ts",
+    "apps/console/src/supply.tsx",
+    "apps/worker/src/fixtures/supply-domain.ts",
+    "apps/worker/src/native-evidence.test.ts",
+    "apps/worker/src/native-key-attestor.test.ts",
+    "apps/worker/src/native-key-capture-integration.test.ts",
+    "apps/worker/src/native-key-capture-journal.test.ts",
+    "apps/worker/src/native-key-create-executor.test.ts",
+    "apps/worker/src/native-key-integration.test.ts",
+    "apps/worker/src/native-key-original-executor.test.ts",
+    "apps/worker/src/native-key-source.test.ts",
+    "apps/worker/src/native-source-attestor.test.ts",
+    "apps/worker/src/receipt-recovery-composition.test.ts",
+    "apps/worker/src/supply-isolation-http.test.ts",
+    "apps/worker/src/worker-telemetry-exporter.test.ts",
+    "docs/technical/01-native-sub2api-contracts.md",
+    "docs/technical/index.html",
+    "docs/tools/vendor/markdown-it-14.1.0.min.js",
+    "packages/db/src/denied-audit-replay.test.ts",
+    "packages/db/src/original-receipt-http.test.ts",
+    "packages/db/tests/audit-mapper.test.ts",
+    "packages/db/tests/fixtures/native-key-fixture.js",
+    "packages/db/tests/fixtures/native-key-fixture.ts",
+    "packages/db/tests/native-key-replay.test.ts",
+    "packages/db/tests/normalized-mapping.test.ts",
+    "packages/db/tests/normalized-session-admission.test.ts",
+    "packages/db/tests/receipt-registry-http.test.ts",
+    "packages/domain/src/audit-service.test.ts",
+    "packages/domain/src/domain.test.ts",
+    "packages/domain/src/incident-service.test.ts",
+    "packages/domain/src/supply-lifecycle.test.ts",
+    "packages/payment-adapters/src/connector.test.ts",
+    "packages/sub2api-adapter/src/remediation.test.ts",
+    "scripts/seed-demo.ts",
+    "tests/integration/key-create-delivery.test.ts"
+  ],
+  "files": [
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "beforeDigest": "sha256:fb57a1b8562cf3df6bd45de8a8a8234445615737bc48e7beecaad01b0501817c",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98",
+      "bytes": 12378,
+      "lineCount": 36,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:596ee252084f9111d7109709539033879ea7706fca5b45747ba33b6df5a022bd",
+          "newLiteralDigest": "sha256:caaca46cc1ca17410dc9c211a9c722bbaa0397e31a0b273c57ceedb85444856e",
+          "occurrences": 2,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        },
+        {
+          "oldLiteralDigest": "sha256:ff78cf044a9444d42f3dcccd2f164f43f11c20ccc32059ea8d24bf995ca44d51",
+          "newLiteralDigest": "sha256:220ae3b7075e3f297cd0828d370bfcf10bbc650010aa61e340301e8cd7f236ef",
+          "occurrences": 7,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 23,
+          "rule": "token_assignment",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        },
+        {
+          "line": 28,
+          "rule": "oauth_parameter",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        },
+        {
+          "line": 29,
+          "rule": "oauth_parameter",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        },
+        {
+          "line": 30,
+          "rule": "oauth_parameter",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        },
+        {
+          "line": 30,
+          "rule": "oauth_parameter",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        },
+        {
+          "line": 31,
+          "rule": "oauth_parameter",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        },
+        {
+          "line": 32,
+          "rule": "oauth_parameter",
+          "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/denied-audit-http.test.ts",
+      "beforeDigest": "sha256:7f2027f0c083e24b3af66992f218309ab94a8726bc8bb13b81038755c3d23639",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:0841784c02ceaa671431b72ac8df77f2da5b084d612860dd93b82e635c5cd561",
+      "bytes": 7110,
+      "lineCount": 36,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:f51f6053e2b9e237512887c8fa49492e8c219bb31af2e1dbddd1b884fb7d59db",
+          "newLiteralDigest": "sha256:80d5a9020d7b06b51668d5a0d1bd74775d3f3b34da4895a016bc9242bea2611d",
+          "occurrences": 1,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 13,
+          "rule": "token_assignment",
+          "digest": "sha256:0841784c02ceaa671431b72ac8df77f2da5b084d612860dd93b82e635c5cd561"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "beforeDigest": "sha256:ffc7c2be2a0580cd7d04de1e9216f39e600f6c92f8d5e4fcfaa497c198581180",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d",
+      "bytes": 8104,
+      "lineCount": 44,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:5e556ad124611a8d1e2762fbc10589c57053cc40f48473eb4ee9f160b66fc043",
+          "newLiteralDigest": "sha256:c9f613e6c447a8eee736238fdf6c1787566af64dc7ee44fb018a2fbe0cb1a6ca",
+          "occurrences": 1,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        },
+        {
+          "oldLiteralDigest": "sha256:dfe7ed3dca6c04829b439d6eef708640eb84e7618700f5663f089926b1fb99fe",
+          "newLiteralDigest": "sha256:0cc8f6f9f2c3df7c919b345e47db51bfbc68b46067e8c20160068cf69e42de84",
+          "occurrences": 1,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        },
+        {
+          "oldLiteralDigest": "sha256:63f5210e7b51845c32342e690381f4c241a826abc075d3debdad37de6b40851f",
+          "newLiteralDigest": "sha256:8ada7f0c1efa03e536315addefc8b228bf78b9c901d03b37e71046c4dea7cae8",
+          "occurrences": 1,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        },
+        {
+          "oldLiteralDigest": "sha256:f06e194de9d2ad49576b401e6890ab835f65e522c25aaabb8a48e95a0186cfea",
+          "newLiteralDigest": "sha256:6f6bfde1e197568a548f177d30c59eed5e5ee8f98ff698319b6e5dfd85849e0e",
+          "occurrences": 1,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 9,
+          "rule": "token_assignment",
+          "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+        },
+        {
+          "line": 34,
+          "rule": "token_assignment",
+          "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+        },
+        {
+          "line": 34,
+          "rule": "oauth_parameter",
+          "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+        },
+        {
+          "line": 34,
+          "rule": "token_assignment",
+          "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "beforeDigest": "sha256:b00ec34e1511885723dfa6da7aeada18ce78ee3eed9c6da9a7c2f3c7ec6f8819",
+      "beforeDigestCoverage": "original scanner file digest",
+      "afterDigest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1",
+      "bytes": 31078,
+      "lineCount": 59,
+      "beforeLocations": [
+        {
+          "oldLiteralDigestPrefix": "sha256:e87da0cb8dc1",
+          "newLiteralDigest": "sha256:9e2e097854c14fd3e6addbae9479db8ed2b663ee5d4d1acf56c3cc4ac79d0521",
+          "occurrences": 2,
+          "proof": "Already-completed first partial call: exact fake key at report lines30/41; later no external edits."
+        },
+        {
+          "oldLiteralDigest": "sha256:1eb44217a26d15ec07ef62003e91d2b39ec6fa6cec89ae0c486178ff96a0a151",
+          "newLiteralDigest": "sha256:1591f38f15110207120df2a4beeb815a440d91af3f313b67b819d6d74fc21952",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:bbbae6bb90bfb6d4e8054874f2a98ab4e886ee1fcf1aad966900640fc4acf60b",
+          "newLiteralDigest": "sha256:4bdcf55fc4390f6b2dbeedba0510ea4945b110590d850b0142d720183296e6c4",
+          "occurrences": 3,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:48baceab6cefb414b79b13945e497b8eeeb4e8472ae1c5f6199bb521eb37fd5b",
+          "newLiteralDigest": "sha256:4a0c9534393d3efca681d9078db7ddf9a57d4ae5c4a116fe5ca5946b136c46fa",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:4d8f4fa851b9bcdda7dd2c92a22857e75d02bc70fb237b00f676689f2b02bda6",
+          "newLiteralDigest": "sha256:7417572490210323de06c7c295afb6b4e5a70e88b1044e4fddb4906dc2b0d02b",
+          "occurrences": 1,
+          "proof": "Masked prefix synchronized with already-written synthetic invalid key."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 30,
+          "rule": "recognized_token",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        },
+        {
+          "line": 34,
+          "rule": "token_assignment",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        },
+        {
+          "line": 38,
+          "rule": "token_assignment",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        },
+        {
+          "line": 38,
+          "rule": "token_assignment",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        },
+        {
+          "line": 41,
+          "rule": "recognized_token",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        },
+        {
+          "line": 53,
+          "rule": "token_assignment",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        },
+        {
+          "line": 53,
+          "rule": "token_assignment",
+          "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "beforeDigest": "sha256:96d78ffc8be2c77e50833617aa2f45b2c4ca803e343d501fbf60a3748be2fa04",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5",
+      "bytes": 29214,
+      "lineCount": 224,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:e1f55fe67147ca815a2a6653eb84cff5b429db0143fe0c2f2d809b653bf562a4",
+          "newLiteralDigest": "sha256:e0e249f17e80225ed1b7408c3ba2710a7c0fb8e2591333f40a6bd5cfb897d0f6",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:48baceab6cefb414b79b13945e497b8eeeb4e8472ae1c5f6199bb521eb37fd5b",
+          "newLiteralDigest": "sha256:4a0c9534393d3efca681d9078db7ddf9a57d4ae5c4a116fe5ca5946b136c46fa",
+          "occurrences": 2,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:248d8ab90671dcaf32e666e6773fbebc335f623c9670b795b35fb70220de879e",
+          "newLiteralDigest": "sha256:f16f006286caececc618cdf0060c11de2d5a7faaafe7b2871e8b2692de2e7090",
+          "occurrences": 2,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:7530f40c80d17a76b9d6b7a88308c35c129090b3be049564162fb4fbd123c71e",
+          "newLiteralDigest": "sha256:34801325781554693841567f6baf71c2bb033616b30363293f6b3fd18a1b4511",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 81,
+          "rule": "token_assignment",
+          "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+        },
+        {
+          "line": 147,
+          "rule": "token_assignment",
+          "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+        },
+        {
+          "line": 147,
+          "rule": "token_assignment",
+          "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+        },
+        {
+          "line": 148,
+          "rule": "token_assignment",
+          "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+        },
+        {
+          "line": 148,
+          "rule": "token_assignment",
+          "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/native-key-create-runtime.test.ts",
+      "beforeDigest": "sha256:eea2e8126dca208b8560f4fb3d50cee7c8b8a07eac3a143654d7db9afd46b994",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92",
+      "bytes": 23241,
+      "lineCount": 200,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:2b85abba7b9f638810b5fc5932a5e1ecf90fe12832f64ffab42d6d43c2740e60",
+          "newLiteralDigest": "sha256:e7eca67493ae2bbf427f389bc4464458175ab5d5b7cee6745434469f37af9004",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:3523a1dd6c7a1d366527016cdf34d7b286a98d017a8a624a4489ba2e4de0fe98",
+          "newLiteralDigest": "sha256:ffdaea213495da6c643c3ffe30be5184e7355cfee11d31984562aba247084ad2",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 26,
+          "rule": "token_assignment",
+          "digest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92"
+        },
+        {
+          "line": 26,
+          "rule": "token_assignment",
+          "digest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.test.ts",
+      "beforeDigest": "sha256:6e55ef14d7bf15da46884ffa00943523b877e33482d4355891093e3a3b58abfa",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5",
+      "bytes": 31024,
+      "lineCount": 392,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:2a14fbe898e281c5bb9f96764c24fbe996528a5159bfe7a652a4783853c486e6",
+          "newLiteralDigest": "sha256:264b8dc9d3327f54797bec56463c2f92a00a653edb1f484d8960cef0519b0671",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:3523a1dd6c7a1d366527016cdf34d7b286a98d017a8a624a4489ba2e4de0fe98",
+          "newLiteralDigest": "sha256:ffdaea213495da6c643c3ffe30be5184e7355cfee11d31984562aba247084ad2",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 40,
+          "rule": "token_assignment",
+          "digest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5"
+        },
+        {
+          "line": 40,
+          "rule": "token_assignment",
+          "digest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "beforeDigest": "sha256:7f1dfd6b08fad247e5711f4ca750550e26b2b8f3bbabe9746b57090b3d35a8bf",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e",
+      "bytes": 17134,
+      "lineCount": 34,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:95d73e820906a8b6a1c16d2971d43cf92dc4bd465bb3d1a693fd18fc13d5945e",
+          "newLiteralDigest": "sha256:b42a82fbdb7193789121b786968220679d38d5d7fee44fa5025440879c94fe25",
+          "occurrences": 3,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:dc0921fcf15ea3f5e183a74d6d045561b81f380b6dcc40442763dcb8903ccb25",
+          "newLiteralDigest": "sha256:ead333e21851f6565129d81f73951dd276ecfbde268f889cdc897176e22f2352",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:4c30aa694d42d78bff839ee752502c686d63b618a6bf9cfc2ad8b4d988854c19",
+          "newLiteralDigest": "sha256:dd1141f6ab3ca6b316a6692749ca44c60e2c6046ca204087cda87b341bc4f0ef",
+          "occurrences": 2,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:a18124dce2d892dcc4e61a654f0b52ebd21711ae397f4981c3601f0c122419d1",
+          "newLiteralDigest": "sha256:2ed157dfed9b44e541b4ec9700abe71fada9f956b1a0e16913240c6932415fb6",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:c638833f69bbfb3c267afa0a74434812436b8f08a81fd263c6be6871de4f1265",
+          "newLiteralDigest": "sha256:e95cd2cbe029836512a181795289479d0ae4c7965cc5a393c9c58918aca0efe5",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 12,
+          "rule": "recognized_token",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 13,
+          "rule": "token_assignment",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 13,
+          "rule": "recognized_token",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 15,
+          "rule": "token_assignment",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 21,
+          "rule": "recognized_token",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 21,
+          "rule": "recognized_token",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 27,
+          "rule": "recognized_token",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        },
+        {
+          "line": 27,
+          "rule": "recognized_token",
+          "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/native-runtime.test.ts",
+      "beforeDigest": "sha256:2ec94aa03804cdf6fdb356bdc24c2074d3ec47bf9be5d919223b72f4da1489fc",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54",
+      "bytes": 3151,
+      "lineCount": 13,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:d6b20a39e80eb1cf5e1a4a2293f1f7a3cee5574203dc71ece35517776b4769a4",
+          "newLiteralDigest": "sha256:34ba9cda650f7319def5c39a4aff35b8b93b364ea4ffdace2fd5c78741d9b173",
+          "occurrences": 3,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 9,
+          "rule": "oauth_parameter",
+          "digest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54"
+        },
+        {
+          "line": 11,
+          "rule": "oauth_parameter",
+          "digest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "beforeDigest": "sha256:579581d49c9aa5b50bf9a390e63c837a3e6fbcf15e064df035f477f8c006b4f0",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c",
+      "bytes": 8910,
+      "lineCount": 29,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:ff78cf044a9444d42f3dcccd2f164f43f11c20ccc32059ea8d24bf995ca44d51",
+          "newLiteralDigest": "sha256:220ae3b7075e3f297cd0828d370bfcf10bbc650010aa61e340301e8cd7f236ef",
+          "occurrences": 6,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 25,
+          "rule": "oauth_parameter",
+          "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+        },
+        {
+          "line": 25,
+          "rule": "oauth_parameter",
+          "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+        },
+        {
+          "line": 26,
+          "rule": "oauth_parameter",
+          "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+        },
+        {
+          "line": 27,
+          "rule": "oauth_parameter",
+          "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+        },
+        {
+          "line": 28,
+          "rule": "oauth_parameter",
+          "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/fixtures/supply-domain.ts",
+      "beforeDigest": "sha256:52dbf5ee99a1ccd5f2ca86aa0864cb79183f72f8b2d7d93f9a2d59a167a92393",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:50110bff93daa56af0ec205fe84f15d936d94ccb356538bf9c8c518cc421e65a",
+      "bytes": 17166,
+      "lineCount": 114,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:6253fd8ce6a4c9ed2105b8581a458b61e71e00c2478dfe42bd01abe1bce8866d",
+          "newLiteralDigest": "sha256:51ded378b573dc1a07c7516f979aaf7159fea057432487812dacbf15f0a65f9b",
+          "occurrences": 1,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 67,
+          "rule": "oauth_parameter",
+          "digest": "sha256:50110bff93daa56af0ec205fe84f15d936d94ccb356538bf9c8c518cc421e65a"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-evidence.test.ts",
+      "beforeDigest": "sha256:e110157be901e152a342a6019c7fbe625974f170379b779bed83ca46cbf5bbb8",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4",
+      "bytes": 9599,
+      "lineCount": 34,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:2a14fbe898e281c5bb9f96764c24fbe996528a5159bfe7a652a4783853c486e6",
+          "newLiteralDigest": "sha256:264b8dc9d3327f54797bec56463c2f92a00a653edb1f484d8960cef0519b0671",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:3523a1dd6c7a1d366527016cdf34d7b286a98d017a8a624a4489ba2e4de0fe98",
+          "newLiteralDigest": "sha256:ffdaea213495da6c643c3ffe30be5184e7355cfee11d31984562aba247084ad2",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 26,
+          "rule": "token_assignment",
+          "digest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4"
+        },
+        {
+          "line": 26,
+          "rule": "token_assignment",
+          "digest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "beforeDigest": "sha256:453d1962f0f18aeb86cbcb7204ac3a2b51bba5f0f6ded0a7182ced62e25721e7",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f",
+      "bytes": 28790,
+      "lineCount": 104,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:c0a8580418ea6a2e2280ce777e7b7f75a076bee8bbf44545448f321712374953",
+          "newLiteralDigest": "sha256:baf12ab56ea536937cc01646eedfd6ffbf9b20d2d23e0e14f5b1f4cc253a658d",
+          "occurrences": 2,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:2d3d51fe22f165cf312bf52d66234922a4365ce0d61877347044c0a7931ea639",
+          "newLiteralDigest": "sha256:6397d24a8c8922f3b2ec17138ba127f3527bca0f7777becb6ad68ce7d813e6d5",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:1a7827bcda447c1604b41d29ae0f050bbae8360be203e3560dde76580702a3b7",
+          "newLiteralDigest": "sha256:a93acc814d158c0db8d0f019ee9d964c145faaa596b30ec9787b6a6e9875d526",
+          "occurrences": 1,
+          "proof": "Locally reviewed mocked/in-memory fixture or deliberate negative payload; explicit invalid marker keeps runtime unsafe."
+        },
+        {
+          "oldLiteralDigest": "sha256:6688188ea3d23c242e04916af410eb27810e1b58625464c52182acbedff48e1f",
+          "newLiteralDigest": "sha256:7417572490210323de06c7c295afb6b4e5a70e88b1044e4fddb4906dc2b0d02b",
+          "occurrences": 1,
+          "proof": "Masked prefix coherent with the same replacement fake key."
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 37,
+          "rule": "recognized_token",
+          "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+        },
+        {
+          "line": 43,
+          "rule": "token_assignment",
+          "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+        },
+        {
+          "line": 50,
+          "rule": "token_assignment",
+          "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088",
+      "bytes": 13554,
+      "lineCount": 19,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 14,
+          "rule": "recognized_token",
+          "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+        },
+        {
+          "line": 15,
+          "rule": "token_assignment",
+          "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+        },
+        {
+          "line": 15,
+          "rule": "token_assignment",
+          "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-journal.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:8395ea9598124c740b890dc2cc9315b7324e37f7cf4956f880cc5df7db3db3e3",
+      "bytes": 23354,
+      "lineCount": 239,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 12,
+          "rule": "recognized_token",
+          "digest": "sha256:8395ea9598124c740b890dc2cc9315b7324e37f7cf4956f880cc5df7db3db3e3"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-create-executor.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:b698305c9378d1b0a90f5606af0fe17683ad615aeeeaad5ce27fe8d07cdf2154",
+      "bytes": 51025,
+      "lineCount": 442,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 65,
+          "rule": "token_assignment",
+          "digest": "sha256:b698305c9378d1b0a90f5606af0fe17683ad615aeeeaad5ce27fe8d07cdf2154"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-integration.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090",
+      "bytes": 8701,
+      "lineCount": 37,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 14,
+          "rule": "token_assignment",
+          "digest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090"
+        },
+        {
+          "line": 16,
+          "rule": "token_assignment",
+          "digest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-original-executor.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3",
+      "bytes": 22793,
+      "lineCount": 219,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 73,
+          "rule": "token_assignment",
+          "digest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3"
+        },
+        {
+          "line": 85,
+          "rule": "token_assignment",
+          "digest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39",
+      "bytes": 25998,
+      "lineCount": 89,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 33,
+          "rule": "recognized_token",
+          "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+        },
+        {
+          "line": 39,
+          "rule": "token_assignment",
+          "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+        },
+        {
+          "line": 46,
+          "rule": "token_assignment",
+          "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+        },
+        {
+          "line": 84,
+          "rule": "recognized_token",
+          "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/native-source-attestor.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:a7abb5a9729259a50596cb27b62f0089fe744c02ace121a179fff7a13d1ff349",
+      "bytes": 7950,
+      "lineCount": 40,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 38,
+          "rule": "authorization",
+          "digest": "sha256:a7abb5a9729259a50596cb27b62f0089fe744c02ace121a179fff7a13d1ff349"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/receipt-recovery-composition.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:197bd525525beb141da8701d37e70f9134f6809480f6502897575e822bb4634e",
+      "bytes": 6408,
+      "lineCount": 42,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 22,
+          "rule": "token_assignment",
+          "digest": "sha256:197bd525525beb141da8701d37e70f9134f6809480f6502897575e822bb4634e"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/supply-isolation-http.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:8da0a69411cf367f7f31514aed384c6cf8e701aa3ef58ed3f98911ef7b3a6908",
+      "bytes": 9632,
+      "lineCount": 32,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 14,
+          "rule": "token_assignment",
+          "digest": "sha256:8da0a69411cf367f7f31514aed384c6cf8e701aa3ef58ed3f98911ef7b3a6908"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "apps/worker/src/worker-telemetry-exporter.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:778322f7497304ea4b079ae4b9fbfee4d734f1504aa401c03dbc21490efe0151",
+      "bytes": 10176,
+      "lineCount": 60,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 28,
+          "rule": "token_assignment",
+          "digest": "sha256:778322f7497304ea4b079ae4b9fbfee4d734f1504aa401c03dbc21490efe0151"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "docs/technical/01-native-sub2api-contracts.md",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:46fa36d73868170915adc5482d21a08cbfa8c4a11a5031baacd2e93f3b65957d",
+      "bytes": 42243,
+      "lineCount": 363,
+      "beforeLocations": null,
+      "afterLocations": [],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "docs/technical/index.html",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:ba789b12c5bcf65e037375e9f6ece070b5c7ffac4a34f32dbfdeaadfc15951f1",
+      "bytes": 460570,
+      "lineCount": 6870,
+      "beforeLocations": null,
+      "afterLocations": [],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38",
+      "bytes": 8460,
+      "lineCount": 50,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 12,
+          "rule": "token_assignment",
+          "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+        },
+        {
+          "line": 47,
+          "rule": "token_assignment",
+          "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+        },
+        {
+          "line": 47,
+          "rule": "token_assignment",
+          "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/src/original-receipt-http.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428",
+      "bytes": 10405,
+      "lineCount": 103,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 16,
+          "rule": "token_assignment",
+          "digest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428"
+        },
+        {
+          "line": 29,
+          "rule": "authorization",
+          "digest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/tests/audit-mapper.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee",
+      "bytes": 10310,
+      "lineCount": 46,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 16,
+          "rule": "token_assignment",
+          "digest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee"
+        },
+        {
+          "line": 39,
+          "rule": "token_assignment",
+          "digest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:dacf513f3592b1fd3491e4877b1f145f8f16395885ee1f6c8f00ae6d409db4e9",
+      "bytes": 4159,
+      "lineCount": 6,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 6,
+          "rule": "token_assignment",
+          "digest": "sha256:dacf513f3592b1fd3491e4877b1f145f8f16395885ee1f6c8f00ae6d409db4e9"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/tests/native-key-replay.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:a735ece3a2530110292d578482fe1142dbf5b6e27766f20da14899aedb5da37c",
+      "bytes": 9420,
+      "lineCount": 18,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 18,
+          "rule": "authorization",
+          "digest": "sha256:a735ece3a2530110292d578482fe1142dbf5b6e27766f20da14899aedb5da37c"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/tests/normalized-mapping.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:04032efc742612b61fd2f27a6a96a59f8a36c2c07d2e13f3f515cb5a1d81116c",
+      "bytes": 10308,
+      "lineCount": 31,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 31,
+          "rule": "token_assignment",
+          "digest": "sha256:04032efc742612b61fd2f27a6a96a59f8a36c2c07d2e13f3f515cb5a1d81116c"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de",
+      "bytes": 8547,
+      "lineCount": 25,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 7,
+          "rule": "token_assignment",
+          "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+        },
+        {
+          "line": 10,
+          "rule": "authorization",
+          "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+        },
+        {
+          "line": 15,
+          "rule": "token_assignment",
+          "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/db/tests/receipt-registry-http.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:c8e78db86d2adc7c06198fba3ad371e4d80a1a630a7277eba0b2b0b0cf11705a",
+      "bytes": 10952,
+      "lineCount": 62,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 18,
+          "rule": "token_assignment",
+          "digest": "sha256:c8e78db86d2adc7c06198fba3ad371e4d80a1a630a7277eba0b2b0b0cf11705a"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/domain/src/audit-service.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:1262587834e9fdeadd5439616c3f963e522226362c91f15f8dda2f8bc1362c52",
+      "bytes": 20890,
+      "lineCount": 149,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 86,
+          "rule": "token_assignment",
+          "digest": "sha256:1262587834e9fdeadd5439616c3f963e522226362c91f15f8dda2f8bc1362c52"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/domain/src/domain.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:9478a6f081100ae8d1aeea06d6bd2d746524e9fce0abdd51aa6d6d8bf426f842",
+      "bytes": 29721,
+      "lineCount": 129,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 45,
+          "rule": "oauth_parameter",
+          "digest": "sha256:9478a6f081100ae8d1aeea06d6bd2d746524e9fce0abdd51aa6d6d8bf426f842"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/domain/src/incident-service.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:013bb6512227cde98616df7509a6a9d3385322d55de78b8a1b7b4e3351d4d8ff",
+      "bytes": 14021,
+      "lineCount": 92,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 89,
+          "rule": "token_assignment",
+          "digest": "sha256:013bb6512227cde98616df7509a6a9d3385322d55de78b8a1b7b4e3351d4d8ff"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "beforeDigest": "sha256:e874571486e17db780337f98af3aea3e36783927ac42698659d56efe9d6d5a05",
+      "beforeDigestCoverage": "UTF-8 read normalized to LF lines, excluding trailing newline",
+      "afterDigest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00",
+      "bytes": 55923,
+      "lineCount": 250,
+      "beforeLocations": [
+        {
+          "oldLiteralDigest": "sha256:6253fd8ce6a4c9ed2105b8581a458b61e71e00c2478dfe42bd01abe1bce8866d",
+          "newLiteralDigest": "sha256:51ded378b573dc1a07c7516f979aaf7159fea057432487812dacbf15f0a65f9b",
+          "occurrences": 3,
+          "proof": "Explicit fixture/synthetic wording plus local mocked or in-memory producer/consumer context; negative assertions retained"
+        }
+      ],
+      "afterLocations": [
+        {
+          "line": 66,
+          "rule": "oauth_parameter",
+          "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+        },
+        {
+          "line": 124,
+          "rule": "oauth_parameter",
+          "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+        },
+        {
+          "line": 136,
+          "rule": "oauth_parameter",
+          "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/payment-adapters/src/connector.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:0af458aceececce3939a5885b8b2933edf21525fa69872b4aef2c650c420d63d",
+      "bytes": 17300,
+      "lineCount": 99,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 80,
+          "rule": "token_assignment",
+          "digest": "sha256:0af458aceececce3939a5885b8b2933edf21525fa69872b4aef2c650c420d63d"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f",
+      "bytes": 4935,
+      "lineCount": 12,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 7,
+          "rule": "token_assignment",
+          "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+        },
+        {
+          "line": 8,
+          "rule": "token_assignment",
+          "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+        },
+        {
+          "line": 9,
+          "rule": "token_assignment",
+          "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+        },
+        {
+          "line": 9,
+          "rule": "token_assignment",
+          "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "scripts/seed-demo.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:ae1e6a908e8c075ed9ae622c7eceb8e254f461beb08b353d8e7a9529509fa767",
+      "bytes": 11833,
+      "lineCount": 180,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 131,
+          "rule": "oauth_parameter",
+          "digest": "sha256:ae1e6a908e8c075ed9ae622c7eceb8e254f461beb08b353d8e7a9529509fa767"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "beforeDigest": null,
+      "beforeDigestCoverage": "not retained before concurrent root scan report replacement; not reconstructed",
+      "afterDigest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf",
+      "bytes": 35192,
+      "lineCount": 278,
+      "beforeLocations": null,
+      "afterLocations": [
+        {
+          "line": 31,
+          "rule": "token_assignment",
+          "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+        },
+        {
+          "line": 31,
+          "rule": "token_assignment",
+          "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+        },
+        {
+          "line": 135,
+          "rule": "token_assignment",
+          "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+        },
+        {
+          "line": 152,
+          "rule": "token_assignment",
+          "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+        },
+        {
+          "line": 168,
+          "rule": "token_assignment",
+          "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+        },
+        {
+          "line": 195,
+          "rule": "token_assignment",
+          "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+        }
+      ],
+      "afterUnclassifiedFindings": 0
+    }
+  ]
+}

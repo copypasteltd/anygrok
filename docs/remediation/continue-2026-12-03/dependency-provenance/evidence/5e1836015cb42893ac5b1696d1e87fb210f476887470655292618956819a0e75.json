@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.398Z",
+  "sourceUrl": "https://registry.npmjs.org/locate-path/6.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "5e96a03d94f527e1c514150cc105babbc990c4fec9b84e526bfc6fd82122cd22",
+  "responseBytes": 2605,
+  "lockIdentity": {
+    "id": "locate-path@6.0.0",
+    "name": "locate-path",
+    "version": "6.0.0",
+    "integrity": "sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "locate-path",
+    "version": "6.0.0",
+    "dist": {
+      "integrity": "sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==",
+      "tarball": "https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/locate-path.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

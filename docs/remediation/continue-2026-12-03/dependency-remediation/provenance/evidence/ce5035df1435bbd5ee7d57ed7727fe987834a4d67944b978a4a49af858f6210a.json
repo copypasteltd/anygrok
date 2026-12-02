@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:54.963Z",
+  "sourceUrl": "https://registry.npmjs.org/%40eslint%2Fconfig-array/0.21.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:55 GMT",
+  "responseSha256": "0d9e0a5d4db586d89e6cd5d5f5552e113e2e81cf0cb4ea34b4a1c43cb4590f2c",
+  "responseBytes": 2890,
+  "lockIdentity": {
+    "id": "@eslint/config-array@0.21.2",
+    "name": "@eslint/config-array",
+    "version": "0.21.2",
+    "integrity": "sha512-nJl2KGTlrf9GjLimgIru+V/mzgSK0ABCDQRvxw5BjURL7WfH5uoWmizbH7QB6MmnMBd8cIC9uceWnezL1VZWWw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@eslint/config-array",
+    "version": "0.21.2",
+    "dist": {
+      "integrity": "sha512-nJl2KGTlrf9GjLimgIru+V/mzgSK0ABCDQRvxw5BjURL7WfH5uoWmizbH7QB6MmnMBd8cIC9uceWnezL1VZWWw==",
+      "tarball": "https://registry.npmjs.org/@eslint/config-array/-/config-array-0.21.2.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "directory": "packages/config-array"
+    },
+    "deprecated": null
+  }
+}

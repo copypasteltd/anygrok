@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:23.158Z",
+  "sourceUrl": "https://registry.npmjs.org/atomic-sleep/1.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:24 GMT",
+  "responseSha256": "4295013f5f2fd526d5d33be6070ed7fdfc1a75fc87298fd510384f3efed13aa0",
+  "responseBytes": 2571,
+  "lockIdentity": {
+    "id": "atomic-sleep@1.0.0",
+    "name": "atomic-sleep",
+    "version": "1.0.0",
+    "integrity": "sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "atomic-sleep",
+    "version": "1.0.0",
+    "dist": {
+      "integrity": "sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==",
+      "tarball": "https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/davidmarkclements/atomic-sleep.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

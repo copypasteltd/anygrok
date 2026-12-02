@@ -1,0 +1,43 @@
+✔ pin rejects latest, missing digest, a fork and unsupported artifact type (1.9496ms)
+✔ path traversal and URL different-tag pin are denied before fetch (0.3975ms)
+✔ discover reads only explicit tag metadata and never treats commitish main as proof (18.1911ms)
+✔ discover rejects different tag, changed digest and duplicate assets (1.1928ms)
+✔ metadata cannot downgrade HTTPS or redirect to an unapproved host (0.4915ms)
+✔ default stage dry-run neither fetches nor creates a directory (8.4318ms)
+✔ stage pins unchanged raw binary, fsyncs and writes a matching manifest (40.6455ms)
+✔ stage digest mismatch cleans temporary and lock files and publishes no manifest (6.9607ms)
+✔ stage transport failure cleans temporary and lock files (4.9488ms)
+✔ stage refuses non-ELF archive bytes even if their pinned hash matches (6.2774ms)
+✔ stage rejects wrong architecture and oversized stream, with cleanup (9.9876ms)
+✔ same candidate stage is idempotent and refetch is forbidden (16.969ms)
+✔ different tag with same digest is a different candidate identity (0.2741ms)
+✔ filesystem symlink stage root is rejected (native symlink privilege if available) (2.9008ms)
+✔ existing exclusive controller lock is not stolen or auto-expired (9.5353ms)
+✔ state-machine denies skips, missing stage and stale revision (0.7527ms)
+✔ valid preflight then approval needs complete evidence bound to candidate (1.9051ms)
+✔ proof unknown, not_run, missing required check, billing gap and expired evidence all reject production (1.0383ms)
+✔ approval rejects missing backups, disabled maintenance and a changed approval digest (1.4588ms)
+✔ operation replay is idempotent only for identical state and fingerprint (0.7662ms)
+✔ advance dry-run never changes persisted manifest (19.4197ms)
+✔ full recorded state-machine requires runtime receipts and never attests auto promotion (2.3791ms)
+✔ result_unknown forces review and rollback unknown keeps maintenance without DB restore (1.065ms)
+✔ apply requires exact approved manifest digest, matching evidence and explicit environment (82.525ms)
+✔ idempotent current release produces no service actions (30.7379ms)
+✔ staged bytes tamper is detected again before plan (37.4599ms)
+✔ CLI defaults discover to dry-run and refuses unapproved write without network (12.3051ms)
+✔ existing incomplete candidate is not overwritten or downloaded again (7.4972ms)
+✔ candidate path traversal is rejected before filesystem access (0.714ms)
+✔ approved evidence cannot change during migration even with same approval (1.0277ms)
+✔ apply CLI returns explicit manual-action exit 3 and never mutates manifest (43.7149ms)
+✔ boundary checker enforces import direction and cross-package/deep imports (2.8132ms)
+✔ boundary checker rejects kernel tables, raw paths, SQL and virtualization command literals (0.2421ms)
+✔ boundary checker secret reports never echo secret values and mocks are permitted (0.3779ms)
+✔ offline doctor only reports env presence and never opens real env credentials (11.8769ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 549.4228

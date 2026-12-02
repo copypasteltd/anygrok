@@ -1,0 +1,32 @@
+{
+  "scope": "final static frontend builds and synthetic canary leak check; no external integration",
+  "started": "2026-12-02T11:25:07.948Z",
+  "results": [
+    {
+      "name": "site",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "name": "app",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "name": "ops",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "name": "bundle-check",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    }
+  ],
+  "passed": true,
+  "finished": "2026-12-02T11:26:49.400Z"
+}

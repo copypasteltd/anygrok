@@ -1,0 +1,85 @@
+{
+  "scope": "packages/db",
+  "executedAt": "2026-12-02",
+  "environment": "local-native-windows-node24-synthetic-only",
+  "postgresConnected": false,
+  "migrationsExecuted": false,
+  "nativeDatabaseAccessed": false,
+  "dockerOrWslUsed": false,
+  "installRun": false,
+  "artifacts": {
+    "coverage": "docs/remediation/storage-checked-coverage.json",
+    "fullTests": "docs/remediation/storage-final-checkpoint-tests.json",
+    "freezeTests": "docs/remediation/storage-freeze-tests.json"
+  },
+  "checks": [
+    {
+      "check": "storage whole-scope Vitest maxWorkers1",
+      "status": "pass",
+      "passed": 64,
+      "skipped": 2,
+      "jobId": "bash-2bc74066c410404d"
+    },
+    {
+      "check": "storage freeze negative suite maxWorkers1",
+      "status": "pass",
+      "passed": 25,
+      "skipped": 1,
+      "jobId": "bash-9835733017cf4dfe"
+    },
+    {
+      "check": "storage noEmit typecheck",
+      "status": "pass",
+      "exitCode": 0,
+      "jobId": "bash-079170b920304d1e"
+    },
+    {
+      "check": "Prisma validate schema",
+      "status": "pass",
+      "exitCode": 0,
+      "jobId": "bash-98f7cbd70eca4eb9",
+      "limitation": "Not SQL execution/migration validation"
+    },
+    {
+      "check": "Prisma generate local client",
+      "status": "pass",
+      "exitCode": 0,
+      "jobId": "bash-80742056ee034b32",
+      "limitation": "No DB connect/migrate"
+    },
+    {
+      "check": "Prisma import smoke",
+      "status": "pass",
+      "exitCode": 0,
+      "jobId": "bash-3ceffc71d21642f9",
+      "limitation": "Checks RuntimeState/PlatformUser/ExternalIdentity/AuditEvent delegates; no SQL"
+    },
+    {
+      "check": "PG17 role/lock/unique/FK/append-only integration",
+      "status": "skipped",
+      "reason": "No explicit authorization+owner/runtime disposable URLs"
+    },
+    {
+      "check": "66 repository complete HTTP/worker normalization",
+      "status": "partial",
+      "reason": "3 automatic core tables, 17 explicit typed/restricted paths; 3 extra typed compatibility claims not counted as core"
+    },
+    {
+      "check": "External backup and restore RPO/RTO",
+      "status": "not-run",
+      "reason": "Local library synthetic only; independently authorized archive/native/provider drill required"
+    }
+  ],
+  "initialFailures": [
+    {
+      "jobId": "bash-e71a09c103d04441",
+      "reason": "pnpm wrapper missing pinned tinyglobby before invoking compiler",
+      "resolution": "Used existing installed TypeScript directly; no installation"
+    },
+    {
+      "jobId": "bash-891e064153104c2e",
+      "reason": "Synthetic FileStore test filename missing required runtimestate suffix",
+      "resolution": "Corrected fixture path; final serial tests passed"
+    }
+  ]
+}

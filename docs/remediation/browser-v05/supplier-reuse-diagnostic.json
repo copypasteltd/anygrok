@@ -1,0 +1,9 @@
+{
+  "same_persona": "supplier",
+  "first_status": 201,
+  "second_status": 201,
+  "first_application_id": "b59a22e0-6dee-4f8d-b212-a7a66de81399",
+  "second_application_id": "b59a22e0-6dee-4f8d-b212-a7a66de81399",
+  "same_original": true,
+  "status": "approved_to_authorize"
+}

@@ -1,0 +1,19 @@
+{
+  "page": "p03",
+  "source_sha256": "0ab57f216ed38776720fa7c6adf44bd83885cbb41180c60539f732bdc5c85bb6",
+  "exit_code": 1,
+  "duration_s": 98.5,
+  "dom_bytes": 45751,
+  "dom_svg_count": 1,
+  "dom_path_count": 25,
+  "png_exists": true,
+  "dimensions": [
+    2200,
+    1600
+  ],
+  "palette_pixels": 247692,
+  "render_gate_passed": true,
+  "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+  "cleanup": "owned PID tree terminated after bounded rendering window",
+  "automatic_visual_repairs": 1
+}

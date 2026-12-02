@@ -1,0 +1,1 @@
+{"formatted":96,"files":96,"tool":"TypeScript AST printer; comments retained","check":"Run full tests after formatting"}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:39.808Z",
+  "sourceUrl": "https://registry.npmjs.org/punycode/2.3.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "95b7a46002e352c2279934fd7f90f99997a32072f8b01bd567881cf61ff793e0",
+  "responseBytes": 1857,
+  "lockIdentity": {
+    "id": "punycode@2.3.1",
+    "name": "punycode",
+    "version": "2.3.1",
+    "integrity": "sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "punycode",
+    "version": "2.3.1",
+    "dist": {
+      "integrity": "sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==",
+      "tarball": "https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/mathiasbynens/punycode.js.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

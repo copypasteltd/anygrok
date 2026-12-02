@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.421Z",
+  "sourceUrl": "https://registry.npmjs.org/load-esm/1.0.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "50922c16a3e823b0b0c4779d1cddf1ffbdb7a7b4fcd22eaece2f7d7f808edd61",
+  "responseBytes": 2202,
+  "lockIdentity": {
+    "id": "load-esm@1.0.3",
+    "name": "load-esm",
+    "version": "1.0.3",
+    "integrity": "sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "load-esm",
+    "version": "1.0.3",
+    "dist": {
+      "integrity": "sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA==",
+      "tarball": "https://registry.npmjs.org/load-esm/-/load-esm-1.0.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Borewit/load-esm.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

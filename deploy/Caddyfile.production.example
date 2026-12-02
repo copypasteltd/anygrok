@@ -1,0 +1,156 @@
+# Native Linux edge TEMPLATE. No host/service was started by creating this file.
+# Replace .example domains; keep 8080/4100 private. No access-log directive: no keys in access logs.
+# Core Caddy has NO general rate_limit directive. Approved WAF/network policy is separate.
+{
+    admin 127.0.0.1:2019
+}
+
+(platform_headers) {
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy same-origin
+        X-Frame-Options DENY
+        -Server
+    }
+}
+
+api.anygrok.example {
+    import platform_headers
+    # Only the already specified text Responses route is considered here; no broad native prefix.
+    # EDGE_CONTROL_SERVICE_TOKEN is a distinct server-only control credential, never the caller Key.
+    route {
+        @approved_model {
+            method POST
+            path /v1/responses
+            expression `{http.request.orig_uri} == '/v1/responses'`
+            header_regexp caller_key Authorization "^Bearer[ ]+[A-Za-z0-9_-]{24,256}$"
+        }
+        handle @approved_model {
+            # forward_auth makes a GET subrequest; every non-2xx, timeout or unavailable API refuses.
+            # No copy_headers: the control token must never overwrite the data-plane caller credential.
+            forward_auth 127.0.0.1:4100 {
+                uri /internal/edge/authorize
+                header_up Authorization "Bearer {$EDGE_CONTROL_SERVICE_TOKEN}"
+                header_up -Cookie
+                header_up -Proxy-Authorization
+                header_up -X-Api-Key
+                header_up -X-Admin-Key
+                header_up -X-Native-Jwt
+                header_up -X-Forwarded-Authorization
+                header_up -X-Original-Authorization
+                header_up X-Original-Path /v1/responses
+                header_up -X-Forwarded-Uri
+                header_up -X-Original-URL
+                transport http {
+                    dial_timeout 2s
+                    response_header_timeout 3s
+                }
+            }
+            reverse_proxy 127.0.0.1:8080 {
+                lb_try_duration 0s
+                flush_interval -1
+                # Authorization intentionally remains the opaque caller API Key, never the control token.
+                header_up -Cookie
+                header_up -Proxy-Authorization
+                header_up -X-Api-Key
+                header_up -X-Admin-Key
+                header_up -X-Native-Jwt
+                header_up -X-Forwarded-Authorization
+                header_up -X-Original-Authorization
+                header_up X-Real-IP {remote_host}
+                header_up X-Forwarded-For {remote_host}
+                header_up -X-Forwarded-Host
+                header_up -X-Forwarded-Proto
+                header_up -X-HTTP-Method-Override
+                header_up -X-Method-Override
+                header_down -Set-Cookie
+            }
+        }
+        # No GET /models, alternate protocols, native UI/admin/auth/setup/update/health/metrics.
+        handle {
+            respond 404
+        }
+    }
+}
+
+www.anygrok.example {
+    import platform_headers
+    route {
+        @private_control path /internal /internal/* /api/v1/internal /api/v1/internal/* /api/v1/admin /api/v1/admin/* /api/v1/system /api/v1/system/* /api/v1/auth/login /api/v1/auth/refresh
+        handle @private_control {
+            respond 404
+        }
+        @api path /api/v1/*
+        handle @api {
+            reverse_proxy 127.0.0.1:4100 {
+                lb_try_duration 0s
+            }
+        }
+        @forbidden path /api /api/* /v1 /v1/* /admin /admin/* /setup /setup/* /auth /auth/* /health /metrics
+        handle @forbidden {
+            respond 404
+        }
+        handle {
+            root * /opt/anygrok/current/apps/site/dist
+            try_files {path} /index.html
+            file_server
+        }
+    }
+}
+
+app.anygrok.example {
+    import platform_headers
+    route {
+        @private_control path /internal /internal/* /api/v1/internal /api/v1/internal/* /api/v1/admin /api/v1/admin/* /api/v1/system /api/v1/system/* /api/v1/auth/login /api/v1/auth/refresh
+        handle @private_control {
+            respond 404
+        }
+        @ops_api path /api/v1/ops /api/v1/ops/*
+        handle @ops_api {
+            respond 404
+        }
+        @api path /api/v1/*
+        handle @api {
+            # AnyGrok Nest, NEVER Sub2API here. Preserve /api/v1 prefix.
+            reverse_proxy 127.0.0.1:4100 {
+                lb_try_duration 0s
+            }
+        }
+        @forbidden path /api /api/* /v1 /v1/* /admin /admin/* /setup /setup/* /auth /auth/* /health /metrics
+        handle @forbidden {
+            respond 404
+        }
+        handle {
+            root * /opt/anygrok/current/apps/console/dist
+            try_files {path} /index.html
+            file_server
+        }
+    }
+}
+
+ops.anygrok.example {
+    # Separate host AND session audience. Put this host behind VPN/approved MFA gateway.
+    import platform_headers
+    route {
+        @private_control path /internal /internal/* /api/v1/internal /api/v1/internal/* /api/v1/admin /api/v1/admin/* /api/v1/system /api/v1/system/* /api/v1/auth/login /api/v1/auth/refresh
+        handle @private_control {
+            respond 404
+        }
+        @api path /api/v1/*
+        handle @api {
+            reverse_proxy 127.0.0.1:4100 {
+                lb_try_duration 0s
+            }
+        }
+        @forbidden path /api /api/* /v1 /v1/* /admin /admin/* /setup /setup/* /auth /auth/* /health /metrics
+        handle @forbidden {
+            respond 404
+        }
+        handle {
+            # Build console separately with VITE_AUDIENCE=ops; never reuse app build.
+            root * /opt/anygrok/current/apps/console/dist-ops
+            try_files {path} /index.html
+            file_server
+        }
+    }
+}

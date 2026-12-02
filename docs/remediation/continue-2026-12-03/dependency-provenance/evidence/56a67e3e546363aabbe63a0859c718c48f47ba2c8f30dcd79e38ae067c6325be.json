@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/prisma/6.19.3",
+  "fetchedAt": "2026-12-02T22:23:59.654Z",
+  "responseDate": "Wed, 02 Dec 2026 22:24:00 GMT",
+  "responseSha256": "2681120043dc5e086c7f7b64c5b9c71727b6ca556e28a0912d5fd5f249b36b9e",
+  "responseBytes": 4841,
+  "record": {
+    "name": "prisma",
+    "version": "6.19.3",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/prisma/-/prisma-6.19.3.tgz",
+      "integrity": "sha512-++ZJ0ijLrDJF6hNB4t4uxg2br3fC4H9Yc9tcbjr2fcNFP3rh/SBNrAgjhsqBU4Ght8JPrVofG/ZkXfnSfnYsFg=="
+    },
+    "dependencies": {
+      "@prisma/config": "6.19.3",
+      "@prisma/engines": "6.19.3"
+    },
+    "peerDependencies": {
+      "typescript": ">=5.1.0"
+    },
+    "peerDependenciesMeta": {
+      "typescript": {
+        "optional": true
+      }
+    },
+    "optionalDependencies": {},
+    "engines": {
+      "node": ">=18.18"
+    },
+    "exports": {
+      ".": {
+        "import": {
+          "types": "./dist/cli/src/types.d.ts",
+          "default": "./build/types.js"
+        },
+        "default": "./build/types.js",
+        "require": {
+          "types": "./dist/cli/src/types.d.ts",
+          "default": "./build/types.js"
+        }
+      },
+      "./config": {
+        "import": {
+          "types": "./config.d.ts",
+          "default": "./config.js"
+        },
+        "default": "./config.js",
+        "require": {
+          "types": "./config.d.ts",
+          "default": "./config.js"
+        }
+      },
+      "./package.json": "./package.json",
+      "./build/index.js": {
+        "default": "./build/index.js",
+        "require": {
+          "types": "./dist/cli/src/types.d.ts",
+          "default": "./build/index.js"
+        }
+      }
+    },
+    "license": "Apache-2.0",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:34.245Z",
+  "sourceUrl": "https://registry.npmjs.org/json-schema-traverse/0.4.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:35 GMT",
+  "responseSha256": "8dda5bb140c51aea5739864291c1324b2cc6d22e4b924da72db511eea4220ed4",
+  "responseBytes": 2635,
+  "lockIdentity": {
+    "id": "json-schema-traverse@0.4.1",
+    "name": "json-schema-traverse",
+    "version": "0.4.1",
+    "integrity": "sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "json-schema-traverse",
+    "version": "0.4.1",
+    "dist": {
+      "integrity": "sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg==",
+      "tarball": "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/epoberezkin/json-schema-traverse.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

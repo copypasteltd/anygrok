@@ -1,0 +1,20 @@
+# Source publication verification
+
+[简体中文](<verification.md>) · [Changelog](<CHANGELOG.en.md>) · [Media provenance](<../media/README.en.md>)
+
+## Actual local checks
+
+- Native Node24.21.0 / pnpm10.34.9 / TypeScript5.9.3 / Vitest4.1.12.
+- Repository service TypeScript build exited0; APP, Admin and public-site Vite builds exited0. Nonblocking Rollup warnings about third-party comments were retained without editing vendor code.
+- Real ESLint checked478 files with0 errors and0 warnings. Boundary539-file and AST464-file checks were retained.
+-684 local README/guide links resolved. Exact publication-member text secret scanning had no unresolved findings; binary media is hash-inventoried and visually reviewed, not falsely claimed as pixel-scanned.
+- Actual browser interaction, screenshots and silent recordings covered APP, Admin and developer pages. The corrected audit endpoint returned200 after restart. No real upstream, IdP, payment, bank or funds were used.
+- The final core run had2468 cases:2465 passed, one20-second HTTP timeout and2PG skips. The affected HTTP file subsequently passed3/3 in isolation. Encrypted secret storage passed28/28. Creation/delivery coverage combines48 completed passes before a600-second process limit plus the final2passes separately; no single50-case PASS is claimed.
+- Fixed-source core regression and two Windows disk suites are recorded separately: [core](<../remediation/continue-2026-12-03/publication-core-final.json>), [secret store](<../remediation/continue-2026-12-03/publication-secret-store-final.json>), [Vitest compatibility](<../remediation/continue-2026-12-03/vitest4-compat.md>). Do not add overlapping run counts as unique requirements.
+- Earlier failures remain archived. Narrow fixes cover accidentally emitted JS shadowing TS, stale refund/weekly/isolation fixtures, a recursive Vitest4 spy on an existing mock, measured disk-test time budgets and the actual audit output contract. No production evidence guard was removed.
+
+## Supply chain and unexecuted acceptance
+
+[Current dependency evidence](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>) verifies494 exact metadata records and OSV queries for494 versions with no returned advisory matches. The old533-package/12-affected-pair snapshot remains. This is neither a vulnerability-free guarantee nor legal approval.
+
+Real PostgreSQL migration/permissions/concurrency, Redis faults, X/OIDC, hardware WebAuthn, upstream guarantees, named payment/payout channels, Linux/TLS/egress, backup/restore and human commercial/financial approval remain target-specific NOT_RUN/unapproved. Source push does not deploy production or create a formal release/tag.

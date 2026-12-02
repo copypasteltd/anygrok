@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "anygrok.osv-cache.v1",
+  "records": {
+    "4123c509fefb2fa32d7ca9512b8243447c559968b88103be415c19e5e1e77161": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/e0b804fefa211b2179197f1236ad6cbb3eb8e4274d91f090e3b8b93c8455245c.json",
+        "sha256": "e0b804fefa211b2179197f1236ad6cbb3eb8e4274d91f090e3b8b93c8455245c"
+      },
+      "fetchedAt": "2026-12-02T22:57:37.403Z"
+    },
+    "1ce9cddafc5cab1a145502851635469cd29bc5c26175ef7ea3d99d015ddd78eb": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/be86edd61c78321f237daab1f67ff12811d4b26767a3200e7b264d6211bd8d49.json",
+        "sha256": "be86edd61c78321f237daab1f67ff12811d4b26767a3200e7b264d6211bd8d49"
+      },
+      "fetchedAt": "2026-12-02T22:57:37.406Z"
+    },
+    "23151fad3e718d6e70f8837558c29d098058d55285e6a15b130a5f6895e5810c": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/f50296279b85fe5f4858812b95a9c7fdd1816528e6c542fb5f94ce13a231e2a8.json",
+        "sha256": "f50296279b85fe5f4858812b95a9c7fdd1816528e6c542fb5f94ce13a231e2a8"
+      },
+      "fetchedAt": "2026-12-02T22:57:37.406Z"
+    },
+    "5b72a140367075fa3b7d27b5e234546512d4fa2a4a1927619e3b3e5cadd49136": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/d34d249bbf549dcedb4ebf03fb7395fe9c4b4854ceb18645f31a299540e49cd2.json",
+        "sha256": "d34d249bbf549dcedb4ebf03fb7395fe9c4b4854ceb18645f31a299540e49cd2"
+      },
+      "fetchedAt": "2026-12-02T22:57:37.405Z"
+    },
+    "fda68c75b1e3dfd9c0a1c2b481836dbc84d4689270e29f9a035a90656b1c9136": {
+      "status": "FETCHED",
+      "evidence": {
+        "file": "evidence/4c54dc12883b88e0cb433c2d8e6d019047682c663fa01ed508ca1e9861687dc3.json",
+        "sha256": "4c54dc12883b88e0cb433c2d8e6d019047682c663fa01ed508ca1e9861687dc3"
+      },
+      "fetchedAt": "2026-12-02T22:57:37.751Z"
+    }
+  }
+}

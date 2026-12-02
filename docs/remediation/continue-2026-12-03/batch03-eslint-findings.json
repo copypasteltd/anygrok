@@ -1,0 +1,958 @@
+{
+  "schema_version": "anygrok.source-lint-cli-evidence.v1",
+  "runs": [
+    {
+      "phase": "initial-curated-scan",
+      "node": "v24.21.0",
+      "versions": {
+        "eslint": "9.39.5",
+        "typescript-eslint": "8.73.0",
+        "typescript": "5.9.3"
+      },
+      "checks": [
+        {
+          "name": "eslint_cli",
+          "args": [
+            "node_modules/eslint/bin/eslint.js",
+            ".",
+            "--max-warnings=0",
+            "--format=json"
+          ],
+          "startedAt": "2026-12-02T21:39:04.291Z",
+          "finishedAt": "2026-12-02T21:39:16.459Z",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "stderr": "",
+          "report": {
+            "files": 444,
+            "errors": 37,
+            "warnings": 0,
+            "findings": [
+              {
+                "file": "apps/api/src/key-delivery-coordinator.ts",
+                "line": 62,
+                "column": 187,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "apps/api/src/native-key-create-runtime.ts",
+                "line": 14,
+                "column": 46,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "apps/api/src/native-key-create-runtime.ts",
+                "line": 42,
+                "column": 93,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "apps/console/src/api.ts",
+                "line": 7,
+                "column": 59,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "apps/console/src/consumer.tsx",
+                "line": 32,
+                "column": 80,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "apps/worker/src/dependency-probes.ts",
+                "line": 56,
+                "column": 93,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "apps/worker/src/dependency-probes.ts",
+                "line": 133,
+                "column": 21,
+                "rule": "no-unexpected-multiline",
+                "severity": 2,
+                "detail": "Unexpected newline between template tag and template literal."
+              },
+              {
+                "file": "apps/worker/src/dependency-probes.ts",
+                "line": 136,
+                "column": 21,
+                "rule": "no-unexpected-multiline",
+                "severity": 2,
+                "detail": "Unexpected newline between template tag and template literal."
+              },
+              {
+                "file": "apps/worker/src/native-key-capture-journal.ts",
+                "line": 44,
+                "column": 57,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "apps/worker/src/native-key-capture-journal.ts",
+                "line": 46,
+                "column": 69,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "apps/worker/src/native-key-create-executor.ts",
+                "line": 18,
+                "column": 46,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "apps/worker/src/worker-telemetry-exporter.ts",
+                "line": 85,
+                "column": 70,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "packages/contracts/src/catalog.ts",
+                "line": 167,
+                "column": 56,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "packages/contracts/src/catalog.ts",
+                "line": 177,
+                "column": 92,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "file": "packages/db/src/native-key-policy-config.ts",
+                "line": 32,
+                "column": 116,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/db/src/native-key-policy-config.ts",
+                "line": 121,
+                "column": 146,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/db/src/native-key-policy-config.ts",
+                "line": 122,
+                "column": 161,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/db/src/receipt-inbox-mapper.ts",
+                "line": 13,
+                "column": 146,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/db/src/safe-files.ts",
+                "line": 22,
+                "column": 69,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/db/src/usage-scan-config.ts",
+                "line": 3,
+                "column": 64,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/export-service.ts",
+                "line": 136,
+                "column": 9,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/key-delivery.ts",
+                "line": 82,
+                "column": 168,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/key-delivery.ts",
+                "line": 127,
+                "column": 63,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/key-rotation.ts",
+                "line": 152,
+                "column": 63,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/native-key-transitions.ts",
+                "line": 58,
+                "column": 96,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/ops.ts",
+                "line": 234,
+                "column": 9,
+                "rule": "no-fallthrough",
+                "severity": 2,
+                "detail": "Expected a 'break' statement before 'case'."
+              },
+              {
+                "file": "packages/domain/src/projections-remediation.test.ts",
+                "line": 231,
+                "column": 13,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/query-projections.ts",
+                "line": 49,
+                "column": 89,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/receipt-identity.ts",
+                "line": 3,
+                "column": 306,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/supply-public.ts",
+                "line": 3,
+                "column": 108,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "packages/domain/src/utils.ts",
+                "line": 6,
+                "column": 134,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x08."
+              },
+              {
+                "file": "packages/domain/src/worker.ts",
+                "line": 263,
+                "column": 9,
+                "rule": "no-fallthrough",
+                "severity": 2,
+                "detail": "Expected a 'break' statement before 'case'."
+              },
+              {
+                "file": "packages/sub2api-adapter/src/key-secret-store.ts",
+                "line": 123,
+                "column": 64,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "scripts/browser-v05-qa.mjs",
+                "line": 69,
+                "column": 874,
+                "rule": "no-unsafe-finally",
+                "severity": 2,
+                "detail": "Unsafe usage of ThrowStatement."
+              },
+              {
+                "file": "scripts/normalized-verifier.mjs",
+                "line": 18,
+                "column": 108,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "scripts/release-controller.mjs",
+                "line": 41,
+                "column": 104,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "file": "scripts/secret-content-scan.mjs",
+                "line": 12,
+                "column": 69,
+                "rule": "no-control-regex",
+                "severity": 2,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              }
+            ]
+          }
+        },
+        {
+          "name": "composed_runner",
+          "args": [
+            "scripts/lint-source.mjs"
+          ],
+          "startedAt": "2026-12-02T21:39:16.459Z",
+          "finishedAt": "2026-12-02T21:39:26.233Z",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "stderr": "",
+          "report": {
+            "schema_version": "anygrok.source-lint.v1",
+            "status": "FAIL",
+            "files_linted": 444,
+            "error_count": 37,
+            "warning_count": 0,
+            "supplemental_finding_count": 2,
+            "gates": {
+              "eslint": {
+                "version": "9.39.5",
+                "status": "FAIL",
+                "files": 444,
+                "errors": 37,
+                "warnings": 0,
+                "fatal_errors": 0
+              },
+              "boundaries": {
+                "status": "FAIL",
+                "files": 508,
+                "findings": 1
+              },
+              "ast_source": {
+                "status": "FAIL",
+                "files": 433,
+                "findings": 1,
+                "scope": "read-only TypeScript AST syntax, eval, BOM, conflict and existing lexical import/source constraints; not full ESLint or a repository formatter"
+              }
+            },
+            "findings": [
+              {
+                "gate": "eslint",
+                "file": "apps/api/src/key-delivery-coordinator.ts",
+                "line": 62,
+                "column": 187,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/api/src/native-key-create-runtime.ts",
+                "line": 14,
+                "column": 46,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/api/src/native-key-create-runtime.ts",
+                "line": 42,
+                "column": 93,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/console/src/api.ts",
+                "line": 7,
+                "column": 59,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/console/src/consumer.tsx",
+                "line": 32,
+                "column": 80,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/dependency-probes.ts",
+                "line": 56,
+                "column": 93,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/dependency-probes.ts",
+                "line": 133,
+                "column": 21,
+                "rule": "no-unexpected-multiline",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected newline between template tag and template literal."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/dependency-probes.ts",
+                "line": 136,
+                "column": 21,
+                "rule": "no-unexpected-multiline",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected newline between template tag and template literal."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/native-key-capture-journal.ts",
+                "line": 44,
+                "column": 57,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/native-key-capture-journal.ts",
+                "line": 46,
+                "column": 69,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/native-key-create-executor.ts",
+                "line": 18,
+                "column": 46,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "apps/worker/src/worker-telemetry-exporter.ts",
+                "line": 85,
+                "column": 70,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/contracts/src/catalog.ts",
+                "line": 167,
+                "column": 56,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/contracts/src/catalog.ts",
+                "line": 177,
+                "column": 92,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/db/src/native-key-policy-config.ts",
+                "line": 32,
+                "column": 116,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/db/src/native-key-policy-config.ts",
+                "line": 121,
+                "column": 146,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/db/src/native-key-policy-config.ts",
+                "line": 122,
+                "column": 161,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/db/src/receipt-inbox-mapper.ts",
+                "line": 13,
+                "column": 146,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/db/src/safe-files.ts",
+                "line": 22,
+                "column": 69,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/db/src/usage-scan-config.ts",
+                "line": 3,
+                "column": 64,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/export-service.ts",
+                "line": 136,
+                "column": 9,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/key-delivery.ts",
+                "line": 82,
+                "column": 168,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/key-delivery.ts",
+                "line": 127,
+                "column": 63,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/key-rotation.ts",
+                "line": 152,
+                "column": 63,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/native-key-transitions.ts",
+                "line": 58,
+                "column": 96,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/ops.ts",
+                "line": 234,
+                "column": 9,
+                "rule": "no-fallthrough",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Expected a 'break' statement before 'case'."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/projections-remediation.test.ts",
+                "line": 231,
+                "column": 13,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/query-projections.ts",
+                "line": 49,
+                "column": 89,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/receipt-identity.ts",
+                "line": 3,
+                "column": 306,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/supply-public.ts",
+                "line": 3,
+                "column": 108,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/utils.ts",
+                "line": 6,
+                "column": 134,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x08."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/domain/src/worker.ts",
+                "line": 263,
+                "column": 9,
+                "rule": "no-fallthrough",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Expected a 'break' statement before 'case'."
+              },
+              {
+                "gate": "eslint",
+                "file": "packages/sub2api-adapter/src/key-secret-store.ts",
+                "line": 123,
+                "column": 64,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "scripts/browser-v05-qa.mjs",
+                "line": 69,
+                "column": 874,
+                "rule": "no-unsafe-finally",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unsafe usage of ThrowStatement."
+              },
+              {
+                "gate": "eslint",
+                "file": "scripts/normalized-verifier.mjs",
+                "line": 18,
+                "column": 108,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "scripts/release-controller.mjs",
+                "line": 41,
+                "column": 104,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "eslint",
+                "file": "scripts/secret-content-scan.mjs",
+                "line": 12,
+                "column": 69,
+                "rule": "no-control-regex",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unexpected control character(s) in regular expression: \\x00, \\x1f."
+              },
+              {
+                "gate": "boundaries",
+                "severity": "error",
+                "file": "packages/domain/src/key-rotation.test-fixtures.ts",
+                "line": 1,
+                "rule": "CROSS_WORKSPACE_RELATIVE_IMPORT"
+              },
+              {
+                "gate": "ast-source",
+                "severity": "error",
+                "file": "packages/domain/src/key-rotation.test-fixtures.ts",
+                "line": 1,
+                "rule": "CROSS_WORKSPACE_RELATIVE_IMPORT"
+              }
+            ],
+            "limitations": [
+              "ESLint syntax and correctness checks are not TypeScript type checking or a complete security audit.",
+              "Boundary and legacy AST/source gates retain their original scope; overlapping findings are not unique defects.",
+              "No source fixes, installs, builds, services or network requests are performed."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "phase": "post-coordinated-fixes",
+      "node": "v24.21.0",
+      "versions": {
+        "eslint": "9.39.5",
+        "typescript-eslint": "8.73.0",
+        "typescript": "5.9.3"
+      },
+      "checks": [
+        {
+          "name": "eslint_cli",
+          "args": [
+            "node_modules/eslint/bin/eslint.js",
+            ".",
+            "--max-warnings=0",
+            "--format=json"
+          ],
+          "startedAt": "2026-12-02T21:45:09.417Z",
+          "finishedAt": "2026-12-02T21:45:16.232Z",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "stderr": "",
+          "report": {
+            "files": 467,
+            "errors": 1,
+            "warnings": 0,
+            "findings": [
+              {
+                "file": "scripts/browser-v05-qa.mjs",
+                "line": 69,
+                "column": 878,
+                "rule": "no-unsafe-finally",
+                "severity": 2,
+                "detail": "Unsafe usage of ThrowStatement."
+              }
+            ]
+          }
+        },
+        {
+          "name": "composed_runner",
+          "args": [
+            "scripts/lint-source.mjs"
+          ],
+          "startedAt": "2026-12-02T21:45:16.232Z",
+          "finishedAt": "2026-12-02T21:45:24.516Z",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "stderr": "",
+          "report": {
+            "schema_version": "anygrok.source-lint.v1",
+            "status": "FAIL",
+            "files_linted": 467,
+            "error_count": 1,
+            "warning_count": 0,
+            "supplemental_finding_count": 0,
+            "gates": {
+              "eslint": {
+                "version": "9.39.5",
+                "status": "FAIL",
+                "files": 467,
+                "errors": 1,
+                "warnings": 0,
+                "fatal_errors": 0
+              },
+              "boundaries": {
+                "status": "PASS",
+                "files": 531,
+                "findings": 0
+              },
+              "ast_source": {
+                "status": "PASS",
+                "files": 456,
+                "findings": 0,
+                "scope": "read-only TypeScript AST syntax, eval, BOM, conflict and existing lexical import/source constraints; not full ESLint or a repository formatter"
+              }
+            },
+            "findings": [
+              {
+                "gate": "eslint",
+                "file": "scripts/browser-v05-qa.mjs",
+                "line": 69,
+                "column": 878,
+                "rule": "no-unsafe-finally",
+                "severity": "error",
+                "fatal": false,
+                "detail": "Unsafe usage of ThrowStatement."
+              }
+            ],
+            "limitations": [
+              "ESLint syntax and correctness checks are not TypeScript type checking or a complete security audit.",
+              "Boundary and legacy AST/source gates retain their original scope; overlapping findings are not unique defects.",
+              "No source fixes, installs, builds, services or network requests are performed."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "phase": "post-coordinated-fixes",
+      "node": "v24.21.0",
+      "versions": {
+        "eslint": "9.39.5",
+        "typescript-eslint": "8.73.0",
+        "typescript": "5.9.3"
+      },
+      "checks": [
+        {
+          "name": "eslint_cli",
+          "args": [
+            "node_modules/eslint/bin/eslint.js",
+            ".",
+            "--max-warnings=0",
+            "--format=json"
+          ],
+          "startedAt": "2026-12-02T21:49:24.017Z",
+          "finishedAt": "2026-12-02T21:49:30.817Z",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "stderr": "",
+          "report": {
+            "files": 472,
+            "errors": 0,
+            "warnings": 0,
+            "findings": []
+          }
+        },
+        {
+          "name": "composed_runner",
+          "args": [
+            "scripts/lint-source.mjs"
+          ],
+          "startedAt": "2026-12-02T21:49:30.817Z",
+          "finishedAt": "2026-12-02T21:49:39.186Z",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "stderr": "",
+          "report": {
+            "schema_version": "anygrok.source-lint.v1",
+            "status": "PASS",
+            "files_linted": 472,
+            "error_count": 0,
+            "warning_count": 0,
+            "supplemental_finding_count": 0,
+            "gates": {
+              "eslint": {
+                "version": "9.39.5",
+                "status": "PASS",
+                "files": 472,
+                "errors": 0,
+                "warnings": 0,
+                "fatal_errors": 0
+              },
+              "boundaries": {
+                "status": "PASS",
+                "files": 536,
+                "findings": 0
+              },
+              "ast_source": {
+                "status": "PASS",
+                "files": 461,
+                "findings": 0,
+                "scope": "read-only TypeScript AST syntax, eval, BOM, conflict and existing lexical import/source constraints; not full ESLint or a repository formatter"
+              }
+            },
+            "findings": [],
+            "limitations": [
+              "ESLint syntax and correctness checks are not TypeScript type checking or a complete security audit.",
+              "Boundary and legacy AST/source gates retain their original scope; overlapping findings are not unique defects.",
+              "No source fixes, installs, builds, services or network requests are performed."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "focused_api_tests": {
+    "args": [
+      "--test",
+      "scripts/tests/lint-source.test.mjs"
+    ],
+    "recordedAt": "2026-12-02T21:50:07.046Z",
+    "exitCode": 0,
+    "tests": 10,
+    "pass": 10,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "duration_ms": 1293.8484
+  }
+}

@@ -1,0 +1,3 @@
+$ErrorActionPreference = 'Stop'
+$processes = Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'anygrok' -and $_.CommandLine -match 'vite|esbuild|validate-remediation' }
+$results = foreach ($p in $processes) { $parent = Get-CimInstance Win32_Process -Filter ('ProcessId=' + $p.ParentProcessId); [PSCustomObject]@{ProcessId=$p.ProcessId;ParentProcessId=$p.ParentProcessId;Name=$p.Name;CreationDate=$p.CreationDate;CommandLine=$p.CommandLine;ParentName=$parent.Name;ParentCreationDate=$parent.CreationDate;ParentCommandLine=$parent.CommandLine} }; $results | ConvertTo-Json -Compress

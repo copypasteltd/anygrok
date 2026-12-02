@@ -1,0 +1,456 @@
+
+ RUN  v3.2.7 D:/dev/copypaste/anygrok
+
+ ✓ packages/contracts/src/contracts.test.ts > OpenAPI inventory and security metadata > retains the exact reviewed OpenAPI JSON snapshot 127ms
+ ✓ packages/contracts/src/contracts.test.ts > OpenAPI inventory and security metadata > exports exactly 100 unique operations and operationId routes 12ms
+ ✓ packages/contracts/src/contracts.test.ts > OpenAPI inventory and security metadata > matches every route with every declared path parameter 11ms
+ ✓ packages/contracts/src/contracts.test.ts > OpenAPI inventory and security metadata > distinguishes internal AND authentication from public access 1ms
+ ✓ packages/contracts/src/contracts.test.ts > OpenAPI inventory and security metadata > preserves CSRF for anonymous login and signature authentication for webhooks 0ms
+ ✓ packages/contracts/src/contracts.test.ts > OpenAPI inventory and security metadata > preserves every x-* permission, write security and header requirement 17ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > decodes escaped path segments without regex interpolation or method fallback 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape ../me 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %2e%2e/me 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %252e%252e/me 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %2fme 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %5cme 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %00 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %E0%A4%A 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape a//b 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape ./x 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape .. 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %2e 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > rejects traversal, separators, controls or malformed escape %252f 0ms
+ ✓ packages/contracts/src/contracts.test.ts > pure route matching > does not normalize repeated slashes, fragments, URL authorities or trailing slashes 0ms
+ ✓ packages/contracts/src/contracts.test.ts > request boundaries > requires declared body and rejects unrecognized nested fields 12ms
+ ✓ packages/contracts/src/contracts.test.ts > request boundaries > validates UUID path params and rejects unknown path keys 2ms
+ ✓ packages/contracts/src/contracts.test.ts > request boundaries > derives callback GET schema from parameters, never from body 5ms
+ ✓ packages/contracts/src/contracts.test.ts > request boundaries > coerces only canonical bounded query integers and refuses unknown/duplicate query fields 4ms
+ ✓ packages/contracts/src/contracts.test.ts > request boundaries > requires bounded offset timestamp window pairs and increasing intervals 25ms
+ ✓ packages/contracts/src/contracts.test.ts > request boundaries > does not JSON-decode, stringify or transform raw provider webhook bytes 1ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > retains arbitrary precision decimal strings and canonicalizes fractional zeros without Number 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal -0 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal -0.0 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal -0.000000 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal 1e9 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal +1 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal 01 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal .1 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal 1. 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal NaN 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects noncanonical or negative-zero decimal Infinity 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > never coerces native identifiers, epochs, revisions or decimals into numbers 1ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > validates UUID, timestamp and URI formats 19ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > accepts JSON nested maps/unions while rejecting non-JSON values and cycles 1ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > rejects accessor properties without invoking their code 0ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > allows absent consumer provisioning without fabricating an operator consumer 5ms
+ ✓ packages/contracts/src/contracts.test.ts > wire scalar and JSON invariants > derives exported frontend DTOs from Zod and operation maps 0ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > rejects unresolved and external refs eagerly including dormant union branches 8ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > rejects annotation-only schemas and unsupported vocabularies/types/formats 5ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > does not cache failed audits as valid on repeated input 0ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > supports recursive refs, anyOf nullable values and typed additional-property maps 10ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > snapshots schema bytes instead of trusting caller mutation after validation 0ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > strictly rejects additional properties rather than stripping them 1ms
+ ✓ packages/contracts/src/contracts.test.ts > strict schema compiler > preserves finite literals, arrays and numeric bounds 2ms
+ ✓ packages/contracts/src/contracts.test.ts > response DTO selection > validates naked response projections and typed error responses 2ms
+ ✓ packages/contracts/src/contracts.test.ts > response DTO selection > keeps demo-only options explicit and does not weaken production catalog strictness 2ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > adds decimal 0.1 + 0.2 without floating point 3ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount 1e2 5ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount NaN 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount Infinity 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount -0 6ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount -0.0 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount 01 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount  1 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount 1  0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount +1 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount 1,000 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects illegal amount 0.0000000000001 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > refuses number amounts 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > rejects zero positive amount 2ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > enforces fraction <= 1 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > normalizes trailing zeroes after validation 0ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > bounded exact additive inverse property 45ms
+ ✓ packages/domain/src/domain.test.ts > exact decimal policy > amount canonicalization is idempotent 98ms
+ ✓ packages/domain/src/domain.test.ts > journal and permanence > posts balanced entries once and rebuilds projections 23ms
+ ✓ packages/domain/src/domain.test.ts > journal and permanence > rejects unbalanced and leaves no projections 11ms
+ ✓ packages/domain/src/domain.test.ts > journal and permanence > arbitrary balanced postings preserve invariant 69ms
+ ✓ packages/domain/src/domain.test.ts > journal and permanence > refuses negative payable partitions 8ms
+ ✓ packages/domain/src/domain.test.ts > journal and permanence > same idempotency key different command conflicts permanently 25ms
+ ✓ packages/domain/src/domain.test.ts > journal and permanence > same key replay returns original without advancing state 12ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > identity subject is unique 0ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > JSON state roundtrip loses no values 23ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > quote acceptance alone moves no funds 5ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > payment receipt and credit applied are separate axes 11ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > payment confirmation is not duplicated 16ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > unknown credit is never resent 10ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > another users exact quote remains forbidden 8ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > expired quote is not payable 5ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > forged ops role in app is denied 0ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > ops audience alone cannot become operator 2ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > profile cannot mutate global roles 2ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > key secret is post once and never in view audit or idem 42ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > key creation requires stepup inside engine 1ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > supply exchange remains quarantined until review 98ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > pause and revoke require matching epoch 28ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > observation held never creates second debit 285ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > held candidate blocks settlement without payable fiction 93ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > separate synthetic eligible earning settles once 46ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > payout reserves before independent review 57ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > unknown payout plus cancel keeps reserved 55ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > not sent cancel releases just once 115ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > paid payout never becomes failed or cancelled 68ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > refund simulates drain then reclaim then payment conserving lot 15ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > unknown refund keeps consumer barrier 15ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > native bootstrap has no currency policy consumer or demo funds 3ms
+ ✓ packages/domain/src/domain.test.ts > demo workflows and isolation > opaque session hash is not exposed 2ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > zero synthetic earnings are auditable no-op without zero journal lines 4ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > requires quoted If-Match without API guard 1ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > rejects stale revisions without committing state 1ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > permanent replay precedes stale If-Match 2ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > supplier sees only own totals and reasons 1ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > supplier cannot list another suppliers statement lines 1ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > pause then revoke advances only simulated state 10ms
+ ✓ packages/domain/src/domain.test.ts > optimistic concurrency and supplier privacy > supplier cannot self review after trusted role promotion 8ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > requires operator acknowledgement for private destinations 7ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > allows explicitly configured private native endpoint 94ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > rejects unsafe base https://user:secret@native.invalid 23ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > rejects unsafe base https://native.invalid/path 0ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > rejects unsafe base https://native.invalid/?url=x 3ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > rejects unsafe base file:///secrets 0ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > rejects path injection before dispatch 18ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > keeps int64 IDs and balance numeric lexemes as strings 7ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > rejects stringified native numeric fields 8ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > requires code/data envelope and strips remote error text 3ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > sends native amount as raw JSON number, not quoted string 19ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > invalid raw decimal cannot inject JSON 2ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > separates admin/read/billing credentials 39ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > write gate fails closed undefined 5ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > write gate fails closed {"enabled":true,"observe_only":true,"verified":"passed","evidenceRef":"x"} 8ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > write gate fails closed {"enabled":true,"observe_only":false,"verified":"not_run","evidenceRef":"x"} 11ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > write requires durable reservation injection 2ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > write actor cannot change 6ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > timeout write remains unknown and never retries same operation 33ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > timeout read has no side effect 24ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > 401 write is unknown and never refreshed/reposted 39ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > 401 read remains none with redacted failure 2ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > same operation changed payload conflicts without a second POST 40ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > same operation changed key conflicts 7ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > same actor/key cannot become a new operation 5ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > reservation survives reconstructed client without redispatch 3ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > caps response bytes during streaming without content-length 1ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > caps declared response bytes 1ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > redacts thrown transport errors and secrets 1ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > fixed native HTTP contract > never invents credit receipt query 1ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > supports consumer/login/key CRUD without exposing tokens 27ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > does exactly one controlled refresh for GET 401 37ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > write 401 does not refresh session 7ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > unknown-after-apply balance remains held and no second debit 6ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > subtract is a distinct controlled operation 18ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > supplier cannot bind market group 5ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > requires verified standard groups before writes 1ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > alias exact lookup does not blindly select search candidates 19ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > rejects aliases with multiple exact matches 7ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > converts Unix seconds to RFC3339 without leaking exchange tokens 5ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > quarantine requires explicit ungrouped isolation precondition 4ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > does not fabricate atomic schedulable=false create 7ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > projects usage numbers but explicitly never claims debit receipts 60ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > credential handle is claimed before await against concurrent different operations 25ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > unknown account creation consumes credential handle even under a new operation 5ms
+ ✓ packages/sub2api-adapter/src/client.test.ts > native mock behavior and isolation > capabilities are not OAuth eligibility or production verification 1ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > does not claim payment/Grok/financial write support 3ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > reads native balance but keeps currency unapproved and no journals 6ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > requires trusted operator consumer mapping 1ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > checks actor ownership before any read 0ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > creates key with persistent operation and HTTP outside transaction 5ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > same idempotency concurrently creates at most one native key 1ms
+ × apps/api/src/native-control.test.ts > narrow live native control facade > unknown create never redispatches when same request returns 6ms
+   → [
+  {
+    "code": "invalid_union",
+    "errors": [
+      [
+        {
+          "expected": "object",
+          "code": "invalid_type",
+          "path": [
+            "error"
+          ],
+          "message": "Invalid input: expected object, received undefined"
+        },
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "code"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"code\""
+        }
+      ],
+      [
+        {
+          "expected": "null",
+          "code": "invalid_type",
+          "path": [],
+          "message": "Invalid input: expected null, received object"
+        }
+      ]
+    ],
+    "path": [
+      "operation",
+      "error"
+    ],
+    "message": "Invalid input"
+  }
+]
+ × apps/api/src/native-control.test.ts > narrow live native control facade > unknown create blocks a new-key intent instead of losing original responsibility 2ms
+   → [
+  {
+    "code": "invalid_union",
+    "errors": [
+      [
+        {
+          "expected": "object",
+          "code": "invalid_type",
+          "path": [
+            "error"
+          ],
+          "message": "Invalid input: expected object, received undefined"
+        },
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "code"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"code\""
+        }
+      ],
+      [
+        {
+          "expected": "null",
+          "code": "invalid_type",
+          "path": [],
+          "message": "Invalid input: expected null, received object"
+        }
+      ]
+    ],
+    "path": [
+      "operation",
+      "error"
+    ],
+    "message": "Invalid input"
+  }
+]
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > rejects unsupported budget restrictions rather than silently downgrading 1ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > requires full bound stepup for writes 1ms
+ × apps/api/src/native-control.test.ts > narrow live native control facade > native owner mismatch never maps a key as active 1ms
+   → [
+  {
+    "code": "invalid_union",
+    "errors": [
+      [
+        {
+          "expected": "object",
+          "code": "invalid_type",
+          "path": [
+            "error"
+          ],
+          "message": "Invalid input: expected object, received undefined"
+        },
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "code"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"code\""
+        }
+      ],
+      [
+        {
+          "expected": "null",
+          "code": "invalid_type",
+          "path": [],
+          "message": "Invalid input: expected null, received object"
+        }
+      ]
+    ],
+    "path": [
+      "operation",
+      "error"
+    ],
+    "message": "Invalid input"
+  }
+]
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > list/get exposes projected prefix, never native account or key token 3ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > getKey enforces platform owner before native request 1ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > update/revoke use native mapped id with revision guard 4ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > one-time secret is enclosed to original actor session and never replayed 2ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > usage stays source-only, int64/rawfee retained privately, no posted financials 4ms
+ ✓ apps/api/src/native-control.test.ts > narrow live native control facade > missing user session fails closed rather than returning fake demo keys 1ms
+ ✓ apps/worker/src/native-runner.test.ts > native durable dispatch fencing > reserves original operation once across reconstructed stores 3ms
+ ✓ apps/worker/src/native-runner.test.ts > native durable dispatch fencing > conflicts changed payload fingerprint 0ms
+ ✓ apps/worker/src/native-runner.test.ts > native durable dispatch fencing > conflicts changed key/actor for original operation 0ms
+ ✓ apps/worker/src/native-runner.test.ts > native durable dispatch fencing > same actor/key cannot become another operation 0ms
+ ✓ apps/worker/src/native-runner.test.ts > native durable dispatch fencing > serializes simultaneous reservations 1ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > default disabled has no HTTP effect 1ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > gates disabled operations without calling resolver 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > claims durably before external effect and applies outside callback 1ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > reentry after confirmed does not dispatch again or claim ready 1ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > unknown outcome remains held without retry 1ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > none outcome marks definitively-not-applied but no automatic restart 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > crash after claim cannot be interpreted as permission to redispatch 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > exception text is redacted while responsibility stays unknown 1ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > unsupported domain intent does not fabricate native calls 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > missing resolver mapping returns unsupported without effects 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > resolver cannot change original operation id 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > concurrent runOnce shares claim fence and performs only one request 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > missing server-side password never enters domain state 0ms
+ ✓ apps/worker/src/native-runner.test.ts > claim then dispatch then apply, never HTTP in business transaction > memory secret store is separate from business aggregate 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > real default payment and payout are disabled 1ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > mock never makes network calls 3ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > payment idempotency reuses stable refs with no duplicate effect 1ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > references are stable across independently constructed fixtures 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects same operation with different amount 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects different operation with reused actor/key 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects wrong merchant and unapproved currency 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects malformed amount 0 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects malformed amount 1.1 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects malformed amount -100 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects malformed amount 01 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > rejects malformed amount 1e5 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > preserves huge minor-unit amounts without Number conversion 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > unknown before apply remains unknown when called again 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > unknown after apply can be queried but is never blindly resent 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > payout single effect, fixed reference and independent status 1ms
+ ✓ packages/payment-adapters/src/payment.test.ts > disabled real channels and synthetic mock only > payout unknown does not thaw into failed/not-found 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > validates exact raw payload signature and evidence 2ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > duplicate event safely deduplicates 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > same event id with conflicting content rejects 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > raw-body whitespace changes break signature 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects invalid signature without echoing payload 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects expired/future timestamp offset -301 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects expired/future timestamp offset 301 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects duplicate signature headers and malformed hex 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects mismatched amountMinor 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects mismatched currency 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects mismatched merchantId 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects mismatched transactionId 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects mismatched orderId 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > rejects numeric money, invalid transaction and non-mock payload 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > caps raw body before parsing or replay claim 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > replay storage failure fails closed without logging secrets 0ms
+ ✓ packages/payment-adapters/src/payment.test.ts > generic MOCK raw body HMAC verifier (not a real provider) > unsigned fake payment notifications are disabled by default 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > does not round decimal strings or large IDs through Number 1ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > distinguishes unknown from explicit zero 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects malformed monetary wire 1e9 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects malformed monetary wire NaN 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects malformed monetary wire Infinity 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects malformed monetary wire 01 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects malformed monetary wire - 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects malformed monetary wire 1.2.3 0ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > rejects ambiguous timestamps and accepts UTC source 13ms
+ ✓ apps/console/src/frontend.test.ts > decimal and temporal wire formatting > fails closed for new financial states 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return https://evil.test/ 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return //evil.test 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return /app?token=x 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return /app/../ops 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return /app/%2e%2e 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return javascript:alert(1) 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > rejects unsafe app return /ops 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > allows only same-audience safe deep links 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > requires correct audience and ready projection 0ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > isolates query cache by user, audience and subject scope 1ms
+ ✓ apps/console/src/frontend.test.ts > route and audience boundaries > registers requested consumer, supplier and ops route families 1ms
+ ✓ apps/console/src/frontend.test.ts > same-origin API transport > includes credentials and CSRF and sends strong ETag with a caller-owned stable intent key 6ms
+ ✓ apps/console/src/frontend.test.ts > same-origin API transport > sends the contract reason for one-time secret delivery and never caches it 2ms
+ ✓ apps/console/src/frontend.test.ts > same-origin API transport > does not retry unknown writes 1ms
+ ✓ apps/console/src/frontend.test.ts > same-origin API transport > rejects foreign-origin transport paths 1ms
+ ✓ apps/console/src/frontend.test.ts > same-origin API transport > does not render third-party HTML errors or mark them successful 1ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > normalizes names but never changes header value lexemes 2ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > requires only headers flagged for the selected operation 1ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects invalid optional Idempotency-Key on read operation: abc 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects invalid optional Idempotency-Key on read operation: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects invalid optional Idempotency-Key on read operation: abcdefghijklmnop.key 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects invalid optional Idempotency-Key on read operation: abcdefghijklmnop:key 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects invalid optional Idempotency-Key on read operation:  abcdefghijklmnop 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects invalid optional Idempotency-Key on read operation: abcdefghijklmnop,abcdefghijklmnop 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match 1 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match W/"1" 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match * 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match "01" 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match "-1" 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match "1", "2" 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > rejects weak/bare/noncanonical optional If-Match  "1" 0ms
+ ✓ packages/contracts/src/headers.test.ts > exact security header schemas > checks optional Step-Up UUID and rejects duplicate case-insensitive headers 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > isolates local simulation 1ms
+ ✓ apps/api/src/config.test.ts > runtime safety > rejects production demo 1ms
+ ✓ apps/api/src/config.test.ts > runtime safety > rejects native local files 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > requires business database 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > requires HTTPS secure secrets 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > rejects kernel database identity 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > rejects canonical native database alias identities 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > validates listen port 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > rejects origin paths 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > authenticates encrypted ephemeral state 1ms
+ ✓ apps/api/src/config.test.ts > runtime safety > uses nonreversible session index 1ms
+ ✓ apps/api/src/config.test.ts > runtime safety > compares values and length safely 0ms
+ ✓ apps/api/src/config.test.ts > runtime safety > blocks external return targets 0ms
+ ✓ packages/db/tests/json.property.test.ts > canonical JSON round-trips the complete supported generated data subset 76ms
+ ✓ packages/db/tests/json.property.test.ts > digest is independent of generated object insertion order 34ms
+ ✓ packages/db/tests/json.property.test.ts > generated failed transaction sequences conserve only committed increments 18ms
+ ✓ apps/api/src/native-runtime.test.ts > operator native runtime configuration > does not construct a client without configured private policy 1ms
+ ✓ apps/api/src/native-runtime.test.ts > operator native runtime configuration > rejects a relative policy path 1ms
+ ✓ apps/api/src/native-runtime.test.ts > operator native runtime configuration > cannot enable native connection in demo mode 0ms
+ ✓ apps/api/src/native-runtime.test.ts > operator native runtime configuration > rejects source template with unverified native reads before secrets or HTTP 71ms
+ ↓ packages/db/tests/postgres.integration.test.ts > PostgreSQL integration skipped: no explicitly authorized, migrated PG17 business database URL (ANYGROK_RUN_POSTGRES_TESTS=1 + ANYGROK_TEST_DATABASE_URL)
+ ✓ apps/api/src/http-security.test.ts > security transport regression > does not accept external return URL //attacker.test 1ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > does not accept external return URL https://attacker.test 0ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > does not accept external return URL /
+malicious 0ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > does not accept external return URL /\attacker 0ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > uses distinct per-run nonproduction session keys 1ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > rejects a misspelled native mode rather than falling back to demo 1ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > does not unseal token bytes with a different master key 1ms
+ ✓ apps/api/src/http-security.test.ts > security transport regression > does not disclose timing-safe equal comparison size exceptions 0ms
+ ✓ packages/db/tests/store.test.ts > memory commits and preserves exact decimal strings and int64 IDs 3ms
+ ✓ packages/db/tests/store.test.ts > memory rolls back synchronous failures without poisoning its queue 1ms
+ ✓ packages/db/tests/store.test.ts > memory rolls back asynchronous failures 1ms
+ ✓ packages/db/tests/store.test.ts > memory serializes 60 concurrent read-modify-write callbacks 9ms
+ ✓ packages/db/tests/store.test.ts > memory seed and read snapshots cannot mutate committed state 0ms
+ ✓ packages/db/tests/store.test.ts > memory callback draft and return references cannot escape commit 1ms
+ ✓ packages/db/tests/store.test.ts > invalid JSON state rolls back rather than silently losing undefined 1ms
+ ✓ packages/db/tests/store.test.ts > uncloneable transaction results also roll back 1ms
+ ✓ packages/db/tests/store.test.ts > timeout detaches late callback mutations and releases serial queue 26ms
+ ✓ packages/db/tests/store.test.ts > nested store calls reject immediately rather than deadlocking 0ms
+ ✓ packages/db/tests/store.test.ts > close waits for queued work and rejects new work idempotently 0ms
+ ✓ packages/db/tests/store.test.ts > memory and file both require explicit demo opt-in 0ms
+ ✓ packages/db/tests/store.test.ts > production refuses demo storage even when demo=true 0ms
+ ✓ packages/db/tests/store.test.ts > file persists commits across restart and does not overwrite from a new seed 1174ms
+ ✓ packages/db/tests/store.test.ts > file rollback leaves original bytes and revision untouched 467ms
+ ✓ packages/db/tests/store.test.ts > file callback return and read snapshots do not leak mutable references 672ms
+ ✓ packages/db/tests/store.test.ts > two FileStore instances serialize 16 concurrent increments 9081ms
+ ✓ packages/db/tests/store.test.ts > independent Node processes share the same file transaction lock 3233ms
+ ✓ packages/db/tests/store.test.ts > snapshot digest detects tampering and never silently reseeds 1630ms
+ ✓ packages/db/tests/store.test.ts > snapshot envelope rejects unknown versions and truncation 3ms
+ ✓ packages/db/tests/store.test.ts > dead stale same-host lock is recovered, but valid state is preserved 2394ms
+ ✓ packages/db/tests/store.test.ts > expired lease of a live process must never be stolen 1145ms
+ ✓ packages/db/tests/store.test.ts > foreign-host and malformed locks fail closed without deletion 1858ms
+ ✓ packages/db/tests/store.test.ts > crashed callback rolls back and stale lock recovers after its lease 2542ms
+ ✓ packages/db/tests/store.test.ts > valid uncommitted temp is never replayed after restart 1662ms
+ ✓ packages/db/tests/store.test.ts > atomic replacement exposes only complete old or new valid envelopes 7451ms
+ ✓ packages/db/tests/store.test.ts > path traversal and node_modules destinations are rejected before write 11ms
+ ✓ packages/db/tests/store.test.ts > hardlinked snapshot and junction runtime root are rejected 928ms
+ ✓ packages/db/tests/store.test.ts > deleted initialized snapshot fails rather than reseeding an open store 852ms
+ ✓ packages/db/tests/store.test.ts > canonical JSON rejects floating money unsafe integers cycles and non-JSON classes 1ms
+ ✓ packages/db/tests/store.test.ts > canonical digest ignores key insertion order but binds revision and payload 1ms
+ ✓ packages/db/tests/store.test.ts > reaper guard and replaced lock nonce fail closed without deleting a foreign lock 745ms
+ ✓ packages/db/tests/store.test.ts > state byte limit rolls back oversize mutations and portable strings reject NUL/surrogates 1ms
+ ✓ packages/db/tests/store.test.ts > runtime directory permissions refuse broad OS access 727ms
+ ✓ packages/db/tests/store.test.ts > database URL identity ignores credentials and schema to forbid native alias reuse 2ms
+
+ Test Files  3 failed | 12 passed | 1 skipped (16)
+      Tests  3 failed | 328 passed | 1 skipped (332)
+   Start at  13:18:51
+   Duration  187.16s (transform 6.63s, setup 0ms, collect 17.46s, tests 39.31s, environment 2ms, prepare 3.36s)
+

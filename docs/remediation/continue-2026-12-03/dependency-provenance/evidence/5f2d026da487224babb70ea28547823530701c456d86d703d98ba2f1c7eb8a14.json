@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.070Z",
+  "sourceUrl": "https://registry.npmjs.org/defu/6.1.7",
+  "responseDate": "Wed, 02 Dec 2026 22:08:28 GMT",
+  "responseSha256": "99722899373641b9e068ccddb2e96bfd79457c8205daa7967044cabf97ac0735",
+  "responseBytes": 2221,
+  "lockIdentity": {
+    "id": "defu@6.1.7",
+    "name": "defu",
+    "version": "6.1.7",
+    "integrity": "sha512-7z22QmUWiQ/2d0KkdYmANbRUVABpZ9SNYyH5vx6PZ+nE5bcC0l7uFvEfHlyld/HcGBFTL536ClDt3DEcSlEJAQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "defu",
+    "version": "6.1.7",
+    "dist": {
+      "integrity": "sha512-7z22QmUWiQ/2d0KkdYmANbRUVABpZ9SNYyH5vx6PZ+nE5bcC0l7uFvEfHlyld/HcGBFTL536ClDt3DEcSlEJAQ==",
+      "tarball": "https://registry.npmjs.org/defu/-/defu-6.1.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/defu.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

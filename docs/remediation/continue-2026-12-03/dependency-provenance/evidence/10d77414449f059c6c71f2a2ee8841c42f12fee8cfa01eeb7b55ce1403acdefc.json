@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:34.710Z",
+  "sourceUrl": "https://registry.npmjs.org/levn/0.4.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:35 GMT",
+  "responseSha256": "be7294203e7afd33edbb4b97511ec01a6ad93c0f7bcd78016106f6cfc9574ccc",
+  "responseBytes": 2448,
+  "lockIdentity": {
+    "id": "levn@0.4.1",
+    "name": "levn",
+    "version": "0.4.1",
+    "integrity": "sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "levn",
+    "version": "0.4.1",
+    "dist": {
+      "integrity": "sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==",
+      "tarball": "https://registry.npmjs.org/levn/-/levn-0.4.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/gkz/levn.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

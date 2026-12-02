@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:08.380Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Fcors/11.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:09 GMT",
+  "responseSha256": "9320c2eb7a807f1c331dbf5281bcb3fcee30179a7dcd9ae00256be75ea74de18",
+  "responseBytes": 3146,
+  "lockIdentity": {
+    "id": "@fastify/cors@11.3.0",
+    "name": "@fastify/cors",
+    "version": "11.3.0",
+    "integrity": "sha512-ggQGua+xHv1MvePbPr0v//xLYEsCXbWspquXCJS9Ot5YoRXq8J8ZWzHnxDBVnbtXosvistXo6LtNzOJswf64Fw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/cors",
+    "version": "11.3.0",
+    "dist": {
+      "integrity": "sha512-ggQGua+xHv1MvePbPr0v//xLYEsCXbWspquXCJS9Ot5YoRXq8J8ZWzHnxDBVnbtXosvistXo6LtNzOJswf64Fw==",
+      "tarball": "https://registry.npmjs.org/@fastify/cors/-/cors-11.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/fastify-cors.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

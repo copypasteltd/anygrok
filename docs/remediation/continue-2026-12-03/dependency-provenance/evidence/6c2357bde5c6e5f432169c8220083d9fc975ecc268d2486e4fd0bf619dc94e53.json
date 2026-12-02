@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:33.774Z",
+  "sourceUrl": "https://registry.npmjs.org/js-yaml/4.3.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:34 GMT",
+  "responseSha256": "970a78cb315f1ce5f66885117f37a28e90e43ad7150fe172e826e87a11aca06e",
+  "responseBytes": 3145,
+  "lockIdentity": {
+    "id": "js-yaml@4.3.2",
+    "name": "js-yaml",
+    "version": "4.3.2",
+    "integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "js-yaml",
+    "version": "4.3.2",
+    "dist": {
+      "integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==",
+      "tarball": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/nodeca/js-yaml.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

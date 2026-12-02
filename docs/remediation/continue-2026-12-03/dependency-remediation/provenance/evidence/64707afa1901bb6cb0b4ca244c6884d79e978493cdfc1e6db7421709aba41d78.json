@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:18.707Z",
+  "sourceUrl": "https://registry.npmjs.org/%40types%2Fbabel__traverse/7.28.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:19 GMT",
+  "responseSha256": "04856bc1312edc27227b9abfe8171bc76d1cb7340e307865f8c5dc54208f21d2",
+  "responseBytes": 2150,
+  "lockIdentity": {
+    "id": "@types/babel__traverse@7.28.0",
+    "name": "@types/babel__traverse",
+    "version": "7.28.0",
+    "integrity": "sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@types/babel__traverse",
+    "version": "7.28.0",
+    "dist": {
+      "integrity": "sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==",
+      "tarball": "https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "directory": "types/babel__traverse"
+    },
+    "deprecated": null
+  }
+}

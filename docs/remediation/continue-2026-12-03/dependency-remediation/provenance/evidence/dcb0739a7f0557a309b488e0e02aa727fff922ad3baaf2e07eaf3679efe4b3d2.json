@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:33.629Z",
+  "sourceUrl": "https://registry.npmjs.org/is-glob/4.0.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:34 GMT",
+  "responseSha256": "90e413844b91ffd2f08636f4fdfb18aa412bed6ca453d0e35bbd4d64ea2c36eb",
+  "responseBytes": 3292,
+  "lockIdentity": {
+    "id": "is-glob@4.0.3",
+    "name": "is-glob",
+    "version": "4.0.3",
+    "integrity": "sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "is-glob",
+    "version": "4.0.3",
+    "dist": {
+      "integrity": "sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg==",
+      "tarball": "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/micromatch/is-glob.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

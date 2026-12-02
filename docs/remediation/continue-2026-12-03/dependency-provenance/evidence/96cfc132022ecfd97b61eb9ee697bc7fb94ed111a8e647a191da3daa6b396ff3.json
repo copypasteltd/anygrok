@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.201Z",
+  "sourceUrl": "https://registry.npmjs.org/flat-cache/4.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "f3962fc58acf30b1ea4742a28e32e4d34452d73430a1963ba4c68fd3adf6dc08",
+  "responseBytes": 3191,
+  "lockIdentity": {
+    "id": "flat-cache@4.0.1",
+    "name": "flat-cache",
+    "version": "4.0.1",
+    "integrity": "sha512-f7ccFPK3SXFHpx15UIGyRJ/FJQctuKZ0zVuN3frBo4HnK3cay9VEW0R6yPYFHC0AgqhukPzKjq22t5DmAyqGyw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "flat-cache",
+    "version": "4.0.1",
+    "dist": {
+      "integrity": "sha512-f7ccFPK3SXFHpx15UIGyRJ/FJQctuKZ0zVuN3frBo4HnK3cay9VEW0R6yPYFHC0AgqhukPzKjq22t5DmAyqGyw==",
+      "tarball": "https://registry.npmjs.org/flat-cache/-/flat-cache-4.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jaredwray/flat-cache.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

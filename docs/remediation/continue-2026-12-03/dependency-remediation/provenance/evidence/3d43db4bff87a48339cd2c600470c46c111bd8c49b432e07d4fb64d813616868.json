@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:44.699Z",
+  "sourceUrl": "https://registry.npmjs.org/rfdc/1.4.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:45 GMT",
+  "responseSha256": "5ad11c6198f439f52b264ef030ca87a9da5068c501e26114f8760b46d125194b",
+  "responseBytes": 2268,
+  "lockIdentity": {
+    "id": "rfdc@1.4.1",
+    "name": "rfdc",
+    "version": "1.4.1",
+    "integrity": "sha512-q1b3N5QkRUWUl7iyylaaj3kOpIT0N2i9MqIEQXP73GVsN9cw3fdx8X63cEmWhJGi2PPCF23Ijp7ktmd39rawIA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "rfdc",
+    "version": "1.4.1",
+    "dist": {
+      "integrity": "sha512-q1b3N5QkRUWUl7iyylaaj3kOpIT0N2i9MqIEQXP73GVsN9cw3fdx8X63cEmWhJGi2PPCF23Ijp7ktmd39rawIA==",
+      "tarball": "https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/davidmarkclements/rfdc.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

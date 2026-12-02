@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:44.372Z",
+  "sourceUrl": "https://registry.npmjs.org/tinypool/1.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:45 GMT",
+  "responseSha256": "1cccc9ffe64b29ec7fdcd256c3713c295c32d166767a533a048c34433ee15974",
+  "responseBytes": 1753,
+  "lockIdentity": {
+    "id": "tinypool@1.1.1",
+    "name": "tinypool",
+    "version": "1.1.1",
+    "integrity": "sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tinypool",
+    "version": "1.1.1",
+    "dist": {
+      "integrity": "sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==",
+      "tarball": "https://registry.npmjs.org/tinypool/-/tinypool-1.1.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tinylibs/tinypool.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

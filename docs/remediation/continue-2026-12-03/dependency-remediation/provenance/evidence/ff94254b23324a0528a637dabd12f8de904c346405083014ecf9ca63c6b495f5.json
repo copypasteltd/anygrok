@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:29.316Z",
+  "sourceUrl": "https://registry.npmjs.org/espree/10.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:30 GMT",
+  "responseSha256": "57bcb2bd4cae02ca3b5393c5bcfd5d5060b6f1472b63074a26eee82357bd862f",
+  "responseBytes": 2985,
+  "lockIdentity": {
+    "id": "espree@10.4.0",
+    "name": "espree",
+    "version": "10.4.0",
+    "integrity": "sha512-j6PAQ2uUr79PZhBjP5C5fhl8e39FmRnOjsD5lGnWrFU8i2G776tBK7+nP8KuQUTTyAZUwfQqXAgrVH5MbH9CYQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "espree",
+    "version": "10.4.0",
+    "dist": {
+      "integrity": "sha512-j6PAQ2uUr79PZhBjP5C5fhl8e39FmRnOjsD5lGnWrFU8i2G776tBK7+nP8KuQUTTyAZUwfQqXAgrVH5MbH9CYQ==",
+      "tarball": "https://registry.npmjs.org/espree/-/espree-10.4.0.tgz"
+    },
+    "license": "BSD-2-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/js.git",
+      "directory": "packages/espree"
+    },
+    "deprecated": null
+  }
+}

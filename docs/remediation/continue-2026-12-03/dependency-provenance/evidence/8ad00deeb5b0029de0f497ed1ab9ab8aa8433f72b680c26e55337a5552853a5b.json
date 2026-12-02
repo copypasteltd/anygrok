@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:06.686Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Fnetbsd-arm64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:07 GMT",
+  "responseSha256": "de02f1d0ed3d1229276a6f371efd518133af35c61e53eba10602b8b26713ef78",
+  "responseBytes": 1795,
+  "lockIdentity": {
+    "id": "@esbuild/netbsd-arm64@0.28.2",
+    "name": "@esbuild/netbsd-arm64",
+    "version": "0.28.2",
+    "integrity": "sha512-sSATRjPeDBg3pdgHoQfoYBob11Kk1FGa9lui5RIHZCoCkJa9QKlvl3/vKz2usCmYYjs7ymJR/2Nnsqe+Hjt5nw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/netbsd-arm64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-sSATRjPeDBg3pdgHoQfoYBob11Kk1FGa9lui5RIHZCoCkJa9QKlvl3/vKz2usCmYYjs7ymJR/2Nnsqe+Hjt5nw==",
+      "tarball": "https://registry.npmjs.org/@esbuild/netbsd-arm64/-/netbsd-arm64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

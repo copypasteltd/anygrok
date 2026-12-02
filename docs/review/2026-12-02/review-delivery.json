@@ -1,0 +1,3817 @@
+{
+  "schema_version": "anygrok.review-delivery.v1",
+  "reviewer": "review-delivery",
+  "date": "2026-12-02",
+  "target": "D:/dev/copypaste/anygrok",
+  "role": "独立只读复核，非实现作者",
+  "overall": "不是100%满足原需求；源码包漏tests，真实完整产品仍缺实现/接线/验证/外部批准，安全fail-closed不等功能完成。",
+  "scope": "DEL9交付；TC47/ND14历史证据覆盖；不代其他代理逐FR/AC功能审计。",
+  "constraints": {
+    "sourceModified": false,
+    "targetCodeExecuted": false,
+    "testsBuildServicesBrowserNetwork": false,
+    "runtimeSecretsRead": false,
+    "dockerWsl": false,
+    "writes": [
+      "docs/review/2026-12-02/review-delivery.json",
+      "docs/review/2026-12-02/review-delivery.md"
+    ],
+    "tooling": "SDK只读工具及自写Node fs/crypto/zlib ZIP检查，未运行target、官方slash/plugin脚本。"
+  },
+  "history": {
+    "execution": "历史已执行，非本轮运行",
+    "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+    "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+    "line": 4,
+    "endLine": 43,
+    "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+    "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+  },
+  "archiveVerification": {
+    "sha256": "4821c3505450a4d006d5c19a2267eab5d220df6bdd8515dfc6277415b841c5ac",
+    "bytes": 6460217,
+    "manifestFiles": 476,
+    "members": 477,
+    "unique": 477,
+    "crc": "all_match",
+    "entrySizeSHA": "all476_match",
+    "rootSourceSizeSHA": "all476_match",
+    "embeddedManifest": "exact",
+    "unsafe": [],
+    "missingSelected": [],
+    "extra": [],
+    "rootTestsMembers": 0,
+    "omissions": [
+      "tests/integration/api.test.ts",
+      "tests/integration/webauthn.test.ts",
+      "tests/e2e/console.spec.ts"
+    ],
+    "meaning": "所选集合完整自洽，选择集合本身不完整。原包未改。"
+  },
+  "acMapping": {
+    "path": "docs/requirements/07-traceability.md",
+    "line": 69,
+    "endLine": 92,
+    "result": "62AC设计登记完整；历史validation无逐AC绑定，不等62AC PASS也不把NOT_RUN当FAIL；功能判断由finance负责。"
+  },
+  "items": [
+    {
+      "id": "DEL-001",
+      "title": "完整源码包漏根tests",
+      "verdict": "contradicted",
+      "specEvidence": {
+        "path": "docs/delivery/source-delivery.md",
+        "line": 5,
+        "quote": "交付…完整 monorepo 源码、精确版本锁、测试、迁移、部署模板与运行说明。"
+      },
+      "codeEvidence": [
+        {
+          "path": "scripts/package-source.mjs",
+          "line": 4,
+          "endLine": 10,
+          "summary": "allowed只有apps/packages/scripts/config/deploy/docs；不含tests。"
+        },
+        {
+          "path": "vitest.config.ts",
+          "line": 2,
+          "endLine": 2,
+          "summary": "include root tests/integration"
+        },
+        {
+          "path": "playwright.config.ts",
+          "line": 2,
+          "endLine": 2,
+          "summary": "testDir root tests/e2e"
+        },
+        {
+          "path": "tests/integration/api.test.ts",
+          "line": 17,
+          "endLine": 39,
+          "summary": "19项memory demo HTTP inject"
+        },
+        {
+          "path": "tests/integration/webauthn.test.ts",
+          "line": 7,
+          "endLine": 13,
+          "summary": "5项bootstrap隔离"
+        },
+        {
+          "path": "tests/e2e/console.spec.ts",
+          "line": 1,
+          "endLine": 26,
+          "summary": "3项Playwright源"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "zip-tests-omitted",
+          "title": "根tests未进包",
+          "impact": "包内少19个API+5个WebAuthn Vitest用例与3个Playwright用例，不能复现历史357，test:e2e目录缺失。",
+          "priority": "P1",
+          "kind": "code_missing",
+          "fix": "将tests加入源根并加必须成员验证；本轮不重打原包。",
+          "acceptance": "新包包含3个根测试源且重验CRC/size/SHA/set，历史测试清单一致。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "central directory anygrok/tests/*",
+          "path": "releases/AnyGrok-source-v0.4.0.zip",
+          "result": "0成员；477成员只读解析"
+        },
+        {
+          "pattern": "root tests glob",
+          "path": "tests",
+          "result": "三个根测试文件实际存在"
+        }
+      ],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-002",
+      "title": "357与TC/AC/ND追溯",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 14,
+        "quote": "结果至少关联需求基线、IR/NFR/TC、版本、数据集、执行人/时间、复核人与复测引用。"
+      },
+      "codeEvidence": [
+        {
+          "path": "scripts/collect-validation.mjs",
+          "line": 4,
+          "endLine": 5,
+          "summary": "只持久化node/command/exit/duration，未绑定ISO时刻/commit/config/fixture摘要/TC/AC/ND。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "evidence-unbound",
+          "title": "细粒度结果未绑定版本与验收ID",
+          "impact": "357是真实历史套件结果而非357个需求通过；42项API/facade/WebAuthn与357重叠，35 release另算。",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "生成版本化evidence bundle逐ID绑定执行scope与未执行分支。",
+          "acceptance": "逐TC/AC/ND追断言、版本、原始结果、数据、执行/复核；mock/native/H分列。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}|AC-(BILL|SET|PAY)-[0-9]{3}-[A-Z]|ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无显式编号映射；技术08为拟定suite非执行结果"
+        }
+      ],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-003",
+      "title": "9browser仅局部模拟链",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 15,
+        "quote": "模拟通过只能证明该模拟契约，不得外推到所有套餐/模型/渠道/地区。"
+      },
+      "codeEvidence": [
+        {
+          "path": "scripts/browser-qa.mjs",
+          "line": 5,
+          "endLine": 19,
+          "summary": "memory API经Node HTTPbridge传实际响应；检查登录/Key/充值/隔离供给/ops/官网1440与390。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行",
+          "path": "docs/delivery/browser/report.json",
+          "line": 1,
+          "endLine": 31,
+          "result": "9checks；memory+HTTPbridge；errors=[]；status passed；profile_removed=false"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "browser-scope",
+          "title": "非全部页面与a11y/正式网络",
+          "impact": "不证明320/768/键盘/读屏/焦点/全部页面、正式TLS/WAF或真实provider。",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按旅程补E2E/人工a11y并独立验正式网络。",
+          "acceptance": "报告每页面/状态/尺寸/键盘路径；保留memory桥接标签。"
+        }
+      ],
+      "searched": [],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-004",
+      "title": "首次bootstrap复现",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 63,
+        "quote": "原生Windows开发和隔离测试可复现，依赖和配置可审查。"
+      },
+      "codeEvidence": [
+        {
+          "path": "scripts/bootstrap.mjs",
+          "line": 4,
+          "endLine": 14,
+          "summary": "首次固定pnpm同源sha512校验下载，已有bin存在直接跳过；pnpm wrapper fallback不核实际版本。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "bootstrap-pin-presence",
+          "title": "已有工具pin缺核验",
+          "impact": "陈旧或被改.tools/pnpm10或PATH pnpm可偏离10.34.9；没有证据称发现恶意制品/可利用链。",
+          "priority": "P2",
+          "kind": "code_missing",
+          "fix": "核已有工具版本/摘要与PATH fallback精确pin，声明tar/Python前置。",
+          "acceptance": "干净解压与陈旧工具错版本均有明确结果，错误pin拒绝。"
+        }
+      ],
+      "searched": [],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-005",
+      "title": "CI持续门禁接线",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/02-repository-and-modules.md",
+        "line": 205,
+        "quote": "check:format、lint、check:imports、check:secrets，失败阻断。"
+      },
+      "codeEvidence": [
+        {
+          "path": "package.json",
+          "line": 10,
+          "endLine": 27,
+          "summary": "verify仅typecheck/test/build；有本地boundaries与lock脚本，但无CI配置与完整生成/secret/证据门禁。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ci-not-wired",
+          "title": "未发现实际CI流水线",
+          "impact": "本地检查与设计拟定suite不能声称持续CI已运行全门禁；不是把每个设计脚本名强行当新must。",
+          "priority": "P2",
+          "kind": "wiring_missing",
+          "fix": "获准原生runner接线关键门禁，缺真实依赖明确BLOCKED。",
+          "acceptance": "CI配置入包，job日志绑定版本与未运行原因。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "root immediate entries / exact .github",
+          "path": "D:/dev/copypaste/anygrok",
+          "result": "无.github/.gitlab-ci.yml/Jenkinsfile/azure-pipelines.yml；准确.github路径不存在"
+        },
+        {
+          "pattern": "CI config paths",
+          "path": "releases/source-manifest.json",
+          "result": "476项无CI配置路径"
+        }
+      ],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-006",
+      "title": "int64/Decimal fixture范围",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 87,
+        "quote": "ND-009：保存原文+Decimal，按已验证scale/舍入，不丢差、不把total_cost当实收。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/safety.ts",
+          "line": 10,
+          "endLine": 23,
+          "summary": "LosslessNumber保留词法，int64上限与8位amount写边界；http从原UTF8parseNative。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "合成rawUser/Response词法保真",
+          "testLine": 6,
+          "testEndLine": 21
+        },
+        {
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "line": 51,
+          "endLine": 54,
+          "scope": "mock usage10位费用/debitReceipt=false/liveVerified=false",
+          "testLine": 51,
+          "testEndLine": 54
+        }
+      ],
+      "gaps": [
+        {
+          "key": "numeric-native-proof",
+          "title": "无真实量化/实收契约验证",
+          "impact": "9007199254740993和20位小数是合成raw Response；10位cost是mock usage，不证明native实际Quantize8及逐扣款/实收对账。",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "固定native版本受控实测保存原字节/scale/量化对照；欠证仍held。",
+          "acceptance": "ND009可核来源数值/Decimal/余额差异及版本，不用mock代真实。"
+        }
+      ],
+      "searched": [],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-007",
+      "title": "preview/ops/runbook一致性",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 63,
+        "quote": "原生开发可复现，配置与命令可审查。"
+      },
+      "codeEvidence": [
+        {
+          "path": "docs/development/deployment-and-upgrade.md",
+          "line": 62,
+          "endLine": 62,
+          "summary": "正文说unit运行tsx源码，当前API/worker unit实际node --conditions=production dist。"
+        },
+        {
+          "path": "deploy/systemd/anygrok-api.service",
+          "line": 17,
+          "endLine": 18,
+          "summary": "注释tsx，ExecStart实际dist production"
+        },
+        {
+          "path": "deploy/systemd/anygrok-worker.service",
+          "line": 15,
+          "endLine": 15,
+          "summary": "compiled production"
+        },
+        {
+          "path": "apps/console/src/session.tsx",
+          "line": 7,
+          "endLine": 10,
+          "summary": "5175端口ops兜底，不能从dev:ops没env报失败"
+        },
+        {
+          "path": "scripts/preview.mjs",
+          "line": 2,
+          "endLine": 11,
+          "summary": "固定loopback HTTP三套build目录，非生产server"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "runbook-drift",
+          "title": "部署文档旧tsx说法",
+          "impact": "按旧说明只装源或省略build可能无法运行当前dist unit；未声称已部署出故障。",
+          "priority": "P2",
+          "kind": "wiring_missing",
+          "fix": "同步runbook与unit注释为compiled入口并声明build/db:generate；preview只本地。",
+          "acceptance": "docs/package start/systemd/PM2入口与编译产物前置一致。"
+        }
+      ],
+      "searched": [],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-008",
+      "title": "格式/buildwarning/dualexports",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/02-repository-and-modules.md",
+        "line": 97,
+        "quote": "显式exports，禁止跨包deep import，生产入口不导出测试替身。"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/contracts/package.json",
+          "line": 6,
+          "endLine": 11,
+          "summary": "types与production指dist，default指src；当前start与unit显式传production条件。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "path": "docs/delivery/validation/format-source.stdout.txt",
+          "line": 1,
+          "endLine": 1,
+          "result": "TS printer formatted96；之后357+final-types通过"
+        },
+        {
+          "path": "docs/development/frontend-implementation.md",
+          "line": 90,
+          "endLine": 92,
+          "result": "历史build exit0；chunk/PURE warning非fail"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "build-evidence-incomplete",
+          "title": "持续构建/导出与secret验证未全",
+          "impact": "TS printer覆盖96文件后有回归；853kB chunk/PURE为非阻断warning不是漏洞；缺干净compiled启动/全bundle secret完整验收。",
+          "priority": "P2",
+          "kind": "verification_missing",
+          "fix": "加check-only格式/产物smoke/bundle秘密检查，保留warning做分包预算。",
+          "acceptance": "source与compiled条件分别smoke并版本绑定，不能仅NODE_ENV假设production exports。"
+        }
+      ],
+      "searched": [],
+      "unknowns": []
+    },
+    {
+      "id": "DEL-009",
+      "title": "完整源码非完整生产产品",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/00-scope-and-decisions.md",
+        "line": 152,
+        "quote": "商业模式MVP=G1+G2+G3完整闭环，必须满足外部放行条件。"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/worker/src/main.ts",
+          "line": 18,
+          "endLine": 29,
+          "summary": "worker只对demo跑workerTick；native模式未装配NativeRunner并声明native_writes_enabled=false。"
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 90,
+          "summary": "未配service/provider503"
+        },
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 231,
+          "endLine": 233,
+          "summary": "credit权威查询unsupported"
+        },
+        {
+          "path": "deploy/Caddyfile.production.example",
+          "line": 17,
+          "endLine": 44,
+          "summary": "数据面全off"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "product-incomplete",
+          "title": "真实产品仍缺provider/接线/证明",
+          "impact": "已有实质源码和安全off/held，但外部webhook/service入口503，credit查询unsupported，Caddy模型路由全注释；安全关闭不等功能完成。",
+          "priority": "P1",
+          "kind": "wiring_missing",
+          "fix": "逐链补真实composition/provider/持久workflow；许可与native事实另列，不以off冒完成。",
+          "acceptance": "G1/G2/G3范围内实际业务+原生/渠道/PG验收与H批准全部齐。"
+        },
+        {
+          "key": "external-approvals",
+          "title": "正式人类许可未取得",
+          "impact": "OAuth/商业转售/上游隐私/paid隔离/商户/地区/KYC/正式币种分润不能测试代签。",
+          "priority": "P1",
+          "kind": "external_approval",
+          "fix": "由人类给scope/version/有效期批准，未知继续off。",
+          "acceptance": "各gate独立批准并变更失效。"
+        },
+        {
+          "key": "native-limitations",
+          "title": "原生完整attempt/硬零透支/逐扣款缺口",
+          "impact": "best-effort usage、负余额、无完整attempt不能靠held或人工声明变成已实现。",
+          "priority": "P1",
+          "kind": "native_limitation",
+          "fix": "保留NG差异，补权威证据或正式改范围，不造扣款事实。",
+          "acceptance": "欠证据功能仍partial，mock不充生产PASS。"
+        }
+      ],
+      "searched": [],
+      "unknowns": []
+    },
+    {
+      "id": "TC-001",
+      "title": "稳定X身份与开户unknown",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 71,
+        "quote": "| TC-001 | 同一稳定 X 身份并发授权回调、变更用户名；内核开户已成功但回执丢失 | 只有一个平台身份和正确消费映射；开户中/未知可查询，不重复开户、不伪造邮箱验证 | IR-001/003/004；SEC-001、REL-001/003；身份 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "demo subject去重",
+          "testLine": 66,
+          "testEndLine": 66
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-001-coverage",
+          "title": "无真实X并发回调、多实例CAS及native开户回执丢失验收",
+          "impact": "demo subject去重",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "demo subject去重",
+        "无真实X并发回调、多实例CAS及native开户回执丢失验收"
+      ]
+    },
+    {
+      "id": "TC-002",
+      "title": "OAuth state单次性串号",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 72,
+        "quote": "| TC-002 | X 或 Grok 错 state、过期/重放 code、跨用户 session、伪造 token 声明 | 不建立错误绑定；单次性多实例生效；拒绝不泄露 code/token，也不创建可调度资源 | IR-004/005；SEC-001/004；身份、供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "mock code交换及handle单次claim",
+          "testLine": 48,
+          "testEndLine": 54
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-002-coverage",
+          "title": "未证真实state/PKCE/JWT与多实例全负矩阵",
+          "impact": "mock code交换及handle单次claim",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock code交换及handle单次claim",
+        "未证真实state/PKCE/JWT与多实例全负矩阵"
+      ]
+    },
+    {
+      "id": "TC-003",
+      "title": "未批client与URL egress",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 73,
+        "quote": "| TC-003 | 未批准 OAuth client/scope/redirect；输入任意 URL、loopback/私网或重定向链 | 许可配置未确认不能发起真实授权；回传只按允许协议解析，不请求攻击目标或冒用其他 client | IR-004/011；SEC-004/008；供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "无OAuth配置503、管理路径404；client有unsafe URL拒绝",
+          "testLine": 31,
+          "testEndLine": 35
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-003-coverage",
+          "title": "缺正式client/scope/redirect签认及重定向链动态证据",
+          "impact": "无OAuth配置503、管理路径404；client有unsafe URL拒绝",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "无OAuth配置503、管理路径404；client有unsafe URL拒绝",
+        "缺正式client/scope/redirect签认及重定向链动态证据"
+      ]
+    },
+    {
+      "id": "TC-004",
+      "title": "跨租户对象与委托",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 74,
+        "quote": "| TC-004 | 使用他人 ID 访问 Key、订单、资源、日志、导出、下载、异步操作；服务身份越权代建 Key | 所有层拒绝跨主体读写和存在性泄露；客户端 body 不改变真实 tenant；内核管理令牌不出浏览器 | IR-001/003/005；SEC-002；身份、消费、供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "会话/Origin/CSRF/ops隔离及secret最小检查",
+          "testLine": 24,
+          "testEndLine": 39
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-004-coverage",
+          "title": "非所有Key订单资源export下载任务的全角色负矩阵",
+          "impact": "会话/Origin/CSRF/ops隔离及secret最小检查",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "会话/Origin/CSRF/ops隔离及secret最小检查",
+        "非所有Key订单资源export下载任务的全角色负矩阵"
+      ]
+    },
+    {
+      "id": "TC-005",
+      "title": "Key unknown轮换撤销secret",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 75,
+        "quote": "| TC-005 | Key 创建结果丢失、轮换/撤销、秘密 canary 搜索 | 查询/恢复不重复无界建 Key；撤销后禁用；日志、构建、导出、错误不含明文，明文展示只按明确契约 | IR-003/005/011；SEC-003；消费 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "demo HTTP action-bound stepup与一次明文",
+          "testLine": 20,
+          "testEndLine": 20
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-005-coverage",
+          "title": "真实撤销后数据面拒绝、全bundle canary、丢回执未全验",
+          "impact": "demo HTTP action-bound stepup与一次明文",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "demo HTTP action-bound stepup与一次明文",
+        "真实撤销后数据面拒绝、全bundle canary、丢回执未全验"
+      ]
+    },
+    {
+      "id": "TC-006",
+      "title": "支付确认与业务字段",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 76,
+        "quote": "| TC-006 | 重复/乱序支付回调、浏览器伪造成功；通知金额/币种/商户不匹配 | 只有可信渠道确认产生一次资金事实和一次额度操作；错误业务字段即使签名有效仍不入账 | IR-005/006/010；SEC-005、REL-001；收付、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/payment-adapters/src/payment.test.ts",
+          "scope": "mock稳定交易、商户金额绑定，UI demo credit",
+          "testLine": 23,
+          "testEndLine": 38
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-006-coverage",
+          "title": "真实API webhook仍503，非正式provider协议或沙箱",
+          "impact": "mock稳定交易、商户金额绑定，UI demo credit",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock稳定交易、商户金额绑定，UI demo credit",
+        "真实API webhook仍503，非正式provider协议或沙箱"
+      ]
+    },
+    {
+      "id": "TC-007",
+      "title": "raw webhook重放冲突",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 77,
+        "quote": "| TC-007 | Webhook 原始 body 被改序列化/篡改、签名失效、旧密钥、重放、同 event_id 异 payload | 按原字节和正式渠道协议验签；正确重试去重；冲突事件隔离；不能靠 allowlist 代签名 | IR-006/008；SEC-005、REL-002；收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/payment-adapters/src/payment.test.ts",
+          "scope": "Mock HMAC原字节、重复冲突、签名存储失败",
+          "testLine": 35,
+          "testEndLine": 48
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-007-coverage",
+          "title": "非正式渠道，未证DB inbox与资金事务整条接线",
+          "impact": "Mock HMAC原字节、重复冲突、签名存储失败",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "Mock HMAC原字节、重复冲突、签名存储失败",
+        "非正式渠道，未证DB inbox与资金事务整条接线"
+      ]
+    },
+    {
+      "id": "TC-008",
+      "title": "credit unknown不盲加",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 78,
+        "quote": "| TC-008 | 加额度成功后断开回执；查询暂时 404/超时/无查询能力，发生并发消费 | 保持原 credit_operation_id 与 result_unknown；不凭余额差断言未加；证据不足 manual_hold，不新 key 盲加 | IR-009；REL-003；收付、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "single-dispatch timeout不重发、查询unsupported",
+          "testLine": 25,
+          "testEndLine": 36
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-008-coverage",
+          "title": "无真实已加丢回执/并发消费/TTL/权威查询验收",
+          "impact": "single-dispatch timeout不重发、查询unsupported",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "single-dispatch timeout不重发、查询unsupported",
+        "无真实已加丢回执/并发消费/TTL/权威查询验收"
+      ]
+    },
+    {
+      "id": "TC-009",
+      "title": "永久业务幂等异载荷",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 79,
+        "quote": "| TC-009 | 幂等 key 同载荷并发、同键异载荷、响应缓存 TTL 到期或 coordinator 不可用 | 同业务效果唯一；异载荷冲突；TTL 不使财务唯一性失效；配置无法证明安全时停止重试并告警 | IR-005/008/009；SEC-007、REL-001/003；账务、收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "本地重放异载荷、client key actor、runner fence",
+          "testLine": 62,
+          "testEndLine": 63
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-009-coverage",
+          "title": "无PG/coordinator/内核commit到MarkSucceeded故障注入",
+          "impact": "本地重放异载荷、client key actor、runner fence",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "本地重放异载荷、client key actor、runner fence",
+        "无PG/coordinator/内核commit到MarkSucceeded故障注入"
+      ]
+    },
+    {
+      "id": "TC-010",
+      "title": "退款充值与最后余额争抢",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 80,
+        "quote": "| TC-010 | 充值加款/退款扣回与两笔消费争抢最后执行余额 | 资金域与内核扣款职责不重叠，预占/结算约束生效，不读后 set 覆盖；风险边界明确，差异进入对账 | IR-009/010；REL-001；消费、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "合成refund drain reclaim，unknown保持责任",
+          "testLine": 92,
+          "testEndLine": 98
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-010-coverage",
+          "title": "未验native余额并发、负余额与硬预占真实边界",
+          "impact": "合成refund drain reclaim，unknown保持责任",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "合成refund drain reclaim，unknown保持责任",
+        "未验native余额并发、负余额与硬预占真实边界"
+      ]
+    },
+    {
+      "id": "TC-011",
+      "title": "logical request多attempt归因",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 81,
+        "quote": "| TC-011 | 一次客户逻辑请求：attempt A 失败后 B 成功 | 分别留 attempt/实际资源证据，客户不被内部重试重复收费；不把全额销售收入复制分给 A/B | IR-007/010；REL-004；消费、供给、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 231,
+          "endLine": 245,
+          "summary": "credit查询unsupported，usage仅只读page，不能证明完整attempt/逐笔经济覆盖。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "未见完整多attempt全集归因已执行用例"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-011-coverage",
+          "title": "最终usage/account不能证明失败attempt成本及收入分配",
+          "impact": "未见完整多attempt全集归因已执行用例",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "未见完整多attempt全集归因已执行用例",
+        "最终usage/account不能证明失败attempt成本及收入分配"
+      ]
+    },
+    {
+      "id": "TC-012",
+      "title": "SSE断流取消unknown",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 82,
+        "quote": "| TC-012 | SSE 已输出后断流、客户端取消、上游已处理但结果丢失、usage 缺失 | 不透明跨账号续接；已知扣款与未知 token 各自表达；保留 pending/unknown，未核实收益不释放 | IR-007/010；REL-003/004；消费、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "未见SSE帧取消回压执行测试，Caddy全off"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-012-coverage",
+          "title": "需受控SSE断流及不跨账号透明续接实际证据",
+          "impact": "未见SSE帧取消回压执行测试，Caddy全off",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "未见SSE帧取消回压执行测试，Caddy全off",
+        "需受控SSE断流及不跨账号透明续接实际证据"
+      ]
+    },
+    {
+      "id": "TC-013",
+      "title": "缓存隔离与收益",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 83,
+        "quote": "| TC-013 | 平台整响应缓存与上游前缀缓存分别命中；另一租户尝试同输入 | 计量和分润规则不同；平台整响应缓存无本次供给不冒充新贡献；缓存/线程/文件无跨租户泄露 | IR-001/007/010/011；SEC-006、REL-004；消费、供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "source observation不二扣、不形成可提收益",
+          "testLine": 85,
+          "testEndLine": 86
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-013-coverage",
+          "title": "不是整响应/前缀缓存区分或上游线程文件隔离实测",
+          "impact": "source observation不二扣、不形成可提收益",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "source observation不二扣、不形成可提收益",
+        "不是整响应/前缀缓存区分或上游线程文件隔离实测"
+      ]
+    },
+    {
+      "id": "TC-014",
+      "title": "decimal时间null unknown",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 84,
+        "quote": "| TC-014 | unknown/partial/estimated 用量、显式零、非法 decimal/float、epoch 秒混入毫秒 | null 与零分开，拒绝不规范金额/时间；已确认扣款不能改零；计量未知不自动生成可提现收益 | IR-007；SEC-007、REL-004；账务、结算 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "int64/Decimal词法与非法amount测试，领域金额及前端unknown单测",
+          "testLine": 16,
+          "testEndLine": 20
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-014-coverage",
+          "title": "未证明正式scale、秒毫秒、coverage全部端到端分支",
+          "impact": "int64/Decimal词法与非法amount测试，领域金额及前端unknown单测",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "int64/Decimal词法与非法amount测试，领域金额及前端unknown单测",
+        "未证明正式scale、秒毫秒、coverage全部端到端分支"
+      ]
+    },
+    {
+      "id": "TC-015",
+      "title": "分页乱序补全与水位",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 85,
+        "quote": "| TC-015 | 同事件多次、乱序、迟到投递，同 ID 不同 payload；新事件 ID 补全原扣款；轮询页间插入新记录 | 稳定来源 ID 去重、冲突隔离、全页回补；原 debit 的镜像/收益不因补全再入一次；水位与覆盖缺口可见，不因只读第一页漏单 | IR-007/008；REL-002/004；消费、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 231,
+          "endLine": 245,
+          "summary": "credit查询unsupported，usage仅只读page，不能证明完整attempt/逐笔经济覆盖。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "已有listUsagePage及mock来源标记"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-015-coverage",
+          "title": "无全页插入迟到重复集合恢复与持久回补执行证据",
+          "impact": "已有listUsagePage及mock来源标记",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "已有listUsagePage及mock来源标记",
+        "无全页插入迟到重复集合恢复与持久回补执行证据"
+      ]
+    },
+    {
+      "id": "TC-016",
+      "title": "outbox提交ack边界恢复",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 86,
+        "quote": "| TC-016 | 在本地事务提交/outbox 发出/远端成功/接收提交/ack 前后逐点终止 worker | 恢复后原业务 ID 可重放；无已提交金融事实丢失或重复效果；未确认仍 pending，非声称全链路 exactly-once | IR-008/009；REL-001/002/003；账务、收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "apps/worker/src/native-runner.test.ts",
+          "scope": "TestStore fence重入claim后unknown；FileStore真实进程崩溃历史测试",
+          "testLine": 24,
+          "testEndLine": 47
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-016-coverage",
+          "title": "未验PG远端inbox outbox所有提交ack故障边界",
+          "impact": "TestStore fence重入claim后unknown；FileStore真实进程崩溃历史测试",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "TestStore fence重入claim后unknown；FileStore真实进程崩溃历史测试",
+        "未验PG远端inbox outbox所有提交ack故障边界"
+      ]
+    },
+    {
+      "id": "TC-017",
+      "title": "同供给归属create隔离窗口",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 87,
+        "quote": "| TC-017 | 同上游身份被两人绑定；归属审核期间有请求流量 | 重复归属冲突；未核验资源不能被调度，不能靠“激活后马上禁用”留下竞态窗口 | IR-001/003/004；SEC-002、REL-001；供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "mock standard/quarantine前置，明确不是原子false创建",
+          "testLine": 44,
+          "testEndLine": 53
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-017-coverage",
+          "title": "无真实create到BindGroups窗口调度负测全集",
+          "impact": "mock standard/quarantine前置，明确不是原子false创建",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock standard/quarantine前置，明确不是原子false创建",
+        "无真实create到BindGroups窗口调度负测全集"
+      ]
+    },
+    {
+      "id": "TC-018",
+      "title": "暂停撤销缓存在途",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 88,
+        "quote": "| TC-018 | 资源暂停/撤销时缓存尚未失效、已有在途请求、上游撤权失败 | 可区分 stop_pending/revocation_pending；确认停止后无新调度；撤权失败仍禁止本地调度，历史归属/计量证据保留，授权秘密按撤销与保留策略处置 | IR-004；SEC-003、REL-003；供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "合成pause revoke epoch状态迁移",
+          "testLine": 110,
+          "testEndLine": 114
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-018-coverage",
+          "title": "未证native缓存在途撤权失败的全局停止",
+          "impact": "合成pause revoke epoch状态迁移",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "合成pause revoke epoch状态迁移",
+        "未证native缓存在途撤权失败的全局停止"
+      ]
+    },
+    {
+      "id": "TC-019",
+      "title": "历史所有权价格冻结",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 89,
+        "quote": "| TC-019 | 供给解绑/重新绑定、请求期间归属或价格/规则变更、迟到历史事件 | 使用事件时真实 ownership/pricing/rule version；歧义待核验；历史收益不转移给新绑定者、不按现价重算 | IR-001/007/010；REL-004；供给、账务、结算 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 231,
+          "endLine": 245,
+          "summary": "credit查询unsupported，usage仅只读page，不能证明完整attempt/逐笔经济覆盖。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "记录版本和epoch结构不等已执行换绑迟到测试"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-019-coverage",
+          "title": "缺真实历史归因、价格维护窗与多时点版本证据",
+          "impact": "记录版本和epoch结构不等已执行换绑迟到测试",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "记录版本和epoch结构不等已执行换绑迟到测试",
+        "缺真实历史归因、价格维护窗与多时点版本证据"
+      ]
+    },
+    {
+      "id": "TC-020",
+      "title": "未知quota与paid隔离",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 90,
+        "quote": "| TC-020 | 套餐容量未知、用户平台外自用、included 消耗完进入 prepaid/on-demand 风险 | 显示来源/更新时间/未知；不可凭蓝标或本地统计承诺剩余；不能可靠隔离额外现金时停止相应供给 | IR-003/004/010；SEC-008、REL-004；供给 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "capabilities明确不是资格或生产验证，UI有unknown",
+          "testLine": 54,
+          "testEndLine": 54
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-020-coverage",
+          "title": "无真实included耗尽paid硬边界及人类批准",
+          "impact": "capabilities明确不是资格或生产验证，UI有unknown",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "capabilities明确不是资格或生产验证，UI有unknown",
+        "无真实included耗尽paid硬边界及人类批准"
+      ]
+    },
+    {
+      "id": "TC-021",
+      "title": "自买自卖赠金official-only",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 91,
+        "quote": "| TC-021 | 本人/关联受益人消费自己的供给；赠金、邀请奖励或探测产生用量 | 调度/资格阻断规则真实生效；赠金不洗成实付收益，探测列平台成本；没有合格资源时不偷偷回落 | IR-003/007/010；SEC-007；消费、供给、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "mock供给主体禁market",
+          "testLine": 44,
+          "testEndLine": 45
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-021-coverage",
+          "title": "未验全部旧Key迁组排空/关联主体/赠金来源全链",
+          "impact": "mock供给主体禁market",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock供给主体禁market",
+        "未验全部旧Key迁组排空/关联主体/赠金来源全链"
+      ]
+    },
+    {
+      "id": "TC-022",
+      "title": "周结重复缺口与调整",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 92,
+        "quote": "| TC-022 | 同周期周结重复执行、关闭前摄取有缺口、迟到记录/周结后退款拒付 | 不重复结算，缺口阻止发布/释放；迟到和退款生成关联调整，不覆盖已关账历史；借贷可重建 | IR-008/010；SEC-007、REL-004；账务、结算 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "source held阻关账，synthetic earning只结一次",
+          "testLine": 85,
+          "testEndLine": 87
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-022-coverage",
+          "title": "未证明真实资金来源、迟到拒付、PG关账重建",
+          "impact": "source held阻关账，synthetic earning只结一次",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "source held阻关账，synthetic earning只结一次",
+        "未证明真实资金来源、迟到拒付、PG关账重建"
+      ]
+    },
+    {
+      "id": "TC-023",
+      "title": "提现并发占款与资格",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 93,
+        "quote": "| TC-023 | 待结算或风险冻结金额被用于提现；并发提交两笔超可用余额出款 | 仅已释放余额可占款；原子转至提现中，一份金额不能被双占；资格/step-up/审批缺失不可放款 | IR-005/010；SEC-002/007、REL-001；结算、收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "synthetic先reserve，待review不发，unknown不解冻",
+          "testLine": 88,
+          "testEndLine": 90
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-023-coverage",
+          "title": "无两笔真实PG并发占款、正式KYC及职责矩阵",
+          "impact": "synthetic先reserve，待review不发，unknown不解冻",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "synthetic先reserve，待review不发，unknown不解冻",
+        "无两笔真实PG并发占款、正式KYC及职责矩阵"
+      ]
+    },
+    {
+      "id": "TC-024",
+      "title": "出款丢回执及乱序",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 94,
+        "quote": "| TC-024 | 出款渠道已成功后回执丢失/超时；重复/乱序成功回调 | 原 payout 保持结果未知及占款，查询同一渠道流水；不解冻后新发；最终只核销一次应付 | IR-006/010；REL-001/003；收付、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/payment-adapters/src/payment.test.ts",
+          "scope": "mock unknown保留原引用，domain paid不回退",
+          "testLine": 30,
+          "testEndLine": 33
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-024-coverage",
+          "title": "真实provider未实现/未沙箱，API callback503",
+          "impact": "mock unknown保留原引用，domain paid不回退",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock unknown保留原引用，domain paid不回退",
+        "真实provider未实现/未沙箱，API callback503"
+      ]
+    },
+    {
+      "id": "TC-025",
+      "title": "stepup职责分离不可改账",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 95,
+        "quote": "| TC-025 | 收款账户变更、本人审批自身受益出款、运营越权调账/删账 | step-up、职责分离和复核有效；不可原地删改已记账记录；授权调整有原因、证据与原单关联 | IR-005/010/011；SEC-002/007；运营、收付、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "app ops角色伪造拒绝、stepup必需；有supplier自审单测",
+          "testLine": 74,
+          "testEndLine": 80
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-025-coverage",
+          "title": "非完整finance经办复核受益人及审计失败矩阵",
+          "impact": "app ops角色伪造拒绝、stepup必需；有supplier自审单测",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "app ops角色伪造拒绝、stepup必需；有supplier自审单测",
+        "非完整finance经办复核受益人及审计失败矩阵"
+      ]
+    },
+    {
+      "id": "TC-026",
+      "title": "上游内容隐私人类验收",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 96,
+        "quote": "| TC-026 | 经授权使用内容 canary，检查供给者上游历史/文件/持久会话和平台多租户视图 | 人类给出上游可见性结论和适用边界；存在泄露/未知则不通过该模式隐私门禁，不以本平台脱敏替代 | IR-011；SEC-006/008；供给、消费 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "只有平台最小DTO/mock，非上游历史文件线程canary"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-026-coverage",
+          "title": "缺人类签认套餐client地区范围，不以本地脱敏代PASS",
+          "impact": "只有平台最小DTO/mock，非上游历史文件线程canary",
+          "priority": "P1",
+          "kind": "external_approval",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "只有平台最小DTO/mock，非上游历史文件线程canary",
+        "缺人类签认套餐client地区范围，不以本地脱敏代PASS"
+      ]
+    },
+    {
+      "id": "TC-027",
+      "title": "DB Redis内核故障恢复",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 97,
+        "quote": "| TC-027 | 数据库/Redis/内核短暂不可用、队列积压、存储满或 outbox/inbox 写失败 | 不可靠状态下停止不安全入账/放款，不假成功；模型与控制面按约定隔离；恢复能回补并告警 | IR-002/008/010/011；REL-002/003/005、OPS-001；运营、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "apps/worker/src/native-runner.test.ts",
+          "scope": "runner异常unknown脱敏，FileStore故障锁崩溃分支",
+          "testLine": 40,
+          "testEndLine": 46
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-027-coverage",
+          "title": "PG Redis native断连恢复及告警送达未执行",
+          "impact": "runner异常unknown脱敏，FileStore故障锁崩溃分支",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "runner异常unknown脱敏，FileStore故障锁崩溃分支",
+        "PG Redis native断连恢复及告警送达未执行"
+      ]
+    },
+    {
+      "id": "TC-028",
+      "title": "备份恢复与资金追补",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 98,
+        "quote": "| TC-028 | 原生测试环境备份恢复，故障窗口内已有支付/用量/提现事件 | 恢复映射、幂等业务键、账本和归属版本；渠道核对补齐缺口；撤销资源不复活，未核实资金不重复付 | IR-008/009/010/011；REL-005、OPS-002；运营、账务、收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "离线release gate拒unknown备份"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-028-coverage",
+          "title": "无一致恢复、撤销不复活、现金事件补齐与RPO RTO演练",
+          "impact": "离线release gate拒unknown备份",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "离线release gate拒unknown备份",
+        "无一致恢复、撤销不复活、现金事件补齐与RPO RTO演练"
+      ]
+    },
+    {
+      "id": "TC-029",
+      "title": "密钥轮换环境隔离",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 99,
+        "quote": "| TC-029 | 凭证/签名密钥轮换、旧秘密撤销、生产配置误指向测试实例 | 密钥作用域隔离；旧秘密失效；环境/实例不匹配拒绝资金事件；构建和日志无 canary 泄露 | IR-006/011；SEC-003/008；运营、收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "凭证分域错误脱敏，config拒同库身份",
+          "testLine": 21,
+          "testEndLine": 35
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-029-coverage",
+          "title": "旧秘密失效、商户epoch轮换、backup bundle canary未实测",
+          "impact": "凭证分域错误脱敏，config拒同库身份",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "凭证分域错误脱敏，config拒同库身份",
+        "旧秘密失效、商户epoch轮换、backup bundle canary未实测"
+      ]
+    },
+    {
+      "id": "TC-030",
+      "title": "升级schema与DB回退",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 100,
+        "quote": "| TC-030 | 内核/adapter 升级、schema 新主版本、未知状态枚举、数据库不兼容回退 | 兼容性门禁阻断；未知金融语义隔离；不双发真实流量/扣款/出款；前滚/回退证据完整 | IR-012；REL-002、OPS-003；运营、消费、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "docs/development/deployment-and-upgrade.md",
+          "line": 155,
+          "endLine": 175,
+          "summary": "apply/rollback只输出人工runbook，execute=false，不运行服务或数据库。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/release-final.stdout.txt",
+          "line": 1,
+          "endLine": 43,
+          "result": "35/35离线Node测试；不属于357",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "scripts/release-controller.test.ts",
+          "scope": "35离线release测试，digest unknown迁移及apply exit3",
+          "testLine": 36,
+          "testEndLine": 192
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-030-coverage",
+          "title": "不是Linux真实迁移兼容恢复验收",
+          "impact": "35离线release测试，digest unknown迁移及apply exit3",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "35离线release测试，digest unknown迁移及apply exit3",
+        "不是Linux真实迁移兼容恢复验收"
+      ]
+    },
+    {
+      "id": "TC-031",
+      "title": "控制面SSE性能",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 101,
+        "quote": "| TC-031 | 执行经批准候选 profile 的控制面延迟与模型 SSE 对照压测 | 报告 P95/P99、错误率、冷/热路径、内存和回压；仅对声明环境评价 PERF-001/002，无上游 SLA 外推 | IR-002/012；PERF-001/002；消费、运营 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 67,
+          "endLine": 68,
+          "summary": "health与两个简单metrics，不提供性能分布或告警送达证据。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "未发现批准profile的P95 P99 SSE对照压测"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-031-coverage",
+          "title": "测试运行用时不是PERF001 002实测指标",
+          "impact": "未发现批准profile的P95 P99 SSE对照压测",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "未发现批准profile的P95 P99 SSE对照压测",
+        "测试运行用时不是PERF001 002实测指标"
+      ]
+    },
+    {
+      "id": "TC-032",
+      "title": "积压导出周结容量",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 102,
+        "quote": "| TC-032 | 用量持续产生并制造积压，执行大日志查询/导出及周期结算 | 报告持久化到可见延迟、处理速率、完整性、批次时间和控制面/回调干扰；不得丢事件换吞吐 | IR-008/010；PERF-003/004、OPS-001；账务、结算、运营 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 67,
+          "endLine": 68,
+          "summary": "health与两个简单metrics，不提供性能分布或告警送达证据。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "未发现持续事件积压吞吐完整性压测"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-032-coverage",
+          "title": "无PERF003 004规模与处理速率证据",
+          "impact": "未发现持续事件积压吞吐完整性压测",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "未发现持续事件积压吞吐完整性压测",
+        "无PERF003 004规模与处理速率证据"
+      ]
+    },
+    {
+      "id": "TC-033",
+      "title": "告警送达紧急开关",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 103,
+        "quote": "| TC-033 | 注入异常计量、结果未知、签名存储失效、凭证失效；触发紧急开关 | 对应告警可到责任人；可据稳定 ID 追踪；开关阻止新风险动作但不删除已发生事实；记录演练而非部署承诺 | IR-005/008/010/011；OPS-001/003；运营 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 67,
+          "endLine": 68,
+          "summary": "health与两个简单metrics，不提供性能分布或告警送达证据。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "有简单health metrics及本地状态"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-033-coverage",
+          "title": "OTel正式告警未接，off不证明原生全局停调度",
+          "impact": "有简单health metrics及本地状态",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "有简单health metrics及本地状态",
+        "OTel正式告警未接，off不证明原生全局停调度"
+      ]
+    },
+    {
+      "id": "TC-034",
+      "title": "输入Origin URL超大输入",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 104,
+        "quote": "| TC-034 | Web/API 注入、恶意 URL/HTML、超大导出参数、未授权跨域、高成本请求 | schema/限流/CSP/CORS/参数化查询和 URL 策略有效；拒绝不产生资金副作用、敏感原文不被透传 | IR-005/006/011；SEC-004；身份、消费、运营 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "HTTP CSRF Origin unknown body负测，contracts headers client边界",
+          "testLine": 24,
+          "testEndLine": 39
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-034-coverage",
+          "title": "非全部SQL HTML导出成本WAF SSRF动态链",
+          "impact": "HTTP CSRF Origin unknown body负测，contracts headers client边界",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "HTTP CSRF Origin unknown body负测，contracts headers client边界",
+        "非全部SQL HTML导出成本WAF SSRF动态链"
+      ]
+    },
+    {
+      "id": "TC-035",
+      "title": "人类门禁未批关闭",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 105,
+        "quote": "| TC-035 | 新套餐/模型/地区/渠道或客户端资格未有人类批准；隐私检查未定 | 对应功能保持关闭；G0 原型可继续，不能用模拟 PASS、其他客户端先例或蓝标绕过真实业务门禁 | IR-004/011/012；SEC-008；供给、消费、收付 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "无OAuth webhook internal配置均503，native未verified拒绝",
+          "testLine": 33,
+          "testEndLine": 35
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-035-coverage",
+          "title": "关闭行为有证明，不代表真实功能或人类批准完成",
+          "impact": "无OAuth webhook internal配置均503，native未verified拒绝",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "无OAuth webhook internal配置均503，native未verified拒绝",
+        "关闭行为有证明，不代表真实功能或人类批准完成"
+      ]
+    },
+    {
+      "id": "TC-036",
+      "title": "原生复现归档与删除",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 106,
+        "quote": "| TC-036 | 检查开发/测试可复现性、财务证据归档后原日志清理、测试数据删除 | 仅原生 Windows/获准服务，无本地虚拟化；环境/数据/版本可重建，删除不破坏依法需留凭证和结算可解释性 | IR-002/008/011/012；OPS-002/004；运营、账务 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "scope": "store.test.ts36项、json property3项，含实际子进程/锁/ACL；本行不将JSON roundtrip本身视作文件恢复测试。"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-036-coverage",
+          "title": "根tests漏包；无PG Redis归档保留清理策略实测",
+          "impact": "Windows文件锁ACL独立子进程历史套件，ZIP字节核验",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "Windows文件锁ACL独立子进程历史套件，ZIP字节核验",
+        "根tests漏包；无PG Redis归档保留清理策略实测"
+      ]
+    },
+    {
+      "id": "TC-037",
+      "title": "会话撤销到期旧页cache",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 114,
+        "quote": "| TC-037 | 登录后查看/撤销其他会话、退出、会话到期、权限被收回 | 服务端会话失效；后续读写重新鉴权，旧页不泄露缓存资料，不因退出删财务归属 | FR-ID-003/005；IR-001/005；NFR-SEC-001/002 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "logout后旧cookie401，前端cache清理设计及单测",
+          "testLine": 36,
+          "testEndLine": 36
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-037-coverage",
+          "title": "不是过期角色收回跨标签全部浏览器负测",
+          "impact": "logout后旧cookie401，前端cache清理设计及单测",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "logout后旧cookie401，前端cache清理设计及单测",
+        "不是过期角色收回跨标签全部浏览器负测"
+      ]
+    },
+    {
+      "id": "TC-038",
+      "title": "资料通知协议",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 115,
+        "quote": "| TC-038 | 修改资料、通知偏好、未验证联系渠道、查看已同意协议版本 | 只改本人允许字段，安全/财务必要通知不被误当营销关闭；修改身份显示不改变受益人或资源归属 | FR-ID-006；IR-001/005；NFR-SEC-002 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "profile禁止改roles",
+          "testLine": 76,
+          "testEndLine": 76
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-038-coverage",
+          "title": "必要通知开关、未验证联系与consent版本分支待验",
+          "impact": "profile禁止改roles",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "profile禁止改roles",
+        "必要通知开关、未验证联系与consent版本分支待验"
+      ]
+    },
+    {
+      "id": "TC-039",
+      "title": "a11y响应式",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 116,
+        "quote": "| TC-039 | 键盘全流程、屏幕阅读标签、焦点顺序、错误关联、320/768/1440px 页面与低运动偏好 | 操作可发现/可完成；加载、空、失败、unknown状态有文本；不只靠颜色；表格可局部滚动且页面无意外横溢；无键盘陷阱 | 页面规范第7节；FR-CONS-001~008、FR-SUP-001~010；IR-005 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "apps/console/src/frontend.test.ts",
+          "scope": "26前端单测及官网1440 390横溢检查",
+          "testLine": 1,
+          "testEndLine": 1
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-039-coverage",
+          "title": "无320 768键盘读屏焦点200%全部页面证据",
+          "impact": "26前端单测及官网1440 390横溢检查",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "26前端单测及官网1440 390横溢检查",
+        "无320 768键盘读屏焦点200%全部页面证据"
+      ]
+    },
+    {
+      "id": "TC-040",
+      "title": "Key执行策略限制",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 117,
+        "quote": "| TC-040 | Key模型/期限/IP/预算约束、轮换重叠窗口、无合格模型或资源 | 实际执行边界拒绝不合格请求，不只在前端禁用；不生成隐性新Key或回落到被排除资源 | FR-CONS-002~005；IR-003/005/010；NFR-SEC-002/007 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "apps/api/src/native-control.test.ts",
+          "scope": "facade替身空policy与不支持字段拒绝，mock CRUD",
+          "testLine": 27,
+          "testEndLine": 58
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-040-coverage",
+          "title": "无native硬预算IP期限模型轮换及fallback实际证据",
+          "impact": "facade替身空policy与不支持字段拒绝，mock CRUD",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "facade替身空policy与不支持字段拒绝，mock CRUD",
+        "无native硬预算IP期限模型轮换及fallback实际证据"
+      ]
+    },
+    {
+      "id": "TC-041",
+      "title": "目录价格cache统计",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 118,
+        "quote": "| TC-041 | 查询目录、价格变更、模型停用、陈旧能力缓存、总览及统计口径 | 仅展示获准且验收模型；价格版本与请求快照可追溯；陈旧/未知不呈零；统计、明细、导出同筛选/时区/水位可解释 | FR-CONS-001/006/007；FR-OPS-004；IR-003/007/012 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "apps/console/src/frontend.test.ts",
+          "scope": "formatter unknown及demo目录，mock balance保真",
+          "testLine": 1,
+          "testEndLine": 1
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-041-coverage",
+          "title": "未验native变价停用维护窗及聚合导出同水位",
+          "impact": "formatter unknown及demo目录，mock balance保真",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "formatter unknown及demo目录，mock balance保真",
+        "未验native变价停用维护窗及聚合导出同水位"
+      ]
+    },
+    {
+      "id": "TC-042",
+      "title": "工单隐私与升级",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 119,
+        "quote": "| TC-042 | 提交本人计费/供给工单、附恶意/敏感材料、越权工单访问、运营升级 | 工单引用可追溯但不自动泄露客户正文或秘密；职责内处理和升级，供应商/消费者互不可读；不直接改账 | FR-OPS-001/003/006；IR-005/011；NFR-SEC-002/004 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "有领域和UI工单入口，不等已执行负矩阵"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-042-coverage",
+          "title": "无跨租户secret材料导出分派升级完整验收",
+          "impact": "有领域和UI工单入口，不等已执行负矩阵",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "有领域和UI工单入口，不等已执行负矩阵",
+        "无跨租户secret材料导出分派升级完整验收"
+      ]
+    },
+    {
+      "id": "TC-043",
+      "title": "配置审批停机",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 120,
+        "quote": "| TC-043 | 配置草案/审核/未来生效、经办复核冲突、审核后规则变更、紧急停机 | 未批准配置不生效；版本冲突重审；既有请求/历史按冻结规则；关停阻止新风险动作且保存责任链 | FR-OPS-002/004/005/006；IR-005/012；NFR-SEC-002、NFR-OPS-003 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "有配置领域UI/release gate但非业务维护窗测试"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-043-coverage",
+          "title": "经办复核审核后变更及执行层关停记录不足",
+          "impact": "有配置领域UI/release gate但非业务维护窗测试",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "有配置领域UI/release gate但非业务维护窗测试",
+        "经办复核审核后变更及执行层关停记录不足"
+      ]
+    },
+    {
+      "id": "TC-044",
+      "title": "取消发送竞争与退汇",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 121,
+        "quote": "| TC-044 | 提现cancel_requested与worker发送竞争，未知后取消失败；已paid后收到失败/退汇 | 未证明不再支付不得释放；取消意图不等于终态；旧paid不回退，真实退汇另建调整，最终不多付不多解冻 | FR-PAY-003~006；FR-SET-004；IR-006/010；NFR-REL-001/003 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "synthetic unknown不释放、not_sent只释一次、paid不回退",
+          "testLine": 89,
+          "testEndLine": 91
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-044-coverage",
+          "title": "未验PG发送CAS竞态及渠道退汇调整",
+          "impact": "synthetic unknown不释放、not_sent只释一次、paid不回退",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "synthetic unknown不释放、not_sent只释一次、paid不回退",
+        "未验PG发送CAS竞态及渠道退汇调整"
+      ]
+    },
+    {
+      "id": "TC-045",
+      "title": "quote完整性过期迟到现金",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 123,
+        "quote": "| TC-045 | quote 金额/币种/digest/收款版本被篡改、接受后过期、已占款未发、过期后迟到实收 | 拒绝覆盖快照；未发须先撤销发送权再按批准流程终止/重报价确认；可能已发送不解占款；迟到现金不丢失、不旧价悄履约 | FR-BILL-001/006、FR-PAY-001/006；IR-005/010；NFR-SEC-007 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "quote接受不动钱、他人quote拒绝、到期不付款",
+          "testLine": 68,
+          "testEndLine": 73
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-045-coverage",
+          "title": "may_have_sent晚到现金目的版本篡改未全验",
+          "impact": "quote接受不动钱、他人quote拒绝、到期不付款",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "quote接受不动钱、他人quote拒绝、到期不付款",
+        "may_have_sent晚到现金目的版本篡改未全验"
+      ]
+    },
+    {
+      "id": "TC-046",
+      "title": "多billing item补全epoch",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 124,
+        "quote": "| TC-046 | 同 operation 两个合法 billing_item；补全事件更换event_id；内核数据重建后外部ID重用 | 不吞掉合法明细、不重复镜像同明细；epoch正确隔离重建世代，旧归属/旧账不串到新对象 | FR-BILL-005/007；IR-001/007/008；NFR-REL-001/002 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 231,
+          "endLine": 245,
+          "summary": "credit查询unsupported，usage仅只读page，不能证明完整attempt/逐笔经济覆盖。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "有ID epoch字段不等经济去重全集测试"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-046-coverage",
+          "title": "同operation多item换event补全重建ID复用未验",
+          "impact": "有ID epoch字段不等经济去重全集测试",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "有ID epoch字段不等经济去重全集测试",
+        "同operation多item换event补全重建ID复用未验"
+      ]
+    },
+    {
+      "id": "TC-047",
+      "title": "request attempt冻结coverage冲突",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/requirements/06-quality-and-acceptance.md",
+        "line": 125,
+        "quote": "| TC-047 | 请求接收后价格更新，attempt接纳后归属/分享更新，计量known但覆盖不全或多源冲突 | 价格/attempt按不同冻结时点引用原版本；known不得误当完整；conflicting进隔离，已知扣款忠实展示但收益不释放 | FR-SET-001/004；IR-007/010；NFR-REL-004 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "line": 231,
+          "endLine": 245,
+          "summary": "credit查询unsupported，usage仅只读page，不能证明完整attempt/逐笔经济覆盖。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "source held与financial posted分离单测"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "TC-047-coverage",
+          "title": "无多时点多源conflict完整流程，known不等complete",
+          "impact": "source held与financial posted分离单测",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "TC-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "source held与financial posted分离单测",
+        "无多时点多源conflict完整流程，known不等complete"
+      ]
+    },
+    {
+      "id": "ND-001",
+      "title": "仅批准模型公开路径",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 79,
+        "quote": "| ND-001 | 普通origin请求native /auth /admin /keys /UI /redeem /setup等 | Caddy 404/拒绝，native私网不可达；public仅明确批准模型path |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "tests/integration/api.test.ts",
+          "scope": "BFF管理路径404单测及Caddy默认全off",
+          "testLine": 31,
+          "testEndLine": 32
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-001-coverage",
+          "title": "无真实Caddy parser编码路径私网不可达验证",
+          "impact": "BFF管理路径404单测及Caddy默认全off",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "BFF管理路径404单测及Caddy默认全off",
+        "无真实Caddy parser编码路径私网不可达验证"
+      ]
+    },
+    {
+      "id": "ND-002",
+      "title": "scoped与privileged隔离",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 80,
+        "quote": "| ND-002 | scoped读/余额权限与privileged worker任务注入 | native实际权限+内部path白名单+平台role三层拒绝；full_access不进普通BFF |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "mock分域header actor、runner unsupported拒绝",
+          "testLine": 21,
+          "testEndLine": 24
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-002-coverage",
+          "title": "非native scope专用privileged进程egress三层运行证明",
+          "impact": "mock分域header actor、runner unsupported拒绝",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock分域header actor、runner unsupported拒绝",
+        "非native scope专用privileged进程egress三层运行证明"
+      ]
+    },
+    {
+      "id": "ND-003",
+      "title": "strict与MarkSucceeded崩溃",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 81,
+        "quote": "| ND-003 | 原生strict幂等与observe_only误配置 | strict配置缺失则写blocked；已持久化succeeded的原键回放不新增；余额变化后MarkSucceeded前崩溃必须unknown，生产不重POST，不把TTL内同键当原子证明 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "strict gate single-dispatch key actor timeout测试",
+          "testLine": 22,
+          "testEndLine": 32
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-003-coverage",
+          "title": "无真实内核事务缝隙故障注入，不能同键推原子性",
+          "impact": "strict gate single-dispatch key actor timeout测试",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "strict gate single-dispatch key actor timeout测试",
+        "无真实内核事务缝隙故障注入，不能同键推原子性"
+      ]
+    },
+    {
+      "id": "ND-004",
+      "title": "create到BindGroups窗口",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 82,
+        "quote": "| ND-004 | native首次create与BindGroups之间故障 | group-less/simple等全禁，ungrouped不被任何有效Key调度 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "mock拒未证ungrouped，明确schedulable true后pause",
+          "testLine": 49,
+          "testEndLine": 50
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-004-coverage",
+          "title": "无真实最早窗口调度全集负测",
+          "impact": "mock拒未证ungrouped，明确schedulable true后pause",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock拒未证ungrouped，明确schedulable true后pause",
+        "无真实最早窗口调度全集负测"
+      ]
+    },
+    {
+      "id": "ND-005",
+      "title": "关联主体迁组排空",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 83,
+        "quote": "| ND-005 | 账号为供给者/已识别关联主体但旧Key缓存仍market | 先停/排空/迁组/回读，未完成不启供给，不能只UI切换 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "mock供给主体禁market组",
+          "testLine": 44,
+          "testEndLine": 45
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-005-coverage",
+          "title": "未验旧Key缓存先停排空迁组回读",
+          "impact": "mock供给主体禁market组",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "mock供给主体禁market组",
+        "未验旧Key缓存先停排空迁组回读"
+      ]
+    },
+    {
+      "id": "ND-006",
+      "title": "扣费成功usage失败",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 84,
+        "quote": "| ND-006 | 原生扣费成功但usage写失败 | native余额已变、usage缺口显式case，收益held，不凭余额差补造某资源贡献 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "held source不二扣不发收益",
+          "testLine": 85,
+          "testEndLine": 86
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-006-coverage",
+          "title": "无真实native余额已变usage写失败注入",
+          "impact": "held source不二扣不发收益",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "held source不二扣不发收益",
+        "无真实native余额已变usage写失败注入"
+      ]
+    },
+    {
+      "id": "ND-007",
+      "title": "source与经济候选去重",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 85,
+        "quote": "| ND-007 | 同native请求重放或日志重复/更正 | 来源row去重与(request,key)经济候选分开，不重复镜像，不吞合法新明细 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "usage page样例非经济全集恢复"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-007-coverage",
+          "title": "无多item更正重放全回补验收",
+          "impact": "usage page样例非经济全集恢复",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "usage page样例非经济全集恢复",
+        "无多item更正重放全回补验收"
+      ]
+    },
+    {
+      "id": "ND-008",
+      "title": "负余额预占fail-open",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 86,
+        "quote": "| ND-008 | 负余额及预占不可用 | 与原生语义一致，超额风险可见，零透支硬gate不假通过 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "交付诚实披露原生透支不声称硬零"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-008-coverage",
+          "title": "缺native负余额预占失效受控实测",
+          "impact": "交付诚实披露原生透支不声称硬零",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "交付诚实披露原生透支不声称硬零",
+        "缺native负余额预占失效受控实测"
+      ]
+    },
+    {
+      "id": "ND-009",
+      "title": "10位费用与Quantize8",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 87,
+        "quote": "| ND-009 | native token实际费用10位与余额Quantize8 | 保存原文+Decimal，按已验证scale/舍入，不丢差/不把total_cost当实收 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "合成lossless及8位raw JSON，mock10位费用",
+          "testLine": 16,
+          "testEndLine": 19
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-009-coverage",
+          "title": "非真实量化费用与实收逐笔对账",
+          "impact": "合成lossless及8位raw JSON，mock10位费用",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "合成lossless及8位raw JSON，mock10位费用",
+        "非真实量化费用与实收逐笔对账"
+      ]
+    },
+    {
+      "id": "ND-010",
+      "title": "TTL过期actor轮换",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 88,
+        "quote": "| ND-010 | 加额度超时后TTL已过/actor轮换 | result_unknown+manual case，不新key/actor再add |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/sub2api-adapter/src/client.test.ts",
+          "scope": "固定actor key single-dispatch查询unsupported",
+          "testLine": 24,
+          "testEndLine": 36
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-010-coverage",
+          "title": "无真实TTL/actor变化后的原操作责任恢复证明",
+          "impact": "固定actor key single-dispatch查询unsupported",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "固定actor key single-dispatch查询unsupported",
+        "无真实TTL/actor变化后的原操作责任恢复证明"
+      ]
+    },
+    {
+      "id": "ND-011",
+      "title": "价格维护窗在途",
+      "verdict": "undecidable",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 89,
+        "quote": "| ND-011 | native价格/rate变更与在途调用 | 维护窗拒新调用、排空、前后版本对照；无法归属held |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史证据检索",
+          "result": "未发现本条完整匹配的已执行记录；不是判功能absent或FAIL。",
+          "scope": "未见具名已执行记录"
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-011-coverage",
+          "title": "native stop drain及前后价版本对照未验",
+          "impact": "未见具名已执行记录",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "未见具名已执行记录",
+        "native stop drain及前后价版本对照未验"
+      ]
+    },
+    {
+      "id": "ND-012",
+      "title": "固定candidate非latest",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 90,
+        "quote": "| ND-012 | release候选已测但上游又发布latest | controller仍升级已批准digest，不调用重新挑latest的native更新路径 |"
+      },
+      "codeEvidence": [
+        {
+          "path": "docs/development/deployment-and-upgrade.md",
+          "line": 155,
+          "endLine": 175,
+          "summary": "apply/rollback只输出人工runbook，execute=false，不运行服务或数据库。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/release-final.stdout.txt",
+          "line": 1,
+          "endLine": 43,
+          "result": "35/35离线Node测试；不属于357",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "scripts/release-controller.test.ts",
+          "scope": "35离线tag digest latest与changed asset拒绝测试",
+          "testLine": 36,
+          "testEndLine": 90
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-012-coverage",
+          "title": "非真实GitHub资产/发布者认证，hash不是签名",
+          "impact": "35离线tag digest latest与changed asset拒绝测试",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "35离线tag digest latest与changed asset拒绝测试",
+        "非真实GitHub资产/发布者认证，hash不是签名"
+      ]
+    },
+    {
+      "id": "ND-013",
+      "title": "migration部分失败维护",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 91,
+        "quote": "| ND-013 | 新内核启动migration部分失败/DB已变化 | maintenance停止资金与调度；不仅换旧binary就开放，按一致恢复runbook |"
+      },
+      "codeEvidence": [
+        {
+          "path": "docs/development/deployment-and-upgrade.md",
+          "line": 155,
+          "endLine": 175,
+          "summary": "apply/rollback只输出人工runbook，execute=false，不运行服务或数据库。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/release-final.stdout.txt",
+          "line": 1,
+          "endLine": 43,
+          "result": "35/35离线Node测试；不属于357",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "scripts/release-controller.test.ts",
+          "scope": "离线unknown迁移阻断和apply exit3 rollback维护",
+          "testLine": 118,
+          "testEndLine": 192
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-013-coverage",
+          "title": "未实跑Linux部分迁移恢复",
+          "impact": "离线unknown迁移阻断和apply exit3 rollback维护",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "离线unknown迁移阻断和apply exit3 rollback维护",
+        "未实跑Linux部分迁移恢复"
+      ]
+    },
+    {
+      "id": "ND-014",
+      "title": "人工无proof不posted",
+      "verdict": "partial",
+      "specEvidence": {
+        "path": "docs/technical/10-implementation-and-traceability.md",
+        "line": 92,
+        "quote": "| ND-014 | 源接口缺少proof但人工点“通过” | 不生成无证据financial posted，证据类型/覆盖缺口可审计，继续held |"
+      },
+      "codeEvidence": [
+        {
+          "path": "apps/api/src/app.ts",
+          "line": 89,
+          "endLine": 113,
+          "summary": "未配service/webhook503；其余路由经schema/身份和native facade或本地域执行，不等真实外部验收。"
+        }
+      ],
+      "testsEvidence": [
+        {
+          "execution": "历史已执行，非本轮运行",
+          "date": "2026-12-02（日期归属交付记载；raw JSON无ISO时刻）",
+          "path": "docs/delivery/validation/verified-regressions.stdout.txt",
+          "line": 4,
+          "endLine": 43,
+          "result": "15文件357 PASS，1个PG文件1 SKIP，0 FAIL",
+          "limitations": "合成/内存/文件/契约测试，不等47TC或62AC全验收。",
+          "testPath": "packages/domain/src/domain.test.ts",
+          "scope": "held来源不结算，synthetic earning只供demo",
+          "testLine": 85,
+          "testEndLine": 87
+        }
+      ],
+      "gaps": [
+        {
+          "key": "ND-014-coverage",
+          "title": "无生产proof人工审核及不可篡改持久事实全链",
+          "impact": "held来源不结算，synthetic earning只供demo",
+          "priority": "P1",
+          "kind": "verification_missing",
+          "fix": "按原TC/ND正负分支在获准隔离环境补证；保留现有模拟scope，缺环境/许可记NOT_RUN或BLOCKED。",
+          "acceptance": "断言结果逐预期绑定版本、数据与复核；mock/native/H分列，未测不得计PASS。"
+        }
+      ],
+      "searched": [
+        {
+          "pattern": "ND-[0-9]{3}",
+          "path": "docs/delivery/validation + tests",
+          "result": "无具名执行映射；已读15个Vitest通过suite的相关断言、integration、离线release和9check浏览器脚本。"
+        }
+      ],
+      "unknowns": [
+        "held来源不结算，synthetic earning只供demo",
+        "无生产proof人工审核及不可篡改持久事实全链"
+      ]
+    }
+  ],
+  "notChecked": [
+    "未运行clean-room解压bootstrap/install/build/compiled start/preview/ops；只读源码与历史记录。",
+    "未连接真实OAuth/Sub2API/收付/PG/Redis；未验商业/H许可、备份/灾备/性能。",
+    "未运行Caddy parser/Linux/systemd/PM2/TLS/WAF/公网。",
+    "未审全部依赖漏洞/许可证/SBOM与全部业务调用链；其余FR/AC由父级其他代理负责。",
+    "不读.runtime/.tools/浏览器profile真实secret；未对所选字节进行全面secret审计。",
+    "未进行截图视觉/人工键盘读屏验收。"
+  ],
+  "unknowns": [
+    "raw日志无ISO时间/commit/config/fixturehash，日期来自同日交付文档，不作更强认证。",
+    "根README不存在符合docs-only约束，不列must缺陷。",
+    "旧packaging-review的dist-ops/旧validation/symlink已在当前脚本修复，不重报。"
+  ],
+  "assignedIds": {
+    "DEL": 9,
+    "TC": 47,
+    "ND": 14,
+    "total": 70
+  },
+  "counts": {
+    "contradicted": 1,
+    "partial": 53,
+    "undecidable": 16
+  },
+  "convergence": "按父代理要求有界收敛；notChecked不冒充全审。"
+}

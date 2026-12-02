@@ -1,0 +1,67 @@
+// v0.5: compatibility aggregate + explicitly mapped identity/audit models.
+// SQL migrations own the 66-table domains, constraints, functions and privileges.
+// Do not run db push: most normalized tables intentionally use typed SQL repositories.
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/client"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  schemas  = ["anygrok_business"]
+}
+
+model RuntimeState {
+  id        String   @id @default("platform") @db.Text
+  version   Int      @default(1)
+  revision  BigInt   @default(0)
+  digest    String   @db.VarChar(71)
+  payload   Json     @db.JsonB
+  updatedAt DateTime @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("runtime_state")
+  @@schema("anygrok_business")
+}
+
+model PlatformUser {
+  id          String   @id @db.Uuid
+  status      String   @db.Text
+  displayName String?  @map("display_name") @db.Text
+  revision    BigInt   @default(0)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  closedAt    DateTime? @map("closed_at") @db.Timestamptz(6)
+  @@map("platform_users")
+  @@schema("anygrok_business")
+}
+
+model ExternalIdentity {
+  id            String   @id @db.Uuid
+  userId        String   @map("user_id") @db.Uuid
+  environment   String   @db.Text
+  provider      String   @db.Text
+  stableSubject String   @map("stable_subject") @db.Text
+  verifiedAt    DateTime @map("verified_at") @db.Timestamptz(6)
+  disabledAt    DateTime? @map("disabled_at") @db.Timestamptz(6)
+  @@unique([environment,provider,stableSubject])
+  @@map("external_identities")
+  @@schema("anygrok_business")
+}
+
+model AuditEvent {
+  id              String   @id @db.Uuid
+  actorUserId     String?  @map("actor_user_id") @db.Uuid
+  actorServiceRef String?  @map("actor_service_ref") @db.Text
+  action          String   @db.Text
+  subjectType     String   @map("subject_type") @db.Text
+  subjectId       String?  @map("subject_id") @db.Uuid
+  correlationId   String   @map("correlation_id") @db.Uuid
+  reasonCode      String?  @map("reason_code") @db.Text
+  evidenceRef     String?  @map("evidence_ref") @db.Text
+  payloadRedacted Json     @map("payload_redacted") @db.JsonB
+  previousDigest  String?  @map("previous_digest") @db.Text
+  eventDigest     String   @unique @map("event_digest") @db.Text
+  occurredAt      DateTime @map("occurred_at") @db.Timestamptz(6)
+  @@map("audit_events")
+  @@schema("anygrok_business")
+}

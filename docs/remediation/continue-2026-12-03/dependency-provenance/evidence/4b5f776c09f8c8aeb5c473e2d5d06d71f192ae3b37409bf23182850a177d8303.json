@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:22.312Z",
+  "sourceUrl": "https://registry.npmjs.org/%40typescript-eslint%2Futils/8.73.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:23 GMT",
+  "responseSha256": "bf498e45845350710453a611d940f503113dbd74dabe9195d01699307ba7681d",
+  "responseBytes": 3491,
+  "lockIdentity": {
+    "id": "@typescript-eslint/utils@8.73.0",
+    "name": "@typescript-eslint/utils",
+    "version": "8.73.0",
+    "integrity": "sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@typescript-eslint/utils",
+    "version": "8.73.0",
+    "dist": {
+      "integrity": "sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA==",
+      "tarball": "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.73.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "directory": "packages/utils"
+    },
+    "deprecated": null
+  }
+}

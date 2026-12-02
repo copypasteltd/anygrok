@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:39.380Z",
+  "sourceUrl": "https://registry.npmjs.org/postcss/8.5.34",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "feea1cb3d34f47ca4c5e2c2047c754e6a97dad0fba3a8d5996a81ddb509fc767",
+  "responseBytes": 3286,
+  "lockIdentity": {
+    "id": "postcss@8.5.34",
+    "name": "postcss",
+    "version": "8.5.34",
+    "integrity": "sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "postcss",
+    "version": "8.5.34",
+    "dist": {
+      "integrity": "sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==",
+      "tarball": "https://registry.npmjs.org/postcss/-/postcss-8.5.34.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/postcss/postcss.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "scope": "native-normalized-proposal-caller-final",
+  "tests": {
+    "files": 6,
+    "total": 26,
+    "passed": 26,
+    "failed": 0,
+    "exitCode": 0,
+    "maxWorkers": 1,
+    "minWorkers": 1,
+    "report": "docs/remediation/native-phase4-tests.json"
+  },
+  "newTests": 2,
+  "typecheck": {
+    "config": "docs/remediation/native-supply-typecheck.json",
+    "exitCode": 0,
+    "emit": false
+  },
+  "integratedKinds": [
+    "native_claim",
+    "supply_claim",
+    "native_provision",
+    "supply_stage"
+  ],
+  "sourceEvidenceAuthority": "independent DB original signed source receipts only",
+  "generatedIds": "captured",
+  "occurredAt": "fixed",
+  "callerAfterStateAccepted": false,
+  "cashReceiptHelperReused": false,
+  "realPostgres": false,
+  "realNative": false,
+  "realCredentials": false,
+  "install": false,
+  "docker": false,
+  "wsl": false,
+  "notes": [
+    "Phase3 replay-handler gap superseded for the four named pure confirmed/claim source transition callers.",
+    "Unknown or unsupported results never become confirmed through these contexts.",
+    "Actual PG and external authority execution is NOT_RUN."
+  ]
+}

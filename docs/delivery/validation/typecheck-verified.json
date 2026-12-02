@@ -1,0 +1,16 @@
+{
+  "label": "typecheck-verified",
+  "node": "v24.21.0",
+  "command": [
+    "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "node_modules/typescript/bin/tsc",
+    "-b",
+    "--pretty",
+    "false"
+  ],
+  "exitCode": 0,
+  "signal": null,
+  "durationMs": 3025,
+  "passed": true,
+  "scope": "Command result only; see delivery report for live integration boundaries"
+}

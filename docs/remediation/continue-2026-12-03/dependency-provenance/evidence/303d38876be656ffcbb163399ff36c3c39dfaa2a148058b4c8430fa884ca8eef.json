@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:38.286Z",
+  "sourceUrl": "https://registry.npmjs.org/path-scurry/1.11.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:39 GMT",
+  "responseSha256": "2203af342688aeeb7f16b59afb9f3116483b1e4afc719a1542a87f5c8cf71b11",
+  "responseBytes": 2691,
+  "lockIdentity": {
+    "id": "path-scurry@1.11.1",
+    "name": "path-scurry",
+    "version": "1.11.1",
+    "integrity": "sha512-Xa4Nw17FS9ApQFJ9umLiJS4orGjm7ZzwUrwamcGQuHSzDyth9boKDaycYdDcZDuqYATXw4HFXgaqWTctW/v1HA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "path-scurry",
+    "version": "1.11.1",
+    "dist": {
+      "integrity": "sha512-Xa4Nw17FS9ApQFJ9umLiJS4orGjm7ZzwUrwamcGQuHSzDyth9boKDaycYdDcZDuqYATXw4HFXgaqWTctW/v1HA==",
+      "tarball": "https://registry.npmjs.org/path-scurry/-/path-scurry-1.11.1.tgz"
+    },
+    "license": "BlueOak-1.0.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/isaacs/path-scurry.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

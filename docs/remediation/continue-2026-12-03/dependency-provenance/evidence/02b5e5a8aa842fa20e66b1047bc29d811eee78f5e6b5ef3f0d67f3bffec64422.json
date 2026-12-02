@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:24.792Z",
+  "sourceUrl": "https://registry.npmjs.org/c12/3.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:25 GMT",
+  "responseSha256": "740393af9fc6cb1faf253bc277f1ac311dd9926e7a05768eb52f8ef61ff7cf4c",
+  "responseBytes": 2322,
+  "lockIdentity": {
+    "id": "c12@3.1.0",
+    "name": "c12",
+    "version": "3.1.0",
+    "integrity": "sha512-uWoS8OU1MEIsOv8p/5a82c3H31LsWVR5qiyXVfBNOzfffjUWtPnhAb4BYI2uG2HfGmZmFjCtui5XNWaps+iFuw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "c12",
+    "version": "3.1.0",
+    "dist": {
+      "integrity": "sha512-uWoS8OU1MEIsOv8p/5a82c3H31LsWVR5qiyXVfBNOzfffjUWtPnhAb4BYI2uG2HfGmZmFjCtui5XNWaps+iFuw==",
+      "tarball": "https://registry.npmjs.org/c12/-/c12-3.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/c12.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

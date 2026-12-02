@@ -1,0 +1,1 @@
+$ids=@(129752); $all=Get-CimInstance Win32_Process; for($i=0;$i -lt 3;$i++){ $rows=$all | Where-Object { $ids -contains $_.ParentProcessId }; $rows | Select-Object ProcessId,ParentProcessId,Name,CommandLine | ConvertTo-Json -Depth 3; $ids=@($rows.ProcessId) }

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:05.746Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-android-x64/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:06 GMT",
+  "responseSha256": "9a98673f670eb1e5c82c45648187dde48d996938070b74782bcea9e6feb28654",
+  "responseBytes": 1967,
+  "lockIdentity": {
+    "id": "@rollup/rollup-android-x64@4.69.2",
+    "name": "@rollup/rollup-android-x64",
+    "version": "4.69.2",
+    "integrity": "sha512-D2WnF0yoNKNY9NGEya0cWcGjBIylYszDsz78jgKc2Tqwptkbk+8632DxcAvidO8Y4SFpPfIYPopAVJHsuuBtQQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-android-x64",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-D2WnF0yoNKNY9NGEya0cWcGjBIylYszDsz78jgKc2Tqwptkbk+8632DxcAvidO8Y4SFpPfIYPopAVJHsuuBtQQ==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-android-x64/-/rollup-android-x64-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

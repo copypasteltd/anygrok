@@ -1,0 +1,45 @@
+{
+  "doctor_exit": 0,
+  "doctor": {
+    "python": {
+      "status": "ok",
+      "path": "C:\\dsh\\data\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+      "version": "3.12.14"
+    },
+    "drawio": {
+      "status": "missing",
+      "path": null,
+      "note": "not executed unless --probe is passed; safe in macOS sandboxes"
+    },
+    "graphviz": {
+      "status": "missing",
+      "path": null
+    },
+    "git": {
+      "status": "available",
+      "path": "C:\\dsh\\data\\dsh-ops\\shells\\niubash-prepared\\e3765d439d5d873f50e910706e380ece9fa29d6349c02cf383cb54aeae4e4701\\winuxcmd\\usr\\bin\\git.EXE"
+    },
+    "yaml": {
+      "status": "optional-missing"
+    },
+    "pptx": {
+      "status": "available"
+    },
+    "PIL": {
+      "status": "available"
+    },
+    "capabilities": {
+      "xml_generation": true,
+      "semantic_ir": true,
+      "sync": true,
+      "native_export": false,
+      "auto_layout": false,
+      "network_required": false
+    }
+  },
+  "chromium_candidates": [
+    "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+  ],
+  "fallback": "isolated headless Chromium viewer DOM, never user browser profile",
+  "installations_performed": false
+}

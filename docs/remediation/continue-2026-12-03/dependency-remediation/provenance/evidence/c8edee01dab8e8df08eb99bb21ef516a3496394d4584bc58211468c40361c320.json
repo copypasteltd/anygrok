@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:02.286Z",
+  "sourceUrl": "https://registry.npmjs.org/%40prisma%2Fengines-version/7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+  "responseDate": "Wed, 02 Dec 2026 22:53:03 GMT",
+  "responseSha256": "898023e2b836759364bcd7822653ed18b04efcd8f8bcaedf658f3e3b0c54edfb",
+  "responseBytes": 2467,
+  "lockIdentity": {
+    "id": "@prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+    "name": "@prisma/engines-version",
+    "version": "7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+    "integrity": "sha512-03bgb1VD5gvuumNf+7fVGBzfpJPjmqV423l/WxsWk2cNQ42JD0/SsFBPhN6z8iAvdHs07/7ei77SKu7aZfq8bA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@prisma/engines-version",
+    "version": "7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+    "dist": {
+      "integrity": "sha512-03bgb1VD5gvuumNf+7fVGBzfpJPjmqV423l/WxsWk2cNQ42JD0/SsFBPhN6z8iAvdHs07/7ei77SKu7aZfq8bA==",
+      "tarball": "https://registry.npmjs.org/@prisma/engines-version/-/engines-version-7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/prisma/engines-wrapper.git",
+      "directory": "packages/engines-version"
+    },
+    "deprecated": null
+  }
+}

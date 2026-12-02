@@ -1,0 +1,83 @@
+[
+  {
+    "page": "p01",
+    "status": "verified-renderer-paths",
+    "expected_edges": 11,
+    "matched_edges": 11,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p02",
+    "status": "verified-renderer-paths",
+    "expected_edges": 7,
+    "matched_edges": 7,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p03",
+    "status": "verified-renderer-paths",
+    "expected_edges": 8,
+    "matched_edges": 8,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p04",
+    "status": "verified-renderer-paths",
+    "expected_edges": 12,
+    "matched_edges": 12,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p05",
+    "status": "verified-renderer-paths",
+    "expected_edges": 12,
+    "matched_edges": 12,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p06",
+    "status": "verified-renderer-paths",
+    "expected_edges": 9,
+    "matched_edges": 9,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p07",
+    "status": "verified-renderer-paths",
+    "expected_edges": 7,
+    "matched_edges": 7,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p08",
+    "status": "verified-renderer-paths",
+    "expected_edges": 9,
+    "matched_edges": 9,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  },
+  {
+    "page": "p09",
+    "status": "verified-renderer-paths",
+    "expected_edges": 11,
+    "matched_edges": 11,
+    "unmatched": [],
+    "axis_aligned_through_unrelated_vertex": [],
+    "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "schema_version": "anygrok.dispatch-race-review.v1",
+  "finding_id": "K3-1",
+  "reviewer": "dispatch-race-verifier",
+  "reviewed_at": "2026-12-02T16:58:30.818Z",
+  "scope": {
+    "mode": "bounded delegated dataflow/control/synchronization and adversarial verification",
+    "security_findings": 1,
+    "operational_observations": 1,
+    "new_bugs": 0,
+    "source_or_test_edits": false,
+    "reviewer_test_runs": [],
+    "database": false,
+    "network": false,
+    "install": false,
+    "virtualization": false,
+    "root_retains": [
+      "PoC",
+      "regression execution",
+      "final verdict and documentation integration"
+    ]
+  },
+  "assessment": {
+    "pre_fix": "SUPPORTED authorization TOCTOU (CWE-367/CWE-863); P2 retained",
+    "current_fix": "Source-confirmed reservation-time nativeKeyDispatchPlan and post-await transport close/generation/expiry checks",
+    "gate_status": "Delegated verification only; parent owns final six-gate disposition"
+  },
+  "evidence": {
+    "before": {
+      "path": "docs/remediation/goal-round4-dispatch-race-before.json",
+      "revision": "26dca36382ba09384e1748ac54be4ec79267f9da31d83a530762366bf295170c",
+      "counts": {
+        "total": 18,
+        "passed": 0,
+        "failed": 4,
+        "pending": 14,
+        "success": false
+      },
+      "cases": [
+        {
+          "mode": "session-revoked",
+          "category": "authorization",
+          "expected_puts": 0,
+          "actual_puts": 1,
+          "duration_ms": 274.0813000000053
+        },
+        {
+          "mode": "consumer-held",
+          "category": "authorization",
+          "expected_puts": 0,
+          "actual_puts": 1,
+          "duration_ms": 163.8246999999974
+        },
+        {
+          "mode": "runtime-closed",
+          "category": "operational shutdown",
+          "expected_puts": 0,
+          "actual_puts": 1,
+          "duration_ms": 104.09269999999378
+        },
+        {
+          "mode": "manifest-expired",
+          "category": "operational lifetime",
+          "expected_puts": 0,
+          "actual_puts": 1,
+          "duration_ms": 105.78979999999865
+        }
+      ],
+      "native_path": "/api/v1/keys/88",
+      "profile": "factory-bff",
+      "caveat": "Root-run supplied artifact parsed by reviewer. Tests fail at PUT-count assertion; subsequent unchanged-name assertion and terminal local status are not proven by this report."
+    },
+    "after": {
+      "path": "docs/remediation/goal-round4-dispatch-race-after.json",
+      "revision": "636c89f906854b6f53c1a5a5454eeb9e00d90d35951aafa6d93aa0c368480ff1",
+      "counts": {
+        "total": 18,
+        "passed": 18,
+        "failed": 0,
+        "pending": 0,
+        "success": true
+      },
+      "provenance": "Root-run caller artifact read and parsed by reviewer; no test rerun"
+    },
+    "adapter_followup": "Root reports 7 cancellation cases plus existing client tests in progress; not claimed passed by reviewer"
+  },
+  "time_window": {
+    "ordering": "t_coordinator_check < t_legitimate_authority_commit < t_reservation_initial_load <= t_reservation_commit < t_fetch",
+    "check_source": "apps/api/src/native-key-coordinator.ts:30",
+    "hook_source": "apps/api/src/native-key-coordinator.test.ts:29",
+    "test_source": "apps/api/src/native-key-coordinator.test.ts:59",
+    "test_semantics": "Actual runtime factory; non-proposal reservation hook runs after running typed claim and before snapshot clone. Direct fixture mutation models an already committed trusted authority change, not an attacker write or actual revocation transaction.",
+    "duration": "Async queue/DB scheduling window; production duration and attacker widening primitive not established",
+    "first_send_bound": "Domain plan enforces age <= 30000 ms at check; historical coordinator-only check did not cover later await",
+    "manifest_clock": "Fixture advance(1200) reaches manifest deadline in seconds; operational scenario, not authorization-window measurement"
+  },
+  "attacker_control": {
+    "controls": [
+      "Initially valid authenticated request for own mapped Key",
+      "Permitted body/target and valid request metadata",
+      "Submission timing"
+    ],
+    "does_not_control": [
+      "Policy/evidence/revocation rows",
+      "Risk decisions",
+      "Signatures or prepared authority",
+      "Fixture hook/store schedule",
+      "Native privileged credentials or another user's mapping"
+    ],
+    "conditions": [
+      "Configured/enabled typed Key update/revoke runtime",
+      "Valid session/CSRF/Origin and step-up at claim and coordinator check",
+      "Legitimate revocation/barrier before reservation initial snapshot load",
+      "Captured delegated native session still accepted, no effective independent native stop"
+    ],
+    "impact": "One otherwise prohibited native update under previously valid delegated authority. No unauthenticated access, cross-owner write, remote privilege escalation, forged policy, or automatic resend."
+  },
+  "synchronization": {
+    "fifo": "packages/db/src/serial.ts:15 serializes each store operation, not complete coordinator-read/reserve/fetch chain. Same-store writer queued behind reservation cannot overtake; a writer queued between separate operations or independent connection may commit first.",
+    "postgres": "packages/db/src/postgres-store.ts:212-235 loads initial current snapshot, executes callback once, later locks and checks revision/digest. No callback retry.",
+    "cas_caveat": "Cross-connection commit after initial load may reject reservation. A commit before initial load is already part of previous/draft, so CAS cannot reject merely because earlier coordinator authority became stale.",
+    "actual_pg": "Source analysis only; no executed PostgreSQL race"
+  },
+  "control_flow": {
+    "entry": "apps/api/src/app.ts:76-77 forwards cookie/CSRF/Origin to typed coordinator",
+    "claim": "apps/api/src/native-key-coordinator.ts:25-35 preflight -> delegated session -> typed claim -> snapshot plan -> native mutation -> completion",
+    "current_auth": "packages/domain/src/native-key-transitions.ts:73-98 current session/user/permission and consumer barrier; :198-219 integrity/policy/key revision/successor/first-send checks",
+    "sink": "packages/sub2api-adapter/src/http.ts:90-122 awaits separate reservation then fetches fixed native PUT",
+    "later_apply": "packages/domain/src/native-key-transitions.ts:363-378 rechecks current authority only after native mutation; sourceproof/CAS cannot prevent or undo an already sent PUT"
+  },
+  "negative_control_source": [
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts:44",
+      "control": "Missing/wrong initial proof blocks dispatch"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts:45",
+      "control": "Unavailable source or rejected prepared claim blocks earlier admission"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts:46",
+      "control": "Revocation before coordinator plan yields zero PUT; distinct earlier window"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts:43",
+      "control": "Duplicate returns original operation; no resend"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts:57",
+      "control": "HTTP missing CSRF/wrong Origin rejected"
+    },
+    {
+      "path": "packages/domain/src/native-key-transitions.test.ts:331",
+      "control": "Apply drift rejects session/barrier/policy/revision change; cannot retrocancel"
+    }
+  ],
+  "negative_control_coverage": "Coordinator controls skipped in before artifact, passed as part of root 18/18 after artifact. Domain test inspected only.",
+  "current_fix": {
+    "runtime": "apps/api/src/native-runtime.ts:26 checks current nativeKeyDispatchPlan inside reservation before insertion; matches actor/idempotency/op and runtime identity; checks closed/capability expiry",
+    "transport": "packages/sub2api-adapter/src/http.ts:24,52,62,99-108 captures/increments generation and checks close/generation/expiry after reserve; #send checks close/expiry again",
+    "boundary": "Authorization linearizes at reservation; no promise to cancel after that point or after fetch"
+  },
+  "gate_caveats": {
+    "process": "Delegated scope complete; parent owns complete workflow closure",
+    "reachability": "Initially valid request and legitimate before-load authority change supported; no arbitrary trusted row control",
+    "real_impact": "Session/barrier cases are bounded authorization violation; close/expiry alone are operational",
+    "poc_validation": "Before proves PUT observed; after proves caller cases pass in synthetic fixture. No deployment/DB proof",
+    "math_bounds": "Ordering feasible, no overflow claim; permanent idempotency bounds one send",
+    "environment": "FIFO/CAS reject other schedules, not before-load change. Remote rejection can prevent deployed effect; adapter followup pending"
+  },
+  "exclusions": [
+    "No request-already-sent retrocancel claim",
+    "No new findings or expanded audit",
+    "No source/tests edited",
+    "No reviewer reruns/build/DB/network/install/virtualization"
+  ]
+}

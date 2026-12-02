@@ -1,0 +1,17 @@
+{
+  "schema_version": "anygrok.public-media-response.v1",
+  "scope": "Actual local memory DEMO ONLY; no native resource, provider or real money",
+  "captured_at": "2026-12-02T22:56:32.875Z",
+  "method": "GET",
+  "path": "/api/v1/consumer/keys?limit=50",
+  "status": 200,
+  "source": "BrowserSkill observed completed response; credentials and headers excluded",
+  "body": {
+    "items": [],
+    "page": {
+      "next_cursor": null,
+      "has_more": false,
+      "snapshot_at": "2026-12-02T22:56:32.822Z"
+    }
+  }
+}

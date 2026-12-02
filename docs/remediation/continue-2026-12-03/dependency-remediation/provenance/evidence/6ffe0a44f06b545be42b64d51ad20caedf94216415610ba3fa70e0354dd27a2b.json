@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:22.684Z",
+  "sourceUrl": "https://registry.npmjs.org/aria-hidden/1.2.6",
+  "responseDate": "Wed, 02 Dec 2026 22:53:23 GMT",
+  "responseSha256": "a8c7f61e7e70aceb658824709b3625841a0a878943272c7d7bdcc4c307e0a5b0",
+  "responseBytes": 2615,
+  "lockIdentity": {
+    "id": "aria-hidden@1.2.6",
+    "name": "aria-hidden",
+    "version": "1.2.6",
+    "integrity": "sha512-ik3ZgC9dY/lYVVM++OISsaYDeg1tb0VtP5uL3ouh1koGOaUMDPpbFIei4JkFimWUFPn90sbMNMXQAIVOlnYKJA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "aria-hidden",
+    "version": "1.2.6",
+    "dist": {
+      "integrity": "sha512-ik3ZgC9dY/lYVVM++OISsaYDeg1tb0VtP5uL3ouh1koGOaUMDPpbFIei4JkFimWUFPn90sbMNMXQAIVOlnYKJA==",
+      "tarball": "https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/theKashey/aria-hidden.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

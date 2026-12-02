@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Frunner/4.1.12",
+  "fetchedAt": "2026-12-02T22:25:20.882Z",
+  "responseDate": "Wed, 02 Dec 2026 22:25:21 GMT",
+  "responseSha256": "ce975479304c71711463b4a47545256fb37eec3f466f8191aa8a5983726c4385",
+  "responseBytes": 2240,
+  "record": {
+    "name": "@vitest/runner",
+    "version": "4.1.12",
+    "dependencies": {
+      "pathe": "^2.0.3",
+      "@vitest/utils": "4.1.12"
+    },
+    "peerDependencies": {},
+    "optionalDependencies": {},
+    "engines": {},
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./*": "./*",
+      "./types": {
+        "types": "./dist/types.d.ts",
+        "default": "./dist/types.js"
+      },
+      "./utils": {
+        "types": "./dist/utils.d.ts",
+        "default": "./dist/utils.js"
+      }
+    },
+    "dist": {
+      "tarball": "https://registry.npmjs.org/@vitest/runner/-/runner-4.1.12.tgz",
+      "integrity": "sha512-NKlVKCr5QnCe8jijdMnmkpHHU+WTqiLFR6G0pHji9uRjXK9xJl1k1nTw6F3pOOj2PDcsDt2GKQMI7wIsaT491w=="
+    }
+  },
+  "validation": "Exact name/version from official registry; additional selected dependency/API constraint evidence, not compatibility approval or installation."
+}

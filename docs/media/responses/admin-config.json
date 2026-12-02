@@ -1,0 +1,30 @@
+{
+  "schema_version": "anygrok.public-media-response.v1",
+  "scope": "Actual local memory DEMO ONLY; no native resource, provider or real money",
+  "captured_at": "2026-12-02T23:07:23.187Z",
+  "method": "GET",
+  "path": "/api/v1/ops/config/versions",
+  "status": 200,
+  "source": "BrowserSkill observed completed response; credentials and headers excluded",
+  "body": {
+    "items": [
+      {
+        "config_id": "00000000-0000-4000-8000-000000000001",
+        "kind": "currency",
+        "revision": "1",
+        "state": "active",
+        "payload_digest": "sha256:342149cf9f031a4a51f5a99ca3dea77ddf07511ed869a10380db43f93797a2b6",
+        "effective_at": "2026-12-02T22:54:07.353Z",
+        "approval_ids": [],
+        "blocking_reasons": [
+          "SIMULATION_ONLY_NO_REAL_VALUE"
+        ]
+      }
+    ],
+    "page": {
+      "next_cursor": null,
+      "has_more": false,
+      "snapshot_at": "2026-12-02T23:07:23.183Z"
+    }
+  }
+}

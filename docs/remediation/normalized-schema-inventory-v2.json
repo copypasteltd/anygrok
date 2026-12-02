@@ -1,0 +1,4208 @@
+{
+  "integration_instances": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "environment",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "instance_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "generation",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "contract_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "actor_scope_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "credential_version_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "policy_versions": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "scope_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "version",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "approved_by",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "approved_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "valid_from",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "valid_to",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "currency_policies": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_unit",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "ledger_scale",
+        "type": "smallint",
+        "required": true
+      },
+      {
+        "name": "native_scale",
+        "type": "smallint",
+        "required": true
+      },
+      {
+        "name": "channel_scale",
+        "type": "smallint",
+        "required": true
+      },
+      {
+        "name": "calculation_scale",
+        "type": "smallint",
+        "required": true
+      },
+      {
+        "name": "rounding_mode",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_to_money",
+        "type": "unit_rate",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "platform_users": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "display_name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "closed_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "external_identities": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "environment",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "provider",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "stable_subject",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "verified_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "disabled_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "secret_refs": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "store",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "locator",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "version",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "purpose",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "access_domain",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "fingerprint",
+        "type": "digest256",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "revoked_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "auth_sessions": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "token_hash",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "audience",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "auth_strength",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "expires_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "revoked_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "step_up_evidence": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "session_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "purpose",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "action_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "challenge_hash",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "verified_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "expires_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "consumed_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "consumer_accounts": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumption_gate",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "allocation_state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "supplier_profiles": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "beneficiary_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "beneficiary_fingerprint",
+        "type": "digest256",
+        "required": false
+      },
+      {
+        "name": "contract_policy_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "verification_evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "related_beneficiary_links": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "valid_from",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "valid_to",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "feature_gates": {
+    "cols": [
+      {
+        "name": "gate_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "scope_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "enabled",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "approved_by",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "approved_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "gate_key",
+      "scope_key"
+    ]
+  },
+  "supply_resources": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "provider",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "economic_subject_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "team_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "product_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "current_epoch",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "lifecycle",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "sharing_state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "health",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "risk_state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "schedulability",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "binding_epochs": {
+    "cols": [
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "epoch",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "ownership_version_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "share_rule_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "share_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consent_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consent_evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "paid_isolation",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "effective_from",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "approved_by",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "approval_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "snapshot_digest",
+        "type": "digest256",
+        "required": true
+      }
+    ],
+    "keys": [
+      "resource_id",
+      "epoch"
+    ]
+  },
+  "epoch_lifecycles": {
+    "cols": [
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "epoch",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "started_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "ended_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "stop_confirmed_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "drain_evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "closed_by",
+        "type": "uuid",
+        "required": false
+      }
+    ],
+    "keys": [
+      "resource_id",
+      "epoch"
+    ]
+  },
+  "gateway_mappings": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "object_type",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "external_id",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "binding_epoch",
+        "type": "bigint",
+        "required": false
+      },
+      {
+        "name": "active",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "retired_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "api_key_refs": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "mapping_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "external_key_id",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "prefix",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "secret_ref_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_group_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "revoked_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "supply_authorization_sessions": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "state_hash",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "pkce_secret_ref",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "registered_client_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "redirect_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "requested_scope_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "expires_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "claimed_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "consumed_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "resource_credentials": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "binding_epoch",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "version",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "secret_ref_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "issuer_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "audience_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "scope_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "expires_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "revoked_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "capacity_observations": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "source_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "classification",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "measurement_kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "quantity",
+        "type": "numeric",
+        "required": false
+      },
+      {
+        "name": "unit",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "observed_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "fetched_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "coverage",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "api_idempotency": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "scope",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "actor_user_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "subject_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "idempotency_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "response_code",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "response_redacted",
+        "type": "jsonb",
+        "required": false
+      },
+      {
+        "name": "resource_type",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "lease_token",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "lease_until",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "response_expires_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "financial_quotes": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "version",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "purpose",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "gross",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "fee",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "tax",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "net",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "execution_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "destination_version_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "payload",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "issued_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "expires_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "payment_orders": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "quote_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "idempotency_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "merchant_order_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "receipt_status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "fulfillment_status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "payment_attempts": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "order_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "ordinal",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "merchant_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "provider_order_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "remote_effect",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "submitted_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "resolved_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "payment_receipts": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "attempt_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "merchant_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "provider_transaction_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "gross",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "confirmed_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "classification",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "native_operations": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "business_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "actor_scope_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "credential_version_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_idempotency_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "route_contract_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_redacted",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "processing_disposition",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "remote_effect",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "query_intent_state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_ttl_seconds",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "first_send_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "replay_deadline",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "lease_token",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "lease_until",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "result_evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "credit_operations": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "payment_receipt_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "refund_case_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "adjustment_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "direction",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "native_amount_raw",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "verified_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "applied_evidence_ref",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "funding_lots": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "source_kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "source_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "credit_operation_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "parent_lot_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "funding_rule_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "initial_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "consumed_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "refund_reserved",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "refunded_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "expired_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "remaining_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "refundable",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "earning_eligible",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "available_from",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "expires_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "ingestion_cursors": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "stream",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "partition_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "last_observed_position",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "safe_position",
+        "type": "jsonb",
+        "required": false
+      },
+      {
+        "name": "scan_upper_bound",
+        "type": "jsonb",
+        "required": false
+      },
+      {
+        "name": "continuation",
+        "type": "jsonb",
+        "required": false
+      },
+      {
+        "name": "source_retention_from",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "coverage_state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "overlap_seconds",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "lease_token",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "lease_until",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "last_success_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "native_usage_sources": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "source_row_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_request_id",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "native_api_key_id",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "native_user_id",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "native_account_id",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "raw_actual_cost",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "raw_total_cost",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "raw_metering",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "occurred_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "fetched_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "source_contract_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "observation_level",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "logical_requests": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "native_request_id",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_api_key_id",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "price_policy_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "requested_model",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "execution_status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "billing_status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "metering_status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "earning_eligibility",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "occurred_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "request_attempt_evidence": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "logical_request_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "native_attempt_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "binding_epoch",
+        "type": "bigint",
+        "required": false
+      },
+      {
+        "name": "started_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "completed_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "outcome",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "debit_verifications": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "economic_debit_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "logical_request_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "source_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "decision",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "authority",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_debit_amount",
+        "type": "nonnegative_amount",
+        "required": false
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "raw_amount",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "proof_complete",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "source_to_debit_mapping_proof_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "counter_proof_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "coverage_proof_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "approved_by",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "verified_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "billing_mirrors": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "economic_debit_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "logical_request_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "verification_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "raw_native_amount",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "allocation_state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "debit_order_key",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "occurred_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "funding_allocations": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "mirror_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "lot_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "allocation_rule_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "allocation_version",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "order_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "funding_allocation_adjustments": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "original_allocation_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "correction_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "delta",
+        "type": "amount",
+        "required": true
+      },
+      {
+        "name": "approval_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "ledger_accounts": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "owner_kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "code",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "normal_side",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "nonnegative_required",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "ledger_balances": {
+    "cols": [
+      {
+        "name": "account_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "balance",
+        "type": "amount",
+        "required": true
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "updated_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "account_id"
+    ]
+  },
+  "journals": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "business_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "source_type",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "source_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "verification_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "reverses_journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "posted_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "journal_lines": {
+    "cols": [
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "line_no",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "account_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "side",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "memo_code",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "journal_id",
+      "line_no"
+    ]
+  },
+  "attributions": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "mirror_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "contribution_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "attempt_evidence_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "binding_epoch",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "weight",
+        "type": "fraction",
+        "required": true
+      },
+      {
+        "name": "source_level",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "earning_lines": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "attribution_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "mirror_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "contribution_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency_policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "rule_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "paid_base",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "deductions",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "eligible_net",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "share_ratio",
+        "type": "fraction",
+        "required": true
+      },
+      {
+        "name": "weight",
+        "type": "fraction",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "raw_calculation",
+        "type": "numeric",
+        "required": true
+      },
+      {
+        "name": "eligibility",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "occurred_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "accrual_journal_id",
+        "type": "uuid",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "financial_adjustments": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "correction_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "reason_code",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "reason_evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "original_journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "original_earning_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "original_statement_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "original_payment_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "delta",
+        "type": "amount",
+        "required": true
+      },
+      {
+        "name": "approval_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "settlement_batches": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "period_from",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "period_to",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "timezone",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "revision",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "watermark_snapshot",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "coverage_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "approved_by",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "approved_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "settlement_statements": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "batch_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "gross",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "held",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "releasable",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "published_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "settlement_lines": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "statement_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "earning_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "adjustment_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "signed_amount",
+        "type": "amount",
+        "required": true
+      },
+      {
+        "name": "original_period_from",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "reserve_holds": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "statement_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "reason_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "initial_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "released_amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "earliest_review_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "conditions",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "reserve_releases": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "hold_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "business_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "approval_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "released_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "payout_destination_versions": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "version",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "secret_ref_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "masked_label",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "beneficiary_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "verification_evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "valid_from",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "retired_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "withdrawal_orders": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "quote_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "destination_version_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "idempotency_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "step_up_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "reserve_journal_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "resolution_journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "send_fence",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "withdrawal_approvals": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "withdrawal_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "reviewer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "approval_stage",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "decision",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "snapshot_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "reviewed_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "payout_attempts": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "withdrawal_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "ordinal",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "merchant_payout_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "send_fence",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "remote_effect",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "first_send_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "replay_deadline",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "lease_token",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "lease_until",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "definitive_no_pay_evidence_ref",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "payout_results": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "attempt_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "merchant_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "provider_transaction_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "result_kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "net",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "confirmed_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "journal_id",
+        "type": "uuid",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "refund_cases": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "payment_order_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "business_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "drain_evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "reclaim_operation_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "reserve_journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "final_journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "refund_lot_reservations": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "refund_case_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "lot_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "refund_attempts": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "refund_case_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "merchant_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "provider_refund_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "remote_effect",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "provider_disputes": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "payment_order_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "provider_dispute_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "nonnegative_amount",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "adjustment_id",
+        "type": "uuid",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "inbox_events": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "source_event_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "topic",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "received_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "processed_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "outbox_events": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "business_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "topic",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "aggregate_type",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "aggregate_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "aggregate_revision",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "payload",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "payload_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "available_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "lease_token",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "lease_until",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "deliveries",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "last_error_code",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "completed_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "audit_events": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "actor_user_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "actor_service_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "action",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "subject_type",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "subject_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "correlation_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "reason_code",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "payload_redacted",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "previous_digest",
+        "type": "digest256",
+        "required": false
+      },
+      {
+        "name": "event_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "occurred_at",
+        "type": "timestamptz",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "risk_cases": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "case_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "mirror_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "reason_code",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "policy_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "affected_amount",
+        "type": "nonnegative_amount",
+        "required": false
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "assigned_to",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "resolved_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "native_balance_snapshots": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "instance_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "raw_balance",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "normalized_balance",
+        "type": "amount",
+        "required": false
+      },
+      {
+        "name": "raw_counters",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "observed_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "fetched_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "boundary_kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "drain_evidence_ref",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "reconciliation_runs": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "scope_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "from_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "to_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "source_watermarks",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "coverage",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "evidence_digest",
+        "type": "digest256",
+        "required": true
+      },
+      {
+        "name": "started_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "finished_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "reconciliation_differences": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "run_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "difference_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "supplier_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "expected",
+        "type": "amount",
+        "required": false
+      },
+      {
+        "name": "observed",
+        "type": "amount",
+        "required": false
+      },
+      {
+        "name": "delta",
+        "type": "amount",
+        "required": false
+      },
+      {
+        "name": "reason_code",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "remediation_journal_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "resolution_evidence_ref",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "source_scan_runs": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "cursor_id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "started_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "finished_at",
+        "type": "timestamptz",
+        "required": false
+      },
+      {
+        "name": "requested_range",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "page_count",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "row_count",
+        "type": "bigint",
+        "required": true
+      },
+      {
+        "name": "continuation",
+        "type": "jsonb",
+        "required": false
+      },
+      {
+        "name": "coverage",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "source_snapshot_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "evidence_ref",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  },
+  "control_barriers": {
+    "cols": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "required": true
+      },
+      {
+        "name": "business_key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "consumer_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "resource_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "kind",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "state",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "native_operation_id",
+        "type": "uuid",
+        "required": false
+      },
+      {
+        "name": "start_watermark",
+        "type": "jsonb",
+        "required": true
+      },
+      {
+        "name": "final_watermark",
+        "type": "jsonb",
+        "required": false
+      },
+      {
+        "name": "proof_ref",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "created_at",
+        "type": "timestamptz",
+        "required": true
+      },
+      {
+        "name": "drained_at",
+        "type": "timestamptz",
+        "required": false
+      }
+    ],
+    "keys": [
+      "id"
+    ]
+  }
+}

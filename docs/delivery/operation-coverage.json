@@ -1,0 +1,612 @@
+{
+  "schema_version": "anygrok.source-coverage.v1",
+  "version": "0.4.0",
+  "scope": "static handler map, not runtime test or production readiness",
+  "operations": [
+    {
+      "id": "getPublicCatalog",
+      "method": "GET",
+      "path": "/public/catalog",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getPublicStatus",
+      "method": "GET",
+      "path": "/public/status",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getBrowserContext",
+      "method": "GET",
+      "path": "/auth/browser-context",
+      "status": "implemented_server_auth_requires_config"
+    },
+    {
+      "id": "beginXLogin",
+      "method": "POST",
+      "path": "/auth/x/sessions",
+      "status": "implemented_server_auth_requires_config"
+    },
+    {
+      "id": "completeXLogin",
+      "method": "GET",
+      "path": "/auth/x/callback",
+      "status": "implemented_server_auth_requires_config"
+    },
+    {
+      "id": "logout",
+      "method": "POST",
+      "path": "/auth/logout",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getMe",
+      "method": "GET",
+      "path": "/me",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "updateProfile",
+      "method": "PATCH",
+      "path": "/me",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getProvisioning",
+      "method": "GET",
+      "path": "/me/provisioning",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSessions",
+      "method": "GET",
+      "path": "/me/sessions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "revokeSessions",
+      "method": "POST",
+      "path": "/me/sessions/revoke",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "beginStepUp",
+      "method": "POST",
+      "path": "/me/step-up/options",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "verifyStepUp",
+      "method": "POST",
+      "path": "/me/step-up/verify",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "beginAuthenticatorEnrollment",
+      "method": "POST",
+      "path": "/me/authenticators/registration-options",
+      "status": "implemented_server_auth_requires_config"
+    },
+    {
+      "id": "completeAuthenticatorEnrollment",
+      "method": "POST",
+      "path": "/me/authenticators/complete",
+      "status": "implemented_server_auth_requires_config"
+    },
+    {
+      "id": "requestRecovery",
+      "method": "POST",
+      "path": "/me/recovery-requests",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listAgreements",
+      "method": "GET",
+      "path": "/me/agreements",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getPreferences",
+      "method": "GET",
+      "path": "/me/notification-preferences",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "updatePreferences",
+      "method": "PATCH",
+      "path": "/me/notification-preferences",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getConsumerCatalog",
+      "method": "GET",
+      "path": "/consumer/catalog",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getBalance",
+      "method": "GET",
+      "path": "/consumer/balance",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listKeys",
+      "method": "GET",
+      "path": "/consumer/keys",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createKey",
+      "method": "POST",
+      "path": "/consumer/keys",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getKey",
+      "method": "GET",
+      "path": "/consumer/keys/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "updateKey",
+      "method": "PATCH",
+      "path": "/consumer/keys/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "revokeKey",
+      "method": "POST",
+      "path": "/consumer/keys/{id}/revoke",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "rotateKey",
+      "method": "POST",
+      "path": "/consumer/keys/{id}/rotate",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "deliverKeySecret",
+      "method": "POST",
+      "path": "/consumer/keys/{id}/secret-delivery",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listUsage",
+      "method": "GET",
+      "path": "/consumer/usage",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getUsageSummary",
+      "method": "GET",
+      "path": "/consumer/usage-summary",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createUsageExport",
+      "method": "POST",
+      "path": "/consumer/usage-exports",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getExport",
+      "method": "GET",
+      "path": "/exports/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "downloadExport",
+      "method": "GET",
+      "path": "/exports/{id}/content",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createQuote",
+      "method": "POST",
+      "path": "/financial-quotes",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "acceptQuote",
+      "method": "POST",
+      "path": "/financial-quotes/{id}/accept",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createPaymentOrder",
+      "method": "POST",
+      "path": "/payments/orders",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getPaymentOrder",
+      "method": "GET",
+      "path": "/payments/orders/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "requestRefund",
+      "method": "POST",
+      "path": "/payments/orders/{id}/refund-requests",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getRefund",
+      "method": "GET",
+      "path": "/refunds/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getCreditOperation",
+      "method": "GET",
+      "path": "/credit-operations/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createSupplyApplication",
+      "method": "POST",
+      "path": "/supply/applications",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getSupplyApplication",
+      "method": "GET",
+      "path": "/supply/applications/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "beginSupplyAuthorization",
+      "method": "POST",
+      "path": "/supply/authorizations",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getSupplyAuthorization",
+      "method": "GET",
+      "path": "/supply/authorizations/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "completeSupplyAuthorization",
+      "method": "POST",
+      "path": "/supply/authorizations/{id}/complete",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSupplyAccounts",
+      "method": "GET",
+      "path": "/supply/accounts",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getSupplyStatus",
+      "method": "GET",
+      "path": "/supply/accounts/{id}/status",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSupplyUsage",
+      "method": "GET",
+      "path": "/supply/accounts/{id}/usage",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "updateSupplyPolicy",
+      "method": "PATCH",
+      "path": "/supply/accounts/{id}/policy",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "pauseSupply",
+      "method": "POST",
+      "path": "/supply/accounts/{id}/pause",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "resumeSupply",
+      "method": "POST",
+      "path": "/supply/accounts/{id}/resume",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "revokeSupply",
+      "method": "POST",
+      "path": "/supply/accounts/{id}/revoke",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getEarnings",
+      "method": "GET",
+      "path": "/earnings",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSettlements",
+      "method": "GET",
+      "path": "/settlements",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getSettlement",
+      "method": "GET",
+      "path": "/settlements/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSettlementLines",
+      "method": "GET",
+      "path": "/settlements/{id}/lines",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "exportSettlement",
+      "method": "POST",
+      "path": "/settlements/{id}/exports",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listPayoutAccounts",
+      "method": "GET",
+      "path": "/payout-accounts",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createPayoutAccount",
+      "method": "POST",
+      "path": "/payout-accounts",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "updatePayoutAccount",
+      "method": "PATCH",
+      "path": "/payout-accounts/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "disablePayoutAccount",
+      "method": "POST",
+      "path": "/payout-accounts/{id}/disable",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listPayouts",
+      "method": "GET",
+      "path": "/payouts",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createPayout",
+      "method": "POST",
+      "path": "/payouts",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getPayout",
+      "method": "GET",
+      "path": "/payouts/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "cancelPayout",
+      "method": "POST",
+      "path": "/payouts/{id}/cancel",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSupportTickets",
+      "method": "GET",
+      "path": "/support/tickets",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createSupportTicket",
+      "method": "POST",
+      "path": "/support/tickets",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getSupportTicket",
+      "method": "GET",
+      "path": "/support/tickets/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "appendSupportMessage",
+      "method": "POST",
+      "path": "/support/tickets/{id}/messages",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getOperation",
+      "method": "GET",
+      "path": "/operations/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listSupplyReviewQueue",
+      "method": "GET",
+      "path": "/ops/supply",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "decideSupply",
+      "method": "POST",
+      "path": "/ops/supply/{id}/decisions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listOpsPayouts",
+      "method": "GET",
+      "path": "/ops/payouts",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "decidePayout",
+      "method": "POST",
+      "path": "/ops/payouts/{id}/decisions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listOpsRefunds",
+      "method": "GET",
+      "path": "/ops/refunds",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "decideRefund",
+      "method": "POST",
+      "path": "/ops/refunds/{id}/decisions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "previewSettlement",
+      "method": "POST",
+      "path": "/ops/settlements/preview",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getOpsSettlement",
+      "method": "GET",
+      "path": "/ops/settlements/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "publishSettlement",
+      "method": "POST",
+      "path": "/ops/settlements/{id}/publish",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "releaseReserve",
+      "method": "POST",
+      "path": "/ops/reserve-holds/{id}/release",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listReconciliationCases",
+      "method": "GET",
+      "path": "/ops/reconciliation-cases",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "resolveReconciliationCase",
+      "method": "POST",
+      "path": "/ops/reconciliation-cases/{id}/resolve",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listRiskCases",
+      "method": "GET",
+      "path": "/ops/risk/cases",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createRiskCase",
+      "method": "POST",
+      "path": "/ops/risk/cases",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "decideRisk",
+      "method": "POST",
+      "path": "/ops/risk/cases/{id}/decisions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listConfigVersions",
+      "method": "GET",
+      "path": "/ops/config/versions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createConfigDraft",
+      "method": "POST",
+      "path": "/ops/config/versions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "decideConfig",
+      "method": "POST",
+      "path": "/ops/config/versions/{id}/decisions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "activateConfig",
+      "method": "POST",
+      "path": "/ops/config/versions/{id}/activate",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "listAudit",
+      "method": "GET",
+      "path": "/ops/audit",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "exportAudit",
+      "method": "POST",
+      "path": "/ops/audit/exports",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "setEmergencyControl",
+      "method": "POST",
+      "path": "/ops/emergency-controls",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "getOpsOperation",
+      "method": "GET",
+      "path": "/ops/operations/{id}",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "escalateSupport",
+      "method": "POST",
+      "path": "/ops/support/tickets/{id}/escalate",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "createAdjustment",
+      "method": "POST",
+      "path": "/ops/adjustments",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "decideAdjustment",
+      "method": "POST",
+      "path": "/ops/adjustments/{id}/decisions",
+      "status": "domain_handler_demo_or_local_state"
+    },
+    {
+      "id": "postAdjustment",
+      "method": "POST",
+      "path": "/ops/adjustments/{id}/post",
+      "status": "fail_closed_provider_or_builder_required"
+    },
+    {
+      "id": "receivePaymentWebhook",
+      "method": "POST",
+      "path": "/webhooks/payments/{provider}",
+      "status": "fail_closed_provider_or_builder_required"
+    },
+    {
+      "id": "receivePayoutWebhook",
+      "method": "POST",
+      "path": "/webhooks/payouts/{provider}",
+      "status": "fail_closed_provider_or_builder_required"
+    },
+    {
+      "id": "ingestGatewayObservation",
+      "method": "POST",
+      "path": "/internal/gateway-events",
+      "status": "domain_handler_demo_or_local_state"
+    }
+  ],
+  "counts": {
+    "domain_handler_demo_or_local_state": 92,
+    "implemented_server_auth_requires_config": 5,
+    "fail_closed_provider_or_builder_required": 3
+  }
+}

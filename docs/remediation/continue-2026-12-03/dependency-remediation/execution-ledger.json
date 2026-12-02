@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "anygrok.dependency-remediation-execution.v1",
+  "runtime": "Node24.21.0 native Windows; pnpm10.34.9 verified wrapper",
+  "jobs": [
+    {
+      "id": "bash-f821f75953ef4c96",
+      "description": "Official exact Vitest4.1.12/coverage-v8 pair install --ignore-scripts",
+      "exitCode": 0,
+      "collectedBeforeHarnessRebind": true
+    },
+    {
+      "id": "bash-571ee4a05afd4cab",
+      "description": "Initial authored baseline helper syntax error; fixture newline corrected",
+      "exitCode": 1,
+      "collectedBeforeHarnessRebind": true
+    },
+    {
+      "id": "bash-503d0ce5ea214d40",
+      "description": "Uncompleted baseline lost at harness rebind",
+      "exitCode": null,
+      "status": "UNKNOWN_NOT_COUNTED_AS_SUCCESS"
+    },
+    {
+      "id": "bash-fff0a89f0af54230",
+      "description": "Initial actual Vitest4 help",
+      "exitCode": 0,
+      "collectedBeforeHarnessRebind": true
+    },
+    {
+      "id": "bash-47595552b479483a",
+      "description": "Correct baseline actual installed Prisma merge",
+      "exitCode": 0
+    },
+    {
+      "id": "bash-56b97f57e5164385",
+      "description": "Exact scoped Prisma config override official install --ignore-scripts",
+      "exitCode": 0
+    },
+    {
+      "id": "bash-0015d8b595424c12",
+      "description": "Vitest help, new8node checks, existing8Vitest cases realcoverage, Prisma validate",
+      "exitCode": 0
+    },
+    {
+      "id": "bash-d67727f4461a409e",
+      "description": "Fresh494registry passed; all5OSVdirect batches failed",
+      "exitCode": 2,
+      "status": "PARTIAL_NOT_A_CLEAN_SCAN"
+    },
+    {
+      "id": "bash-f9fb6a5afd5a47df",
+      "description": "One direct OSV probe diagnosis: UND_ERR_CONNECT_TIMEOUT",
+      "exitCode": 2
+    },
+    {
+      "id": "bash-24641b870a444146",
+      "description": "One native --use-env-proxy OSV probe successful200",
+      "exitCode": 0
+    },
+    {
+      "id": "bash-c120816c173f48ff",
+      "description": "Real current494 OSV through tested native proxy; failures0/matches0",
+      "exitCode": 0
+    },
+    {
+      "id": "bash-8f870e63be744f3c",
+      "description": "Hash reconstructor detected original newline formatting mismatch",
+      "exitCode": 1
+    },
+    {
+      "id": "bash-15b878a5799f4fde",
+      "description": "Exact original newline variants accounted for; original hash matches",
+      "exitCode": 0
+    },
+    {
+      "id": "bash-d6ca1816213d403a",
+      "description": "Unchanged original provenance8 node tests: pass8 fail0",
+      "exitCode": 0
+    }
+  ],
+  "remainingManagedJobs": 0,
+  "scope": "No full suite/build/dist/browser/DBquery/lifecycle/remote write run by this worker.",
+  "legalApproval": "NOT_GRANTED"
+}

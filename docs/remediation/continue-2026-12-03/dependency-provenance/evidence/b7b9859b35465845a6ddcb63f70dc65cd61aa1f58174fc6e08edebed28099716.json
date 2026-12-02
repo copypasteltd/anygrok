@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:25.480Z",
+  "sourceUrl": "https://registry.npmjs.org/color-convert/2.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:26 GMT",
+  "responseSha256": "87a8bb66bf16fa8df97e12775f7d5348d361ea904b77e153069777328ca4475a",
+  "responseBytes": 2533,
+  "lockIdentity": {
+    "id": "color-convert@2.0.1",
+    "name": "color-convert",
+    "version": "2.0.1",
+    "integrity": "sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "color-convert",
+    "version": "2.0.1",
+    "dist": {
+      "integrity": "sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ==",
+      "tarball": "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Qix-/color-convert.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

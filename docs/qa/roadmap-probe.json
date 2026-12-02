@@ -1,0 +1,48 @@
+{
+  "initial": {
+    "url": "about:blank",
+    "ready": "complete",
+    "title": ""
+  },
+  "frame": {
+    "frameTree": {
+      "frame": {
+        "id": "A4E2DE42418124300FF11120830662C8",
+        "loaderId": "13C168E32E744E8440978B8D3C5B44D3",
+        "url": "about:blank",
+        "domainAndRegistry": "",
+        "securityOrigin": "://",
+        "securityOriginDetails": {
+          "isLocalhost": false
+        },
+        "mimeType": "text/html",
+        "adFrameStatus": {
+          "adFrameType": "none"
+        },
+        "secureContextType": "InsecureScheme",
+        "crossOriginIsolatedContextType": "NotIsolated",
+        "gatedAPIFeatures": []
+      }
+    }
+  },
+  "after": {
+    "url": "about:blank",
+    "text": "Owned renderer probe",
+    "probe": 123
+  },
+  "cleanup": {
+    "launcher_pid": 144524,
+    "actual_browser_pid": 145356,
+    "target_closed": true,
+    "launcher_exited": true,
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "cdp_endpoint_closed": true,
+    "profile_removed": true,
+    "user_browser_touched": false,
+    "no_sandbox_flag": false,
+    "log_tail": ""
+  }
+}

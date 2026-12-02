@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:35.669Z",
+  "sourceUrl": "https://registry.npmjs.org/lightningcss-android-arm64/1.33.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:36 GMT",
+  "responseSha256": "31209b68d852b26a2838d6c4ca89b098080ea846163de8bee905dd89534f594a",
+  "responseBytes": 1654,
+  "lockIdentity": {
+    "id": "lightningcss-android-arm64@1.33.0",
+    "name": "lightningcss-android-arm64",
+    "version": "1.33.0",
+    "integrity": "sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lightningcss-android-arm64",
+    "version": "1.33.0",
+    "dist": {
+      "integrity": "sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg==",
+      "tarball": "https://registry.npmjs.org/lightningcss-android-arm64/-/lightningcss-android-arm64-1.33.0.tgz"
+    },
+    "license": "MPL-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/parcel-bundler/lightningcss.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

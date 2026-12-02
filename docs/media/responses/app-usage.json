@@ -1,0 +1,32 @@
+{
+  "schema_version": "anygrok.public-media-response.v1",
+  "scope": "Actual local memory DEMO ONLY; no native resource, provider or real money",
+  "captured_at": "2026-12-02T23:01:29.899Z",
+  "method": "GET",
+  "path": "/api/v1/consumer/usage?limit=50",
+  "status": 200,
+  "source": "BrowserSkill observed completed response; credentials and headers excluded",
+  "body": {
+    "items": [],
+    "page": {
+      "next_cursor": null,
+      "has_more": false,
+      "snapshot_at": "2026-12-02T23:01:29.894Z"
+    },
+    "coverage": {
+      "as_of": "2026-12-02T22:54:07.353Z",
+      "source_watermark": null,
+      "window_start": "2026-11-25T23:01:29.894Z",
+      "window_end": "2026-12-02T23:01:29.894Z",
+      "complete_for_declared_window": false,
+      "attempt_coverage": "not_complete",
+      "debit_receipt_coverage": "none",
+      "gaps": [
+        "SOURCE_SCAN_COVERAGE_UNAVAILABLE",
+        "ATTEMPT_COVERAGE_UNAVAILABLE",
+        "NATIVE_USAGE_IS_NOT_DEBIT_RECEIPT",
+        "DEBIT_RECEIPT_WINDOW_COVERAGE_UNAVAILABLE"
+      ]
+    }
+  }
+}

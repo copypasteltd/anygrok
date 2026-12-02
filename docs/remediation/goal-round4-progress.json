@@ -1,0 +1,177 @@
+{
+  "format": "anygrok.goal-round-progress.v1",
+  "round": 4,
+  "includesRound3Integration": true,
+  "updatedAt": "2026-12-02T17:22:34.977Z",
+  "goalId": "goal-78a53bd2-15cf-408a-844f-9f4280bfbf8b",
+  "goalAchieved": false,
+  "productionRelease": "HOLD",
+  "verificationState": "LOCAL_SOURCE_CHECKS_PASS_TARGET_ACCEPTANCE_NOT_RUN",
+  "implemented": [
+    "Configured actual update/revoke Key coordinator with real session proof context and independent normalized verifier replay; creation/rotation/secret delivery remain closed.",
+    "Independent source attestor and public-key-only BFF HTTP client wired to Key readback and original-byte registry persistence.",
+    "Independent server-owned Key policy bootstrap checked before verifier listen, with current registry revocation checks.",
+    "K3-1 reproduced with four deterministic delayed-reservation cases; original code sent one PUT, repaired runtime cases passed18/18.",
+    "Current nativeKeyDispatchPlan is rechecked inside durable reservation, and transport close/generation/expiry are rechecked after awaiting reservation.",
+    "Seven isolated transport cancellation/permanent-fence tests and71 combined coordinator/adapter tests passed; actual HTTP composition also passed after preserving earlier timeout failures."
+  ],
+  "verification": {
+    "before": {
+      "path": "docs/remediation/goal-round4-dispatch-race-before.json",
+      "total": 18,
+      "run": 4,
+      "failed": 4,
+      "filtered": 14,
+      "interpretation": "Expected pre-fix regression failure; each observed1PUT against expected0."
+    },
+    "after": {
+      "path": "docs/remediation/goal-round4-dispatch-race-after.json",
+      "passed": 18,
+      "failed": 0
+    },
+    "typecheck": {
+      "jobId": "bash-158e14b5b55a4769",
+      "exitCode": 0
+    },
+    "strictTestTypecheck": {
+      "jobId": "bash-e697087d902b4318",
+      "exitCode": 0,
+      "command": "node node_modules/typescript/bin/tsc --noEmit --incremental false --target ES2023 --module NodeNext --moduleResolution NodeNext --strict --noUncheckedIndexedAccess --exactOptionalPropertyTypes --skipLibCheck apps/api/src/native-key-coordinator.test.ts packages/sub2api-adapter/src/dispatch-cancellation.test.ts"
+    },
+    "focusedFinal": {
+      "jobId": "bash-c457cab2a1894586",
+      "path": "docs/remediation/goal-round4-dispatch-final-focused-retest.json",
+      "success": true,
+      "total": 71,
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0,
+      "files": 3
+    },
+    "fullFinal": {
+      "jobId": "bash-f287553a1d264934",
+      "path": "docs/remediation/goal-round4-final-full-retest.json",
+      "success": true,
+      "total": 1625,
+      "passed": 1623,
+      "failed": 0,
+      "skipped": 2,
+      "files": 84,
+      "startedAt": "2026-12-02T17:19:04.520Z",
+      "testTimeoutMs": 60000,
+      "hookTimeoutMs": 60000,
+      "sourceSnapshot": "Final fixed business source plus optional synthetic HTTP timing diagnostics."
+    },
+    "boundary": {
+      "jobId": "bash-0fa09fc2b7424450",
+      "exitCode": 0,
+      "files": 376,
+      "findings": 0
+    },
+    "syntax": {
+      "jobId": "bash-130d69848e9a4a89",
+      "exitCode": 0,
+      "files": 308,
+      "findings": 0
+    },
+    "independentReview": "docs/remediation/goal-round4-dispatch-race-review.json",
+    "rootGateVerification": "docs/remediation/goal-round4-dispatch-race-verification.md",
+    "limitations": [
+      "Injected native fetch and transaction boundaries; not real PostgreSQL or deployed native concurrency.",
+      "Focused and full test sets overlap.",
+      "No production release or complete65-work-package claim."
+    ],
+    "sourceChecks": "docs/remediation/goal-round4-source-checks.json",
+    "sourceManifest": "docs/remediation/goal-round4-source-manifest.json",
+    "httpDiagnostic": "docs/remediation/goal-round4-http-diagnostic.json",
+    "counting": "Focused, branch, adapter and full test sets overlap; never sum them or treat declarations as distinct requirements. Two real PG tests remain skipped.",
+    "fpCheck": {
+      "finding": "K3-1",
+      "count": 1,
+      "severity": "P2",
+      "verdict": "Code-level authorization TOCTOU reproduced and repaired",
+      "before": "4 delayed schedules each sent1 native PUT instead of0;14 unrelated cases filtered",
+      "after": "18/18 actual-runtime cases;71/71 combined;1623 full passed",
+      "limits": "Initially authorized own-Key request; legitimate trusted authority changes modeled before reservation snapshot. No cross-owner escalation, deployed exploit, actual PG race or retroactive cancellation of an already sent request claimed.",
+      "gateReport": "docs/remediation/goal-round4-dispatch-race-verification.md"
+    },
+    "intermediateFailures": [
+      {
+        "path": "docs/remediation/goal-round4-dispatch-focused.json",
+        "passed": 70,
+        "failed": 1,
+        "reason": "Complete HTTP composition exceeded default20s budget; all7 adapter cancellation and46 prior client cases passed."
+      },
+      {
+        "path": "docs/remediation/goal-round4-dispatch-final-focused.json",
+        "passed": 70,
+        "failed": 1,
+        "reason": "Same complete HTTP composition exceeded60s budget; no authorization/native-send assertion failed."
+      },
+      {
+        "path": "docs/remediation/goal-round4-final-full-regression.json",
+        "passed": 1622,
+        "failed": 1,
+        "skipped": 2,
+        "reason": "Same complete HTTP composition timeout."
+      },
+      {
+        "path": "docs/remediation/goal-round4-http-diagnostic.json",
+        "passed": 1,
+        "filtered": 17,
+        "reason": "Isolated staged run completedHTTP327ms; full combined71 and finalfull1623 passed afterwards. No business guard or assertion relaxed."
+      }
+    ]
+  },
+  "next": [
+    {
+      "priority": 1,
+      "scope": "Original Key creation authority",
+      "work": "Implement independent original create transport capture and dispatch identity binding; do not infer from a BFF response or marker lookup."
+    },
+    {
+      "priority": 2,
+      "scope": "Durable secret delivery",
+      "work": "Implement bounded encrypted original-session one-time secret delivery/recovery independently of readback completion."
+    },
+    {
+      "priority": 3,
+      "scope": "Rotation and lifecycle policies",
+      "work": "Connect rotation and compensation after single-Key creation/secret stages; align fixed30min source idle with approved policy and solve authentic historical proof expiry without fake renewal."
+    },
+    {
+      "priority": 4,
+      "scope": "Remaining platform gaps",
+      "work": "Complete local weekly proposal wrapping, native provisioning producer mappings, risk/refund stop/drain, capacity authority and other remaining65-work-package code gaps."
+    },
+    {
+      "priority": 5,
+      "scope": "Target acceptance",
+      "work": "Execute authorized real PostgreSQL migrations/roles/concurrency/recovery and real native/business-source acceptance separately without local virtualization."
+    }
+  ],
+  "releaseSnapshot": {
+    "archive": "releases/AnyGrok-source-v0.5.0.zip",
+    "includesLatestWorkingTree": false,
+    "sha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+    "reverifiedUnchanged": true,
+    "bytes": 16893279
+  },
+  "constraints": {
+    "virtualization": false,
+    "nativeKernelModified": false,
+    "realCashOrNative": false,
+    "browserUsed": false,
+    "taskJobsCollected": true,
+    "subagentResultsCollected": true
+  },
+  "goalRevision": 5,
+  "productionAcceptance": {
+    "postgresqlMigrations": "NOT_RUN",
+    "postgresqlRolesAndTriggers": "NOT_RUN",
+    "postgresqlConcurrency": "NOT_RUN",
+    "realNative": "NOT_RUN",
+    "realExternalIdentity": "NOT_RUN",
+    "cashTransactions": "NOT_RUN"
+  }
+}

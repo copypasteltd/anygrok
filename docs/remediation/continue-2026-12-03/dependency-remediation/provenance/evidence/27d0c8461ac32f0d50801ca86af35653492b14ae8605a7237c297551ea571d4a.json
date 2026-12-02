@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:30.006Z",
+  "sourceUrl": "https://registry.npmjs.org/fast-check/3.23.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:30 GMT",
+  "responseSha256": "746bfc7da66d93098848fece666fa3d1ad07f3f6228cf66fbb8f3ee822e836b5",
+  "responseBytes": 4011,
+  "lockIdentity": {
+    "id": "fast-check@3.23.2",
+    "name": "fast-check",
+    "version": "3.23.2",
+    "integrity": "sha512-h5+1OzzfCC3Ef7VbtKdcv7zsstUQwUDlYpUTvjeUsJAssPgLn7QzbboPtL5ro04Mq0rPOsMzl7q5hIbRs2wD1A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fast-check",
+    "version": "3.23.2",
+    "dist": {
+      "integrity": "sha512-h5+1OzzfCC3Ef7VbtKdcv7zsstUQwUDlYpUTvjeUsJAssPgLn7QzbboPtL5ro04Mq0rPOsMzl7q5hIbRs2wD1A==",
+      "tarball": "https://registry.npmjs.org/fast-check/-/fast-check-3.23.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/dubzzz/fast-check.git",
+      "directory": "packages/fast-check"
+    },
+    "deprecated": null
+  }
+}

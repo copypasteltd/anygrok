@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.921Z",
+  "sourceUrl": "https://registry.npmjs.org/lossless-json/4.3.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "54d4d2c8b3510fe16869568dc64946b137029096d7c1f6e3898cefd4d5027469",
+  "responseBytes": 3362,
+  "lockIdentity": {
+    "id": "lossless-json@4.3.4",
+    "name": "lossless-json",
+    "version": "4.3.4",
+    "integrity": "sha512-zfmBtt+IgL7aiem9qNhAmW8/kZOVzA0Y219UNj/FN7p21hQ4ZOghT4y9FzxQAm/64e4wi4jR7lBXUXy2IrjaMA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "lossless-json",
+    "version": "4.3.4",
+    "dist": {
+      "integrity": "sha512-zfmBtt+IgL7aiem9qNhAmW8/kZOVzA0Y219UNj/FN7p21hQ4ZOghT4y9FzxQAm/64e4wi4jR7lBXUXy2IrjaMA==",
+      "tarball": "https://registry.npmjs.org/lossless-json/-/lossless-json-4.3.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/josdejong/lossless-json.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

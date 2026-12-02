@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-02T11:41:48.642Z",
+  "taskListeners": [],
+  "taskProcesses": [],
+  "browserCleanup": {
+    "launcher_pid": 103964,
+    "actual_browser_pid": 122948,
+    "target_closed": true,
+    "launcher_exited": true,
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "cdp_endpoint_closed": true,
+    "profile_removed": true,
+    "user_browser_touched": false,
+    "no_sandbox_flag": false,
+    "log_tail": "",
+    "actual_owned_processes_absent": true,
+    "forced_recorded_owned_tree": true,
+    "all_task_tabs_closed": true,
+    "profile_absent_verified": true
+  },
+  "verification": "Windows CIM process and TCP listener check found no task-owned preview/API/Edge/validation processes and no 4100/5173/5174/5175 listeners; host jobs and subagents also collected",
+  "userBrowserTouched": false,
+  "virtualizationStarted": false
+}

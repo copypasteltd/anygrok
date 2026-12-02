@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:06.220Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Flinux-loong64/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:07 GMT",
+  "responseSha256": "4b3392a92413f8b25517d1956ea9e93a7f14c3ee020547f2746206f734359f04",
+  "responseBytes": 1807,
+  "lockIdentity": {
+    "id": "@esbuild/linux-loong64@0.28.2",
+    "name": "@esbuild/linux-loong64",
+    "version": "0.28.2",
+    "integrity": "sha512-buwkd8nsph4R+ajRvw0qM5Hja/TXQow3ptzWO2EbG/cqcIkHloRrdlBtQlshyYGTNFvfkfJ5tpPLVkY4DtsPfQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/linux-loong64",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-buwkd8nsph4R+ajRvw0qM5Hja/TXQow3ptzWO2EbG/cqcIkHloRrdlBtQlshyYGTNFvfkfJ5tpPLVkY4DtsPfQ==",
+      "tarball": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

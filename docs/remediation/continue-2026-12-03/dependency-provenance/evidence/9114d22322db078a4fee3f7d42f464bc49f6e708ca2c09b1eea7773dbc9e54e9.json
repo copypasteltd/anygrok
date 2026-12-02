@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:24.797Z",
+  "sourceUrl": "https://registry.npmjs.org/cac/6.7.14",
+  "responseDate": "Wed, 02 Dec 2026 22:08:25 GMT",
+  "responseSha256": "1ea429c138d5419b7a2e5f430f2e3efb68ab837c8103680e6858e7d77bb2c30d",
+  "responseBytes": 3929,
+  "lockIdentity": {
+    "id": "cac@6.7.14",
+    "name": "cac",
+    "version": "6.7.14",
+    "integrity": "sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "cac",
+    "version": "6.7.14",
+    "dist": {
+      "integrity": "sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==",
+      "tarball": "https://registry.npmjs.org/cac/-/cac-6.7.14.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/egoist/cac.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

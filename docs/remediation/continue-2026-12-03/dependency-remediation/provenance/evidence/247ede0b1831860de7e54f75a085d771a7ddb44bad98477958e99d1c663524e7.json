@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:39.531Z",
+  "sourceUrl": "https://registry.npmjs.org/on-exit-leak-free/2.1.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:40 GMT",
+  "responseSha256": "57c7352c6e0443a3839dd66d844fbc08b63ca2d7542bdc663a5775d79f558f0d",
+  "responseBytes": 1663,
+  "lockIdentity": {
+    "id": "on-exit-leak-free@2.1.2",
+    "name": "on-exit-leak-free",
+    "version": "2.1.2",
+    "integrity": "sha512-0eJJY6hXLGf1udHwfNftBqH+g73EU4B504nZeKpz1sYRKafAghwxEJunB2O7rDZkL4PGfsMVnTXZ2EjibbqcsA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "on-exit-leak-free",
+    "version": "2.1.2",
+    "dist": {
+      "integrity": "sha512-0eJJY6hXLGf1udHwfNftBqH+g73EU4B504nZeKpz1sYRKafAghwxEJunB2O7rDZkL4PGfsMVnTXZ2EjibbqcsA==",
+      "tarball": "https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/mcollina/on-exit-or-gc.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

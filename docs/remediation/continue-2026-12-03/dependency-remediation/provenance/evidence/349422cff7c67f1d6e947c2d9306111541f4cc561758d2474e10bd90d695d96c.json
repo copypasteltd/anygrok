@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:50.739Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Fandroid-arm/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:51 GMT",
+  "responseSha256": "1ea0fdfeebe4700b1e875ba569df984a424c0a9264fdf86d8dd86b69fa6e7059",
+  "responseBytes": 1771,
+  "lockIdentity": {
+    "id": "@esbuild/android-arm@0.28.2",
+    "name": "@esbuild/android-arm",
+    "version": "0.28.2",
+    "integrity": "sha512-kXXoiPVVGQcnIYGOeaovwOURpniDBpSq4A03qkQ+BMQqtGG6HYap3xne9C1O1yo4TR3qxlCX5IqqmX6fFo2Lqg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/android-arm",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-kXXoiPVVGQcnIYGOeaovwOURpniDBpSq4A03qkQ+BMQqtGG6HYap3xne9C1O1yo4TR3qxlCX5IqqmX6fFo2Lqg==",
+      "tarball": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

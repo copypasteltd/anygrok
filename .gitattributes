@@ -1,0 +1,12 @@
+# Preserve exact reviewed source bytes and source-manifest hashes.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.webm binary
+*.woff binary
+*.woff2 binary
+*.zip binary

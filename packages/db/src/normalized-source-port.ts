@@ -1,0 +1,20 @@
+import {verify,createHash,type KeyLike} from 'node:crypto';
+import {z} from 'zod';
+import {StoreError} from './errors.js';
+import {signedReceiptEvidenceId} from '@anygrok/domain';
+import {normalizedDigest} from './normalized-validation.js';
+import type {TrustedNormalizedEvidence} from './normalized-source-validation.js';
+export interface RawReceiptAuthority{keyId:string;issuer:string;environment:string;publicKey:KeyLike;method:TrustedNormalizedEvidence['method'];allowedKinds:readonly string[];validUntil:string;}
+const time=z.iso.datetime({offset:true}),sha=z.string().regex(/^sha256:[a-f0-9]{64}$/);
+const schema=z.object({schema_version:z.literal('anygrok.evidence-receipt.v1'),event_id:z.string().min(1).max(200),key_id:z.string().min(1).max(100),kind:z.string().min(1).max(100),subject_id:z.string().min(1).max(200),target_digest:sha,payload:z.record(z.string(),z.unknown()),environment:z.string().min(1).max(100),instance:z.string().max(100).optional(),epoch:z.string().max(100).optional(),issued_at:time,expires_at:time,source_ref:z.string().min(1).max(500),simulation:z.boolean().optional()}).strict();
+/** Matches the existing connector's original byte signature, not a re-encoded lookalike JSON document. */
+export function verifyRawEvidenceReceipt(raw:Uint8Array,signature:string,environment:string,authorities:readonly RawReceiptAuthority[],now:string):TrustedNormalizedEvidence{
+ if(!raw.byteLength||raw.byteLength>1048576)throw new StoreError('INVALID_STATE','RAW_RECEIPT_SIZE_REJECTED');const r=schema.parse(JSON.parse(Buffer.from(raw).toString('utf8'))),a=authorities.find(a=>a.keyId===r.key_id&&a.environment===environment);
+ if(!a||a.validUntil<=now||!a.allowedKinds.includes(r.kind)||r.environment!==environment||r.simulation===true||r.issued_at>now||Date.parse(now)-Date.parse(r.issued_at)>300000||r.expires_at<=now)throw new StoreError('INVALID_STATE','RAW_RECEIPT_AUTHORITY_NAMESPACE_TIME_REJECTED');
+ const sig=Buffer.from(signature,'base64url');if(sig.toString('base64url')!==signature||!verify(null,Buffer.from(raw),a.publicKey,sig))throw new StoreError('INVALID_STATE','RAW_RECEIPT_SIGNATURE_REJECTED');
+ const evidenceId=signedReceiptEvidenceId(a.issuer,r.environment,r.event_id,r.kind,r.instance,r.epoch);return{id:evidenceId,kind:r.kind,subjectId:r.subject_id,environment,instance:r.instance??null,epoch:r.epoch??null,issuer:a.issuer,method:a.method,sourceRef:r.source_ref,payload:r.payload as TrustedNormalizedEvidence['payload'],payloadDigest:normalizedDigest(r.payload),targetDigest:r.target_digest,eventId:r.event_id,issuedAt:r.issued_at,expiresAt:r.expires_at,revokedAt:null,rawDigest:'sha256:'+createHash('sha256').update(raw).digest('hex')} as TrustedNormalizedEvidence;
+}
+export interface SourceEvidencePersistencePort{readonly capabilityKinds:readonly string[];readonly environment:string;persistOriginalReceipt(input:{rawBody:Uint8Array;signature:string}):Promise<{evidenceId:string;digest:string}>;}
+export function createSourceEvidenceHttpPort(options:{endpoint:string;environment:string;capabilityKinds:readonly string[];authorization:()=>Promise<string>;fetch?:typeof fetch}):SourceEvidencePersistencePort{
+ const url=new URL(options.endpoint);if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash)throw new StoreError('INVALID_CONFIG','Fixed HTTPS source evidence service endpoint required.');return{capabilityKinds:[...options.capabilityKinds],environment:options.environment,async persistOriginalReceipt({rawBody,signature}){const response=await(options.fetch??fetch)(url,{method:'POST',headers:{authorization:'Bearer '+await options.authorization(),'content-type':'application/json'},body:JSON.stringify({raw_body_base64:Buffer.from(rawBody).toString('base64'),signature}),redirect:'error',signal:AbortSignal.timeout(15000)});if(!response.ok)throw new StoreError('INVALID_STATE','ORIGINAL_RECEIPT_PERSISTENCE_REJECTED');const r=await response.json() as Record<string,unknown>;if(typeof r.evidence_id!=='string'||typeof r.digest!=='string')throw new StoreError('INVALID_STATE','ORIGINAL_RECEIPT_ACK_INVALID');return{evidenceId:r.evidence_id,digest:r.digest};}};
+}

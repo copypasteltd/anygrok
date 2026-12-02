@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "lifecycle",
+  "quality": "showcase",
+  "startedAt": "2026-12-01T20:34:34.301Z",
+  "specification": {
+    "path": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\candidate.json",
+    "sha256": "5f7abf72dab57fd7c2d22b9528b51a10d0e69d1908f0fb19c91370f0da45c579",
+    "bytes": 3959
+  },
+  "artifact": {
+    "path": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+    "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9",
+    "bytes": 845209
+  },
+  "stages": {
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\dsh\\data\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "C:\\dsh\\data\\skills\\ai-software-archify\\bin\\archify.mjs",
+        "deliver",
+        "lifecycle",
+        "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\candidate.json",
+        "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "5f7abf72dab57fd7c2d22b9528b51a10d0e69d1908f0fb19c91370f0da45c579",
+          "bytes": 3959
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 5196,
+      "command": [
+        "C:\\dsh\\data\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "C:\\dsh\\data\\skills\\ai-software-archify\\bin\\archify.mjs",
+        "deliver",
+        "lifecycle",
+        "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\candidate.json",
+        "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "361e8224-9b4d-4d05-bc6c-815fd6abb47d",
+        "ok": true,
+        "command": "deliver",
+        "type": "lifecycle",
+        "input": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\candidate.json",
+        "output": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+        "specification": {
+          "sha256": "5f7abf72dab57fd7c2d22b9528b51a10d0e69d1908f0fb19c91370f0da45c579",
+          "bytes": 3959
+        },
+        "artifact": {
+          "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9",
+          "bytes": 845209
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 358,
+      "command": [
+        "C:\\dsh\\data\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "C:\\dsh\\data\\skills\\ai-software-archify\\bin\\archify.mjs",
+        "check",
+        "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+        "artifact": {
+          "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9",
+          "bytes": 845209
+        },
+        "checks": [
+          {
+            "name": "single_svg",
+            "ok": true,
+            "details": [
+              "found 1 <svg> block(s)"
+            ]
+          },
+          {
+            "name": "finite_svg",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "orthogonal_arrows",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "label_route_clearance",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_crossings",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_corridors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "container_border_runs",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "route_rhythm",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "legend_clearance",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "metrics": {
+            "properCrossings": 0,
+            "resolvedCrossovers": 0,
+            "ambiguousCorridors": 0,
+            "arrowheadCollisions": 0,
+            "containerBorderRuns": 0,
+            "labelRouteClearanceIssues": 0,
+            "labelCanvasOverflowIssues": 0,
+            "minLabelRouteClearance": 11,
+            "desktopReadabilityIssues": 0,
+            "viewportHeightIssues": 0,
+            "minProjectedNodeTextPx": 7.253032928942807,
+            "maxBends": 2,
+            "routesOverSuggestedBends": 0,
+            "maxStretch": 1,
+            "routesOverSuggestedStretch": 0,
+            "minSegmentPx": 34,
+            "minInteriorSegmentPx": 107.7,
+            "shortSegmentCount": 0,
+            "shortEndpointSegmentCount": 0,
+            "shortInteriorSegmentCount": 0,
+            "microSegmentCount": 0
+          },
+          "suggestedLimits": {
+            "bendsPerRelationship": 2,
+            "stretch": 1.35,
+            "segmentPx": 16,
+            "microSegmentPx": 8
+          },
+          "routeReview": {
+            "crossings": [],
+            "detours": []
+          },
+          "leadingSpace": {
+            "measured": false,
+            "reviewSuggested": false
+          },
+          "desktopReadability": {
+            "budgetBasis": "legacy-930",
+            "readerContract": "declared-wide-v1",
+            "availableDiagramWidth": 930,
+            "actualBudgetPx": 930,
+            "limit": "legacy",
+            "requestedTargetPx": null,
+            "requestedTargetMet": null,
+            "hardFloorPx": 6,
+            "hardFloorMet": true,
+            "minimumOwner": {
+              "kind": "node",
+              "id": "created"
+            },
+            "minimumSourceTextPx": 9,
+            "minimumProjectedTextPx": 7.253032928942807,
+            "semanticTextCount": 28
+          },
+          "issues": []
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "361e8224-9b4d-4d05-bc6c-815fd6abb47d"
+      }
+    },
+    "browser-check": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": 1171,
+      "command": [
+        "C:\\dsh\\data\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "C:\\dsh\\data\\skills\\ai-software-archify\\bin\\archify.mjs",
+        "browser-check",
+        "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+        "--json",
+        "--require-provenance"
+      ],
+      "execution": "in-process",
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "browser-check",
+        "evidenceKind": "automated-browser",
+        "status": "fail",
+        "visualReview": "not-requested",
+        "provenance": "current",
+        "deliveryReceiptId": "361e8224-9b4d-4d05-bc6c-815fd6abb47d",
+        "artifact": {
+          "path": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html",
+          "sha256": "3bbd1e28306e20e3b9bd5b02bbee78cd054b0773f8b30d9002a445b5b60e89f9",
+          "bytes": 845209
+        },
+        "state": {
+          "detail": "read",
+          "motion": "still"
+        },
+        "chrome": {
+          "status": "available",
+          "executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+        },
+        "diagnostics": [
+          {
+            "code": "viewer/browser-check-runtime",
+            "severity": "error",
+            "message": "browser-check could not complete its Chrome inspection.",
+            "subject": {
+              "artifact": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html"
+            },
+            "evidence": {
+              "reason": "Chrome DevTools read pipe failed: stream ended\nChrome process: still running.\nWindows browser startup may have relaunched before connecting to the DevTools pipe. Retry from a non-elevated PowerShell opened normally, outside an elevated or compatibility-mode parent. Archify does not disable browser de-elevation or the sandbox to preserve pipe handles.\nChrome transport: Node v24.21.0, libuv 1.52.1, win32; pid=142064, exitCode=null, signalCode=null.\nChrome read pipe: readable=false, ended=true, destroyed=false, receivedBytes=0, messages=0, bufferedBytes=0.\nChrome write pipe: writable=true, ended=false, destroyed=false, completedWrites=1, writtenBytes=50, bufferedBytes=0."
+            },
+            "supportedFixes": [
+              "resolve the reported Chrome inspection error, then rerun browser-check"
+            ]
+          }
+        ],
+        "containment": {
+          "status": "fail",
+          "policy": "fit-or-reader-declared-readable-vertical-scroll",
+          "viewports": []
+        },
+        "themeStates": {
+          "status": "fail",
+          "viewports": []
+        },
+        "readability": {
+          "status": "fail",
+          "minimumProjectedNodeTextPx": 6,
+          "viewports": []
+        },
+        "viewerChrome": {
+          "status": "fail",
+          "viewports": []
+        },
+        "captures": {
+          "status": "not-requested",
+          "screenshots": [],
+          "contactSheet": null
+        },
+        "sidecars": {
+          "receipt": "anygrok-payout.browser-check.json",
+          "files": []
+        },
+        "error": "Chrome DevTools read pipe failed: stream ended\nChrome process: still running.\nWindows browser startup may have relaunched before connecting to the DevTools pipe. Retry from a non-elevated PowerShell opened normally, outside an elevated or compatibility-mode parent. Archify does not disable browser de-elevation or the sandbox to preserve pipe handles.\nChrome transport: Node v24.21.0, libuv 1.52.1, win32; pid=142064, exitCode=null, signalCode=null.\nChrome read pipe: readable=false, ended=true, destroyed=false, receivedBytes=0, messages=0, bufferedBytes=0.\nChrome write pipe: writable=true, ended=false, destroyed=false, completedWrites=1, writtenBytes=50, bufferedBytes=0."
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/browser-check-runtime",
+      "severity": "error",
+      "message": "browser-check could not complete its Chrome inspection.",
+      "subject": {
+        "artifact": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.html"
+      },
+      "evidence": {
+        "reason": "Chrome DevTools read pipe failed: stream ended\nChrome process: still running.\nWindows browser startup may have relaunched before connecting to the DevTools pipe. Retry from a non-elevated PowerShell opened normally, outside an elevated or compatibility-mode parent. Archify does not disable browser de-elevation or the sandbox to preserve pipe handles.\nChrome transport: Node v24.21.0, libuv 1.52.1, win32; pid=142064, exitCode=null, signalCode=null.\nChrome read pipe: readable=false, ended=true, destroyed=false, receivedBytes=0, messages=0, bufferedBytes=0.\nChrome write pipe: writable=true, ended=false, destroyed=false, completedWrites=1, writtenBytes=50, bufferedBytes=0."
+      },
+      "supportedFixes": [
+        "resolve the reported Chrome inspection error, then rerun browser-check"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.finalize.json",
+    "summaryReceipt": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.finalize-summary.json",
+    "browserCheckReceipt": "D:\\dev\\copypaste\\anygrok\\docs\\diagrams\\archify\\payout-20261202-042029\\anygrok-payout.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "browser-check",
+  "finishedAt": "2026-12-01T20:34:47.506Z",
+  "durationMs": 13205,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.2",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.2",
+    "severity": "normal",
+    "summary": "Includes archify-pr in default installs, adds offline in-page update notices with Agent prompts, speeds slow update checks, and polishes PR diagrams.",
+    "checkedAt": "2026-11-30T19:42:21.135Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.2. A previous check at 2026-11-30T19:42:21.135Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.2. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:932d915f83fdbf44796cc6b20b085455a763491306e1b8dee92047e11dddc0ea"
+  }
+}

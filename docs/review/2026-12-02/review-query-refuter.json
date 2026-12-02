@@ -1,0 +1,269 @@
+{
+  "reviewer": "review-query-refuter",
+  "date": "2026-12-02",
+  "project": "D:/dev/copypaste/anygrok",
+  "scope": [
+    "getUsageSummary window/state/model and null/currency aggregation",
+    "usage/audit/settlement export filter and encoding"
+  ],
+  "method": "Static read-only source/spec refutation; no target execution",
+  "execution": {
+    "target_code": false,
+    "tests": false,
+    "build": false,
+    "services": false,
+    "browser": false,
+    "network": false,
+    "secrets": false,
+    "virtualization": false
+  },
+  "verdict_counts": {
+    "source-confirmed": 2,
+    "falsepositive": 0,
+    "needsruntime": 0
+  },
+  "runtime_limit": "Source-confirmed describes the checked implementation, not a successful live reproduction. Native deployment configuration, a real ready mapping, real returned observations, and real HTTP/download bytes were not inspected or exercised.",
+  "findings": [
+    {
+      "id": "QUERY-1",
+      "verdict": "source-confirmed",
+      "title": "Summary ignores supported window and flattens unknown costs into demo-currency total",
+      "qualification": "Confirmed window omission, fixed partial bucket, null-to-zero and demo currency IDs. Narrow the state/model wording: current public summary query declares only window_start/window_end; state/model are specification-level missing grouping/filter capability, not accepted summary query fields silently ignored.",
+      "source": [
+        {
+          "path": "packages/domain/src/supply.ts",
+          "lines": "97-100",
+          "quote": "const rows = Object.values(s.usage).filter(r => r.consumer_id === con.consumer_id);",
+          "detail": "Does not read input.query, occurred_at, state, model_id or measurement status; emits one measurement_status: 'partial' bucket. source_cost uses r.source_cost ? amount : '0' then demoMoney, except zero rows => null. proven_posted_amount remains null."
+        },
+        {
+          "path": "packages/domain/src/money.ts",
+          "lines": "5,22-24",
+          "quote": "export function demoMoney(amount: string): Money { return { amount: decimal(amount, 12, true), currency_config_id: DEMO_IDS.currency, monetary_scale_version_id: DEMO_IDS.scale }; }",
+          "detail": "Sums decimal amounts without preserving input currency/scale IDs."
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "lines": "119-141",
+          "quote": "const supported = ['getBalance', 'listKeys', 'getKey', 'listUsage', 'createKey', 'updateKey', 'revokeKey', 'deliverKeySecret'];",
+          "detail": "Unsupported operations return undefined before bridge checks; getUsageSummary is absent. listUsage calls #usage."
+        },
+        {
+          "path": "apps/api/src/native-control.ts",
+          "lines": "64-78,189-209",
+          "quote": "source_cost: this.#money(v.actualCost)",
+          "detail": "Native list requires active app user/session, own non-simulation ready consumer, native instance/epoch/numeric ID, no barrier; policy reads/verified/evidenceRef checked at 128-129. Native page user IDs validated and date filtered, persisted next.usage with own consumer_id/user_id and simulation:false. #money returns null absent verified currency policy."
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "lines": "105-116",
+          "quote": "const nativeResult = config.mode === 'native' && nativeControl && actor ? await nativeControl.execute(definition.operationId, actor, { params, query: parsed.query, body: parsed.body, headers: h }) : undefined;",
+          "detail": "If native bridge returns undefined, executes PlatformEngine against same store with demo:false. No summary custom handler at 77; response sent directly."
+        },
+        {
+          "path": "packages/domain/src/engine.ts",
+          "lines": "16-46,76-87",
+          "quote": "const result = personal(c, operationId) ?? commerce(c, operationId) ?? supply(c, operationId) ?? operations(c, operationId);",
+          "detail": "Own consumer role/scope enforced but summary has no demo guard."
+        },
+        {
+          "path": "packages/domain/src/context.ts",
+          "lines": "13,74",
+          "quote": "consumer(): DomainRecord { const user = this.user; assert(user.consumerId && (!this.actor?.consumerId || this.actor.consumerId === user.consumerId), 'CONSUMER_NOT_READY', 503); return required(this.state.consumers[user.consumerId]); }",
+          "detail": "Summary follows own consumer_id. coverage defaults both bounds to now, not requested window; reports incomplete/none rather than financial completeness."
+        }
+      ],
+      "spec": [
+        {
+          "path": "docs/requirements/01-functional-requirements.md",
+          "lines": "134-147",
+          "quote": "不把未知金额/用量写成0。 / 按明确时间范围/时区查看本人模型、Key、成功/失败与已确认金额聚合；展示未知/待核实数量、摄取水位和数据更新时间；",
+          "status": "contradicted"
+        },
+        {
+          "path": "docs/requirements/06-quality-and-acceptance.md",
+          "lines": "84,118",
+          "quote": "null 与零分开 / 统计、明细、导出同筛选/时区/水位可解释",
+          "status": "contradicted"
+        },
+        {
+          "path": "docs/technical/contracts/platform-openapi.json",
+          "lines": "2483-2510,11338-11398",
+          "quote": "\"parameters\": [ { \"$ref\": \"#/components/parameters/WindowStart\" }, { \"$ref\": \"#/components/parameters/WindowEnd\" } ]",
+          "status": "window accepted; state/model parameters absent, response permits nullable source_cost and multiple measurement buckets"
+        }
+      ],
+      "call_paths": [
+        "GET /api/v1/consumer/usage [native] -> NativeControlFacade.execute(listUsage) -> #usage -> native page user/date checks -> store.transaction(next.usage[id]=row)",
+        "GET /api/v1/consumer/usage-summary -> NativeControlFacade.execute returns undefined -> app PlatformEngine.execute -> supply(getUsageSummary) -> own consumer rows -> demoMoney"
+      ],
+      "static_examples_not_executed": [
+        "If this consumer has one stored native observation and #money returned null, count becomes 1 and source_cost becomes explicit amount 0 under DEMO_IDS, despite unknown source cost. With zero rows cost is null.",
+        "If an approved native currency policy differs from DEMO_IDS, known native amount is relabelled with demo currency/scale; this is conditional on a real approved mapping, not proof one is deployed.",
+        "Demo sample with one model/status/window can mask omission; native summary uses accumulated locally observed pages/windows, not a fresh complete native summary."
+      ],
+      "counterevidence": [
+        "Native listUsage itself applies half-open date filtering and native user validation (native-control.ts192), but summary does not call it; persisted observations bypass this query-specific filtering.",
+        "Fixed partial, incomplete coverage, no debit receipt and proven_posted_amount:null mean no claim of actual debit/posting or funds loss is established.",
+        "Native ready mapping/policy and nonempty successful page are prerequisites; no actual production mapping or real observations were accessed.",
+        "State/model ignored as public summary query fields is overstated: only windows are declared."
+      ]
+    },
+    {
+      "id": "QUERY-2",
+      "verdict": "source-confirmed",
+      "title": "Demo export ignores stored scope and format; JSON array is served as CSV",
+      "source": [
+        {
+          "path": "packages/domain/src/ops.ts",
+          "lines": "232-244",
+          "quote": "format: b.format ?? 'csv', filter: { window_start: b.window_start!, window_end: b.window_end!, settlement_id: c.input.params.id ?? null }",
+          "detail": "Stores window/settlement scope and format, but drops model_ids/state_filter. Projection forced by route; settlement export checks supplier membership at 236-238."
+        },
+        {
+          "path": "packages/domain/src/worker.ts",
+          "lines": "8-18,285-293",
+          "quote": "const encoded = JSON.stringify(content);",
+          "detail": "Simulation guard requires state.demo && deps.demo && op.simulation. Selection only own user_id for usage and settlementLines; audit uses operator role then all authorized audit rows. No row.filter or row.format read; no settlement_id/window/model/state application. c.project is field whitelist, not row filtering/CSV renderer."
+        },
+        {
+          "path": "packages/domain/src/personal.ts",
+          "lines": "86-95",
+          "quote": "return { status: 200, body: row.content ?? '', headers: { 'Content-Type': 'text/csv; charset=utf-8', 'Cache-Control': 'no-store' } };",
+          "detail": "Own export + same audience + ready/unexpired checked; body returned without encoding transformation."
+        },
+        {
+          "path": "apps/api/src/app.ts",
+          "lines": "77-80,105-126",
+          "quote": "return reply.code(result.status).send(result.body);",
+          "detail": "No export custom route/renderer; propagates domain headers/body. Automatic tick returns outside demo mode."
+        },
+        {
+          "path": "apps/console/src/api.ts",
+          "lines": "43-55",
+          "quote": "const raw: unknown = response.status === 204 ? {} : await response.json().catch(() => null);",
+          "detail": "Generic client parses JSON only; it does not convert output to CSV/JSONL. Renderer/download-specific searches below found none."
+        },
+        {
+          "path": "packages/domain/src/context.ts",
+          "lines": "24-29",
+          "quote": "const projected = fields(row, publicFields[schema] ?? []);",
+          "detail": "Ownership checks and whitelist projection do not enforce time/settlement filtering and do not render a file."
+        }
+      ],
+      "spec": [
+        {
+          "path": "docs/requirements/01-functional-requirements.md",
+          "lines": "144-147",
+          "quote": "导出范围/条数/时间及不完整标记与文件一致",
+          "status": "contradicted on completed demo export"
+        },
+        {
+          "path": "docs/requirements/03-financial-rules.md",
+          "lines": "327-342",
+          "quote": "AC-SET-006-A | 供给者申请自己的周结导出 | 下载完成 | 总额与分录/调整一致，仅含允许匿名字段，无买方正文或身份",
+          "status": "contradicted when same supplier owns lines in multiple statements"
+        },
+        {
+          "path": "docs/technical/06-api-and-adapter-contracts.md",
+          "lines": "75,256",
+          "quote": "导出冻结同筛选、列、时区与水位 / 导出下载的200 content为text/csv或application/x-ndjson",
+          "status": "contradicted"
+        },
+        {
+          "path": "docs/technical/contracts/platform-openapi.json",
+          "lines": "11400-11456",
+          "quote": "\"format\": { \"type\": \"string\", \"enum\": [ \"csv\", \"jsonl\" ] }",
+          "detail": "Also declares window_start/window_end, model_ids, state_filter and route-forced projection; half-open interval description."
+        }
+      ],
+      "call_paths": [
+        "POST /consumer/usage-exports OR /settlements/{id}/exports OR /ops/audit/exports -> app PlatformEngine -> ops creates row+operation -> demo tick/advanceOperation -> worker export JSON.stringify -> getExport -> downloadExport -> app sends unchanged body/header"
+      ],
+      "static_examples_not_executed": [
+        "Same supplier owns settlement A for week [2026-11-16,2026-11-23) with line a, and settlement B for [2026-11-23,2026-11-30) with line b. Export A with A window passes membership check but worker selects both a,b by user_id; advertised single-week coverage disagrees with multi-week content. Requires both lines in state; not asserted for every seeded demo.",
+        "Usage export for one window includes same-user rows outside window and selected model/state; audit export includes allowed audit rows outside requested time.",
+        "For format csv and jsonl alike, nonempty content is a JSON array ([{...},{...}]) with no CSV column renderer or JSONL per-record lines; download labels text/csv. Empty [] also not a requested-format renderer."
+      ],
+      "counterevidence": [
+        "Not cross-tenant: worker user_id filter for consumer/supplier remains, and download checks c.owned plus audience; settlement creation verifies supplier membership. Audit is operator-authorized data, not proof of consumer tenant bypass.",
+        "worker export generation is explicitly demo-only. Native create can fall through and queue, but this worker cannot demonstrate native completed JSON-CSV delivery. Native export completion/any external future renderer is needsruntime/unverified, not established.",
+        "No matching client download/renderer transform found in searched console source; no app-level export custom handler or response transformer found in fully read app.ts.",
+        "JSON presented as CSV is contract/format failure; it does not by itself prove CSV formula execution or financial posting."
+      ]
+    }
+  ],
+  "searched": [
+    {
+      "scope": "apps/api/src/app.ts (full 1-137)",
+      "patterns": [
+        "nativeControl",
+        "customHandlers",
+        "reply headers/send",
+        "tick"
+      ],
+      "result": "Native fallthrough and unchanged export send; tick demo-only."
+    },
+    {
+      "scope": "apps/api/src/native-control.ts",
+      "patterns": [
+        "supported",
+        "listUsage",
+        "source_cost",
+        "money"
+      ],
+      "read_ranges": [
+        "64-78",
+        "119-145",
+        "174-216"
+      ],
+      "result": "Native list stores real observation shape; summary not supported by facade."
+    },
+    {
+      "scope": "packages/domain/src",
+      "patterns": [
+        "getUsageSummary",
+        "createUsageExport",
+        "exportSettlement",
+        "exportAudit",
+        "downloadExport",
+        "row[.]filter",
+        "row[.]format",
+        "text/csv"
+      ],
+      "result": "Only scoped domain export worker/download path; no row filter/format renderer discovered."
+    },
+    {
+      "scope": "apps/console/src (*.{ts,tsx})",
+      "patterns": [
+        "jsonl",
+        "text/csv",
+        "createObjectURL",
+        "[.]blob",
+        "download",
+        "usage-exports",
+        "/exports/"
+      ],
+      "result": "No matches in bounded console source search; api.ts43-55 read to confirm JSON-only handling."
+    },
+    {
+      "scope": "docs/requirements + docs/technical",
+      "patterns": [
+        "FR-CONS-007",
+        "AC-SET-006-A",
+        "unknown/null vs zero",
+        "UsageSummary",
+        "ExportRequest",
+        "window_start",
+        "csv"
+      ],
+      "result": "Quoted source contracts/spec read directly. Existing review reports encountered only as candidates, not treated as proof."
+    }
+  ],
+  "not_checked": [
+    "No target imports/execution, tests, build, runtime services, browser, network, vault/secret access or virtualization.",
+    "No new finding hunt; outside two requested query/export roots not reviewed.",
+    "No deployment-state inspection or proof real native mapping has been provisioned.",
+    "Static hypothetical samples are not empirical test results."
+  ]
+}

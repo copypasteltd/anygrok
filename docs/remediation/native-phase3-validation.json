@@ -1,0 +1,62 @@
+{
+  "scope": "native-independent-source-evidence-phase3",
+  "date": "2026-12-02",
+  "tests": {
+    "files": 13,
+    "total": 148,
+    "passed": 148,
+    "failed": 0,
+    "exitCode": 0,
+    "maxWorkers": 1,
+    "minWorkers": 1,
+    "report": "docs/remediation/native-phase3-tests.json"
+  },
+  "newTests": {
+    "independentPersistence": 8,
+    "sourceAttestor": 5
+  },
+  "typechecks": {
+    "nativeKey": 0,
+    "nativeSupply": 0,
+    "emit": false
+  },
+  "productionGates": {
+    "missingPersistenceBeforeDispatch": "reject",
+    "attestorReadinessUnavailableBeforeDispatch": "reject",
+    "unsupportedOriginalCaptureBeforeStageClaim": "reject",
+    "mismatchedSignatureNamespaceAck": "reject"
+  },
+  "sourceAuthority": {
+    "runtimeHoldsPrivateKey": false,
+    "isolatedAttestorExecutable": true,
+    "fixedLoopback": true,
+    "actualIndependentNativeRead": true,
+    "registryPersistsOriginalSignedBytes": true,
+    "aggregateUsesPersistedId": true
+  },
+  "realNative": false,
+  "realPayments": false,
+  "realCredentials": false,
+  "realPostgres": false,
+  "realMigrations": false,
+  "install": false,
+  "docker": false,
+  "wsl": false,
+  "sourceIntegrationOpen": [
+    "normalized authoritative replay handler for native_user_provision",
+    "normalized authoritative replay handler for supply stage claim and typed apply",
+    "independent original transport capture implementation for unqueryable auth-url exchange create"
+  ],
+  "nativeNormalizedAggregateCommit": "PHASE3_HELD_SUPERSEDED_BY_PHASE4_TYPED_REPLAY_CALLER_SOURCE",
+  "unresolvedExternal": [
+    "authorized PG17 and source-verifier login privilege deployment",
+    "TLS/mTLS ingress and network ACL validation",
+    "native disabled-user delegation availability",
+    "source issuer trustkey rotation and actual native contract execution"
+  ],
+  "notes": [
+    "148 includes prior-phase tests; this phase adds13 tests.",
+    "Independent registry commit is outside aggregate transaction; no cross-system atomicity claim.",
+    "No original capture authority is synthesized from caller-provided desired facts."
+  ]
+}

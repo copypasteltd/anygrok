@@ -1,0 +1,13 @@
+
+ RUN  v3.2.7 D:/dev/copypaste/anygrok
+
+ ✓ tests/integration/api.test.ts (16 tests) 18696ms
+   ✓ contract driven API security > returns public health and explicit simulation context  18135ms
+ ✓ tests/integration/webauthn.test.ts (5 tests) 12ms
+ ✓ apps/api/src/config.test.ts (13 tests) 7ms
+
+ Test Files  3 passed (3)
+      Tests  34 passed (34)
+   Start at  14:12:41
+   Duration  247.41s (transform 2.74s, setup 0ms, collect 218.59s, tests 18.72s, environment 0ms, prepare 7.58s)
+

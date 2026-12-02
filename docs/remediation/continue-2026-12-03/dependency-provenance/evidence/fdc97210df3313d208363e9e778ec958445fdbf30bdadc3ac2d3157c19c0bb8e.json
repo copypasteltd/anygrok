@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:06.167Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Flinux-arm/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:07 GMT",
+  "responseSha256": "8c261e89fd798cd79a52d0f5e3035837b9123dc4afde322ebc3fff82b9b9eb77",
+  "responseBytes": 1766,
+  "lockIdentity": {
+    "id": "@esbuild/linux-arm@0.28.2",
+    "name": "@esbuild/linux-arm",
+    "version": "0.28.2",
+    "integrity": "sha512-XlDnu2q5yoqems+xay6wSAcg9DDD7K9RLKZEBOMZm3ckNpJBvOX20tSfby8KfrrhINDyv9V2YVZKY/SpoGJI8w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/linux-arm",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-XlDnu2q5yoqems+xay6wSAcg9DDD7K9RLKZEBOMZm3ckNpJBvOX20tSfby8KfrrhINDyv9V2YVZKY/SpoGJI8w==",
+      "tarball": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

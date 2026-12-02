@@ -1,0 +1,45 @@
+{
+  "format": "anygrok.http-diagnostic.v1",
+  "jobId": "bash-758e3eca55c146dd",
+  "command": "ANYGROK_KEY_HTTP_TRACE=1 node node_modules/vitest/vitest.mjs run apps/api/src/native-key-coordinator.test.ts -t \"actual native HTTP route\" --maxWorkers=1 --minWorkers=1 --testTimeout=60000 --hookTimeout=60000 --reporter=verbose",
+  "exitCode": 0,
+  "passed": 1,
+  "filtered": 17,
+  "durationMs": 326,
+  "stages": [
+    {
+      "stage": "setup-start",
+      "elapsedMs": 0
+    },
+    {
+      "stage": "build-start",
+      "elapsedMs": 54
+    },
+    {
+      "stage": "build-complete",
+      "elapsedMs": 174
+    },
+    {
+      "stage": "missing-csrf-complete",
+      "elapsedMs": 195
+    },
+    {
+      "stage": "wrong-origin-complete",
+      "elapsedMs": 197
+    },
+    {
+      "stage": "valid-request-complete",
+      "elapsedMs": 319
+    },
+    {
+      "stage": "close-start",
+      "elapsedMs": 319
+    },
+    {
+      "stage": "close-complete",
+      "elapsedMs": 321
+    }
+  ],
+  "sourceChange": "Optional test diagnostic timings only; no business guard, response or assertion relaxed.",
+  "limits": "Isolated synthetic HTTP composition; earlier20s/60s timeouts remain failures, not relabeled as passes. No persistent deadlock reproduced."
+}

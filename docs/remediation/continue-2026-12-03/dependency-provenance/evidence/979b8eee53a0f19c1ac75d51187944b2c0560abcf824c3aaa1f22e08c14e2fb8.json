@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:08.801Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Fhelmet/13.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:09 GMT",
+  "responseSha256": "7e8233455221907616d15b688bfec8c877f692d2493e092e68af729a26dd1dad",
+  "responseBytes": 2830,
+  "lockIdentity": {
+    "id": "@fastify/helmet@13.2.0",
+    "name": "@fastify/helmet",
+    "version": "13.2.0",
+    "integrity": "sha512-2u41U5hR9o1u3HUHLT3Njp7vWuWw+XXw8qCBwVY17pRQAN179YYKiU9f7/qEn1ITabgNTkq/Yk6gmrYPSraagA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/helmet",
+    "version": "13.2.0",
+    "dist": {
+      "integrity": "sha512-2u41U5hR9o1u3HUHLT3Njp7vWuWw+XXw8qCBwVY17pRQAN179YYKiU9f7/qEn1ITabgNTkq/Yk6gmrYPSraagA==",
+      "tarball": "https://registry.npmjs.org/@fastify/helmet/-/helmet-13.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/fastify-helmet.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

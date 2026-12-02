@@ -1,0 +1,100 @@
+{
+  "title": "05 充值到账时序",
+  "participants": [
+    {
+      "id": "customer",
+      "label": "客户\nUser"
+    },
+    {
+      "id": "bff",
+      "label": "AnyGrok\n业务后端"
+    },
+    {
+      "id": "psp",
+      "label": "支付渠道\nExternal"
+    },
+    {
+      "id": "ledger",
+      "label": "账本 / Outbox\nAnyGrok"
+    },
+    {
+      "id": "core",
+      "label": "Sub2API\n执行余额"
+    }
+  ],
+  "messages": [
+    {
+      "from": "customer",
+      "to": "bff",
+      "label": "01 创建订单（金额 / 币种未定）",
+      "activate": false
+    },
+    {
+      "from": "bff",
+      "to": "psp",
+      "label": "02 建立托管支付订单",
+      "activate": false
+    },
+    {
+      "from": "psp",
+      "to": "customer",
+      "label": "03 托管支付页；用户付款",
+      "return": true
+    },
+    {
+      "from": "psp",
+      "to": "bff",
+      "label": "04 服务端支付通知（可重复）",
+      "async": true,
+      "activate": false
+    },
+    {
+      "from": "bff",
+      "to": "psp",
+      "label": "05 验签 + 必要查询 / 订单金额币种归属",
+      "activate": false
+    },
+    {
+      "from": "psp",
+      "to": "bff",
+      "label": "06 已核实支付状态",
+      "return": true
+    },
+    {
+      "from": "bff",
+      "to": "ledger",
+      "label": "07 事务：支付去重 + 预付负债 + outbox",
+      "activate": false
+    },
+    {
+      "from": "ledger",
+      "to": "bff",
+      "label": "08 待执行加额度指令；固定业务键",
+      "return": true
+    },
+    {
+      "from": "bff",
+      "to": "core",
+      "label": "09 add 额度 / Idempotency-Key 固定",
+      "activate": false
+    },
+    {
+      "from": "core",
+      "to": "bff",
+      "label": "10 确认回执 / 原操作结果",
+      "return": true
+    },
+    {
+      "from": "bff",
+      "to": "ledger",
+      "label": "11 记录额度到账回执 + 对账关联",
+      "activate": false
+    },
+    {
+      "from": "bff",
+      "to": "customer",
+      "label": "12 已确认可用；未确认则显示到账中",
+      "return": true
+    }
+  ]
+}

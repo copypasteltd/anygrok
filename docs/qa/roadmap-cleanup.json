@@ -1,0 +1,19 @@
+{
+  "cleanup": {
+    "launcher_pid": 143384,
+    "actual_browser_pid": 143264,
+    "target_closed": true,
+    "launcher_exited": true,
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "cdp_endpoint_closed": true,
+    "profile_removed": true,
+    "user_browser_touched": false,
+    "no_sandbox_flag": false,
+    "log_tail": ""
+  },
+  "server_closed": true,
+  "error": null
+}

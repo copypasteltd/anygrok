@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:30.968Z",
+  "sourceUrl": "https://registry.npmjs.org/find-up/5.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:31 GMT",
+  "responseSha256": "564f0a8433ae2bdce4baf91317876886f644d0c166f2673ba56320819d98922f",
+  "responseBytes": 2687,
+  "lockIdentity": {
+    "id": "find-up@5.0.0",
+    "name": "find-up",
+    "version": "5.0.0",
+    "integrity": "sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "find-up",
+    "version": "5.0.0",
+    "dist": {
+      "integrity": "sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==",
+      "tarball": "https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/find-up.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

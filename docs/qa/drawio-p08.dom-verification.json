@@ -1,0 +1,455 @@
+{
+  "page": "p08",
+  "status": "verified-renderer-paths",
+  "expected_edges": 9,
+  "matched_edges": 9,
+  "matches": [
+    {
+      "edge": "p08_e1",
+      "source": "p08_usage",
+      "target": "p08_watermark",
+      "path": "M 380 305 L 455 305 Q 465 305 465 312.5 L 465 316.25 Q 465 320 475 320 L 540.61 320",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e2",
+      "source": "p08_watermark",
+      "target": "p08_close",
+      "path": "M 850 320 L 935 320 Q 945 320 945 317.5 L 945 316.25 Q 945 315 955 315 L 1030.61 315",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e3",
+      "source": "p08_close",
+      "target": "p08_risk",
+      "path": "M 1340 315 L 1480.61 315",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e4",
+      "source": "p08_risk",
+      "target": "p08_reserve",
+      "path": "M 1640 380 L 1640 590.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e5",
+      "source": "p08_risk",
+      "target": "p08_available",
+      "path": "M 1540 336.67 L 1540 341.83 Q 1540 347 1530 347 L 1420 347 Q 1410 347 1410 357 L 1410 460 Q 1410 470 1400 470 L 1200 470 Q 1190 470 1190 480 L 1190 590.61",
+      "endpoint_distance_sum": 60.549
+    },
+    {
+      "edge": "p08_e6",
+      "source": "p08_reserve",
+      "target": "p08_available",
+      "path": "M 1490 660 L 1349.39 660",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e7",
+      "source": "p08_available",
+      "target": "p08_statement",
+      "path": "M 1040 660 L 859.39 660",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e8",
+      "source": "p08_statement",
+      "target": "p08_adjust",
+      "path": "M 550 660 L 485 660 Q 475 660 475 665 L 475 667.5 Q 475 670 465 670 L 409.39 670",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p08_e9",
+      "source": "p08_adjust",
+      "target": "p08_watermark",
+      "path": "M 240 600 L 240 480 Q 240 470 250 470 L 615 470 Q 625 470 625 460 L 625 399.39",
+      "endpoint_distance_sum": 9.39
+    }
+  ],
+  "unmatched": [],
+  "axis_aligned_through_unrelated_vertex": [],
+  "svg_text_anchors": [
+    {
+      "text": "已核验待结算条目",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(230,282.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "去重 / 归属 / 规则快照",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(230,282.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "周期水位 + 对账截止",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(700,285.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "Asia/Taipei 周一 00:00",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(700,285.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "左闭右开 / 日程待定",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(700,285.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "周结确认",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1190,280.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "冻结证据 / 结算单唯一",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1190,280.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "不是资金风险立即结束",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(1190,280.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "风控 / 准备金规则",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1640,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "比例、释放条件未定",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1640,292.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "风险保留余额",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1640,625.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "拒付风险可能跨周",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1640,625.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "不可提现",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(1640,625.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "已释放可提现余额",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1190,625.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "仅收益，非充值本金",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1190,625.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "见第 09 页",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(1190,625.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "发布结算单 / 申诉入口",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(700,637.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "按资源、周期追溯",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(700,637.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "迟到计量 / 退款 / 拒付",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(240,635.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "新调整单关联原交易/原周期",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(240,635.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "不静默修改已关账结算单",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(240,635.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    }
+  ],
+  "foreignObject_anchors": [],
+  "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+}

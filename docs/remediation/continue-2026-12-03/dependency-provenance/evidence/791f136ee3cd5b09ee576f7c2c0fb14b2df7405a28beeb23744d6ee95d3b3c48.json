@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:20.393Z",
+  "sourceUrl": "https://registry.npmjs.org/%40tanstack%2Fquery-core/5.108.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:21 GMT",
+  "responseSha256": "c3b090fae1725feeb46f5cedc15dfd3d6caf48c283979f3d0839a2357792dbb7",
+  "responseBytes": 3708,
+  "lockIdentity": {
+    "id": "@tanstack/query-core@5.108.4",
+    "name": "@tanstack/query-core",
+    "version": "5.108.4",
+    "integrity": "sha512-2Ks5dlLWz4eXJrthOyG0qW3SLt3xx0RrQmAmN0rnmogiaaOYuWiAe6HAm9KE2b2v8nig+vraNz8fsfZ6fF6zFg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@tanstack/query-core",
+    "version": "5.108.4",
+    "dist": {
+      "integrity": "sha512-2Ks5dlLWz4eXJrthOyG0qW3SLt3xx0RrQmAmN0rnmogiaaOYuWiAe6HAm9KE2b2v8nig+vraNz8fsfZ6fF6zFg==",
+      "tarball": "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.108.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/TanStack/query.git",
+      "directory": "packages/query-core"
+    },
+    "deprecated": null
+  }
+}

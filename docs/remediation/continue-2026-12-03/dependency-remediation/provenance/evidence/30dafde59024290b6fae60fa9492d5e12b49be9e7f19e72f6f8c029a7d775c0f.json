@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:25.952Z",
+  "sourceUrl": "https://registry.npmjs.org/decimal.js/10.6.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:26 GMT",
+  "responseSha256": "5de673f3216f53d40847249fc654579334de1883ea2d3840238249b78722729c",
+  "responseBytes": 1901,
+  "lockIdentity": {
+    "id": "decimal.js@10.6.0",
+    "name": "decimal.js",
+    "version": "10.6.0",
+    "integrity": "sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "decimal.js",
+    "version": "10.6.0",
+    "dist": {
+      "integrity": "sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg==",
+      "tarball": "https://registry.npmjs.org/decimal.js/-/decimal.js-10.6.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/MikeMcl/decimal.js.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scope": "storage-phase2",
+  "sourceFreeze": "2026-12-02",
+  "localOnly": true,
+  "postgresConnected": false,
+  "migrationsExecuted": false,
+  "realResourcesUsed": false,
+  "paymentsUsed": false,
+  "credentialsRead": false,
+  "installRun": false,
+  "tests": [
+    {
+      "command": "DBpackage Vitest --maxWorkers=1 --minWorkers=1",
+      "result": "76 passed, 2 PostgreSQL skipped",
+      "jobId": "bash-114e41a9eb294ee5",
+      "report": "docs/remediation/storage-phase2-final-tests.json"
+    },
+    {
+      "command": "Final normalized source/mapper/CLI +66SQL branch checks",
+      "result": "17 passed",
+      "jobId": "bash-31500d83c02d449b",
+      "report": "docs/remediation/storage-receipt-replay-final-tests.json"
+    },
+    {
+      "command": "storage noEmit TypeScript",
+      "result": "exit0",
+      "jobId": "bash-b36d6ce5b1d842b0"
+    }
+  ],
+  "coverage": {
+    "typedCoreTables": 66,
+    "storeCalledTypedOrDerivedPaths": 66,
+    "sourceFullyE2ETestedCoreTables": "not all; actual fixture coverage listed per table",
+    "separateSupplementalTables": 4,
+    "databaseIntegration": "not-run-no-authorized-URL",
+    "fullyClosedGapIds": []
+  },
+  "diagnosticPersistenceCheck": {
+    "scope": "W42 three_way_scan_proposal only",
+    "report": "docs/remediation/storage-reconciliation-diagnostic-final-tests.json",
+    "result": "11 passed (5 diagnostic and 6 existing mapper/context tests)",
+    "typecheck": "exit0 bash-fd5cd852e1b64df3",
+    "databaseIntegration": "not-run",
+    "authority": "report only, no cash/debit proof; bound safety holds only"
+  },
+  "importantLimitations": [
+    "Postgres SQL migration/role/lock/concurrency/typed per-column trigger execution has not been exercised against a real PG17 instance; Prisma generation does not validate SQL functions",
+    "Compatibility aggregate remains for reads/CAS; normalized entity read repositories do not yet replace every state collection",
+    "Mappers reject missing precise original fields; source-specific independent validator and authoritative proposal replay are required, not a signed arbitrary table JSON allowance",
+    "Signed receipt API needs persisted deterministic evidence ID and typed proposal context matching server replay; root composition is separately integrated",
+    "Late positive allocation delta now supports nullable original FK with mandatory true mirror/lot/proposal and source-validated FIFO reference; PostgreSQL constraint execution not yet externally tested",
+    "New rounding/cash-return/late-allocation/consumed-refund/chargeback have explicit domain replay handlers and typed column persistence; their full cross-service and PG end-to-end lifecycle remains untested",
+    "Readiness endpoint proves only registry SELECT+scoped issuer profile, never payment/debit truth",
+    "Source attestor/verifier runtime deployment/TLS/principal/key authorization remains external"
+  ],
+  "initialFailures": [
+    {
+      "jobId": "bash-09a3240614464d54",
+      "cause": "Strict TypeScript detected mapper nullable and optional source field mismatches",
+      "resolution": "Corrected typed null handling; final noEmit passed"
+    },
+    {
+      "jobId": "bash-dee0a117d4ca4549",
+      "cause": "Negative test discovered correctly signed arbitrary changes were not compared directly with authoritative derived changes",
+      "resolution": "Verifier now compares all derived changes/evidence/root/journal/supplemental rows; attack negative test passed"
+    },
+    {
+      "jobId": "bash-32a76a8d3bc141f9",
+      "cause": "Pure command replay fixture lacked real required idempotency/If-Match",
+      "resolution": "Supplied legitimate headers, retained guard, replay test passed"
+    }
+  ]
+}

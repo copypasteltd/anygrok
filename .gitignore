@@ -1,0 +1,24 @@
+node_modules/
+.tools/
+.pnpm-store/
+.env
+.env.*
+!.env.example
+!**/.env.example
+.runtime/
+dist/
+dist-ops/
+generated/
+__pycache__/
+docs/qa/roadmap-edge-profile-*/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+/releases/
+/undefined/
+# Local retained validation outputs excluded from publication
+*.log
+*.zip
+docs/delivery/browser/failure.png
+docs/delivery/browser/login-dom.html

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:18.176Z",
+  "sourceUrl": "https://registry.npmjs.org/%40types%2Fbabel__template/7.4.4",
+  "responseDate": "Wed, 02 Dec 2026 22:53:19 GMT",
+  "responseSha256": "f5844250df60d49ef044df204663952d9760d7d7197050dc89dfa96f2cdf1dfd",
+  "responseBytes": 1797,
+  "lockIdentity": {
+    "id": "@types/babel__template@7.4.4",
+    "name": "@types/babel__template",
+    "version": "7.4.4",
+    "integrity": "sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyowRwVMzhYhBCONbW8PUsg4lkFMrhgZhUe5z3L3MiLDuvyJ/CaPa2A8A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@types/babel__template",
+    "version": "7.4.4",
+    "dist": {
+      "integrity": "sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyowRwVMzhYhBCONbW8PUsg4lkFMrhgZhUe5z3L3MiLDuvyJ/CaPa2A8A==",
+      "tarball": "https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "directory": "types/babel__template"
+    },
+    "deprecated": null
+  }
+}

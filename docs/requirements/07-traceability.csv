@@ -1,0 +1,51 @@
+﻿id,title,priority,gate,pages,state,integration,planned_tests,status
+FR-ID-001,X 登录、回调与稳定身份关联,P0,G1,/login; /auth/x/callback,Identity / Session,"IR-001,IR-004,IR-005","TC-001,TC-002,TC-003",SPECIFIED_NOT_IMPLEMENTED
+FR-ID-002,平台开户与 Sub2API 消费主体同步,P0,G1,/app/onboarding,ConsumerAccount / GatewayMapping,"IR-001,IR-003,IR-009","TC-001,TC-004,TC-008,TC-016,TC-046",SPECIFIED_NOT_IMPLEMENTED
+FR-ID-003,会话查看、退出与失效,P0,G1,/app/settings/security,Session,"IR-001,IR-005,IR-011","TC-004,TC-037",SPECIFIED_NOT_IMPLEMENTED
+FR-ID-004,敏感操作二次验证与账户恢复,P0,G1,/app/settings/security; 恢复流程,StepUpEvidence,"IR-001,IR-005,IR-011","TC-004,TC-025,TC-037",SPECIFIED_NOT_IMPLEMENTED
+FR-ID-005,角色、资格与账户状态门禁,P0,G1,/app; 资格提示,角色 / 资格 / account status,"IR-001,IR-005,IR-011","TC-004,TC-035,TC-037",SPECIFIED_NOT_IMPLEMENTED
+FR-ID-006,本人资料、规则记录与通知偏好,P1,G1-P1,/app/settings/profile; notifications,User / ConsentVersion,"IR-001,IR-005","TC-038,TC-039",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-001,消费总览、模型能力与价格,P0,G1,/app/consume; /app/models,Catalog / BalanceObservation,"IR-003,IR-005,IR-007","TC-020,TC-035,TC-041",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-002,创建 API Key 与首次明文交付,P0,G1,/app/keys,ApiKeyRef / KeyOperation,"IR-001,IR-003,IR-005,IR-011","TC-004,TC-005,TC-040",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-003,Key 查询、停用、撤销与轮换,P0,G1,/app/keys/:keyId,ApiKeyRef,"IR-003,IR-005,IR-011","TC-005,TC-029,TC-040",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-004,Key 模型、有效期和预算/访问限制,P0,G1,/app/keys/:keyId,KeyPolicyVersion,"IR-003,IR-005,IR-010","TC-010,TC-034,TC-040",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-005,API 接入、调用生命周期与错误说明,P0,G1,/app/models; API数据面,LogicalRequest / RequestAttempt,"IR-003,IR-007,IR-010","TC-010,TC-011,TC-012,TC-013,TC-014,TC-031,TC-040",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-006,本人调用日志、详情与扣费凭证,P0,G1,/app/usage/:requestRef,UsageEvidence / DebitEvidence,"IR-001,IR-005,IR-007,IR-008","TC-004,TC-012,TC-014,TC-015,TC-041",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-007,用量聚合、筛选与受控导出,P1,G1-P1,/app/analytics,UsageProjection / ExportOperation,"IR-005,IR-007,IR-008","TC-004,TC-015,TC-032,TC-039,TC-041",SPECIFIED_NOT_IMPLEMENTED
+FR-CONS-008,充值入口、订单状态与财务服务入口,P0,G1,/app/billing/top-up; orders,PaymentOrder / CreditOperation,"IR-005,IR-006,IR-009,IR-010","TC-006,TC-007,TC-008,TC-009,TC-010,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-001,供给申请、资格与协议同意,P0,G2,/app/supply/apply,SupplierProfile / Application,"IR-001,IR-004,IR-005","TC-002,TC-003,TC-017,TC-035",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-002,生成独立 Grok 授权会话与链接,P0,G2,/app/supply/connect,SupplyAuthorizationSession,"IR-004,IR-005,IR-011","TC-002,TC-003,TC-017",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-003,授权结果校验、身份去重与绑定,P0,G2,/app/supply/connect,SupplyResource / GatewayMapping,"IR-001,IR-003,IR-004","TC-002,TC-004,TC-017,TC-019,TC-046",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-004,资源列表、生命周期与健康/容量快照,P0,G2,/app/supply/accounts/:resourceId,CapacityObservation / 多轴状态,"IR-003,IR-004,IR-005","TC-018,TC-020,TC-035",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-005,权益审核、明确激活与调度资格,P0,G2,/app/supply/accounts/:resourceId; /ops,verifying / approval / schedulable,"IR-003,IR-004,IR-011","TC-017,TC-020,TC-026,TC-035",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-006,分享范围、并发/用量限制与现金保护,P0,G2,/app/supply/accounts/:resourceId/sharing,SharePolicyVersion / included isolation,"IR-003,IR-004,IR-010","TC-020,TC-021,TC-040",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-007,暂停分享、恢复与操作进度,P0,G2,/app/supply/accounts/:resourceId,暂停操作 / 调度确认,"IR-003,IR-004,IR-005","TC-018,TC-033,TC-043",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-008,撤销、解绑、重新授权与历史归属,P0,G2,/app/supply/accounts/:resourceId,revoking / revoked / 凭证版本,"IR-001,IR-004,IR-011","TC-002,TC-018,TC-019,TC-028",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-009,本人资源用量、匿名请求记录与争议引用,P0,G2,/app/supply/usage,匿名UsageProjection,"IR-001,IR-005,IR-007,IR-008","TC-004,TC-011,TC-014,TC-019,TC-026",SPECIFIED_NOT_IMPLEMENTED
+FR-SUP-010,收益概览、周结记录与提现进度入口,P0,G2估算-G3真实,/app/earnings; settlements; payouts,EarningLine / Statement / WithdrawalOrder,"IR-005,IR-010","TC-022,TC-023,TC-024,TC-039,TC-044",SPECIFIED_NOT_IMPLEMENTED
+FR-OPS-001,运营入口、职责授权与最小数据访问,P0,G1,/ops,RBAC / ApprovalEvidence,"IR-001,IR-005,IR-011","TC-004,TC-025,TC-042,TC-043",SPECIFIED_NOT_IMPLEMENTED
+FR-OPS-002,资格审核、风险暂停及受控解除,P0,G2,/ops/supply; risk,RiskCase / 审核,"IR-003,IR-004,IR-005","TC-017,TC-020,TC-021,TC-035,TC-043",SPECIFIED_NOT_IMPLEMENTED
+FR-OPS-003,用户工单、计费争议与申诉升级,P0,G1,/app/support; /ops/tickets,SupportCase / DisputeRef,"IR-001,IR-005,IR-011","TC-004,TC-042",SPECIFIED_NOT_IMPLEMENTED
+FR-OPS-004,模型、价格、分润及业务规则版本管理,P0,G1-G3,/ops/configuration,PricingVersion / RuleVersion,"IR-005,IR-007,IR-012","TC-019,TC-030,TC-041,TC-043,TC-047",SPECIFIED_NOT_IMPLEMENTED
+FR-OPS-005,告警、故障态与紧急控制,P0,G1-G3,/ops/alerts; incidents,Incident / CapabilityFlag,"IR-002,IR-008,IR-011,IR-012","TC-027,TC-030,TC-033,TC-043",SPECIFIED_NOT_IMPLEMENTED
+FR-OPS-006,管理审计、查询与受控导出,P0,G1-G3,/ops/audit,AuditLog / AdjustmentRef,"IR-005,IR-008,IR-011","TC-004,TC-025,TC-036,TC-042,TC-043",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-001,支付订单与 quote 快照,P0,G1,/app/billing/top-up,FinancialQuote / PaymentOrder,"IR-005,IR-006,IR-010","TC-006,TC-007,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-002,支付服务端确认与重复通知,P0,G1,/app/billing/orders,PaymentAttempt / ProviderPaymentEvent,"IR-005,IR-006,IR-008","TC-006,TC-007,TC-009,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-003,充值入额度、outbox 与跨系统幂等,P0,G1,/app/billing/orders; onboarding,CreditOperation / Outbox,"IR-008,IR-009,IR-010","TC-008,TC-009,TC-010,TC-016,TC-046",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-004,实付、赠金与 bonus provenance,P0,G1,/app/billing; earnings,CreditLot / FundingAllocation,"IR-007,IR-010","TC-013,TC-021,TC-022,TC-023",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-005,计费镜像、logical request 与 attempt,P0,G1,/app/usage,LogicalRequest / Attempt / DebitEvidence,"IR-007,IR-008,IR-010","TC-010,TC-011,TC-012,TC-013,TC-014,TC-015,TC-046,TC-047",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-006,金额、费率、quote 精度与舍入,P0,G1,/app/billing; /app/payouts,Money / Rate / QuoteSnapshot,"IR-005,IR-007,IR-010","TC-014,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-007,三方对账、差异与补偿,P0,G1-G3,/ops/reconciliation,ReconciliationRun / Case,"IR-008,IR-009,IR-010","TC-008,TC-009,TC-015,TC-016,TC-027,TC-028,TC-046",SPECIFIED_NOT_IMPLEMENTED
+FR-BILL-008,退款、拒付与已消费资金追溯,P0,G1-G3,/app/billing/orders; /ops/refunds,RefundCase / ChargebackCase,"IR-006,IR-009,IR-010","TC-006,TC-010,TC-022,TC-024,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-SET-001,实际供给归因与历史所有权,P0,G2-G3,/app/supply/usage,OwnershipVersion / RequestAttempt,"IR-001,IR-007,IR-010","TC-011,TC-015,TC-017,TC-019,TC-046,TC-047",SPECIFIED_NOT_IMPLEMENTED
+FR-SET-002,净实付分润、缓存与专项补贴,P0,G2-G3,/app/earnings,EarningLine / FundingAllocation,"IR-007,IR-008,IR-010","TC-011,TC-012,TC-013,TC-014,TC-021,TC-022,TC-046",SPECIFIED_NOT_IMPLEMENTED
+FR-SET-003,周结周期、关账与重复执行,P0,G3,/app/settlements; /ops/settlements,SettlementBatch / Statement,"IR-007,IR-008,IR-010","TC-015,TC-016,TC-022,TC-032",SPECIFIED_NOT_IMPLEMENTED
+FR-SET-004,迟到记录、退款与结算调整,P0,G3,/app/settlements/:id,Adjustment / CreditLot追溯,"IR-007,IR-008,IR-010","TC-019,TC-022,TC-024,TC-044,TC-047",SPECIFIED_NOT_IMPLEMENTED
+FR-SET-005,风险保留、自买自卖与释放,P0,G3,/app/earnings; /ops/risk,RiskCase / pending-held-available,"IR-003,IR-007,IR-010","TC-020,TC-021,TC-022,TC-023,TC-025",SPECIFIED_NOT_IMPLEMENTED
+FR-SET-006,账单、结算报表与隐私,P1,G3,/app/settlements; 受控导出,Statement / 匿名凭证,"IR-001,IR-005,IR-007,IR-008","TC-004,TC-019,TC-022,TC-026,TC-032,TC-036,TC-041",SPECIFIED_NOT_IMPLEMENTED
+FR-PAY-001,提现资格、收款主体与 quote,P0,G3,/app/payout-accounts; payouts,FinancialQuote / BeneficiaryRef,"IR-005,IR-010,IR-011","TC-023,TC-025,TC-035,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-PAY-002,提现占款与并发控制,P0,G3,/app/payouts,available → reserved,"IR-005,IR-008,IR-010","TC-023,TC-024,TC-044",SPECIFIED_NOT_IMPLEMENTED
+FR-PAY-003,提现审核与受控提交,P0,G3,/ops/payouts; /app/payouts,review / ApprovalEvidence,"IR-005,IR-010,IR-011","TC-023,TC-025,TC-043,TC-044,TC-045",SPECIFIED_NOT_IMPLEMENTED
+FR-PAY-004,出款结果未知与防止重复打款,P0,G3,/app/payouts/:payoutId,PayoutAttempt / result_unknown,"IR-006,IR-008,IR-010","TC-009,TC-016,TC-024,TC-028,TC-044",SPECIFIED_NOT_IMPLEMENTED
+FR-PAY-005,出款回调、最终结果与乱序冲突,P0,G3,/app/payouts/:payoutId,ProviderPayoutEvent / paid,"IR-006,IR-008,IR-010","TC-007,TC-024,TC-025,TC-029,TC-044",SPECIFIED_NOT_IMPLEMENTED
+FR-PAY-006,撤销、取消与释放占款,P0,G3,/app/payouts/:payoutId,cancel_requested / cancelled,"IR-005,IR-006,IR-010","TC-018,TC-023,TC-024,TC-044,TC-045",SPECIFIED_NOT_IMPLEMENTED

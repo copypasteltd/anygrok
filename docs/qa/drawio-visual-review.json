@@ -1,0 +1,115 @@
+{
+  "pages": [
+    {
+      "page": "p01",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 1,
+      "paths_matched": 11,
+      "paths_expected": 11,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "34cbde60b3b56b10ba126524e073d2f621b7a36595ec9ab693c06a25f0607b17"
+    },
+    {
+      "page": "p02",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 0,
+      "paths_matched": 7,
+      "paths_expected": 7,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "089c7dc7e99d2d14315f91b34c8237b8539dd7e266f46f190e234e0f9c8d513f"
+    },
+    {
+      "page": "p03",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 2,
+      "paths_matched": 8,
+      "paths_expected": 8,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "fbffc6cfd5b7968d75ed2f11226689eb70f6ee371151908946e818915731ab5a"
+    },
+    {
+      "page": "p04",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 1,
+      "paths_matched": 12,
+      "paths_expected": 12,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "75dbe2cdaff5337f7af02767aee1af7eff352df650483989cc6e31ef208f7b52"
+    },
+    {
+      "page": "p05",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 0,
+      "paths_matched": 12,
+      "paths_expected": 12,
+      "same_source_as_render": false,
+      "metadata_only_difference": true,
+      "png_sha256": "c88aba4cbb56dbdf94a565fbb657650efae99f511551afeba4b244756c03b51b"
+    },
+    {
+      "page": "p06",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 1,
+      "paths_matched": 9,
+      "paths_expected": 9,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "c38a12527cd52964ceacb5cdd5a5d818f398c2e112b10e94d9f413c630761fc0"
+    },
+    {
+      "page": "p07",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 1,
+      "paths_matched": 7,
+      "paths_expected": 7,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "65d9e3b014d8d4cc5644d928c1a1e69ccb32b69ded9590ec3d70940125a7bd75"
+    },
+    {
+      "page": "p08",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 1,
+      "paths_matched": 9,
+      "paths_expected": 9,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "5e1ef1665c395050cdd3ace0aa88ce67aa0d840a487215fd234b908dcb301c45"
+    },
+    {
+      "page": "p09",
+      "rendered": true,
+      "visual_read_image": true,
+      "visual_repair_rounds": 0,
+      "paths_matched": 11,
+      "paths_expected": 11,
+      "same_source_as_render": true,
+      "metadata_only_difference": false,
+      "png_sha256": "f1071c9b1ccc4ee63ea5b22e6e7c2b35b4e71928664455300be753662d8ae15e"
+    }
+  ],
+  "method": "All final PNGs actually opened through read_image; <=2 visual repairs each",
+  "native_export": false,
+  "png": "draft without embedded XML",
+  "limitations": [
+    "Draft v0.2, not deployed state.",
+    "OAuth client and commercial pooling permission pending.",
+    "Amount/rates, KYC/channels undecided.",
+    "DOM coordinate association does not prove all glyph bounds collision-free.",
+    "p05 only ownership metadata corrected after render; visible content/geometry unchanged.",
+    "p03 viewer output obtained but owned PID tree needed bounded cleanup; exit1 means termination, not natural success.",
+    "No install/update, Docker/WSL, user browser profile or tabs used."
+  ]
+}

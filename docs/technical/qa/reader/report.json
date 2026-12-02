@@ -1,0 +1,272 @@
+{
+  "scope": "isolated native Edge local handbook UI checks only",
+  "businessTests": "NOT_RUN",
+  "checks": [
+    {
+      "type": "chapterResponsive",
+      "width": 1600,
+      "height": 1000,
+      "rows": [
+        {
+          "doc": "stack",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "native",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "repo",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "data",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "identity",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "algorithms",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "api",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "frontend",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "security",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "upgrade",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        },
+        {
+          "doc": "delivery",
+          "scroll": 1585,
+          "viewport": 1600,
+          "visible": 1
+        }
+      ],
+      "passed": true
+    },
+    {
+      "type": "chapterResponsive",
+      "width": 768,
+      "height": 1024,
+      "rows": [
+        {
+          "doc": "stack",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "native",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "repo",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "data",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "identity",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "algorithms",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "api",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "frontend",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "security",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "upgrade",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        },
+        {
+          "doc": "delivery",
+          "scroll": 753,
+          "viewport": 768,
+          "visible": 1
+        }
+      ],
+      "passed": true
+    },
+    {
+      "type": "chapterResponsive",
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "doc": "stack",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "native",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "repo",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "data",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "identity",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "algorithms",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "api",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "frontend",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "security",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "upgrade",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        },
+        {
+          "doc": "delivery",
+          "scroll": 375,
+          "viewport": 390,
+          "visible": 1
+        }
+      ],
+      "passed": true
+    },
+    {
+      "type": "search",
+      "result": {
+        "matches": 1,
+        "label": "4. 关键技术验收清单开发任务与验收追踪",
+        "visible": [
+          "delivery"
+        ]
+      }
+    },
+    {
+      "type": "mobileMenu",
+      "result": {
+        "before": true,
+        "opened": true,
+        "closed": true,
+        "focus": "menu"
+      }
+    },
+    {
+      "type": "contractsNavigation",
+      "result": {
+        "visible": [
+          "api"
+        ],
+        "title": "AnyGrok · API 与适配契约"
+      }
+    }
+  ],
+  "status": "pass",
+  "cleanup": {
+    "launcher_pid": 143952,
+    "actual_browser_pid": 141632,
+    "target_closed": true,
+    "launcher_exited": true,
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "cdp_endpoint_closed": true,
+    "profile_removed": true,
+    "user_browser_touched": false,
+    "no_sandbox_flag": false,
+    "log_tail": ""
+  }
+}

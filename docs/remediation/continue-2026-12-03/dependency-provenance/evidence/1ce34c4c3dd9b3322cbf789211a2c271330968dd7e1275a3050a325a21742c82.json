@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:44.387Z",
+  "sourceUrl": "https://registry.npmjs.org/tinyspy/4.0.6",
+  "responseDate": "Wed, 02 Dec 2026 22:08:45 GMT",
+  "responseSha256": "122e08e62ac53d0444ee753fd300c1c8f68db2e66f340843c0252ec340e580a6",
+  "responseBytes": 2038,
+  "lockIdentity": {
+    "id": "tinyspy@4.0.6",
+    "name": "tinyspy",
+    "version": "4.0.6",
+    "integrity": "sha512-u8KszXvGfU68hVcZpRHKG28T0krMuv2G5nDhiHaMLen/gIuFEgIJhaJuO69qjnXg5paSrbPMFfx3brNuN8eVSg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tinyspy",
+    "version": "4.0.6",
+    "dist": {
+      "integrity": "sha512-u8KszXvGfU68hVcZpRHKG28T0krMuv2G5nDhiHaMLen/gIuFEgIJhaJuO69qjnXg5paSrbPMFfx3brNuN8eVSg==",
+      "tarball": "https://registry.npmjs.org/tinyspy/-/tinyspy-4.0.6.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tinylibs/tinyspy.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

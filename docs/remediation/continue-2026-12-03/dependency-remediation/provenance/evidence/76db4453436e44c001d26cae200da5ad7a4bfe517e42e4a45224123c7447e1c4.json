@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:01.330Z",
+  "sourceUrl": "https://registry.npmjs.org/%40peculiar%2Fx509/1.14.3",
+  "responseDate": "Wed, 02 Dec 2026 22:53:02 GMT",
+  "responseSha256": "d9ccc0507fb51883168d30a2fe60798a285ea7642bece1d0a08a8fa3869aca72",
+  "responseBytes": 3465,
+  "lockIdentity": {
+    "id": "@peculiar/x509@1.14.3",
+    "name": "@peculiar/x509",
+    "version": "1.14.3",
+    "integrity": "sha512-C2Xj8FZ0uHWeCXXqX5B4/gVFQmtSkiuOolzAgutjTfseNOHT3pUjljDZsTSxXFGgio54bCzVFqmEOUrIVk8RDA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@peculiar/x509",
+    "version": "1.14.3",
+    "dist": {
+      "integrity": "sha512-C2Xj8FZ0uHWeCXXqX5B4/gVFQmtSkiuOolzAgutjTfseNOHT3pUjljDZsTSxXFGgio54bCzVFqmEOUrIVk8RDA==",
+      "tarball": "https://registry.npmjs.org/@peculiar/x509/-/x509-1.14.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/PeculiarVentures/x509.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

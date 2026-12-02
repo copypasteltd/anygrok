@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:29.423Z",
+  "sourceUrl": "https://registry.npmjs.org/eslint-scope/8.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:30 GMT",
+  "responseSha256": "6fb0d7feebc97f27746d90af58c2b456e97b5db700c3a18879b9ce3b26bb1a7d",
+  "responseBytes": 2637,
+  "lockIdentity": {
+    "id": "eslint-scope@8.4.0",
+    "name": "eslint-scope",
+    "version": "8.4.0",
+    "integrity": "sha512-sNXOfKCn74rt8RICKMvJS7XKV/Xk9kA7DyJr8mJik3S7Cwgy3qlkkmyS2uQB3jiJg6VNdZd/pDBJu0nvG2NlTg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "eslint-scope",
+    "version": "8.4.0",
+    "dist": {
+      "integrity": "sha512-sNXOfKCn74rt8RICKMvJS7XKV/Xk9kA7DyJr8mJik3S7Cwgy3qlkkmyS2uQB3jiJg6VNdZd/pDBJu0nvG2NlTg==",
+      "tarball": "https://registry.npmjs.org/eslint-scope/-/eslint-scope-8.4.0.tgz"
+    },
+    "license": "BSD-2-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/js.git",
+      "directory": "packages/eslint-scope"
+    },
+    "deprecated": null
+  }
+}

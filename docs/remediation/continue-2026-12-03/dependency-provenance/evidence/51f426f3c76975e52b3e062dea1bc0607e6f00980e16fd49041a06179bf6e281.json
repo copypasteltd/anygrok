@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:26.909Z",
+  "sourceUrl": "https://registry.npmjs.org/csstype/3.2.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:27 GMT",
+  "responseSha256": "1332b280b51c21463a0b2c04dfa661ac0b79ded1e18396a5070653dbded3723f",
+  "responseBytes": 2850,
+  "lockIdentity": {
+    "id": "csstype@3.2.4",
+    "name": "csstype",
+    "version": "3.2.4",
+    "integrity": "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "csstype",
+    "version": "3.2.4",
+    "dist": {
+      "integrity": "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==",
+      "tarball": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/frenic/csstype.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

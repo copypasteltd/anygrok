@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:12.390Z",
+  "sourceUrl": "https://registry.npmjs.org/%40peculiar%2Fasn1-android/2.11.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:13 GMT",
+  "responseSha256": "049f1c898ad634b229e23cd9e57918c65be515eaeecef75cb697e6f0acc6514a",
+  "responseBytes": 3324,
+  "lockIdentity": {
+    "id": "@peculiar/asn1-android@2.11.1",
+    "name": "@peculiar/asn1-android",
+    "version": "2.11.1",
+    "integrity": "sha512-AuUBRDNdWrgtnuJGXARa0Xdtq6OAD8GqezDQz6Qka7kyynMo9fzkcrtpBEHuX984uEB570BrhMZfJfkUDfpQfw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@peculiar/asn1-android",
+    "version": "2.11.1",
+    "dist": {
+      "integrity": "sha512-AuUBRDNdWrgtnuJGXARa0Xdtq6OAD8GqezDQz6Qka7kyynMo9fzkcrtpBEHuX984uEB570BrhMZfJfkUDfpQfw==",
+      "tarball": "https://registry.npmjs.org/@peculiar/asn1-android/-/asn1-android-2.11.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/PeculiarVentures/asn1-schema.git",
+      "directory": "packages/android"
+    },
+    "deprecated": null
+  }
+}

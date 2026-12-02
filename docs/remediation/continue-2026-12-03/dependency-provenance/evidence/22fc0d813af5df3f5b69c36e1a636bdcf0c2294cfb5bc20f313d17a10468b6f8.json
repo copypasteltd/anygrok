@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:43.019Z",
+  "sourceUrl": "https://registry.npmjs.org/standard-as-callback/2.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:43 GMT",
+  "responseSha256": "2d6af0e5f12bd72c40f53a383150dffdbc84a1af5ef99edd2359d063aaf99d52",
+  "responseBytes": 2548,
+  "lockIdentity": {
+    "id": "standard-as-callback@2.1.0",
+    "name": "standard-as-callback",
+    "version": "2.1.0",
+    "integrity": "sha512-qoRRSyROncaz1z0mvYqIE4lCd9p2R90i6GxW3uZv5ucSu8tU7B5HXUP1gG8pVZsYNVaXjk8ClXHPttLyxAL48A=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "standard-as-callback",
+    "version": "2.1.0",
+    "dist": {
+      "integrity": "sha512-qoRRSyROncaz1z0mvYqIE4lCd9p2R90i6GxW3uZv5ucSu8tU7B5HXUP1gG8pVZsYNVaXjk8ClXHPttLyxAL48A==",
+      "tarball": "https://registry.npmjs.org/standard-as-callback/-/standard-as-callback-2.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/luin/asCallback.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

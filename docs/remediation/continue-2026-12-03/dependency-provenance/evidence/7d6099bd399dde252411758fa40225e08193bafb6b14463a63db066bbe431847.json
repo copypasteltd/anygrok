@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:13.160Z",
+  "sourceUrl": "https://registry.npmjs.org/%40peculiar%2Fasn1-schema/2.11.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:14 GMT",
+  "responseSha256": "b1f351e6f2967b8e544fe47ebab2ce509c42eb0ec43d2c030200b64cb6dccf09",
+  "responseBytes": 3387,
+  "lockIdentity": {
+    "id": "@peculiar/asn1-schema@2.11.1",
+    "name": "@peculiar/asn1-schema",
+    "version": "2.11.1",
+    "integrity": "sha512-jaU9OaCcbZUdyXx9hMETZB9xoNmxTGjOGFqd3cOwKFkpKnyKd9WxF3uqj4PvX4cyOMP9bSdHg5YyML2qtx/d/g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@peculiar/asn1-schema",
+    "version": "2.11.1",
+    "dist": {
+      "integrity": "sha512-jaU9OaCcbZUdyXx9hMETZB9xoNmxTGjOGFqd3cOwKFkpKnyKd9WxF3uqj4PvX4cyOMP9bSdHg5YyML2qtx/d/g==",
+      "tarball": "https://registry.npmjs.org/@peculiar/asn1-schema/-/asn1-schema-2.11.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/PeculiarVentures/asn1-schema.git",
+      "directory": "packages/schema"
+    },
+    "deprecated": null
+  }
+}

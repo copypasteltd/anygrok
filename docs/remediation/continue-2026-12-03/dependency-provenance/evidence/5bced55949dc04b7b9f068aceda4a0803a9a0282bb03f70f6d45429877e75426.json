@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:16.585Z",
+  "sourceUrl": "https://registry.npmjs.org/%40radix-ui%2Freact-use-layout-effect/1.1.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:17 GMT",
+  "responseSha256": "bcf44a6f1cab13544e6cc565ff5a96edadbaced1ac3a478a6aac556e55c56a35",
+  "responseBytes": 2608,
+  "lockIdentity": {
+    "id": "@radix-ui/react-use-layout-effect@1.1.4",
+    "name": "@radix-ui/react-use-layout-effect",
+    "version": "1.1.4",
+    "integrity": "sha512-K20DkRkUwDnxEYMBPcg3Y6voLkEy5p5QQmszZgLngKKiC7dzBR/aEuK3w1qlx2JWDUNH6FluahYdgR3BP+QbYw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@radix-ui/react-use-layout-effect",
+    "version": "1.1.4",
+    "dist": {
+      "integrity": "sha512-K20DkRkUwDnxEYMBPcg3Y6voLkEy5p5QQmszZgLngKKiC7dzBR/aEuK3w1qlx2JWDUNH6FluahYdgR3BP+QbYw==",
+      "tarball": "https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/radix-ui/primitives.git",
+      "directory": "packages/react/use-layout-effect"
+    },
+    "deprecated": null
+  }
+}

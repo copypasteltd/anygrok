@@ -1,0 +1,237 @@
+name: Native validation (not yet executed remotely)
+on:
+  workflow_dispatch:
+    inputs:
+      approve_native_runner:
+        description: Use the approved preprovisioned native runner (no dependency installation)
+        type: boolean
+        required: true
+        default: false
+      approval_ref:
+        description: Human authorization record for this native CI run
+        type: string
+        required: true
+      run_managed_storage:
+        description: Separately approved managed PG17 synthetic integration only
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: anygrok-native-${{ github.ref }}
+  cancel-in-progress: false
+# No container, service image, local Docker/WSL, dependency install, or automatic network audit.
+# Operators provision the exact lockfile dependencies and reviewed pnpm distribution beforehand.
+# This workflow is wiring only; source presence never means a remote CI run passed.
+jobs:
+  typecheck:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run typecheck and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs typecheck
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-typecheck-${{ github.sha }}
+          path: artifacts/typecheck/
+          if-no-files-found: warn
+  unit:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run unit and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs unit
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-unit-${{ github.sha }}
+          path: artifacts/unit/
+          if-no-files-found: warn
+  build:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run build and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs build
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-build-${{ github.sha }}
+          path: artifacts/build/
+          if-no-files-found: warn
+  boundaries:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run boundaries and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs boundaries
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-boundaries-${{ github.sha }}
+          path: artifacts/boundaries/
+          if-no-files-found: warn
+  release:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run release and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs release
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-release-${{ github.sha }}
+          path: artifacts/release/
+          if-no-files-found: warn
+  storage:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run storage and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs storage
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-storage-${{ github.sha }}
+          path: artifacts/storage/
+          if-no-files-found: warn
+  contract:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run contract and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs contract
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-contract-${{ github.sha }}
+          path: artifacts/contract/
+          if-no-files-found: warn
+  evidence:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run evidence and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs evidence
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-evidence-${{ github.sha }}
+          path: artifacts/evidence/
+          if-no-files-found: warn
+  packaging:
+    if: ${{ inputs.approve_native_runner && vars.ANYGROK_CI_NATIVE_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    timeout-minutes: 20
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - name: Run packaging and retain truthful execution evidence
+        run: node scripts/tests/ci-gate.mjs packaging
+      - name: Retain evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-packaging-${{ github.sha }}
+          path: artifacts/packaging/
+          if-no-files-found: warn
+  managed-storage:
+    if: ${{ inputs.approve_native_runner && inputs.run_managed_storage && vars.ANYGROK_CI_NATIVE_APPROVED == '1' && vars.ANYGROK_CI_MANAGED_APPROVED == '1' }}
+    runs-on: [self-hosted, anygrok-native]
+    environment: approved-managed-test-services
+    timeout-minutes: 10
+    env:
+      ANYGROK_CI_NATIVE_APPROVED: ${{ vars.ANYGROK_CI_NATIVE_APPROVED }}
+      ANYGROK_CI_MANAGED_APPROVED: ${{ vars.ANYGROK_CI_MANAGED_APPROVED }}
+      ANYGROK_CI_APPROVAL_REF: ${{ inputs.approval_ref }}
+      ANYGROK_TEST_DATABASE_URL: ${{ secrets.ANYGROK_MANAGED_TEST_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          clean: false
+      - run: node scripts/tests/ci-gate.mjs managed-storage
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: managed-storage-${{ github.sha }}
+          path: artifacts/managed-storage/
+          if-no-files-found: warn

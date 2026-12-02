@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:09.664Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-win32-x64-msvc/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:10 GMT",
+  "responseSha256": "c13840db58457ababcab417437109d215b33c195aba278b59f0fb1f24d24e8e3",
+  "responseBytes": 1985,
+  "lockIdentity": {
+    "id": "@rollup/rollup-win32-x64-msvc@4.69.2",
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.69.2",
+    "integrity": "sha512-fgFsmnRFyTzkNGdyAGloCpbMlBVeeajaz7njIovDfzaFZImR7ADo6TqoJ1xaP399bBT2JFH9cdONfP1De114aw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-fgFsmnRFyTzkNGdyAGloCpbMlBVeeajaz7njIovDfzaFZImR7ADo6TqoJ1xaP399bBT2JFH9cdONfP1De114aw==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

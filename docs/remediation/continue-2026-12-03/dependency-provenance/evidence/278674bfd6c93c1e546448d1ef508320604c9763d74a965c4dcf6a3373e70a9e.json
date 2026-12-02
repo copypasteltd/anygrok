@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:45.864Z",
+  "sourceUrl": "https://registry.npmjs.org/update-browserslist-db/1.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:46 GMT",
+  "responseSha256": "24b9a4ba50db30c9cd9fd6fe42393a2018672c17c0381696f42a9cabcfc15469",
+  "responseBytes": 2203,
+  "lockIdentity": {
+    "id": "update-browserslist-db@1.4.0",
+    "name": "update-browserslist-db",
+    "version": "1.4.0",
+    "integrity": "sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "update-browserslist-db",
+    "version": "1.4.0",
+    "dist": {
+      "integrity": "sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==",
+      "tarball": "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/browserslist/update-db.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

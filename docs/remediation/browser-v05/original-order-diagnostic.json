@@ -1,0 +1,12 @@
+{
+  "order_id": "3326947e-fd4a-4f21-b8d7-0ab3853406f5",
+  "receipt_status": "confirmed",
+  "fulfillment_status": "credited",
+  "credit_operation_id": "760197bd-ea92-4f36-944c-bd3fa3de15de",
+  "operation": {
+    "operation_id": "760197bd-ea92-4f36-944c-bd3fa3de15de",
+    "status": "succeeded",
+    "effect_state": "confirmed",
+    "updated_at": "2026-12-02T10:30:21.021Z"
+  }
+}

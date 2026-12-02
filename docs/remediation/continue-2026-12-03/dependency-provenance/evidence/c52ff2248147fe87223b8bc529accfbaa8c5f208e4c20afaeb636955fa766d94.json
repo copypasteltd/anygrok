@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:23.545Z",
+  "sourceUrl": "https://registry.npmjs.org/ansi-styles/6.2.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:24 GMT",
+  "responseSha256": "5826e7d593b6c8480fefb0a2aeca50aebd4ed0b3db0d1862f9a902a994973f99",
+  "responseBytes": 1928,
+  "lockIdentity": {
+    "id": "ansi-styles@6.2.3",
+    "name": "ansi-styles",
+    "version": "6.2.3",
+    "integrity": "sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ansi-styles",
+    "version": "6.2.3",
+    "dist": {
+      "integrity": "sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==",
+      "tarball": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/chalk/ansi-styles.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

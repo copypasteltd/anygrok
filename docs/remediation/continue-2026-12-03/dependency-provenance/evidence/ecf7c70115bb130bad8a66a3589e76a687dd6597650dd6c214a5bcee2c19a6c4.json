@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:12.443Z",
+  "sourceUrl": "https://registry.npmjs.org/%40nestjs%2Fcore/11.2.12",
+  "responseDate": "Wed, 02 Dec 2026 22:08:13 GMT",
+  "responseSha256": "af753dd01485ea9723d215d3867432a1f3eff739c3888d4d4c2a61958820be06",
+  "responseBytes": 2190,
+  "lockIdentity": {
+    "id": "@nestjs/core@11.2.12",
+    "name": "@nestjs/core",
+    "version": "11.2.12",
+    "integrity": "sha512-PEhw6Fn98YwxiCkeoDrdzSocagMHCm4ZklK4hv+bXECeK2lOzHdKXPDAHGjFNcFXYtZpAn0KXL4P+W1d8S2X5w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@nestjs/core",
+    "version": "11.2.12",
+    "dist": {
+      "integrity": "sha512-PEhw6Fn98YwxiCkeoDrdzSocagMHCm4ZklK4hv+bXECeK2lOzHdKXPDAHGjFNcFXYtZpAn0KXL4P+W1d8S2X5w==",
+      "tarball": "https://registry.npmjs.org/@nestjs/core/-/core-11.2.12.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/nestjs/nest.git",
+      "directory": "packages/core"
+    },
+    "deprecated": null
+  }
+}

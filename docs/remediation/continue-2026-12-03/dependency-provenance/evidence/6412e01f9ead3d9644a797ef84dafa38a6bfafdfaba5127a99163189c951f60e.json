@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:07.825Z",
+  "sourceUrl": "https://registry.npmjs.org/%40eslint%2Fcore/0.17.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:08 GMT",
+  "responseSha256": "1e0421e5eb87e3a3c87d9c8a425fe71bdf8d90848f0e5ec0a5297cbe270898c3",
+  "responseBytes": 2179,
+  "lockIdentity": {
+    "id": "@eslint/core@0.17.0",
+    "name": "@eslint/core",
+    "version": "0.17.0",
+    "integrity": "sha512-yL/sLrpmtDaFEiUj1osRP4TI2MDz1AddJL+jZ7KSqvBuliN4xqYY54IfdN8qD8Toa6g1iloph1fxQNkjOxrrpQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@eslint/core",
+    "version": "0.17.0",
+    "dist": {
+      "integrity": "sha512-yL/sLrpmtDaFEiUj1osRP4TI2MDz1AddJL+jZ7KSqvBuliN4xqYY54IfdN8qD8Toa6g1iloph1fxQNkjOxrrpQ==",
+      "tarball": "https://registry.npmjs.org/@eslint/core/-/core-0.17.0.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "directory": "packages/core"
+    },
+    "deprecated": null
+  }
+}

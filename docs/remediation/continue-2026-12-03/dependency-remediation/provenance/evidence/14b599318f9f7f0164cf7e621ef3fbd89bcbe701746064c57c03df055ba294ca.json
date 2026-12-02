@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:49.026Z",
+  "sourceUrl": "https://registry.npmjs.org/tsx/4.23.15",
+  "responseDate": "Wed, 02 Dec 2026 22:53:50 GMT",
+  "responseSha256": "45091304122fbbf3b69f1a8d516f97425a6ce8c66527a7e677566bcddd5ebf44",
+  "responseBytes": 2686,
+  "lockIdentity": {
+    "id": "tsx@4.23.15",
+    "name": "tsx",
+    "version": "4.23.15",
+    "integrity": "sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "tsx",
+    "version": "4.23.15",
+    "dist": {
+      "integrity": "sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==",
+      "tarball": "https://registry.npmjs.org/tsx/-/tsx-4.23.15.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/privatenumber/tsx.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

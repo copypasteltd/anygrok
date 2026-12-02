@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.044Z",
+  "sourceUrl": "https://registry.npmjs.org/denque/2.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:28 GMT",
+  "responseSha256": "25b8733aa0d4ccb2e84fc74ffd488c737ba6227f28d68a4b7ee9319ea73efb3c",
+  "responseBytes": 3366,
+  "lockIdentity": {
+    "id": "denque@2.1.0",
+    "name": "denque",
+    "version": "2.1.0",
+    "integrity": "sha512-HVQE3AAb/pxF8fQAoiqpvg9i3evqug3hoiwakOyZAwJm+6vZehbkYXZ0l4JxS+I3QxM97v5aaRNhj8v5oBhekw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "denque",
+    "version": "2.1.0",
+    "dist": {
+      "integrity": "sha512-HVQE3AAb/pxF8fQAoiqpvg9i3evqug3hoiwakOyZAwJm+6vZehbkYXZ0l4JxS+I3QxM97v5aaRNhj8v5oBhekw==",
+      "tarball": "https://registry.npmjs.org/denque/-/denque-2.1.0.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/invertase/denque.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

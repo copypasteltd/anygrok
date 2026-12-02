@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:04.460Z",
+  "sourceUrl": "https://registry.npmjs.org/%40babel%2Fparser/7.29.15",
+  "responseDate": "Wed, 02 Dec 2026 22:08:05 GMT",
+  "responseSha256": "8c0bee0ca1bae67ea20b45f8d6a4d6e1925b8a4d1d4d3f310ed887c343136bcc",
+  "responseBytes": 2485,
+  "lockIdentity": {
+    "id": "@babel/parser@7.29.15",
+    "name": "@babel/parser",
+    "version": "7.29.15",
+    "integrity": "sha512-RpKWyisHoP81twtSCgmE02iU0RnPcq1DN5bBEbpUePrjA9Q3wXhufnCJrrayPpoZieqFh3zyZQqwtSK0gGccRA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@babel/parser",
+    "version": "7.29.15",
+    "dist": {
+      "integrity": "sha512-RpKWyisHoP81twtSCgmE02iU0RnPcq1DN5bBEbpUePrjA9Q3wXhufnCJrrayPpoZieqFh3zyZQqwtSK0gGccRA==",
+      "tarball": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.15.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/babel/babel.git",
+      "directory": "packages/babel-parser"
+    },
+    "deprecated": null
+  }
+}

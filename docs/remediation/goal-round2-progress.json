@@ -1,0 +1,272 @@
+{
+  "format": "anygrok.goal-round-progress.v1",
+  "round": 2,
+  "updatedAt": "2026-12-02T13:31:45.550Z",
+  "goalId": "goal-78a53bd2-15cf-408a-844f-9f4280bfbf8b",
+  "goalRevision": 4,
+  "goalAchieved": false,
+  "productionRelease": "HOLD",
+  "focus": [
+    "W-18",
+    "W-55"
+  ],
+  "implementationScope": "Key normalized producer mapping, source validation, immutable policy snapshots, one-time binding SQL contract and authenticated complete-unit replay; NOT formal production caller or PostgreSQL acceptance.",
+  "implemented": [
+    "Real pending Key rows preserve external_key_id/prefix/native_group_ref NULL until independent native source binds them; no placeholder IDs.",
+    "Immutable per-operation native_key_policy_snapshot draft history records exact requested policy/group/source digest, never fabricated manual approval.",
+    "Actual producer create/hold/readback/update/revoke/mapping-only states map to typed native_operations and api_key_refs with immutable native owner/mapping/ID, CAS and exact evidence references.",
+    "Independent verifier rechecks Key policy and original raw proof even with no cash journals, replays terminal/unknown transitions and remaps the complete typed unit.",
+    "Distinct native_key_mapping replay remains result_unknown/may_have_sent; only full readback can be terminal/verified.",
+    "Migration013 source adds pending fields, guarded original-command-only NULL-to-native binding, namespace reverse-collision lock, immutable snapshot and terminal revocation constraints; historical migration007 remains unchanged.",
+    "Migration014 source restricts verified native effects to the exact prepared-root function owner while preserving dispatch fence rewind checks.",
+    "Independent conditional P2 contract-generation mismatch was fixed by domain fail-fast plus resolved integration namespace/contract equality; SQL guard not weakened.",
+    "Supplier privacy regression now checks structured amount/owner/earning fields, with a public fixture UUID intentionally containing 999 and 1002 to eliminate UUID substring false positives."
+  ],
+  "verification": {
+    "full": {
+      "path": "docs/remediation/goal-round2-final-full-regression.json",
+      "success": true,
+      "total": 1461,
+      "passed": 1459,
+      "failed": 0,
+      "skipped": 2,
+      "files": 79,
+      "startedAt": "2026-12-02T13:28:19.820Z",
+      "jobId": "bash-a0e9b2d0d6774e13",
+      "note": "Executed after all production changes, structural supplier privacy assertions and strict test typing/market-policy fixture correction."
+    },
+    "focused": {
+      "path": "docs/remediation/goal-round2-key-final-tests.json",
+      "success": true,
+      "total": 155,
+      "passed": 155,
+      "failed": 0,
+      "skipped": 0,
+      "files": 8,
+      "startedAt": "2026-12-02T13:07:46.940Z"
+    },
+    "storage": {
+      "path": "docs/remediation/goal-round2-final-storage-retest.json",
+      "success": true,
+      "total": 84,
+      "passed": 84,
+      "failed": 0,
+      "skipped": 0,
+      "files": 5,
+      "startedAt": "2026-12-02T13:14:04.271Z"
+    },
+    "typecheck": {
+      "command": "node node_modules/typescript/bin/tsc -b --pretty false",
+      "exitCode": 0,
+      "jobId": "bash-eab38adf65674fd9"
+    },
+    "sourceChecks": {
+      "path": "docs/remediation/goal-round2-final-source-checks.json",
+      "exitCode": 0,
+      "boundaryFiles": 368,
+      "boundaryFindings": 0,
+      "syntaxFiles": 300,
+      "syntaxFindings": 0
+    },
+    "independentReview": {
+      "path": "docs/remediation/goal-round2-key-independent-review.json",
+      "sourceOnly": true,
+      "postgresql": "NOT_RUN",
+      "reported": [
+        {
+          "id": "R2-KEY-01",
+          "priority": "P2",
+          "state": "root-fixed-and-regression-tested",
+          "scope": "policy contract and consumer mapping contract parity",
+          "sqlRelaxed": false
+        }
+      ],
+      "reviewerDidNotReverifyFix": true
+    },
+    "sql": {
+      "path": "docs/remediation/goal-round2-key-sql.md",
+      "sourceContractTests": 11,
+      "postgresqlMigration": "NOT_RUN",
+      "plpgsqlParseAndTypes": "NOT_RUN",
+      "roleAndTriggerExecution": "NOT_RUN",
+      "concurrencyAndRollback": "NOT_RUN"
+    },
+    "counting": "Owner, focused, storage and full test sets overlap; do not sum or equate test declarations with requirements.",
+    "strictNewTests": {
+      "command": "node node_modules/typescript/bin/tsc --noEmit --incremental false --target ES2023 --module NodeNext --moduleResolution NodeNext --strict --noUncheckedIndexedAccess --exactOptionalPropertyTypes --skipLibCheck packages/db/tests/native-key-complete-replay.test.ts packages/db/tests/native-key-persistence.test.ts packages/db/tests/native-key-normalized-producer.test.ts packages/db/tests/native-key-pending-sql.test.ts",
+      "exitCode": 0,
+      "jobId": "bash-23c3bed0a6be4a88"
+    }
+  },
+  "intermediateFailures": [
+    {
+      "scope": "Initial literal SQL test generation",
+      "resolution": "Malformed test string corrected; final static SQL 11/11 and noEmit passed."
+    },
+    {
+      "scope": "Round1 replay fixture after adding raw source metadata",
+      "resolution": "Fixture now mirrors actual source_raw_digest rather than removing evidence consistency checks."
+    },
+    {
+      "scope": "Contract guard initially required absent optional legacy namespace",
+      "resolution": "Absent optional namespace stays supported by pure core; mapper still requires exact resolved contract authority; final tests pass."
+    },
+    {
+      "scope": "Windows atomic replacement EPERM under a periodic non-Store reader",
+      "path": "docs/remediation/goal-round2-full-regression.json",
+      "resolution": "Inspected existing bounded sharing-error retries and handle cleanup. No FileStore durability change or skipped assertion. Store retest84/84 and final full run passed; remains a bounded Windows sharing availability risk, not a torn-write claim."
+    },
+    {
+      "scope": "Supplier privacy substring assertion randomly matched UUID",
+      "path": "docs/remediation/goal-round2-attempts/privacy-substring-failure.json",
+      "resolution": "Made assertions structural, retained exact foreign supplier/user/earning and reason exclusions; final full run passed."
+    },
+    {
+      "scope": "Standalone strict check of new test-only files",
+      "resolution": "Added explicit TemplateStringsArray/unknown[] transaction parameter types, narrowed NormalizedChange before accessing native operation field, and corrected requestedPolicy argument from profile UUID to market selector. Strict noEmit and final full regression both passed after correction."
+    }
+  ],
+  "remainingDevelopment": [
+    {
+      "priority": 1,
+      "scope": "Formal Key caller and verifier policy bootstrap",
+      "next": "Refactor production facade onto pure Key claim/hold/apply/mapping transitions with actual session proof context and server-only independently registered native_key_policy; do not merely flip keyWrites."
+    },
+    {
+      "priority": 2,
+      "scope": "Independent source attestor and original create capture",
+      "next": "Wire source helper to isolated attestor/CLI and independent registry read port, capture original create response with trusted dispatch identity; marker-only/BFF self-observation is insufficient."
+    },
+    {
+      "priority": 3,
+      "scope": "One-time secret delivery and restart recovery",
+      "next": "Implement separate durable bounded encrypted secret vault/store and session-bound one-time delivery, not inferred from readback; preserve original send fence across restart."
+    },
+    {
+      "priority": 4,
+      "scope": "Rotation and policy lifespan",
+      "next": "Connect rotation/compensation only after single-Key creation proof and secret stages complete. Align source idle TTL with approved domain policy; handle historical binding receipt expiry without manufacturing fresh evidence."
+    },
+    {
+      "priority": 5,
+      "scope": "PostgreSQL and real native acceptance",
+      "next": "Execute business DB migration, role/trigger/order/concurrency/rollback validation on authorized native PG without local virtualization; verify deployed native behavior and external authorities separately."
+    },
+    {
+      "priority": 6,
+      "scope": "Remaining65-work-package gaps",
+      "next": "Continue other open business/financial/ops/source-chain gaps after this Key foundation; no aggregate requirement-closure counts promoted by these local tests."
+    }
+  ],
+  "releaseSnapshot": {
+    "archive": "releases/AnyGrok-source-v0.5.0.zip",
+    "bytes": 16893279,
+    "sha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+    "containsRound1OrRound2Changes": false,
+    "reverifiedUnchanged": true,
+    "note": "Historical v0.5 package and final-status ledger remain the validated delivery snapshot. New working-tree code is not silently included in that archive."
+  },
+  "constraints": {
+    "workspace": "D:/dev/copypaste/anygrok",
+    "nativeKernelModified": false,
+    "nativeDatabaseAccessed": false,
+    "localVirtualizationStarted": false,
+    "realCredentialsUsed": false,
+    "realCashOrNativeCalls": false,
+    "browserUsed": false,
+    "taskJobsCollected": true,
+    "subagentResultsCollected": true
+  },
+  "sources": [
+    {
+      "path": "packages/domain/src/native-key-transitions.ts",
+      "bytes": 41239,
+      "sha256": "b332b707b46a1513062bbc751807a72e90458501e47c968752609744e5b9712b"
+    },
+    {
+      "path": "packages/domain/src/domain.test.ts",
+      "bytes": 29692,
+      "sha256": "12ab26f7ec0a42aa4a6dde90c7f2fb15976fc772729af311a9fcf446fcf0987f"
+    },
+    {
+      "path": "packages/db/src/normalized-key-mapper.ts",
+      "bytes": 10816,
+      "sha256": "419cae0994f9515c923ab9b8b10da83c2973766ab2205141ce9e8df52ef1fca5"
+    },
+    {
+      "path": "packages/db/src/native-key-source-validation.ts",
+      "bytes": 6908,
+      "sha256": "9d26296770d23d9c1893fa2f5cd59fb0d9b1eea7ecc57859609e58d5356b810b"
+    },
+    {
+      "path": "packages/db/src/native-key-replay.ts",
+      "bytes": 3178,
+      "sha256": "2b2d9cbe66fe956fd981680a6f515853402ed7e7c8a5789fb6057d567b562f9f"
+    },
+    {
+      "path": "packages/db/src/normalized-schema.ts",
+      "bytes": 103172,
+      "sha256": "fcf8fed21f15c1c3651b7e3de3110cdea05b1e35264158006e108d8a46ff42de"
+    },
+    {
+      "path": "packages/db/src/normalized-operational-mapper.ts",
+      "bytes": 11524,
+      "sha256": "85e582e33ce3027cc6e37183f55c7adefb8d533f55d0fb5af097c23784807482"
+    },
+    {
+      "path": "packages/db/src/normalized-plan.ts",
+      "bytes": 1054,
+      "sha256": "c2b80e53666e896184d75dee133663285d342d67b456fd7c7d2e413df44329b0"
+    },
+    {
+      "path": "packages/db/src/normalized-unit.ts",
+      "bytes": 12192,
+      "sha256": "288c90cb9fe8f6009335cb0bc42b98ab04237634caf8e97f156c37963d65586e"
+    },
+    {
+      "path": "packages/db/src/normalized-verifier-service.ts",
+      "bytes": 25653,
+      "sha256": "cc0f22cc2c5160d1779f10eb4da221f50c03cbec4990b51d4dae7391e97a64ea"
+    },
+    {
+      "path": "packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql",
+      "bytes": 26225,
+      "sha256": "ec5ec2db2e50bae5379522b1c7ae56a660d4bc543224b6d79353749f24b88281"
+    },
+    {
+      "path": "packages/db/prisma/migrations/202612020014_current_owner_dispatch_guard/migration.sql",
+      "bytes": 1324,
+      "sha256": "f2904ab54c98e132cf77895e6f879746936a0b13f13380814dfb3be8bea5fce3"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-normalized-fixture.ts",
+      "bytes": 15614,
+      "sha256": "7e704e7499d30137481cfe8fe30cb187bb038e3bc47b4fb4930cfbd0e8fda308"
+    },
+    {
+      "path": "packages/db/tests/native-key-normalized-producer.test.ts",
+      "bytes": 19312,
+      "sha256": "afef989f9932ca59098c6eb6fdb0bc0317864758a3195826c56bab3155e9b3b0"
+    },
+    {
+      "path": "packages/db/tests/native-key-pending-sql.test.ts",
+      "bytes": 14255,
+      "sha256": "911d74f60c88f32afb0b766ab41552de0fed297f584100a469b482f7c0066c36"
+    },
+    {
+      "path": "packages/db/tests/native-key-persistence.test.ts",
+      "bytes": 8536,
+      "sha256": "0c236897c5100c948b3be1a029def4eed7a52a3cee423bc5ecca5d2882163ac0"
+    },
+    {
+      "path": "packages/db/tests/native-key-complete-replay.test.ts",
+      "bytes": 7840,
+      "sha256": "62fa1b7f2fcddfd5020443978dcb05fb67d0e7516c240240d1afe067674b7ad9"
+    },
+    {
+      "path": "packages/db/tests/native-key-replay.test.ts",
+      "bytes": 9398,
+      "sha256": "ded220261bc283e6e42655be53d77949479a6bfd8a7cf99d35bb4eaba796834c"
+    }
+  ]
+}

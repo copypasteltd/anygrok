@@ -1,0 +1,16 @@
+{
+  "label": "final-regression",
+  "node": "v24.21.0",
+  "command": [
+    "C:\\dsh\\app\\resources\\runtime\\primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "node_modules/vitest/vitest.mjs",
+    "run",
+    "--maxWorkers=1",
+    "--minWorkers=1"
+  ],
+  "exitCode": 0,
+  "signal": null,
+  "durationMs": 172801,
+  "passed": true,
+  "scope": "Command result only; see delivery report for live integration boundaries"
+}

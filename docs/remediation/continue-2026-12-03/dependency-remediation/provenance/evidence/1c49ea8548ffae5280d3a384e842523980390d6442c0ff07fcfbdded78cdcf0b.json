@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:54.293Z",
+  "sourceUrl": "https://registry.npmjs.org/%40eslint-community%2Feslint-utils/4.10.1",
+  "responseDate": "Wed, 02 Dec 2026 22:52:55 GMT",
+  "responseSha256": "7ea326d8feb1817339d64a7c31b579ab3dd2fa4b53b6adad1e31a01c79d15060",
+  "responseBytes": 3797,
+  "lockIdentity": {
+    "id": "@eslint-community/eslint-utils@4.10.1",
+    "name": "@eslint-community/eslint-utils",
+    "version": "4.10.1",
+    "integrity": "sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@eslint-community/eslint-utils",
+    "version": "4.10.1",
+    "dist": {
+      "integrity": "sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg==",
+      "tarball": "https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.10.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint-community/eslint-utils.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

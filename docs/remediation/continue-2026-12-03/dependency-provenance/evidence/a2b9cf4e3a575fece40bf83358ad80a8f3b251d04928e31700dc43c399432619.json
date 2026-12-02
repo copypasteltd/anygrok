@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:30.564Z",
+  "sourceUrl": "https://registry.npmjs.org/fdir/6.5.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:31 GMT",
+  "responseSha256": "1b30d7d350499f021d56e9f6653e723c746d253d482bffa4c7fc6a2a578b0a44",
+  "responseBytes": 3047,
+  "lockIdentity": {
+    "id": "fdir@6.5.0",
+    "name": "fdir",
+    "version": "6.5.0",
+    "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fdir",
+    "version": "6.5.0",
+    "dist": {
+      "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==",
+      "tarball": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/thecodrr/fdir.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

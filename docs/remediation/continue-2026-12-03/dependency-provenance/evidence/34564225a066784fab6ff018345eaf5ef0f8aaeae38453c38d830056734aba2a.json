@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:43.522Z",
+  "sourceUrl": "https://registry.npmjs.org/strip-literal/3.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:44 GMT",
+  "responseSha256": "12b894f056a4436c4909898d7186b148eed2ea5847ebed2a0819516eb23686de",
+  "responseBytes": 2522,
+  "lockIdentity": {
+    "id": "strip-literal@3.1.0",
+    "name": "strip-literal",
+    "version": "3.1.0",
+    "integrity": "sha512-8r3mkIM/2+PpjHoOtiAW8Rg3jJLHaV7xPwG+YRGrv6FP0wwk/toTpATxWYOW0BKdWwl82VT2tFYi5DlROa0Mxg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "strip-literal",
+    "version": "3.1.0",
+    "dist": {
+      "integrity": "sha512-8r3mkIM/2+PpjHoOtiAW8Rg3jJLHaV7xPwG+YRGrv6FP0wwk/toTpATxWYOW0BKdWwl82VT2tFYi5DlROa0Mxg==",
+      "tarball": "https://registry.npmjs.org/strip-literal/-/strip-literal-3.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/antfu/strip-literal.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

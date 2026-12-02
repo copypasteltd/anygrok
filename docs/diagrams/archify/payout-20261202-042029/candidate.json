@@ -1,0 +1,171 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": {
+    "title": "提现生命周期 · 未知结果不得解冻重付 · 拟建 v0.2",
+    "locale": "zh-CN",
+    "output": "docs/diagrams/archify/payout-20261202-042029/anygrok-payout.html",
+    "quality_profile": "showcase"
+  },
+  "mainPath": [
+    "created",
+    "reserved",
+    "review",
+    "processing",
+    "paid"
+  ],
+  "states": [
+    {
+      "id": "created",
+      "type": "start",
+      "label": "已申请",
+      "sublabel": "仅限已释放收益",
+      "tag": "资格验证"
+    },
+    {
+      "id": "reserved",
+      "type": "active",
+      "label": "已占款",
+      "sublabel": "可提现转提现中",
+      "tag": "原子事务"
+    },
+    {
+      "id": "review",
+      "type": "decision",
+      "label": "待审核",
+      "sublabel": "身份 / 风险 / 收款人",
+      "tag": "人工复核"
+    },
+    {
+      "id": "processing",
+      "type": "active",
+      "label": "出款处理中",
+      "sublabel": "固定出款幂等键",
+      "tag": "渠道执行"
+    },
+    {
+      "id": "paid",
+      "type": "success",
+      "label": "已支付",
+      "sublabel": "核验渠道最终凭证",
+      "tag": "终态"
+    },
+    {
+      "id": "cancelled",
+      "type": "neutral",
+      "label": "已取消",
+      "sublabel": "确认未发款后释放",
+      "tag": "终态"
+    },
+    {
+      "id": "rejected",
+      "type": "failure",
+      "label": "审核拒绝",
+      "sublabel": "释放占款并留审计",
+      "tag": "终态"
+    },
+    {
+      "id": "unknown",
+      "type": "waiting",
+      "label": "结果待核实",
+      "sublabel": "保留占款，查原单",
+      "tag": "禁止重付"
+    },
+    {
+      "id": "failed",
+      "type": "failure",
+      "label": "确定失败",
+      "sublabel": "核实后释放占款",
+      "tag": "终态"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "create-reserve",
+      "from": "created",
+      "to": "reserved",
+      "label": "资格通过"
+    },
+    {
+      "id": "reserve-review",
+      "from": "reserved",
+      "to": "review",
+      "label": "提交审核"
+    },
+    {
+      "id": "review-processing",
+      "from": "review",
+      "to": "processing",
+      "label": "批准"
+    },
+    {
+      "id": "processing-paid",
+      "from": "processing",
+      "to": "paid",
+      "label": "支付确认"
+    },
+    {
+      "id": "reserve-cancel",
+      "from": "reserved",
+      "to": "cancelled",
+      "label": "未发款撤销"
+    },
+    {
+      "id": "review-reject",
+      "from": "review",
+      "to": "rejected",
+      "label": "拒绝",
+      "variant": "security"
+    },
+    {
+      "id": "processing-unknown",
+      "from": "processing",
+      "to": "unknown",
+      "label": "超时未知"
+    },
+    {
+      "id": "unknown-paid",
+      "from": "unknown",
+      "to": "paid",
+      "label": "原单成功"
+    },
+    {
+      "id": "unknown-failed",
+      "from": "unknown",
+      "to": "failed",
+      "label": "原单失败"
+    },
+    {
+      "id": "processing-failed",
+      "from": "processing",
+      "to": "failed",
+      "label": "确定失败"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "账务边界",
+      "items": [
+        "只能提现已释放收益；消费充值本金不进入此流程。",
+        "每次迁移都有不可变分录、业务唯一键和操作审计。"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "不确定性不是失败",
+      "items": [
+        "超时不代表渠道未出款；保留占款并查询同一原单。",
+        "未知状态不得释放可用额，不得换新幂等键重付。"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "规则待确认",
+      "items": [
+        "图为需求状态机，不是运行结果；最低金额、费率、渠道和时效均待决策。",
+        "支付回调须验签、去重和核对金额币种；重复通知不重复记账。"
+      ]
+    }
+  ]
+}

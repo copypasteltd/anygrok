@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:34.068Z",
+  "sourceUrl": "https://registry.npmjs.org/istanbul-lib-coverage/3.2.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:35 GMT",
+  "responseSha256": "6fa8d50ef35715b0ec31c37947d61fd27a007c797c6f44390687cb7121366e26",
+  "responseBytes": 1911,
+  "lockIdentity": {
+    "id": "istanbul-lib-coverage@3.2.2",
+    "name": "istanbul-lib-coverage",
+    "version": "3.2.2",
+    "integrity": "sha512-O8dpsF+r0WV/8MNRKfnmrtCWhuKjxrq2w+jpzBL5UZKTi2LeVWnWOmWRxFlesJONmc+wLAGvKQZEOanko0LFTg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "istanbul-lib-coverage",
+    "version": "3.2.2",
+    "dist": {
+      "integrity": "sha512-O8dpsF+r0WV/8MNRKfnmrtCWhuKjxrq2w+jpzBL5UZKTi2LeVWnWOmWRxFlesJONmc+wLAGvKQZEOanko0LFTg==",
+      "tarball": "https://registry.npmjs.org/istanbul-lib-coverage/-/istanbul-lib-coverage-3.2.2.tgz"
+    },
+    "license": "BSD-3-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/istanbuljs/istanbuljs.git",
+      "directory": "packages/istanbul-lib-coverage"
+    },
+    "deprecated": null
+  }
+}

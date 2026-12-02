@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:11.509Z",
+  "sourceUrl": "https://registry.npmjs.org/%40lukeed%2Fms/2.0.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:12 GMT",
+  "responseSha256": "6d3410cca5bc97a8f957b05b2b5ad7237447a43afe68a35640f423d397d606f1",
+  "responseBytes": 1716,
+  "lockIdentity": {
+    "id": "@lukeed/ms@2.0.2",
+    "name": "@lukeed/ms",
+    "version": "2.0.2",
+    "integrity": "sha512-9I2Zn6+NJLfaGoz9jN3lpwDgAYvfGeNYdbAIjJOqzs4Tpc+VU3Jqq4IofSUBKajiDS8k9fZIg18/z13mpk1bsA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@lukeed/ms",
+    "version": "2.0.2",
+    "dist": {
+      "integrity": "sha512-9I2Zn6+NJLfaGoz9jN3lpwDgAYvfGeNYdbAIjJOqzs4Tpc+VU3Jqq4IofSUBKajiDS8k9fZIg18/z13mpk1bsA==",
+      "tarball": "https://registry.npmjs.org/@lukeed/ms/-/ms-2.0.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/lukeed/ms.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

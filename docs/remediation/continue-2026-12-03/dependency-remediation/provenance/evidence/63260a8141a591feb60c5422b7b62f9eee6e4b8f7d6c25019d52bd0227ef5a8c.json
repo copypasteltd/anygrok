@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:46.501Z",
+  "sourceUrl": "https://registry.npmjs.org/siginfo/2.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:47 GMT",
+  "responseSha256": "7aea8b644a451afafbd9759cfc81d28109121b19b91d95fa07ec443971b995d6",
+  "responseBytes": 2330,
+  "lockIdentity": {
+    "id": "siginfo@2.0.0",
+    "name": "siginfo",
+    "version": "2.0.0",
+    "integrity": "sha512-ybx0WO1/8bSBLEWXZvEd7gMW3Sn3JFlW3TvX1nREbDLRNQNaeNN8WK0meBwPdAaOI7TtRRRJn/Es1zhrrCHu7g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "siginfo",
+    "version": "2.0.0",
+    "dist": {
+      "integrity": "sha512-ybx0WO1/8bSBLEWXZvEd7gMW3Sn3JFlW3TvX1nREbDLRNQNaeNN8WK0meBwPdAaOI7TtRRRJn/Es1zhrrCHu7g==",
+      "tarball": "https://registry.npmjs.org/siginfo/-/siginfo-2.0.0.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/emilbayes/siginfo.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

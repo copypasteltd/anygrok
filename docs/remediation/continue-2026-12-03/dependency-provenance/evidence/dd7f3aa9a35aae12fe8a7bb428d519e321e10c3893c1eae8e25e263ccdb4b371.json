@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:23.524Z",
+  "sourceUrl": "https://registry.npmjs.org/ansi-regex/5.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:24 GMT",
+  "responseSha256": "7ac87dc6db126ec494a03a7badcb86883022abfec4a34e9bac4d65a7b1f65a60",
+  "responseBytes": 2687,
+  "lockIdentity": {
+    "id": "ansi-regex@5.0.1",
+    "name": "ansi-regex",
+    "version": "5.0.1",
+    "integrity": "sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ansi-regex",
+    "version": "5.0.1",
+    "dist": {
+      "integrity": "sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==",
+      "tarball": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/chalk/ansi-regex.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

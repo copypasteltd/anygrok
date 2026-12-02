@@ -1,0 +1,15 @@
+{
+  "status": "GENERATED_OFFLINE_NOT_SECURITY_APPROVED",
+  "version": "0.5.0",
+  "lockSha256": "4998275543045d0dbcacb070ff863ffb49c35221803e92d8ea71bf87e0578b7f",
+  "packages": 447,
+  "missingMetadata": 75,
+  "licenseReview": "NOT_RUN",
+  "vulnerabilityReview": "NOT_RUN",
+  "networkAudit": {
+    "status": "MANUAL_AUTHORIZATION_REQUIRED",
+    "command": "node scripts/pnpm.mjs audit --json",
+    "automaticExecution": false,
+    "instructions": "After explicit network/quota approval, retain raw findings and bind triage owner/severity/expiry exceptions to this lock hash. Never audit fix automatically."
+  }
+}

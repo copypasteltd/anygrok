@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:58.031Z",
+  "sourceUrl": "https://registry.npmjs.org/%40humanfs%2Ftypes/0.15.0",
+  "responseDate": "Wed, 02 Dec 2026 22:52:59 GMT",
+  "responseSha256": "debc8d4e7eb6bf6c1e25264f6cca07bccab958e3b8a16d9e79e1554dfa927917",
+  "responseBytes": 1595,
+  "lockIdentity": {
+    "id": "@humanfs/types@0.15.0",
+    "name": "@humanfs/types",
+    "version": "0.15.0",
+    "integrity": "sha512-ZZ1w0aoQkwuUuC7Yf+7sdeaNfqQiiLcSRbfI08oAxqLtpXQr9AIVX7Ay7HLDuiLYAaFPu8oBYNq/QIi9URHJ3Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@humanfs/types",
+    "version": "0.15.0",
+    "dist": {
+      "integrity": "sha512-ZZ1w0aoQkwuUuC7Yf+7sdeaNfqQiiLcSRbfI08oAxqLtpXQr9AIVX7Ay7HLDuiLYAaFPu8oBYNq/QIi9URHJ3Q==",
+      "tarball": "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/humanwhocodes/humanfs.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

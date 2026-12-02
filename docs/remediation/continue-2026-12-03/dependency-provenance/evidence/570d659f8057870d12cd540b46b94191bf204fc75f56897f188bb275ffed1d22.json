@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:10.238Z",
+  "sourceUrl": "https://registry.npmjs.org/%40istanbuljs%2Fschema/0.1.6",
+  "responseDate": "Wed, 02 Dec 2026 22:08:11 GMT",
+  "responseSha256": "8c1f8737366ba774513f08c7ff75ae6c1e2d90791f87a3b2ecf8a7ba07ff37aa",
+  "responseBytes": 1966,
+  "lockIdentity": {
+    "id": "@istanbuljs/schema@0.1.6",
+    "name": "@istanbuljs/schema",
+    "version": "0.1.6",
+    "integrity": "sha512-+Sg6GCR/wy1oSmQDFq4LQDAhm3ETKnorxN+y5nbLULOR3P0c14f2Wurzj3/xqPXtasLFfHd5iRFQ7AJt4KH2cw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@istanbuljs/schema",
+    "version": "0.1.6",
+    "dist": {
+      "integrity": "sha512-+Sg6GCR/wy1oSmQDFq4LQDAhm3ETKnorxN+y5nbLULOR3P0c14f2Wurzj3/xqPXtasLFfHd5iRFQ7AJt4KH2cw==",
+      "tarball": "https://registry.npmjs.org/@istanbuljs/schema/-/schema-0.1.6.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/istanbuljs/schema.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

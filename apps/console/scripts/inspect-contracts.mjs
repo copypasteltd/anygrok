@@ -1,0 +1,2 @@
+import {operationCatalog} from '@anygrok/contracts';
+for(const d of operationCatalog.filter(d=>d.method!=='GET'&&!d.path.startsWith('/internal')&&!d.path.startsWith('/webhooks'))){const body=d.bodySchema.safeParse({});console.log(JSON.stringify({id:d.operationId,bodyMode:d.bodyMode,emptyBodyAccepted:body.success,errors:body.success?undefined:body.error.issues.map(i=>({path:i.path,message:i.message})),stepUp:d.requiresStepUp,revision:d.requiresIfMatch}));}

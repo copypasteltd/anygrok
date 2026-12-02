@@ -1,0 +1,2 @@
+import {defineConfig} from 'vitest/config';
+export default defineConfig({resolve:{alias:{'@anygrok/domain':new URL('../../../packages/domain/src/index.ts',import.meta.url).pathname.replace(/^\/(.:)/,'$1'),'@anygrok/db':new URL('../../../packages/db/src/index.ts',import.meta.url).pathname.replace(/^\/(.:)/,'$1')}},test:{include:['packages/domain/src/bonus-subsidy.test.ts','packages/db/src/bonus-subsidy.test.ts','apps/worker/src/bonus-subsidy-runtime.test.ts'],maxWorkers:1,minWorkers:1,testTimeout:20000}});

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:21.114Z",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/4.1.12",
+  "responseDate": "Wed, 02 Dec 2026 22:53:22 GMT",
+  "responseSha256": "f7129b587f158342fe3ddc18e3989d55ab937e7c1c533eef9afd0710026dde88",
+  "responseBytes": 2881,
+  "lockIdentity": {
+    "id": "@vitest/coverage-v8@4.1.12",
+    "name": "@vitest/coverage-v8",
+    "version": "4.1.12",
+    "integrity": "sha512-6S7/iVknKglLAxMFxQGNppBI0iqJS2NgM6FBxavitj7KaDq/vywOWGf6dGu7F2L1Qy0G6S3uTp7aGshHrzK8JA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@vitest/coverage-v8",
+    "version": "4.1.12",
+    "dist": {
+      "integrity": "sha512-6S7/iVknKglLAxMFxQGNppBI0iqJS2NgM6FBxavitj7KaDq/vywOWGf6dGu7F2L1Qy0G6S3uTp7aGshHrzK8JA==",
+      "tarball": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-4.1.12.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "directory": "packages/coverage-v8"
+    },
+    "deprecated": null
+  }
+}

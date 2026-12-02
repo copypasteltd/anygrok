@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:37.833Z",
+  "sourceUrl": "https://registry.npmjs.org/optionator/0.9.4",
+  "responseDate": "Wed, 02 Dec 2026 22:08:38 GMT",
+  "responseSha256": "30f1f0ee539388a510e67971c600a76e0362dce525457db07292637766a90c8b",
+  "responseBytes": 1559,
+  "lockIdentity": {
+    "id": "optionator@0.9.4",
+    "name": "optionator",
+    "version": "0.9.4",
+    "integrity": "sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "optionator",
+    "version": "0.9.4",
+    "dist": {
+      "integrity": "sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==",
+      "tarball": "https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/gkz/optionator.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

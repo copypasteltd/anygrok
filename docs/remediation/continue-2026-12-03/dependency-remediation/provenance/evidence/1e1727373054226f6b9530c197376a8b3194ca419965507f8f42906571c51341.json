@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:05.184Z",
+  "sourceUrl": "https://registry.npmjs.org/%40radix-ui%2Freact-use-callback-ref/1.1.5",
+  "responseDate": "Wed, 02 Dec 2026 22:53:06 GMT",
+  "responseSha256": "82d9960d126be8bfdb41acd72fc25c4f14d0f134fa7422c8b5bc540abcdd88e6",
+  "responseBytes": 2657,
+  "lockIdentity": {
+    "id": "@radix-ui/react-use-callback-ref@1.1.5",
+    "name": "@radix-ui/react-use-callback-ref",
+    "version": "1.1.5",
+    "integrity": "sha512-Y5GBf4NKeADoXI1geiMlMuMoURT3k9MizzzKhGb/m55H94aGigZ01PIpkvsO6lML13BA6XYAXSJ6gza7vTn5nw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@radix-ui/react-use-callback-ref",
+    "version": "1.1.5",
+    "dist": {
+      "integrity": "sha512-Y5GBf4NKeADoXI1geiMlMuMoURT3k9MizzzKhGb/m55H94aGigZ01PIpkvsO6lML13BA6XYAXSJ6gza7vTn5nw==",
+      "tarball": "https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.5.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/radix-ui/primitives.git",
+      "directory": "packages/react/use-callback-ref"
+    },
+    "deprecated": null
+  }
+}

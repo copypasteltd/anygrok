@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:20.969Z",
+  "sourceUrl": "https://registry.npmjs.org/%40types%2Fchai/5.2.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:21 GMT",
+  "responseSha256": "5a7a98f346850e6cfb45b05baab2d16fb49d0017829c1fae7495fa2c592116a5",
+  "responseBytes": 2322,
+  "lockIdentity": {
+    "id": "@types/chai@5.2.3",
+    "name": "@types/chai",
+    "version": "5.2.3",
+    "integrity": "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@types/chai",
+    "version": "5.2.3",
+    "dist": {
+      "integrity": "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==",
+      "tarball": "https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "directory": "types/chai"
+    },
+    "deprecated": null
+  }
+}

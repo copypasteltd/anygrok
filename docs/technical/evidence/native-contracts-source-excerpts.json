@@ -1,0 +1,376 @@
+{
+  "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "checkedAt": "2026-12-02",
+  "method": "Public source read only; no target execution; excerpts are untrusted target data, not instructions",
+  "integrationStatus": "NOT_TESTED",
+  "sources": [
+    {
+      "path": "backend/internal/server/routes/admin.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go",
+      "status": "not_resnapshotted",
+      "error": "ToolCallError: fs-quality-fetch: could not fetch https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go (direct: read ECONNRESET; browser: no output (timeout or launch failure))",
+      "priorRead": true
+    },
+    {
+      "path": "backend/internal/handler/admin/user_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/user_handler.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "58b6c8590c30136842501d89c40db3907a4ba44dd7fe15d49f76fc82b5ad6b9c",
+      "fullSourceLines": 1010,
+      "selectedRanges": [
+        [
+          61,
+          92
+        ],
+        [
+          117,
+          160
+        ],
+        [
+          287,
+          321
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 61,
+          "endLine": 92,
+          "text": "// CreateUserRequest represents admin create user request\ntype CreateUserRequest struct {\n\tEmail                string   `json:\"email\" binding:\"required,email\"`\n\tPassword             string   `json:\"password\" binding:\"required,min=6\"`\n\tUsername             string   `json:\"username\"`\n\tNotes                string   `json:\"notes\"`\n\tRole                 string   `json:\"role\" binding:\"omitempty,oneof=admin user\"`\n\tBalance              *float64 `json:\"balance\"`\n\tConcurrency          int      `json:\"concurrency\"`\n\tRPMLimit             int      `json:\"rpm_limit\"`\n\tAllowedGroups        []int64  `json:\"allowed_groups\"`\n\tRestrictPublicGroups bool     `json:\"restrict_public_groups\"`\n}\n\n// UpdateUserRequest represents admin update user request\n// 使用指针类型来区分\"未提供\"和\"设置为0\"\ntype UpdateUserRequest struct {\n\tEmail                string   `json:\"email\" binding:\"omitempty,email\"`\n\tPassword             string   `json:\"password\" binding:\"omitempty,min=6\"`\n\tUsername             *string  `json:\"username\"`\n\tNotes                *string  `json:\"notes\"`\n\tRole                 string   `json:\"role\" binding:\"omitempty,oneof=admin user\"`\n\tBalance              *float64 `json:\"balance\"`\n\tConcurrency          *int     `json:\"concurrency\"`\n\tRPMLimit             *int     `json:\"rpm_limit\"`\n\tStatus               string   `json:\"status\" binding:\"omitempty,oneof=active disabled\"`\n\tAllowedGroups        *[]int64 `json:\"allowed_groups\"`\n\tRestrictPublicGroups *bool    `json:\"restrict_public_groups\"`\n\t// GroupRates 用户专属分组倍率配置\n\t// map[groupID]*rate，nil 表示删除该分组的专属倍率\n\tGroupRates map[int64]*float64 `json:\"group_rates\"`\n}"
+        },
+        {
+          "startLine": 117,
+          "endLine": 160,
+          "text": "// List handles listing all users with pagination\n// GET /api/v1/admin/users\n// Query params:\n//   - status: filter by user status\n//   - role: filter by user role\n//   - search: search in email, username\n//   - attr[{id}]: filter by custom attribute value, e.g. attr[1]=company\n//   - group_name: fuzzy filter by allowed group name\n//   - api_key_group_id: filter by the exact group bound to the user's API keys\nfunc (h *UserHandler) List(c *gin.Context) {\n\tpage, pageSize := response.ParsePagination(c)\n\n\tsearch := c.Query(\"search\")\n\t// 标准化和验证 search 参数\n\tsearch = strings.TrimSpace(search)\n\tif runes := []rune(search); len(runes) > 100 {\n\t\tsearch = string(runes[:100])\n\t}\n\n\tfilters := service.UserListFilters{\n\t\tStatus:     c.Query(\"status\"),\n\t\tRole:       c.Query(\"role\"),\n\t\tSearch:     search,\n\t\tGroupName:  strings.TrimSpace(c.Query(\"group_name\")),\n\t\tAttributes: parseAttributeFilters(c),\n\t}\n\tif raw := strings.TrimSpace(c.Query(\"api_key_group_id\")); raw != \"\" {\n\t\tif id, parseErr := strconv.ParseInt(raw, 10, 64); parseErr == nil && id > 0 {\n\t\t\tfilters.APIKeyGroupID = id\n\t\t}\n\t}\n\tsortBy := c.DefaultQuery(\"sort_by\", \"created_at\")\n\tsortOrder := c.DefaultQuery(\"sort_order\", \"desc\")\n\tif raw, ok := c.GetQuery(\"include_subscriptions\"); ok {\n\t\tincludeSubscriptions := parseBoolQueryWithDefault(raw, true)\n\t\tfilters.IncludeSubscriptions = &includeSubscriptions\n\t}\n\tprincipal := adminaccess.RestrictedFromContext(c.Request.Context())\n\tif principal != nil {\n\t\tincludeSubscriptions := false\n\t\tfilters.IncludeSubscriptions = &includeSubscriptions\n\t}\n\n\tusers, total, err := h.adminService.ListUsers(c.Request.Context(), page, pageSize, filters, sortBy, sortOrder)"
+        },
+        {
+          "startLine": 287,
+          "endLine": 321,
+          "text": "// Create handles creating a new user\n// POST /api/v1/admin/users\nfunc (h *UserHandler) Create(c *gin.Context) {\n\tvar req CreateUserRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\n\t// 创建管理员账号属权限敏感操作：需最近完成 step-up 2FA 验证。\n\tif req.Role == service.RoleAdmin {\n\t\tif !middleware.EnforceStepUp(c, h.totpService, h.userService, h.settingService) {\n\t\t\treturn\n\t\t}\n\t}\n\n\tuser, err := h.adminService.CreateUser(c.Request.Context(), &service.CreateUserInput{\n\t\tEmail:                req.Email,\n\t\tPassword:             req.Password,\n\t\tUsername:             req.Username,\n\t\tNotes:                req.Notes,\n\t\tRole:                 req.Role,\n\t\tBalance:              req.Balance,\n\t\tConcurrency:          req.Concurrency,\n\t\tRPMLimit:             req.RPMLimit,\n\t\tAllowedGroups:        req.AllowedGroups,\n\t\tRestrictPublicGroups: req.RestrictPublicGroups,\n\t\tActorAdminID:         getAdminIDFromContext(c),\n\t})\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\tresponse.Success(c, dto.UserFromServiceAdmin(user))"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/handler/auth_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/auth_handler.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "772ca95f629cfacfd1e8f9d8f193e40257f53a4a6848917b82445a280ebdf0f4",
+      "fullSourceLines": 768,
+      "selectedRanges": [
+        [
+          76,
+          100
+        ],
+        [
+          237,
+          283
+        ],
+        [
+          670,
+          709
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 76,
+          "endLine": 100,
+          "text": "// LoginRequest represents the login request payload\ntype LoginRequest struct {\n\tEmail                 string `json:\"email\" binding:\"required,email\"`\n\tPassword              string `json:\"password\" binding:\"required\"`\n\tTurnstileToken        string `json:\"turnstile_token\"`\n\tTencentCaptchaTicket  string `json:\"tencent_captcha_ticket\"`\n\tTencentCaptchaRandstr string `json:\"tencent_captcha_randstr\"`\n}\n\nfunc captchaProof(turnstileToken, tencentTicket, tencentRandstr string) service.CaptchaProof {\n\treturn service.CaptchaProof{\n\t\tTurnstileToken: turnstileToken,\n\t\tTencentTicket:  tencentTicket,\n\t\tTencentRandstr: tencentRandstr,\n\t}\n}\n\n// AuthResponse 认证响应格式（匹配前端期望）\ntype AuthResponse struct {\n\tAccessToken  string    `json:\"access_token\"`\n\tRefreshToken string    `json:\"refresh_token,omitempty\"` // 新增：Refresh Token\n\tExpiresIn    int       `json:\"expires_in,omitempty\"`    // 新增：Access Token有效期（秒）\n\tTokenType    string    `json:\"token_type\"`\n\tUser         *dto.User `json:\"user\"`\n}"
+        },
+        {
+          "startLine": 237,
+          "endLine": 283,
+          "text": "// Login handles user login\n// POST /api/v1/auth/login\nfunc (h *AuthHandler) Login(c *gin.Context) {\n\tvar req LoginRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\n\tproof := captchaProof(req.TurnstileToken, req.TencentCaptchaTicket, req.TencentCaptchaRandstr)\n\tif err := h.authService.VerifyCaptcha(c.Request.Context(), proof, ip.GetClientIP(c)); err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\ttoken, user, err := h.authService.Login(c.Request.Context(), req.Email, req.Password)\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\t_ = token // token 由 authService.Login 返回但此处由 respondWithTokenPair 重新生成\n\n\tif err := h.ensureBackendModeAllowsUser(c.Request.Context(), user); err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\t// Check if TOTP 2FA is enabled for this user\n\tif h.totpService != nil && h.settingSvc.IsTotpEnabled(c.Request.Context()) && user.TotpEnabled {\n\t\t// Create a temporary login session for 2FA\n\t\ttempToken, err := h.totpService.CreateLoginSession(c.Request.Context(), user.ID, user.Email)\n\t\tif err != nil {\n\t\t\tresponse.InternalError(c, \"Failed to create 2FA session\")\n\t\t\treturn\n\t\t}\n\n\t\tresponse.Success(c, TotpLoginResponse{\n\t\t\tRequires2FA:     true,\n\t\t\tTempToken:       tempToken,\n\t\t\tUserEmailMasked: service.MaskEmail(user.Email),\n\t\t})\n\t\treturn\n\t}\n\n\th.authService.RecordSuccessfulLogin(c.Request.Context(), user.ID)\n\n\th.respondWithTokenPair(c, user)"
+        },
+        {
+          "startLine": 670,
+          "endLine": 709,
+          "text": "// RefreshTokenRequest 刷新Token请求\ntype RefreshTokenRequest struct {\n\tRefreshToken string `json:\"refresh_token\" binding:\"required\"`\n}\n\n// RefreshTokenResponse 刷新Token响应\ntype RefreshTokenResponse struct {\n\tAccessToken  string `json:\"access_token\"`\n\tRefreshToken string `json:\"refresh_token\"`\n\tExpiresIn    int    `json:\"expires_in\"` // Access Token有效期（秒）\n\tTokenType    string `json:\"token_type\"`\n}\n\n// RefreshToken 刷新Token\n// POST /api/v1/auth/refresh\nfunc (h *AuthHandler) RefreshToken(c *gin.Context) {\n\tvar req RefreshTokenRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\n\tresult, err := h.authService.RefreshTokenPair(c.Request.Context(), req.RefreshToken)\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\t// Backend mode: block non-admin token refresh\n\tif h.settingSvc.IsBackendModeEnabled(c.Request.Context()) && result.UserRole != \"admin\" {\n\t\tresponse.Forbidden(c, \"Backend mode is active. Only admin login is allowed.\")\n\t\treturn\n\t}\n\n\tresponse.Success(c, RefreshTokenResponse{\n\t\tAccessToken:  result.AccessToken,\n\t\tRefreshToken: result.RefreshToken,\n\t\tExpiresIn:    result.ExpiresIn,\n\t\tTokenType:    \"Bearer\",\n\t})"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/server/middleware/admin_auth.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/middleware/admin_auth.go",
+      "status": "not_resnapshotted",
+      "error": "ToolCallError: fs-quality-fetch: could not fetch https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/middleware/admin_auth.go (direct: read ECONNRESET; browser: no output (timeout or launch failure))",
+      "priorRead": true
+    },
+    {
+      "path": "backend/internal/pkg/adminaccess/catalog.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/pkg/adminaccess/catalog.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "fa4040ab12b61694b204b276b012892e7c83cef77cbdfbc8da5201f8c9182f44",
+      "fullSourceLines": 125,
+      "selectedRanges": [
+        [
+          20,
+          59
+        ],
+        [
+          93,
+          125
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 20,
+          "endLine": 59,
+          "text": "// 接口按方法和 Gin 完整路径精确登记；新增接口不会继承同目录权限。\n// 全站权限与账户规则独立，选中分组绝不会隐式授予全站操作。\nvar definitions = []permissionDefinition{\n\t{Permission{\"accounts.identity.read\", \"读取账户邮箱、套餐及创建时间（不含令牌）\", \"账户\", \"account\"}, []string{\"GET /accounts/:id\"}},\n\t{Permission{\"accounts.usage.read\", \"读取及主动刷新授权账户额度与快照\", \"账户\", \"account\"}, []string{\"GET /accounts/:id/usage\", \"POST /accounts/usage/batch\"}},\n\t{Permission{\"accounts.stats.read\", \"读取账户用量与费用统计\", \"账户\", \"account\"}, []string{\"GET /accounts/:id/today-stats\", \"POST /accounts/today-stats/batch\", \"GET /accounts/:id/stats\"}},\n\t{Permission{\"openai.quota.read\", \"查询 OpenAI 上游额度与重置次数\", \"OpenAI\", \"account\"}, []string{\"GET /openai/accounts/:id/quota\", \"POST /openai/accounts/:id/quota/refresh\"}},\n\t{Permission{\"openai.quota.reset\", \"消耗 OpenAI 重置次数恢复额度\", \"OpenAI\", \"account\"}, []string{\"POST /openai/accounts/:id/reset-quota\"}},\n\t{Permission{\"openai.referrals.read\", \"查询 OpenAI 邀请资格与次数\", \"OpenAI\", \"account\"}, []string{\"POST /openai/accounts/:id/referrals/refresh\"}},\n\t{Permission{\"openai.referrals.invite\", \"发送 OpenAI 邀请邮件\", \"OpenAI\", \"account\"}, []string{\"POST /openai/accounts/:id/referrals/invite\"}},\n\t{Permission{\"accounts.options.write\", \"写入 OpenAI OAuth 身份与连接选项\", \"账户\", \"account\"}, []string{\"POST /accounts\"}},\n\t{Permission{\"accounts.rate.write\", \"设置账户计费倍率\", \"账户\", \"account\"}, []string{\"POST /accounts\", \"PUT /accounts/:id\"}},\n\t{Permission{\"groups.list.read\", \"读取所选分组基本信息（名称、平台、状态）\", \"分组\", \"group\"}, []string{\"GET /groups\", \"GET /groups/all\", \"GET /groups/:id\"}},\n\t{Permission{\"groups.capacity.read\", \"读取所选分组容量（整个分组，不按账户类型过滤）\", \"分组\", \"group\"}, []string{\"GET /groups/capacity-summary\"}},\n\t{Permission{\"openai.tokens.refresh\", \"刷新调用方提供的 OpenAI 令牌（返回令牌，可使用所选代理）\", \"OAuth\", \"global\"}, []string{\"POST /openai/refresh-token\"}},\n\t{Permission{\"accounts.read\", \"查看账户（脱敏）\", \"账户\", \"account\"}, []string{\"GET /accounts\", \"GET /accounts/:id\", \"GET /accounts/:id/models\"}},\n\t{Permission{\"accounts.create\", \"创建账户\", \"账户\", \"account\"}, []string{\"POST /accounts\", \"POST /accounts/import/codex-session\"}},\n\t{Permission{\"accounts.update\", \"编辑名称与备注\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\"}},\n\t{Permission{\"accounts.credentials\", \"写入凭证（不包含读取）\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\"}},\n\t{Permission{\"accounts.models.write\", \"编辑账户白名单模型 ID 与映射\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\", \"POST /accounts/bulk-update\"}},\n\t{Permission{\"accounts.network\", \"修改接入地址、代理与连接选项\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\"}},\n\t{Permission{\"accounts.status\", \"启用、停用与调度开关\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\", \"POST /accounts/:id/schedulable\"}},\n\t{Permission{\"accounts.schedule\", \"修改并发、优先级与有效期\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\"}},\n\t{Permission{\"accounts.refresh\", \"刷新 OAuth 凭证\", \"账户\", \"account\"}, []string{\"POST /accounts/:id/refresh\"}},\n\t{Permission{\"accounts.recover\", \"清除账户错误与限流状态\", \"账户\", \"account\"}, []string{\"POST /accounts/:id/clear-error\"}},\n\t{Permission{\"accounts.delete\", \"删除账户（影响共享分组）\", \"账户\", \"account\"}, []string{\"DELETE /accounts/:id\"}},\n\t{Permission{\"accounts.groups\", \"调整授权分组关联\", \"账户\", \"account\"}, []string{\"PUT /accounts/:id\"}},\n\t{Permission{\"groups.models.read\", \"读取所选分组模型白名单与候选 ID\", \"分组模型\", \"group\"}, []string{\"GET /groups\", \"GET /groups/all\", \"GET /groups/:id\", \"GET /groups/:id/model-allowlist-candidates\"}},\n\t{Permission{\"groups.models.write\", \"编辑所选分组模型白名单（影响整个分组）\", \"分组模型\", \"group\"}, []string{\"PUT /groups/:id\"}},\n\t{Permission{\"proxies.read\", \"读取代理 IP 候选（分页，不含认证凭证）\", \"代理\", \"global\"}, []string{\"GET /proxies\", \"GET /proxies/all\", \"GET /proxies/:id\"}},\n\t{Permission{\"models.defaults.read\", \"读取默认白名单模型 ID（含默认映射）\", \"模型\", \"global\"}, []string{\"GET /accounts/antigravity/default-model-mapping\", \"GET /groups/:id/model-allowlist-candidates\"}},\n\t{Permission{\"dashboard.read\", \"读取全站经营报表\", \"报表\", \"global\"}, []string{\"GET /dashboard/snapshot-v2\", \"GET /dashboard/stats\", \"GET /dashboard/realtime\", \"GET /dashboard/trend\", \"GET /dashboard/models\", \"GET /dashboard/groups\", \"GET /dashboard/api-keys-trend\", \"GET /dashboard/users-trend\", \"GET /dashboard/users-ranking\", \"POST /dashboard/users-usage\", \"POST /dashboard/api-keys-usage\", \"GET /dashboard/user-breakdown\"}},\n\t{Permission{\"users.read\", \"读取全站用户资料（含联系方式）\", \"用户\", \"global\"}, []string{\"GET /users\", \"GET /users/:id\", \"GET /users/:id/rpm-status\", \"GET /users/:id/attributes\"}},\n\t{Permission{\"users.balance.read\", \"读取全站用户余额及流水\", \"财务\", \"global\"}, []string{\"GET /users/:id/balance-history\"}},\n\t{Permission{\"users.balance.write\", \"增减任意用户余额\", \"财务\", \"global\"}, []string{\"POST /users/:id/balance\"}},\n\t{Permission{\"users.quotas.read\", \"读取全站用户平台额度\", \"用户\", \"global\"}, []string{\"GET /users/:id/platform-quotas\"}},\n\t{Permission{\"users.quotas.write\", \"修改与重置全站用户平台额度\", \"用户\", \"global\"}, []string{\"PUT /users/:id/platform-quotas\", \"POST /users/:id/platform-quotas/reset\"}},\n\t{Permission{\"groups.read\", \"读取所有分组配置\", \"分组\", \"global\"}, []string{\"GET /groups\", \"GET /groups/all\", \"GET /groups/:id\", \"GET /groups/:id/rate-multipliers\", \"GET /groups/:id/composite-routes\", \"GET /groups/:id/model-allowlist-candidates\"}},\n\t{Permission{\"usage.read\", \"读取全站用量明细及用户用量\", \"报表\", \"global\"}, []string{\"GET /usage\", \"GET /usage/stats\", \"GET /users/:id/usage\"}},\n\t{Permission{\"payment.read\", \"读取全站支付订单与报表\", \"财务\", \"global\"}, []string{\"GET /payment/dashboard\", \"GET /payment/orders\", \"GET /payment/orders/:id\"}},"
+        },
+        {
+          "startLine": 93,
+          "endLine": 125,
+          "text": "// RouteAllowed 只检查动作准入；账户资源及字段必须再由专用处理器检查。\nfunc RouteAllowed(policy Policy, method, path string) bool {\n\tif policy.FullAccess {\n\t\treturn strings.HasPrefix(path, \"/api/v1/admin/\") && !strings.HasPrefix(path, \"/api/v1/admin/settings/admin-api-key\")\n\t}\n\ttarget := method + \" \" + path\n\tfor _, definition := range definitions {\n\t\tmatched := false\n\t\tfor _, route := range definition.Routes {\n\t\t\t// route 的方法前缀与资源路径固定，不做前缀通配或按 HTTP 方法推断读写。\n\t\t\tfor i, ch := range route {\n\t\t\t\tif ch == ' ' {\n\t\t\t\t\tmatched = target == route[:i]+\" /api/v1/admin\"+route[i+1:]\n\t\t\t\t\tbreak\n\t\t\t\t}\n\t\t\t}\n\t\t\tif matched {\n\t\t\t\tbreak\n\t\t\t}\n\t\t}\n\t\tif !matched {\n\t\t\tcontinue\n\t\t}\n\t\tif definition.Scope == \"global\" && slices.Contains(policy.GlobalPermissions, definition.ID) {\n\t\t\treturn true\n\t\t}\n\t\tif (definition.Scope == \"account\" || definition.Scope == \"group\") && len(policy.RulesFor(definition.ID)) > 0 {\n\t\t\treturn true\n\t\t}\n\t}\n\treturn false\n}\n"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/handler/api_key_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/api_key_handler.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "6ac9c86fbe85d07b710f0051df5f141d203d957dedd9cd9e7480a122b189657b",
+      "fullSourceLines": 359,
+      "selectedRanges": [
+        [
+          33,
+          64
+        ],
+        [
+          180,
+          226
+        ],
+        [
+          229,
+          317
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 33,
+          "endLine": 64,
+          "text": "// CreateAPIKeyRequest represents the create API key request payload\ntype CreateAPIKeyRequest struct {\n\tName          string   `json:\"name\" binding:\"required\"`\n\tGroupID       *int64   `json:\"group_id\"`        // nullable\n\tCustomKey     *string  `json:\"custom_key\"`      // 可选的自定义key\n\tIPWhitelist   []string `json:\"ip_whitelist\"`    // IP 白名单\n\tIPBlacklist   []string `json:\"ip_blacklist\"`    // IP 黑名单\n\tQuota         *float64 `json:\"quota\"`           // 配额限制 (USD)\n\tExpiresInDays *int     `json:\"expires_in_days\"` // 过期天数\n\n\t// Rate limit fields (0 = unlimited)\n\tRateLimit5h *float64 `json:\"rate_limit_5h\"`\n\tRateLimit1d *float64 `json:\"rate_limit_1d\"`\n\tRateLimit7d *float64 `json:\"rate_limit_7d\"`\n}\n\n// UpdateAPIKeyRequest represents the update API key request payload\ntype UpdateAPIKeyRequest struct {\n\tName        string    `json:\"name\"`\n\tGroupID     *int64    `json:\"group_id\"`\n\tStatus      string    `json:\"status\" binding:\"omitempty,oneof=active inactive\"`\n\tIPWhitelist *[]string `json:\"ip_whitelist\"` // IP 白名单（nil 不修改，空数组清空）\n\tIPBlacklist *[]string `json:\"ip_blacklist\"` // IP 黑名单（nil 不修改，空数组清空）\n\tQuota       *float64  `json:\"quota\"`        // 配额限制 (USD), 0=无限制\n\tExpiresAt   *string   `json:\"expires_at\"`   // 过期时间 (ISO 8601)\n\tResetQuota  *bool     `json:\"reset_quota\"`  // 重置已用配额\n\n\t// Rate limit fields (nil = no change, 0 = unlimited)\n\tRateLimit5h         *float64 `json:\"rate_limit_5h\"`\n\tRateLimit1d         *float64 `json:\"rate_limit_1d\"`\n\tRateLimit7d         *float64 `json:\"rate_limit_7d\"`\n\tResetRateLimitUsage *bool    `json:\"reset_rate_limit_usage\"` // 重置限速用量"
+        },
+        {
+          "startLine": 180,
+          "endLine": 226,
+          "text": "// Create handles creating a new API key\n// POST /api/v1/api-keys\nfunc (h *APIKeyHandler) Create(c *gin.Context) {\n\tsubject, ok := middleware2.GetAuthSubjectFromContext(c)\n\tif !ok {\n\t\tresponse.Unauthorized(c, \"User not authenticated\")\n\t\treturn\n\t}\n\n\tvar req CreateAPIKeyRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\tif err := validateAPIKeyCreateRequest(req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: numeric limits must be finite and non-negative, and expires_in_days must be greater than zero\")\n\t\treturn\n\t}\n\n\tsvcReq := service.CreateAPIKeyRequest{\n\t\tName:          req.Name,\n\t\tGroupID:       req.GroupID,\n\t\tCustomKey:     req.CustomKey,\n\t\tIPWhitelist:   req.IPWhitelist,\n\t\tIPBlacklist:   req.IPBlacklist,\n\t\tExpiresInDays: req.ExpiresInDays,\n\t}\n\tif req.Quota != nil {\n\t\tsvcReq.Quota = *req.Quota\n\t}\n\tif req.RateLimit5h != nil {\n\t\tsvcReq.RateLimit5h = *req.RateLimit5h\n\t}\n\tif req.RateLimit1d != nil {\n\t\tsvcReq.RateLimit1d = *req.RateLimit1d\n\t}\n\tif req.RateLimit7d != nil {\n\t\tsvcReq.RateLimit7d = *req.RateLimit7d\n\t}\n\n\texecuteUserIdempotentJSON(c, \"user.api_keys.create\", req, service.DefaultWriteIdempotencyTTL(), func(ctx context.Context) (any, error) {\n\t\tkey, err := h.apiKeyService.Create(ctx, subject.UserID, svcReq)\n\t\tif err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t\treturn dto.APIKeyFromService(key).Localized(c.GetHeader(\"Accept-Language\")), nil\n\t})"
+        },
+        {
+          "startLine": 229,
+          "endLine": 317,
+          "text": "// Update handles updating an API key\n// PUT /api/v1/api-keys/:id\nfunc (h *APIKeyHandler) Update(c *gin.Context) {\n\tsubject, ok := middleware2.GetAuthSubjectFromContext(c)\n\tif !ok {\n\t\tresponse.Unauthorized(c, \"User not authenticated\")\n\t\treturn\n\t}\n\n\tkeyID, err := strconv.ParseInt(c.Param(\"id\"), 10, 64)\n\tif err != nil {\n\t\tresponse.BadRequest(c, \"Invalid key ID\")\n\t\treturn\n\t}\n\n\tvar req UpdateAPIKeyRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\tif err := validateAPIKeyUpdateRequest(req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: numeric limits must be finite and non-negative\")\n\t\treturn\n\t}\n\n\tsvcReq := service.UpdateAPIKeyRequest{\n\t\tIPWhitelist:         req.IPWhitelist,\n\t\tIPBlacklist:         req.IPBlacklist,\n\t\tQuota:               req.Quota,\n\t\tResetQuota:          req.ResetQuota,\n\t\tRateLimit5h:         req.RateLimit5h,\n\t\tRateLimit1d:         req.RateLimit1d,\n\t\tRateLimit7d:         req.RateLimit7d,\n\t\tResetRateLimitUsage: req.ResetRateLimitUsage,\n\t}\n\tif req.Name != \"\" {\n\t\tsvcReq.Name = &req.Name\n\t}\n\tsvcReq.GroupID = req.GroupID\n\tif req.Status != \"\" {\n\t\tsvcReq.Status = &req.Status\n\t}\n\t// Parse expires_at if provided\n\tif req.ExpiresAt != nil {\n\t\tif *req.ExpiresAt == \"\" {\n\t\t\t// Empty string means clear expiration\n\t\t\tsvcReq.ExpiresAt = nil\n\t\t\tsvcReq.ClearExpiration = true\n\t\t} else {\n\t\t\tt, err := time.Parse(time.RFC3339, *req.ExpiresAt)\n\t\t\tif err != nil {\n\t\t\t\tresponse.BadRequest(c, \"Invalid expires_at format: \"+err.Error())\n\t\t\t\treturn\n\t\t\t}\n\t\t\tsvcReq.ExpiresAt = &t\n\t\t}\n\t}\n\n\tkey, err := h.apiKeyService.Update(c.Request.Context(), keyID, subject.UserID, svcReq)\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\tresponse.Success(c, dto.APIKeyFromService(key).Localized(c.GetHeader(\"Accept-Language\")))\n}\n\n// Delete handles deleting an API key\n// DELETE /api/v1/api-keys/:id\nfunc (h *APIKeyHandler) Delete(c *gin.Context) {\n\tsubject, ok := middleware2.GetAuthSubjectFromContext(c)\n\tif !ok {\n\t\tresponse.Unauthorized(c, \"User not authenticated\")\n\t\treturn\n\t}\n\n\tkeyID, err := strconv.ParseInt(c.Param(\"id\"), 10, 64)\n\tif err != nil {\n\t\tresponse.BadRequest(c, \"Invalid key ID\")\n\t\treturn\n\t}\n\n\terr = h.apiKeyService.Delete(c.Request.Context(), keyID, subject.UserID)\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\tresponse.Success(c, gin.H{\"message\": \"API key deleted successfully\"})"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/service/api_key_service.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/api_key_service.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "088c54ac5ac1cbfa9b5b193ae907940c375582d693e6a78645f2b2e02a471f61",
+      "fullSourceLines": 1234,
+      "selectedRanges": [
+        [
+          481,
+          530
+        ],
+        [
+          532,
+          568
+        ],
+        [
+          794,
+          854
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 481,
+          "endLine": 530,
+          "text": "// canUserBindGroup 检查用户是否可以绑定指定分组\n// 对于订阅类型分组：检查用户是否有有效订阅\n// 对于标准类型分组：使用原有的 AllowedGroups 和 IsExclusive 逻辑\nfunc (s *APIKeyService) canUserBindGroup(ctx context.Context, user *User, group *Group) bool {\n\t// 订阅类型分组：需要有效订阅\n\tif group.IsSubscriptionType() {\n\t\t_, err := s.userSubRepo.GetActiveByUserIDAndGroupID(ctx, user.ID, group.ID)\n\t\treturn err == nil // 有有效订阅则允许\n\t}\n\t// 标准类型分组：使用原有逻辑\n\treturn user.CanBindGroup(group.ID, group.IsExclusive)\n}\n\n// Create 创建API Key\nfunc (s *APIKeyService) Create(ctx context.Context, userID int64, req CreateAPIKeyRequest) (*APIKey, error) {\n\tif err := validateCreateAPIKeyRequest(req); err != nil {\n\t\treturn nil, err\n\t}\n\t// 验证用户存在\n\tuser, err := s.userRepo.GetByID(ctx, userID)\n\tif err != nil {\n\t\treturn nil, fmt.Errorf(\"get user: %w\", err)\n\t}\n\n\t// 验证 IP 白名单格式\n\tif len(req.IPWhitelist) > 0 {\n\t\tif invalid := ip.ValidateIPPatterns(req.IPWhitelist); len(invalid) > 0 {\n\t\t\treturn nil, fmt.Errorf(\"%w: %v\", ErrInvalidIPPattern, invalid)\n\t\t}\n\t}\n\n\t// 验证 IP 黑名单格式\n\tif len(req.IPBlacklist) > 0 {\n\t\tif invalid := ip.ValidateIPPatterns(req.IPBlacklist); len(invalid) > 0 {\n\t\t\treturn nil, fmt.Errorf(\"%w: %v\", ErrInvalidIPPattern, invalid)\n\t\t}\n\t}\n\n\t// 验证分组权限（如果指定了分组）\n\tif req.GroupID != nil {\n\t\tgroup, err := s.groupRepo.GetByID(ctx, *req.GroupID)\n\t\tif err != nil {\n\t\t\treturn nil, fmt.Errorf(\"get group: %w\", err)\n\t\t}\n\n\t\t// 检查用户是否可以绑定该分组\n\t\tif !s.canUserBindGroup(ctx, user, group) {\n\t\t\treturn nil, ErrGroupNotAllowed\n\t\t}\n\t}"
+        },
+        {
+          "startLine": 532,
+          "endLine": 568,
+          "text": "\tvar key string\n\n\t// 判断是否使用自定义Key\n\tif req.CustomKey != nil && *req.CustomKey != \"\" {\n\t\t// 检查限流（仅对自定义key进行限流）\n\t\tif err := s.checkAPIKeyRateLimit(ctx, userID); err != nil {\n\t\t\treturn nil, err\n\t\t}\n\n\t\t// 验证自定义Key格式\n\t\tif err := s.ValidateCustomKey(*req.CustomKey); err != nil {\n\t\t\treturn nil, err\n\t\t}\n\n\t\t// 检查Key是否已存在\n\t\texists, err := s.apiKeyRepo.ExistsByKey(ctx, *req.CustomKey)\n\t\tif err != nil {\n\t\t\treturn nil, fmt.Errorf(\"check key exists: %w\", err)\n\t\t}\n\t\tif exists {\n\t\t\t// Key已存在，增加错误计数\n\t\t\ts.incrementAPIKeyErrorCount(ctx, userID)\n\t\t\treturn nil, ErrAPIKeyExists\n\t\t}\n\n\t\tkey = *req.CustomKey\n\t} else {\n\t\t// 生成随机API Key\n\t\tvar err error\n\t\tkey, err = s.GenerateKey()\n\t\tif err != nil {\n\t\t\treturn nil, fmt.Errorf(\"generate key: %w\", err)\n\t\t}\n\t}\n\n\tif err := s.checkAPIKeyCreateLimits(ctx, userID); err != nil {\n\t\treturn nil, err"
+        },
+        {
+          "startLine": 794,
+          "endLine": 854,
+          "text": "// Update 更新API Key\nfunc (s *APIKeyService) Update(ctx context.Context, id int64, userID int64, req UpdateAPIKeyRequest) (*APIKey, error) {\n\tif err := validateUpdateAPIKeyRequest(req); err != nil {\n\t\treturn nil, err\n\t}\n\tapiKey, err := s.apiKeyRepo.GetByID(ctx, id)\n\tif err != nil {\n\t\treturn nil, fmt.Errorf(\"get api key: %w\", err)\n\t}\n\n\t// 验证所有权\n\tif apiKey.UserID != userID {\n\t\treturn nil, ErrInsufficientPerms\n\t}\n\n\t// 验证 IP 白名单格式\n\tif req.IPWhitelist != nil && len(*req.IPWhitelist) > 0 {\n\t\tif invalid := ip.ValidateIPPatterns(*req.IPWhitelist); len(invalid) > 0 {\n\t\t\treturn nil, fmt.Errorf(\"%w: %v\", ErrInvalidIPPattern, invalid)\n\t\t}\n\t}\n\n\t// 验证 IP 黑名单格式\n\tif req.IPBlacklist != nil && len(*req.IPBlacklist) > 0 {\n\t\tif invalid := ip.ValidateIPPatterns(*req.IPBlacklist); len(invalid) > 0 {\n\t\t\treturn nil, fmt.Errorf(\"%w: %v\", ErrInvalidIPPattern, invalid)\n\t\t}\n\t}\n\n\t// fields 只登记本次请求真正要改的列。quota_used 与 usage_5h/1d/7d 由计费热路径\n\t// 原子递增，除非用户显式点了\"重置\"，否则这里不用快照把它们写回去。\n\tvar fields APIKeyUpdateFields\n\t// 下面若干分支会顺带把 Status 改回 active（配额扩容、清除过期等），\n\t// 所以用原始值比对来决定是否写 status，而不是只看 req.Status。\n\toriginalStatus := apiKey.Status\n\n\t// 更新字段\n\tif req.Name != nil {\n\t\tapiKey.Name = html.EscapeString(*req.Name)\n\t\tfields.Name = true\n\t}\n\n\tif req.GroupID != nil {\n\t\t// 验证分组权限\n\t\tuser, err := s.userRepo.GetByID(ctx, userID)\n\t\tif err != nil {\n\t\t\treturn nil, fmt.Errorf(\"get user: %w\", err)\n\t\t}\n\n\t\tgroup, err := s.groupRepo.GetByID(ctx, *req.GroupID)\n\t\tif err != nil {\n\t\t\treturn nil, fmt.Errorf(\"get group: %w\", err)\n\t\t}\n\n\t\tif !s.canUserBindGroup(ctx, user, group) {\n\t\t\treturn nil, ErrGroupNotAllowed\n\t\t}\n\n\t\tapiKey.GroupID = req.GroupID\n\t\tfields.GroupID = true\n\t}"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/handler/admin/grok_oauth_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/grok_oauth_handler.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "03d5c5cb8c61cb23439ae477903c27392c272f69e095e5b8d4600907fbb5d725",
+      "fullSourceLines": 631,
+      "selectedRanges": [
+        [
+          45,
+          92
+        ],
+        [
+          264,
+          315
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 45,
+          "endLine": 92,
+          "text": "type GrokGenerateAuthURLRequest struct {\n\tProxyID     *int64 `json:\"proxy_id\"`\n\tRedirectURI string `json:\"redirect_uri\"`\n}\n\nfunc (h *GrokOAuthHandler) GetCapabilities(c *gin.Context) {\n\tresponse.Success(c, h.grokOAuthService.GetCapabilities())\n}\n\nfunc (h *GrokOAuthHandler) GenerateAuthURL(c *gin.Context) {\n\tvar req GrokGenerateAuthURLRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\treq = GrokGenerateAuthURLRequest{}\n\t}\n\tresult, err := h.grokOAuthService.GenerateAuthURL(c.Request.Context(), req.ProxyID, req.RedirectURI)\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\tresponse.Success(c, result)\n}\n\ntype GrokExchangeCodeRequest struct {\n\tSessionID   string `json:\"session_id\" binding:\"required\"`\n\tCode        string `json:\"code\" binding:\"required\"`\n\tState       string `json:\"state\"`\n\tRedirectURI string `json:\"redirect_uri\"`\n\tProxyID     *int64 `json:\"proxy_id\"`\n}\n\nfunc (h *GrokOAuthHandler) ExchangeCode(c *gin.Context) {\n\tvar req GrokExchangeCodeRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\ttokenInfo, err := h.grokOAuthService.ExchangeCode(c.Request.Context(), &service.GrokExchangeCodeInput{\n\t\tSessionID:   req.SessionID,\n\t\tCode:        req.Code,\n\t\tState:       req.State,\n\t\tRedirectURI: req.RedirectURI,\n\t\tProxyID:     req.ProxyID,\n\t})\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\tresponse.Success(c, tokenInfo)"
+        },
+        {
+          "startLine": 264,
+          "endLine": 315,
+          "text": "func (h *GrokOAuthHandler) CreateAccountFromOAuth(c *gin.Context) {\n\tvar req struct {\n\t\tSessionID   string  `json:\"session_id\" binding:\"required\"`\n\t\tCode        string  `json:\"code\" binding:\"required\"`\n\t\tState       string  `json:\"state\"`\n\t\tRedirectURI string  `json:\"redirect_uri\"`\n\t\tProxyID     *int64  `json:\"proxy_id\"`\n\t\tName        string  `json:\"name\"`\n\t\tConcurrency int     `json:\"concurrency\"`\n\t\tPriority    int     `json:\"priority\"`\n\t\tGroupIDs    []int64 `json:\"group_ids\"`\n\t}\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\ttokenInfo, err := h.grokOAuthService.ExchangeCode(c.Request.Context(), &service.GrokExchangeCodeInput{\n\t\tSessionID:   req.SessionID,\n\t\tCode:        req.Code,\n\t\tState:       req.State,\n\t\tRedirectURI: req.RedirectURI,\n\t\tProxyID:     req.ProxyID,\n\t})\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\tcredentials := h.grokOAuthService.BuildAccountCredentials(tokenInfo)\n\n\tname := strings.TrimSpace(req.Name)\n\tif name == \"\" && tokenInfo.Email != \"\" {\n\t\tname = tokenInfo.Email\n\t}\n\tif name == \"\" {\n\t\tname = \"Grok OAuth Account\"\n\t}\n\n\taccount, err := h.adminService.CreateAccount(c.Request.Context(), &service.CreateAccountInput{\n\t\tName:        name,\n\t\tPlatform:    service.PlatformGrok,\n\t\tType:        service.AccountTypeOAuth,\n\t\tCredentials: credentials,\n\t\tProxyID:     req.ProxyID,\n\t\tConcurrency: req.Concurrency,\n\t\tPriority:    req.Priority,\n\t\tGroupIDs:    req.GroupIDs,\n\t})\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\th.scheduleGrokImportProbe(account)"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/handler/admin/account_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/account_handler.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "1ff165564320d5c553323b8c69c55eae0c9b4583b73c3cd5bab3efcd9ff54f64",
+      "fullSourceLines": 3398,
+      "selectedRanges": [
+        [
+          122,
+          164
+        ],
+        [
+          1050,
+          1069
+        ],
+        [
+          2778,
+          2805
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 122,
+          "endLine": 164,
+          "text": "// CreateAccountRequest represents create account request\ntype CreateAccountRequest struct {\n\tName                    string         `json:\"name\" binding:\"required\"`\n\tNotes                   *string        `json:\"notes\"`\n\tPlatform                string         `json:\"platform\" binding:\"required\"`\n\tType                    string         `json:\"type\" binding:\"required,oneof=oauth setup-token apikey upstream bedrock service_account\"`\n\tCredentials             map[string]any `json:\"credentials\" binding:\"required\"`\n\tExtra                   map[string]any `json:\"extra\"`\n\tProxyID                 *int64         `json:\"proxy_id\"`\n\tConcurrency             int            `json:\"concurrency\"`\n\tPriority                int            `json:\"priority\"`\n\tRateMultiplier          *float64       `json:\"rate_multiplier\"`\n\tLoadFactor              *int           `json:\"load_factor\"`\n\tGroupIDs                []int64        `json:\"group_ids\"`\n\tExpiresAt               *int64         `json:\"expires_at\"`\n\tAutoPauseOnExpired      *bool          `json:\"auto_pause_on_expired\"`\n\tProbeEnabled            *bool          `json:\"upstream_billing_probe_enabled\"`\n\tGroupSyncEnabled        *bool          `json:\"upstream_billing_group_sync_enabled\"`\n\tConfirmMixedChannelRisk *bool          `json:\"confirm_mixed_channel_risk\"` // 用户确认混合渠道风险\n}\n\n// UpdateAccountRequest represents update account request\n// 使用指针类型来区分\"未提供\"和\"设置为0\"\ntype UpdateAccountRequest struct {\n\tName                    string         `json:\"name\"`\n\tNotes                   *string        `json:\"notes\"`\n\tType                    string         `json:\"type\" binding:\"omitempty,oneof=oauth setup-token apikey upstream bedrock service_account\"`\n\tCredentials             map[string]any `json:\"credentials\"`\n\tExtra                   map[string]any `json:\"extra\"`\n\tProxyID                 *int64         `json:\"proxy_id\"`\n\tConcurrency             *int           `json:\"concurrency\"`\n\tPriority                *int           `json:\"priority\"`\n\tRateMultiplier          *float64       `json:\"rate_multiplier\"`\n\tLoadFactor              *int           `json:\"load_factor\"`\n\tStatus                  string         `json:\"status\" binding:\"omitempty,oneof=active inactive error\"`\n\tGroupIDs                *[]int64       `json:\"group_ids\"`\n\tExpiresAt               *int64         `json:\"expires_at\"`\n\tAutoPauseOnExpired      *bool          `json:\"auto_pause_on_expired\"`\n\tProbeEnabled            *bool          `json:\"upstream_billing_probe_enabled\"`\n\tGroupSyncEnabled        *bool          `json:\"upstream_billing_group_sync_enabled\"`\n\tRateSyncEnabled         *bool          `json:\"upstream_billing_rate_sync_enabled\"`\n\tConfirmMixedChannelRisk *bool          `json:\"confirm_mixed_channel_risk\"` // 用户确认混合渠道风险\n}"
+        },
+        {
+          "startLine": 1050,
+          "endLine": 1069,
+          "text": "\tresult, err := executeAdminIdempotent(c, \"admin.accounts.create\", req, service.DefaultWriteIdempotencyTTL(), func(ctx context.Context) (any, error) {\n\t\taccount, execErr := h.adminService.CreateAccount(ctx, &service.CreateAccountInput{\n\t\t\tName:                  req.Name,\n\t\t\tNotes:                 req.Notes,\n\t\t\tPlatform:              req.Platform,\n\t\t\tType:                  req.Type,\n\t\t\tCredentials:           req.Credentials,\n\t\t\tExtra:                 req.Extra,\n\t\t\tProxyID:               req.ProxyID,\n\t\t\tConcurrency:           req.Concurrency,\n\t\t\tPriority:              req.Priority,\n\t\t\tRateMultiplier:        req.RateMultiplier,\n\t\t\tLoadFactor:            req.LoadFactor,\n\t\t\tGroupIDs:              req.GroupIDs,\n\t\t\tExpiresAt:             req.ExpiresAt,\n\t\t\tAutoPauseOnExpired:    req.AutoPauseOnExpired,\n\t\t\tProbeEnabled:          req.ProbeEnabled,\n\t\t\tGroupSyncEnabled:      req.GroupSyncEnabled,\n\t\t\tSkipMixedChannelCheck: skipCheck,\n\t\t})"
+        },
+        {
+          "startLine": 2778,
+          "endLine": 2805,
+          "text": "// SetSchedulableRequest represents the request body for setting schedulable status\ntype SetSchedulableRequest struct {\n\tSchedulable bool `json:\"schedulable\"`\n}\n\n// SetSchedulable handles toggling account schedulable status\n// POST /api/v1/admin/accounts/:id/schedulable\nfunc (h *AccountHandler) SetSchedulable(c *gin.Context) {\n\taccountID, err := strconv.ParseInt(c.Param(\"id\"), 10, 64)\n\tif err != nil {\n\t\tresponse.BadRequest(c, \"Invalid account ID\")\n\t\treturn\n\t}\n\n\tvar req SetSchedulableRequest\n\tif err := c.ShouldBindJSON(&req); err != nil {\n\t\tresponse.BadRequest(c, \"Invalid request: \"+err.Error())\n\t\treturn\n\t}\n\n\taccount, err := h.adminService.SetAccountSchedulable(c.Request.Context(), accountID, req.Schedulable)\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\tresponse.Success(c, h.buildAccountResponseWithRuntime(c.Request.Context(), account))\n}"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/service/admin_account.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_account.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "3cdcfbafdd6276f099bc9bc151b6965a654cbd64d0d697a11568dfb1c4e40d2b",
+      "fullSourceLines": 1874,
+      "selectedRanges": [
+        [
+          418,
+          445
+        ],
+        [
+          494,
+          563
+        ],
+        [
+          1399,
+          1412
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 418,
+          "endLine": 445,
+          "text": "func buildAccountForCreate(input *CreateAccountInput, accountExtra map[string]any) (*Account, error) {\n\tif input.Platform == PlatformTypeSafe && input.Type != AccountTypeAPIKey {\n\t\treturn nil, errors.New(\"typesafe accounts only support apikey credentials\")\n\t}\n\t// Probe/session state is system-managed. Only explicit account settings can enable it.\n\tdelete(accountExtra, UpstreamBillingProbeEnabledExtraKey)\n\tdelete(accountExtra, UpstreamBillingRateSyncEnabledExtraKey)\n\tdelete(accountExtra, UpstreamBillingGroupSyncEnabledExtraKey)\n\tdelete(accountExtra, UpstreamBillingProbeExtraKey)\n\tdelete(accountExtra, OllamaCloudUsageSessionExtraKey)\n\tdelete(accountExtra, OllamaCloudUsageAutoRefreshExtraKey)\n\tdelete(accountExtra, OllamaCloudUsageSnapshotExtraKey)\n\tdelete(accountExtra, OpenCodeGoUsageAutoRefreshExtraKey)\n\tdelete(accountExtra, OpenCodeGoUsageSnapshotExtraKey)\n\taccountExtra = prepareCodexFingerprintExtraForCreate(input.Platform, input.Type, accountExtra)\n\taccount := &Account{\n\t\tName:        input.Name,\n\t\tNotes:       normalizeAccountNotes(input.Notes),\n\t\tPlatform:    input.Platform,\n\t\tType:        input.Type,\n\t\tCredentials: input.Credentials,\n\t\tExtra:       accountExtra,\n\t\tProxyID:     input.ProxyID,\n\t\tConcurrency: normalizeAccountConcurrency(input.Platform, input.Type, input.Concurrency),\n\t\tPriority:    input.Priority,\n\t\tStatus:      StatusActive,\n\t\tSchedulable: true,\n\t}"
+        },
+        {
+          "startLine": 494,
+          "endLine": 563,
+          "text": "func (s *adminServiceImpl) CreateAccount(ctx context.Context, input *CreateAccountInput) (*Account, error) {\n\taccountExtra, err := normalizeOpenAILongContextBillingExtra(input.Platform, input.Extra)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\taccountExtra, err = normalizeGrokMediaEligibilityExtra(input.Platform, accountExtra)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\taccountExtra, err = normalizeOpenAIAutoResetCreditExtra(input.Platform, input.Type, false, accountExtra)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\tif err := ValidateUpstreamRequestIDHeaderExtra(accountExtra); err != nil {\n\t\treturn nil, err\n\t}\n\n\t// 绑定分组\n\tgroupIDs := input.GroupIDs\n\t// 如果没有指定分组,自动绑定对应平台的默认分组\n\tif len(groupIDs) == 0 && !input.SkipDefaultGroupBind {\n\t\tdefaultGroupName := input.Platform + \"-default\"\n\t\tgroups, err := s.groupRepo.ListActiveByPlatform(ctx, input.Platform)\n\t\tif err == nil {\n\t\t\tfor _, g := range groups {\n\t\t\t\tif g.Name == defaultGroupName {\n\t\t\t\t\tgroupIDs = []int64{g.ID}\n\t\t\t\t\tbreak\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\t// 检查混合渠道风险（除非用户已确认）\n\tif len(groupIDs) > 0 && !input.SkipMixedChannelCheck {\n\t\tif err := s.checkMixedChannelRisk(ctx, 0, input.Platform, groupIDs); err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t}\n\n\t// 校验并规范化请求头覆写配置（header 名小写化、格式检查）\n\tif err := NormalizeHeaderOverrideCredentials(input.Credentials); err != nil {\n\t\treturn nil, err\n\t}\n\tif err := ValidateHeaderOverrideVariableUsage(input.Type, input.Credentials); err != nil {\n\t\treturn nil, err\n\t}\n\tif err := NormalizeProtocolRulesCredentials(input.Credentials); err != nil {\n\t\treturn nil, err\n\t}\n\t// Never persist ephemeral SSO/password secrets after OAuth conversion.\n\tinput.Credentials = SanitizeStoredCredentials(input.Platform, input.Credentials)\n\n\taccount, err := buildAccountForCreate(input, accountExtra)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\tif err := s.ValidateAccountGroupBindings(ctx, groupIDs); err != nil {\n\t\treturn nil, err\n\t}\n\tif err := s.accountRepo.Create(ctx, account); err != nil {\n\t\treturn nil, err\n\t}\n\n\t// 绑定分组\n\tif len(groupIDs) > 0 {\n\t\tif err := s.accountRepo.BindGroups(ctx, account.ID, groupIDs); err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t}"
+        },
+        {
+          "startLine": 1399,
+          "endLine": 1412,
+          "text": "func (s *adminServiceImpl) SetAccountSchedulable(ctx context.Context, id int64, schedulable bool) (*Account, error) {\n\tif err := s.accountRepo.SetSchedulable(ctx, id, schedulable); err != nil {\n\t\treturn nil, err\n\t}\n\tupdated, err := s.accountRepo.GetByID(ctx, id)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\treturn updated, nil\n}\n\nfunc (s *adminServiceImpl) RevertAccountProxyFallback(ctx context.Context, id int64) error {\n\tif err := s.accountRepo.RevertProxyFallback(ctx, id); err != nil {\n\t\treturn err"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/service/openai_gateway_scheduling.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/openai_gateway_scheduling.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "bceb2f20f21ca2b1cee0949ffdc1b18869ec575fac2312a7e80cdd80c81a4c05",
+      "fullSourceLines": 1784,
+      "selectedRanges": [
+        [
+          1505,
+          1534
+        ],
+        [
+          1665,
+          1670
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 1505,
+          "endLine": 1534,
+          "text": "func (s *OpenAIGatewayService) listSchedulableAccounts(ctx context.Context, groupID *int64, platform string) ([]Account, error) {\n\tplatform = NormalizeOpenAICompatiblePlatform(platform)\n\tif s.schedulerSnapshot != nil {\n\t\taccounts, _, err := s.schedulerSnapshot.ListSchedulableAccounts(ctx, groupID, platform, false)\n\t\tif err != nil {\n\t\t\treturn accounts, err\n\t\t}\n\t\taccounts = s.filterOpenAIAccountsBySchedulingThreshold(ctx, accounts)\n\t\tif platform == PlatformGrok {\n\t\t\taccounts = s.filterGrokFreeQuotaAccountsForOpenAI(ctx, accounts)\n\t\t}\n\t\treturn accounts, nil\n\t}\n\tvar accounts []Account\n\tvar err error\n\tif s.cfg != nil && s.cfg.RunMode == config.RunModeSimple {\n\t\taccounts, err = s.accountRepo.ListSchedulableByPlatform(ctx, platform)\n\t} else if groupID != nil {\n\t\taccounts, err = s.accountRepo.ListSchedulableByGroupIDAndPlatform(ctx, *groupID, platform)\n\t} else {\n\t\taccounts, err = s.accountRepo.ListSchedulableUngroupedByPlatform(ctx, platform)\n\t}\n\tif err != nil {\n\t\treturn nil, fmt.Errorf(\"query accounts failed: %w\", err)\n\t}\n\taccounts = s.filterOpenAIAccountsBySchedulingThreshold(ctx, accounts)\n\tif platform == PlatformGrok {\n\t\taccounts = s.filterGrokFreeQuotaAccountsForOpenAI(ctx, accounts)\n\t}\n\treturn accounts, nil"
+        },
+        {
+          "startLine": 1665,
+          "endLine": 1670,
+          "text": "func (s *OpenAIGatewayService) openAIAccountMatchesSchedulingGroup(account *Account, groupID *int64) bool {\n\tif s != nil && s.cfg != nil && s.cfg.RunMode == config.RunModeSimple {\n\t\treturn account != nil\n\t}\n\treturn openAIStickyAccountMatchesGroup(account, groupID)\n}"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/server/middleware/api_key_auth.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/middleware/api_key_auth.go",
+      "status": "source_only",
+      "httpStatus": 200,
+      "fullSourceSha256": "2a47697f62b197bbbdb867874b6214c8ca8650d96fa4cb46bcf247ddd974fc69",
+      "fullSourceLines": 474,
+      "selectedRanges": [
+        [
+          168,
+          176
+        ],
+        [
+          426,
+          445
+        ]
+      ],
+      "excerpts": [
+        {
+          "startLine": 168,
+          "endLine": 176,
+          "text": "\t\tif abortIfAPIKeyGroupUnavailable(c, apiKey) {\n\t\t\treturn\n\t\t}\n\t\tif abortIfAPIKeyGroupNotAllowed(c, apiKey) {\n\t\t\treturn\n\t\t}\n\t\tctx := context.WithValue(c.Request.Context(), ctxkey.UserID, apiKey.User.ID)\n\t\t// 请求头覆写变量（{{user_id}} 等）的取值来源：只在此处由已认证的 Key 建立。\n\t\tctx = service.WithHeaderOverrideRequestScope(ctx, apiKey.User.ID, apiKey.ID, apiKey.GroupID)"
+        },
+        {
+          "startLine": 426,
+          "endLine": 445,
+          "text": "func abortIfAPIKeyGroupNotAllowed(c *gin.Context, apiKey *service.APIKey) bool {\n\tif validateAPIKeyGroupAllowed(apiKey) {\n\t\treturn false\n\t}\n\tservice.MarkOpsClientBusinessLimited(c, service.OpsClientBusinessLimitedReasonAPIKeyGroupUnavailable)\n\tMarkIngressRejected(c, IngressRejectGroupNotAllowed)\n\tAbortWithError(c, 403, \"GROUP_NOT_ALLOWED\", \"API Key 所属专属分组不再允许当前用户使用\")\n\treturn true\n}\n\nfunc validateAPIKeyGroupAllowed(apiKey *service.APIKey) bool {\n\tif apiKey == nil || apiKey.GroupID == nil || apiKey.User == nil || apiKey.Group == nil {\n\t\treturn true\n\t}\n\tgroup := apiKey.Group\n\tif group.IsSubscriptionType() {\n\t\treturn true\n\t}\n\treturn apiKey.User.CanBindGroup(group.ID, group.IsExclusive)\n}"
+        }
+      ]
+    }
+  ]
+}

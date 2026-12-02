@@ -1,0 +1,48 @@
+[Unit]
+Description=Unmodified upstream Sub2API (private single writer)
+After=network-online.target
+Wants=network-online.target
+# Failed migration must not be retried in an unbounded restart loop.
+StartLimitIntervalSec=600
+StartLimitBurst=1
+
+[Service]
+Type=simple
+User=sub2api
+Group=sub2api
+WorkingDirectory=/var/lib/sub2api
+EnvironmentFile=/etc/sub2api/sub2api.env
+Environment=CONFIG_FILE=/etc/sub2api/config.yaml
+Environment=DATA_DIR=/var/lib/sub2api
+# Operator must verify official config binds 127.0.0.1, standard billing, own DB/Redis.
+ExecStart=/opt/sub2api/current/sub2api
+Restart=no
+TimeoutStopSec=90
+KillSignal=SIGTERM
+UMask=0077
+StateDirectory=sub2api
+StateDirectoryMode=0700
+RuntimeDirectory=sub2api
+RuntimeDirectoryMode=0700
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+AmbientCapabilities=
+ReadOnlyPaths=/opt/sub2api /etc/sub2api
+ReadWritePaths=/var/lib/sub2api /run/sub2api
+InaccessiblePaths=-/etc/anygrok -/var/lib/anygrok-api -/var/lib/anygrok-worker -/var/lib/anygrok-release -/var/backups/anygrok
+# No write access to /opt/sub2api: native in-place update/rollback is not supported here.
+# Block system update/rollback/restart endpoints at the internal credential egress proxy.
+# No fictitious NATIVE_DISABLE_UPDATER env switch; upstream config must be source-verified.
+# Longer stop timeout does NOT extend upstream's 5s HTTP shutdown or prove SSE drain.
+
+[Install]
+WantedBy=multi-user.target

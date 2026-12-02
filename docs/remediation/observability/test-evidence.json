@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-12-02T09:20:25.336Z",
+  "scope": "Local synthetic tests, Fastify inject, injected telemetry/notification transports, synthetic archive bytes; no real credentials/resources/payments/native DB/network/Docker/WSL",
+  "commands": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run apps/api/src/telemetry.test.ts packages/domain/src/projections-remediation.test.ts --maxWorkers=1",
+      "exitCode": 0,
+      "status": "completed",
+      "stdout": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ packages/domain/src/projections-remediation.test.ts (43 tests) 410ms\n   ✓ additional canonical-boundary regressions > snapshot membership survives arbitrary insertions and deletions in between pages  336ms\n ✓ apps/api/src/telemetry.test.ts (33 tests) 651ms\n   ✓ W59/W62 readonly recovery and layered evidence checks > restore preview computes actual artifact SHA/size and never writes or restores even when ready for an authorized drill  474ms\n\n Test Files  2 passed (2)\n      Tests  76 passed (76)\n   Start at  17:19:48\n   Duration  3.79s (transform 591ms, setup 0ms, collect 2.11s, tests 1.06s, environment 0ms, prepare 175ms)\n\n",
+      "stderr": "",
+      "truncated": false
+    },
+    {
+      "command": "node node_modules/typescript/bin/tsc -p apps/api/tsconfig.json --noEmit --incremental false --composite false",
+      "exitCode": 0,
+      "status": "completed",
+      "stdout": "",
+      "stderr": "",
+      "truncated": false
+    },
+    {
+      "command": "node node_modules/typescript/bin/tsc -p apps/worker/tsconfig.json --noEmit --incremental false --composite false",
+      "exitCode": 2,
+      "status": "failed",
+      "stdout": "apps/worker/src/native-runtime.ts(71,132): error TS2345: Argument of type '\"native.supply.isolation\"' is not assignable to parameter of type '\"native.read\" | \"native.user.delegate\" | \"native.key.write\" | \"native.key.expiry\" | \"native.key.ip_allowlist\" | \"native.key.rotation\" | \"native.provision\" | \"native.supply\" | \"native.credit\"'.\r\napps/worker/src/payment-runtime.ts(24,90): error TS2339: Property 'currency_code' does not exist on type '{ schema_version: \"anygrok.connector.v1\"; enabled: boolean; config_id: string; version: string; environment: string; instance: string; epoch: string; provider_id: string; merchant_id: string; ... 9 more ...; max_receipt_age_ms: number; }'.\r\napps/worker/src/payment-runtime.ts(24,129): error TS2339: Property 'currency_config_id' does not exist on type '{ schema_version: \"anygrok.connector.v1\"; enabled: boolean; config_id: string; version: string; environment: string; instance: string; epoch: string; provider_id: string; merchant_id: string; ... 9 more ...; max_receipt_age_ms: number; }'.\r\napps/worker/src/payment-runtime.ts(24,177): error TS2339: Property 'monetary_scale_version_id' does not exist on type '{ schema_version: \"anygrok.connector.v1\"; enabled: boolean; config_id: string; version: string; environment: string; instance: string; epoch: string; provider_id: string; merchant_id: string; ... 9 more ...; max_receipt_age_ms: number; }'.\r\napps/worker/src/payment-runtime.ts(29,375): error TS2339: Property 'currency_code' does not exist on type '{ schema_version: \"anygrok.connector.v1\"; enabled: boolean; config_id: string; version: string; environment: string; instance: string; epoch: string; provider_id: string; merchant_id: string; ... 9 more ...; max_receipt_age_ms: number; }'.\r\napps/worker/src/payment-runtime.ts(29,417): error TS2339: Property 'currency_config_id' does not exist on type '{ schema_version: \"anygrok.connector.v1\"; enabled: boolean; config_id: string; version: string; environment: string; instance: string; epoch: string; provider_id: string; merchant_id: string; ... 9 more ...; max_receipt_age_ms: number; }'.\r\napps/worker/src/payment-runtime.ts(29,471): error TS2339: Property 'monetary_scale_version_id' does not exist on type '{ schema_version: \"anygrok.connector.v1\"; enabled: boolean; config_id: string; version: string; environment: string; instance: string; epoch: string; provider_id: string; merchant_id: string; ... 9 more ...; max_receipt_age_ms: number; }'.\r\napps/worker/src/supply-domain-fixture.ts(40,103): error TS2345: Argument of type 'string' is not assignable to parameter of type '`${string}-${string}-${string}-${string}-${string}`'.\r\napps/worker/src/supply-executor.ts(107,64): error TS2339: Property 'stopConsumer' does not exist on type 'NativeSub2ApiClient'.\r\n",
+      "stderr": "",
+      "truncated": false
+    }
+  ],
+  "source_frozen": true,
+  "telemetry_test_count": 33,
+  "prior_projection_test_count": 43,
+  "otel_sdk_installed_or_claimed": false,
+  "exporter": "injected OTLP HTTP JSON port; no default network transport",
+  "local_coverage": [
+    "GAP-137/138/167 code-path local negatives only",
+    "W59 GAP-051/140 readonly restore artifact verification only",
+    "W62 observability case/layer classifier only"
+  ],
+  "not_authorized_or_not_run": [
+    "real collector/channel/owner on-call notification acceptance",
+    "OpenTelemetry SDK HTTP/DB/queue auto-instrumentation",
+    "approved production threshold, heartbeat probe and route configuration",
+    "real backup or restore, encryption-key custody, native snapshot authority and provider reconciliation",
+    "production RPO/RTO drill and full TC/AC/ND acceptance"
+  ],
+  "whole_workpackages_pass": false
+}

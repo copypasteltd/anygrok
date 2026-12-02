@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:26.941Z",
+  "sourceUrl": "https://registry.npmjs.org/detect-node-es/1.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:27 GMT",
+  "responseSha256": "921d15107bf05de265e286846957a3275cb26f742959542797f2ea65603c5aa3",
+  "responseBytes": 2431,
+  "lockIdentity": {
+    "id": "detect-node-es@1.1.0",
+    "name": "detect-node-es",
+    "version": "1.1.0",
+    "integrity": "sha512-ypdmJU/TbBby2Dxibuv7ZLW3Bs1QEmM7nHjEANfohJLvE0XVujisn1qPJcZxg+qDucsr+bP6fLD1rPS3AhJ7EQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "detect-node-es",
+    "version": "1.1.0",
+    "dist": {
+      "integrity": "sha512-ypdmJU/TbBby2Dxibuv7ZLW3Bs1QEmM7nHjEANfohJLvE0XVujisn1qPJcZxg+qDucsr+bP6fLD1rPS3AhJ7EQ==",
+      "tarball": "https://registry.npmjs.org/detect-node-es/-/detect-node-es-1.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/thekashey/detect-node.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

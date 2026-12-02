@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:08.702Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-openbsd-x64/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:09 GMT",
+  "responseSha256": "9cc077be5ab2927f0fc07b142919cf0fa6670bd9fa347819c712015e8e4c6744",
+  "responseBytes": 1967,
+  "lockIdentity": {
+    "id": "@rollup/rollup-openbsd-x64@4.69.2",
+    "name": "@rollup/rollup-openbsd-x64",
+    "version": "4.69.2",
+    "integrity": "sha512-r94yeG4t+g0GLBpEsfokcIlNNVYaVVN6Ng+9JFRp54UZAqmr3Bu9Vfi1IfONqfL8A5HQhRl2zVhQFNXSYFbMfQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-openbsd-x64",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-r94yeG4t+g0GLBpEsfokcIlNNVYaVVN6Ng+9JFRp54UZAqmr3Bu9Vfi1IfONqfL8A5HQhRl2zVhQFNXSYFbMfQ==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

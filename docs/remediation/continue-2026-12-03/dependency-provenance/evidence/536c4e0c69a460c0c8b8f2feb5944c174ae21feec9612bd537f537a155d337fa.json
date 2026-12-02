@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:27.858Z",
+  "sourceUrl": "https://registry.npmjs.org/detect-libc/2.1.2",
+  "responseDate": "Wed, 02 Dec 2026 22:08:28 GMT",
+  "responseSha256": "7dd1df313a536173262819967c939cb15ea920a6dd9b1b6f124063f3d74ba463",
+  "responseBytes": 2380,
+  "lockIdentity": {
+    "id": "detect-libc@2.1.2",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "dist": {
+      "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==",
+      "tarball": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/lovell/detect-libc.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

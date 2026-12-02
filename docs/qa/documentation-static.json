@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "checks": "static documentation integrity only",
+  "businessTests": "NOT_RUN",
+  "statistics": {
+    "drawioPages": 9,
+    "functional": 50,
+    "integration": 12,
+    "nonfunctional": 21,
+    "financialAC": 62,
+    "testCases": 47,
+    "decisions": 22,
+    "jsonExamples": 3,
+    "markdownLocalLinks": 202,
+    "chapters": 8,
+    "characters": 154351
+  },
+  "errors": [],
+  "warnings": [
+    "Archify architecture: official browser-check incomplete; independent screenshots reviewed",
+    "Archify funds: official browser-check incomplete; independent screenshots reviewed",
+    "Archify payout: official browser-check incomplete; independent screenshots reviewed"
+  ]
+}

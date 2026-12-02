@@ -1,0 +1,33 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "incremental": false,
+    "declaration": false,
+    "declarationMap": false,
+    "noEmit": true,
+    "rootDir": "../..",
+    "paths": {
+      "@anygrok/contracts": [
+        "../../packages/contracts/src/index.ts"
+      ],
+      "@anygrok/domain": [
+        "../../packages/domain/src/index.ts"
+      ],
+      "@anygrok/db": [
+        "../../packages/db/src/index.ts"
+      ],
+      "@anygrok/sub2api-adapter": [
+        "../../packages/sub2api-adapter/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "../../apps/api/src/native-control.ts",
+    "../../apps/api/src/native-runtime.ts",
+    "../../packages/sub2api-adapter/src/**/*.ts"
+  ],
+  "exclude": [
+    "../../**/*.test.ts"
+  ]
+}

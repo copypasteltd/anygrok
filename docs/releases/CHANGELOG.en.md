@@ -1,0 +1,43 @@
+# Changelog
+
+[简体中文](<CHANGELOG.md>) · [Project overview](<../../README.en.md>) · [Documentation](<../README.en.md>)
+
+This record separates current unreleased work from historical archives. package.version, Git commit/push, tag/release, external commercial approval and production promotion are different facts. Do not infer release dates or completion for unrecorded versions.
+
+## Unreleased · 2026-12-03
+
+### Integrated delivery
+
+- Organized paired Chinese/English front doors and guides for the platform, documentation, APP, Admin, API, worker, Sub2API and payment SDKs, preserving historical requirements and acceptance evidence.
+- Captured actual APP, Admin and developer-integration screens: PNG, silent MP4, screenshot-sequence GIF and redacted HTTP responses, with media/source SHA-256 inventories.
+- Fixed the audit response-contract failure observed in the browser and verified HTTP200 after restarting the demo; the original failure evidence is retained.
+- Added safe branch synchronization: dry-run by default, explicit apply, ordinary atomic push, dirty-worktree rejection, preserved main/docs/app/admin/plugins history and rebased bilingual entry links.
+- Remediated Vitest/coverage to4.1.12 and narrowly scoped Prisma configuration dependencies. Current OSV queries returned no matches for494 exact locked dependencies, not a blanket security/legal approval.
+
+### Documentation and navigation
+
+- Added Chinese/English product front doors distinguishing the public site, user Web App, independent Ops entry and server-side integrations.
+- Added paired architecture, usage, deployment and branch guides covering original receipts/before-state replay/CAS, scoped credentials, X/OIDC/WebAuthn, database roles, Key secrets/rotation, refunds and bonus/subsidy.
+- Added a current documentation reading path while **preserving the original v0.2 requirements index and historical context**, including prior limits, failures and pending approvals.
+- Defined one full-monorepo main/docs/app/admin/plugins model with separate worktrees and a paired docs-branch entry. Workflow documentation alone does not prove remote publication.
+- Defined stable screenshot/GIF/MP4 targets and honest provenance rules. Link actual files only; static/generated UI is not observed running software.
+
+### Current-source increment references, not execution by this docs change
+
+Later worktree mechanisms are described in [Key caller](<../remediation/continue-2026-12-03/batch02-key-caller.md>), [original-session one-time delivery](<../remediation/continue-2026-12-03/batch02-key-delivery.md>), [rotation](<../remediation/continue-2026-12-03/batch03-rotation.md>), [refund control](<../remediation/continue-2026-12-03/batch03-refund.md>), [bonus/subsidy](<../remediation/continue-2026-12-03/batch03-bonus.md>) and [current session policy](<../remediation/continue-2026-12-03/final-session-policy.md>). Each bounds implementation, synthetic evidence and untested target scope. Do not sum independent batch counts into blanket completion.
+
+### Validation and release limitations
+
+- This documentation work reads source/configuration/scripts/history and checks final paths statically. It runs no dependency installation, build, browser, network, database or production operation. Any integrator-run validation needs its own exact command/result record.
+- The user App is **not a native installer**; plugins is **not a browser-extension UI**; Sub2API is **unmodified and the sole model-debit authority**.
+- Real PG/Redis, verifier/registry/attestor, native guarantees, IdP/OAuth/hardware factors, named payment/bank/KYC, Linux/TLS/egress/drain, backup/restore and commercial/financial approvals still need independent exact-version target evidence.
+- Actual bonus-native sender is unconfigured/unaccepted. Partial/held/unknown is not completed business merely because fail-closed is safe. Production is **HOLD**. This entry approves no tag, commercial release or production promotion.
+- No root project LICENSE is declared; no MIT/Apache/commercial permission is invented. SBOM/lock does not replace vulnerability/legal review.
+
+## Historical candidate · 0.5.0
+
+[Package metadata](<../../package.json>) identifies 0.5.0. The [original delivery status](<../remediation/final-status.md>) and [current ledger](<../remediation/current-progress.json>) preserve candidate/later-batch context. Old test totals cover their original scope. Historical source archives do not automatically include later worktree changes. This index invents no formal release date from file timestamps and overwrites no historical archive.
+
+## Historical designs · v0.1 / v0.2 / v0.3
+
+The [original proposal](<../01-product-and-architecture.md>), [v0.2 baseline](<../requirements/00-scope-and-decisions.md>) and [v0.3 technical manual](<../technical/README.md>) are design/review sources, not claims that those versions were commercially released. Append sourced facts rather than rewriting history as universally passed.

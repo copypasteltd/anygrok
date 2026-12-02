@@ -1,0 +1,91 @@
+{
+  "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "runtimeVerification": "NOT_TESTED",
+  "authorityDefinitions": {
+    "VERIFIED_SOURCE": "Read fixed-commit source or referenced parallel fixed-source audit; not endpoint test",
+    "NOT_PROVEN": "Not established by completed read coverage",
+    "BLOCKED_NATIVE_PROFILE": "No-fork composition or required invariant remains gated"
+  },
+  "capabilities": [
+    {
+      "id": "native.user.create",
+      "status": "VERIFIED_SOURCE",
+      "auth": "admin",
+      "bodyRequired": [
+        "email",
+        "password"
+      ],
+      "limitations": [
+        "no handler idempotency wrapper observed",
+        "balance explicit 0"
+      ]
+    },
+    {
+      "id": "native.keys.crud",
+      "status": "VERIFIED_SOURCE",
+      "auth": "native ordinary user Bearer JWT",
+      "route": "/api/v1/keys",
+      "limitations": [
+        "admin Key group PUT is not create",
+        "native token stays server-side"
+      ]
+    },
+    {
+      "id": "native.scoped.admin",
+      "status": "VERIFIED_SOURCE",
+      "limitations": [
+        "exact catalog",
+        "users create/update and Grok not registered as restricted actions",
+        "dedicated privileged worker required"
+      ]
+    },
+    {
+      "id": "native.balance.http",
+      "status": "VERIFIED_SOURCE",
+      "authority": "native-billing-audit.md",
+      "limitations": [
+        "number input",
+        "history best effort",
+        "single dispatch; unknown manual hold"
+      ]
+    },
+    {
+      "id": "native.balance.query-original",
+      "status": "NOT_PROVEN",
+      "authority": "native-billing-audit.md"
+    },
+    {
+      "id": "native.usage.http",
+      "status": "VERIFIED_SOURCE",
+      "authority": "native-billing-audit.md",
+      "limitations": [
+        "offset pagination",
+        "usage actual_cost not committed receipt",
+        "failed attempts not exhaustive"
+      ]
+    },
+    {
+      "id": "native.account.atomic-unschedulable-create",
+      "status": "VERIFIED_SOURCE",
+      "fact": "create has no schedulable field; defaults active,true",
+      "limitations": [
+        "no-group default bind",
+        "Create before BindGroups risk"
+      ]
+    },
+    {
+      "id": "native.quarantine.full-isolation",
+      "status": "NOT_PROVEN",
+      "gate": "BLOCKED_NATIVE_PROFILE until all open paths tested"
+    },
+    {
+      "id": "native.account.stop",
+      "status": "VERIFIED_SOURCE",
+      "limitations": [
+        "local stop only; not upstream grant revocation"
+      ]
+    }
+  ],
+  "documentJSONExamples": 3,
+  "rawAPICallsMade": 0
+}

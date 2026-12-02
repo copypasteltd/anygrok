@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:24.611Z",
+  "sourceUrl": "https://registry.npmjs.org/browserslist/4.29.6",
+  "responseDate": "Wed, 02 Dec 2026 22:08:25 GMT",
+  "responseSha256": "5fcf3ec6b339de836042015217dc2dd1d10f4948f828d2f33d37b6b46a28cfea",
+  "responseBytes": 2307,
+  "lockIdentity": {
+    "id": "browserslist@4.29.6",
+    "name": "browserslist",
+    "version": "4.29.6",
+    "integrity": "sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "browserslist",
+    "version": "4.29.6",
+    "dist": {
+      "integrity": "sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==",
+      "tarball": "https://registry.npmjs.org/browserslist/-/browserslist-4.29.6.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/browserslist/browserslist.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

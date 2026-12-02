@@ -1,0 +1,1065 @@
+{
+  "format": "anygrok-storage-checked-coverage",
+  "version": 2,
+  "phase": "v0.5-second-stage-source-freeze",
+  "workPackages": [
+    "W-32",
+    "W-54",
+    "W-55",
+    "W-59"
+  ],
+  "rawGapIds": [
+    "GAP-112",
+    "GAP-203",
+    "GAP-170",
+    "GAP-172",
+    "GAP-002",
+    "GAP-049",
+    "GAP-075",
+    "GAP-051",
+    "GAP-140"
+  ],
+  "fullyClosedGapIds": [],
+  "reason": "Work packages include external PG, trusted-source, identity binding, audit completeness and recovery drill obligations; local code/test closure is not external acceptance.",
+  "schemaTableCount": 66,
+  "coreAutomaticWriteCount": 3,
+  "coreExplicitTypedWriteCount": 66,
+  "allCoreRepositoriesComplete": false,
+  "tables": [
+    {
+      "table": "integration_instances",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src/normalized-mapper.ts"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "policy_versions",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src/normalized-mapper.ts"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "synthetic typed mapper fixture exercised; not PG"
+    },
+    {
+      "table": "currency_policies",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src/normalized-mapper.ts"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "synthetic typed mapper fixture exercised; not PG"
+    },
+    {
+      "table": "platform_users",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "dedicated-runtime-identity-audit-typed-write",
+      "actualWritePath": [
+        "packages/db/src/relational.ts:syncNormalizedIdentityAndAudit"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "external_identities",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "dedicated-runtime-identity-audit-typed-write",
+      "actualWritePath": [
+        "packages/db/src/relational.ts:syncNormalizedIdentityAndAudit"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "secret_refs",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:12",
+        "packages/db/src\\normalized-evidence-mapper.ts:11"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "auth_sessions",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "dedicated-runtime-identity-audit-typed-write",
+      "actualWritePath": [
+        "packages/db/src/normalized-auth.ts:syncNormalizedAuth"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "synthetic typed mapper fixture exercised; not PG"
+    },
+    {
+      "table": "step_up_evidence",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "dedicated-runtime-identity-audit-typed-write",
+      "actualWritePath": [
+        "packages/db/src/normalized-auth.ts:syncNormalizedAuth"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "consumer_accounts",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src/normalized-mapper.ts"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "synthetic typed mapper fixture exercised; not PG"
+    },
+    {
+      "table": "supplier_profiles",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src/normalized-mapper.ts"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "related_beneficiary_links",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:9"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "feature_gates",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:8"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "supply_resources",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:9"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "binding_epochs",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:10"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "epoch_lifecycles",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:10"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "gateway_mappings",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:10",
+        "packages/db/src\\normalized-operational-mapper.ts:11"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "api_key_refs",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:12"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "supply_authorization_sessions",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:13"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "resource_credentials",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:11"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "capacity_observations",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:10"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "api_idempotency",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:15"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "financial_quotes",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:16"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "synthetic typed mapper fixture exercised; not PG"
+    },
+    {
+      "table": "payment_orders",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:17"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "payment_attempts",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:18"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "payment_receipts",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:19"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "native_operations",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:14"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "credit_operations",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:15"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "funding_lots",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:23"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "ingestion_cursors",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:14"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "native_usage_sources",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:16"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "logical_requests",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:21"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "request_attempt_evidence",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:25"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "debit_verifications",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:22"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "billing_mirrors",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:22"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "funding_allocations",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:24"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "funding_allocation_adjustments",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:16"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "ledger_accounts",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:20"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "ledger_balances",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "derived-post-journal-only",
+      "actualWritePath": [
+        "packages/db/prisma/migrations/202612020002_normalized_core/migration.sql:post_journal (derived, no input port)"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "journals",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:27"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "journal_lines",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:27"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "attributions",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:26"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "earning_lines",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-finance-mapper.ts:26"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "financial_adjustments",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:16"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "settlement_batches",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:8"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "settlement_statements",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:8"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "settlement_lines",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:9"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "reserve_holds",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:10"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "reserve_releases",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:11"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "payout_destination_versions",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:12"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "withdrawal_orders",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:13"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "withdrawal_approvals",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:13"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "payout_attempts",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:14"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "payout_results",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:14"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "refund_cases",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:15"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "refund_lot_reservations",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:15"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "refund_attempts",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:17"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "provider_disputes",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-settlement-mapper.ts:17"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "inbox_events",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:18"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "outbox_events",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-operational-mapper.ts:17"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "audit_events",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "dedicated-runtime-identity-audit-typed-write",
+      "actualWritePath": [
+        "packages/db/src/relational.ts:syncNormalizedIdentityAndAudit"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "risk_cases",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:16"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "native_balance_snapshots",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:12"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "reconciliation_runs",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:15"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "reconciliation_differences",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:15"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "source_scan_runs",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:14"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    },
+    {
+      "table": "control_barriers",
+      "migration": "202612020002_normalized_core",
+      "ddl": "present-not-executed",
+      "repository": "automatic-source-validated-unit-mapper",
+      "actualWritePath": [
+        "packages/db/src\\normalized-evidence-mapper.ts:18"
+      ],
+      "applicationEndpointWiring": "PostgresStore.transaction -> createNormalizedStoreUnit -> independent PreparedUnitPort -> applyPreparedUnitRoot same commit; auth/audit dedicated typed lane",
+      "databaseIntegration": "not-run-no-authorized-url",
+      "sourceCompleteness": "required fields checked; NORMALIZED_MAPPING_REQUIRED:<collection/id>.<field> on absence, not fabricated",
+      "behaviorTested": "typed-column/SQL-branch inventory and shared authority negative tests; full entity lifecycle unexercised"
+    }
+  ],
+  "compatibilityClaimTables": [
+    {
+      "table": "runtime_native_namespaces",
+      "migration": "202612020005_namespace_and_bridge_guards",
+      "mappingVersion": 1,
+      "actualWritePath": "syncNormalizedNamespaces invoked by PostgresStore.open+transaction",
+      "purpose": "typed permanent namespace/economic claim; not counted as a 66-table finance repository"
+    },
+    {
+      "table": "runtime_gateway_claims",
+      "migration": "202612020005_namespace_and_bridge_guards",
+      "mappingVersion": 1,
+      "actualWritePath": "syncNormalizedNamespaces invoked by PostgresStore.open+transaction",
+      "purpose": "typed permanent namespace/economic claim; not counted as a 66-table finance repository"
+    },
+    {
+      "table": "runtime_supply_claims",
+      "migration": "202612020005_namespace_and_bridge_guards",
+      "mappingVersion": 1,
+      "actualWritePath": "syncNormalizedNamespaces invoked by PostgresStore.open+transaction",
+      "purpose": "typed permanent namespace/economic claim; not counted as a 66-table finance repository"
+    }
+  ],
+  "localCodeClosures": [
+    {
+      "gapIds": [
+        "GAP-172",
+        "GAP-075",
+        "GAP-049"
+      ],
+      "scope": "Global store history prefix/immutable facts, role separation SQL + runtime role gate, normalized financial proof requirement",
+      "status": "implemented-local-negative-tests"
+    },
+    {
+      "gapIds": [
+        "GAP-112"
+      ],
+      "scope": "Permanent namespace/economic claim UNIQUE/FK + application invariants; historical generations retained",
+      "status": "implemented-local-negative-tests"
+    },
+    {
+      "gapIds": [
+        "GAP-051",
+        "GAP-140"
+      ],
+      "scope": "AES-GCM artifact library, versioned backup manifest, read-only restore identity/responsibility/invariant verifier",
+      "status": "implemented-synthetic-library-tests"
+    }
+  ],
+  "tests": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run packages/db/tests --maxWorkers=1 --minWorkers=1",
+      "result": "76 passed, 2 PostgreSQL skipped",
+      "evidence": "docs/remediation/storage-phase2-final-tests.json"
+    },
+    {
+      "command": "frozen source/typed mapping/CLI config/66 fixed SQL branches serial suite",
+      "result": "17 passed",
+      "evidence": "docs/remediation/storage-receipt-replay-final-tests.json"
+    },
+    {
+      "command": "node node_modules/vitest/vitest.mjs run packages/db/tests --maxWorkers=1 --minWorkers=1",
+      "result": "64 passed, 2 PostgreSQL skipped",
+      "evidence": "docs/remediation/storage-final-checkpoint-tests.json"
+    },
+    {
+      "command": "frozen remediation-storage + relational + backup + normalized-postgres serial run after audited revocation and byte-level archive checks",
+      "result": "25 passed, 1 PostgreSQL skipped",
+      "evidence": "docs/remediation/storage-freeze-tests.json"
+    },
+    {
+      "command": "node node_modules/typescript/bin/tsc -p packages/db --noEmit --incremental false --composite false --pretty false",
+      "result": "exit 0",
+      "scope": "storage package; no generated build writes"
+    },
+    {
+      "command": "Prisma 6.19.3 validate/generate + node packages/db/tests/prisma-import-smoke.mjs",
+      "result": "exit 0",
+      "scope": "schema/client only, no database connection or SQL"
+    }
+  ],
+  "externalAuthorizationRequired": [
+    "Disposable PostgreSQL 17 business DB and separate owner/runtime/verifier/provisioner/command/builder login roles",
+    "DBA-authorized btree_gist in public and role-creation/migration run; no runtime migration",
+    "Production source adapters supply stable instance/merchant/order/policy/evidence refs; per-journal typed normalized bridge for earning/settlement/payout/refund/adjustment",
+    "Authorized least-privilege and concurrent SQL integration acceptance",
+    "Native backup snapshot performed only by authorized native/managed tooling, not business DB repository",
+    "Independent archive/key custody, retention policy, external payment/payout reconciliation and measured RPO/RTO restore drill"
+  ],
+  "coreAutomaticTypedMappingCount": 66,
+  "normalizedCoverageDefinition": "66 typed column/derived write paths are called by production PostgresStore. Coverage of a source path is conditional on truthful required source fields and independent verifier receipts; this is not 66 end-to-end passed workflows or PostgreSQL execution.",
+  "supplementalTables": [
+    {
+      "table": "rounding_accruals",
+      "actualWritePath": "normalized-supplemental.ts -> NormalizedUnit.supplemental -> apply_prepared_unit_supplements same PostgresStore transaction",
+      "migration": "202612020010_financial_supplemental_sources",
+      "databaseIntegration": "not-run",
+      "fullSourceLifecycleTested": false
+    },
+    {
+      "table": "rounding_releases",
+      "actualWritePath": "normalized-supplemental.ts -> NormalizedUnit.supplemental -> apply_prepared_unit_supplements same PostgresStore transaction",
+      "migration": "202612020010_financial_supplemental_sources",
+      "databaseIntegration": "not-run",
+      "fullSourceLifecycleTested": false
+    },
+    {
+      "table": "allocation_proposals",
+      "actualWritePath": "normalized-supplemental.ts -> NormalizedUnit.supplemental -> apply_prepared_unit_supplements same PostgresStore transaction",
+      "migration": "202612020010_financial_supplemental_sources",
+      "databaseIntegration": "not-run",
+      "fullSourceLifecycleTested": false
+    },
+    {
+      "table": "cash_returns",
+      "actualWritePath": "normalized-supplemental.ts -> NormalizedUnit.supplemental -> apply_prepared_unit_supplements same PostgresStore transaction",
+      "migration": "202612020010_financial_supplemental_sources",
+      "databaseIntegration": "not-run",
+      "fullSourceLifecycleTested": false
+    }
+  ],
+  "diagnosticSupplementalTable": {
+    "table": "reconciliation_scan_proposals",
+    "migration": "202612020012_reconciliation_diagnostic_proposals",
+    "writePath": "PostgresStore.transaction -> syncReconciliationDiagnostics fixed typed columns",
+    "authority": "diagnostic read proposal only; not financial_boundary, verification or cash fact",
+    "safety": "bound consumer manual hold only; no release, money mutation or remote verified state",
+    "tests": "docs/remediation/storage-reconciliation-diagnostic-final-tests.json",
+    "databaseIntegration": "not-run-no-authorized-url"
+  },
+  "publicPorts": {
+    "preparedUnit": "createPreparedUnitHttpPort + PreparedUnitPort + withNormalizedProposalContext/captureNormalizedId",
+    "sourceEvidence": "createSourceEvidenceHttpPort.persistOriginalReceipt(rawBody,signature)",
+    "verifier": "scripts/normalized-verifier.mjs --check-config|--serve ; /evidence-receipt /evidence /proposals /prepare-unit",
+    "authority": "independent readonly DB snapshot + typed command proposal replay + independent signed receipt registry; no API/worker verifier key"
+  },
+  "exactPendingSourceFields": {
+    "integration_instances": [
+      "approved environment/instance/generation",
+      "contract_digest",
+      "created_at"
+    ],
+    "supplier_profiles": [
+      "allowed requires beneficiary_ref,beneficiary_fingerprint,verification_evidence_ref"
+    ],
+    "financial_policy": [
+      "payload.currency_code distinct from currency_config_id",
+      "independent approval evidence registry target digest"
+    ],
+    "native_operations": [
+      "credential_version_ref",
+      "native_actor_ref",
+      "original idempotency_key",
+      "route_contract_ref"
+    ],
+    "payout_destination_versions": [
+      "secret_reference.store/locator/version/access_domain",
+      "beneficiary_digest",
+      "version integer",
+      "provider namespace generation"
+    ],
+    "debit_verifications": [
+      "mapping_evidence_id",
+      "counter_evidence_id",
+      "coverage_evidence_id must exist in independent registry"
+    ],
+    "zeroAndLateRows": [
+      "zero settlement line journal may be null",
+      "late positive allocation now uses nullable original FK + mandatory real mirror/lot/proposal refs and positive-only no-original check; SQL not externally exercised"
+    ],
+    "sourceTransitions": [
+      "normal identity lane operational; engine and enumerated receipt replay enabled",
+      "explicit rounding/lateallocation/consumed-refund/chargeback/return replay handlers implemented, source-scoped shared receipt ingress replay tested; full cross-service PG lifecycle untested"
+    ]
+  }
+}

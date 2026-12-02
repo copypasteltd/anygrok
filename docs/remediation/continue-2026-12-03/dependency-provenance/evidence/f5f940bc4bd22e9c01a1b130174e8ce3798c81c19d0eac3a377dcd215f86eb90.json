@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:28.956Z",
+  "sourceUrl": "https://registry.npmjs.org/es-module-lexer/1.7.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:29 GMT",
+  "responseSha256": "3bd15e176562a50aa9f424e1046a74ebf536f436e33a7b0d37278035aff91ecf",
+  "responseBytes": 2002,
+  "lockIdentity": {
+    "id": "es-module-lexer@1.7.0",
+    "name": "es-module-lexer",
+    "version": "1.7.0",
+    "integrity": "sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "es-module-lexer",
+    "version": "1.7.0",
+    "dist": {
+      "integrity": "sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA==",
+      "tarball": "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/guybedford/es-module-lexer.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

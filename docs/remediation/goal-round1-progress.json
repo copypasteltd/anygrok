@@ -1,0 +1,180 @@
+{
+  "format": "anygrok.goal-round-progress.v1",
+  "round": 1,
+  "updatedAt": "2026-12-02T12:24:38.422Z",
+  "goalId": "goal-78a53bd2-15cf-408a-844f-9f4280bfbf8b",
+  "goalAchieved": false,
+  "productionRelease": "HOLD",
+  "focus": [
+    "W-18",
+    "W-55"
+  ],
+  "implemented": [
+    "Pure atomic create/update/revoke claim, conservative hold, independently evidenced readback apply and mapping-only recovery.",
+    "Exact app session and action/intent-bound WebAuthn step-up; owner/epoch/policy/CAS and immutable original dispatch identity checks.",
+    "Independent native Key source verifier performs fixed native GET of every page and validates raw response digest, policy provenance and original creation authority.",
+    "Verifier recognizes native_key_claim/native_key_hold/native_key_apply; Key claim requires real session proof and signed admission; claim/apply revalidate current authority before deterministic replay.",
+    "Key policy/readback additionally require exact immutable independent registry records, not aggregate verified flags.",
+    "Real-client injected-HTTP bridge checks actual domain claim -> independent GET -> domain apply without synthesizing a deliverable secret."
+  ],
+  "verification": {
+    "fullRegression": {
+      "path": "docs/remediation/goal-round1-full-regression.json",
+      "success": true,
+      "total": 1413,
+      "passed": 1411,
+      "failed": 0,
+      "skipped": 2,
+      "files": 75,
+      "jobId": "bash-dd129f56664e4ce2"
+    },
+    "focusedCombined": {
+      "path": "docs/remediation/goal-round1-key-validation-tests.json",
+      "passed": 182,
+      "failed": 0,
+      "files": 10,
+      "jobId": "bash-c8d2356231734140"
+    },
+    "finalGuardRetest": {
+      "path": "docs/remediation/goal-round1-key-final-proof-tests.json",
+      "passed": 9,
+      "failed": 0,
+      "jobId": "bash-471b2b6df4ad4100",
+      "note": "Applied after full regression began; specifically rechecks current-session expiry on apply plus actual Key admission endpoint."
+    },
+    "typecheck": {
+      "command": "node node_modules/typescript/bin/tsc -b --pretty false",
+      "exitCode": 0,
+      "jobId": "bash-c1d9debc456148dd"
+    },
+    "boundaries": {
+      "filesScanned": 359,
+      "findings": 0,
+      "exitCode": 0,
+      "jobId": "bash-d03fb973820d40df"
+    },
+    "patchIntegrity": {
+      "command": "git diff --check",
+      "exitCode": 0
+    },
+    "counting": "Focused/owner test sets overlap with full regression. Do not sum them or equate tests with distinct requirements."
+  },
+  "remainingDevelopment": [
+    {
+      "priority": 1,
+      "scope": "pending Key normalized storage",
+      "next": "Persist a real pending Key without inventing native IDs; allow only one independently verified NULL->native binding, preserve immutable owner/mapping and policy-version history, and test real create/update/revoke mapper units."
+    },
+    {
+      "priority": 2,
+      "scope": "formal caller and verifier policy bootstrap",
+      "next": "Wire the pure helpers into a capability-specific production caller with actual session-proof context and independently loaded native_key_policy. Extend independent verifier CLI configuration explicitly rather than accepting browser policy."
+    },
+    {
+      "priority": 3,
+      "scope": "isolated source attestor",
+      "next": "Inject verifyNativeKeySource into a separate source-only attestor/CLI with independent registry lookup and complete binding. Do not advertise native_key_readback readiness before this is wired."
+    },
+    {
+      "priority": 4,
+      "scope": "original creation authority",
+      "next": "Implement independent original create response capture/registration. A unique marker or raw BFF response is insufficient."
+    },
+    {
+      "priority": 5,
+      "scope": "secret delivery and rotation",
+      "next": "Persist bounded one-time secret storage/delivery and original-session recovery separately; then route rotation/compensation through the same typed authority and restart fences."
+    },
+    {
+      "priority": 6,
+      "scope": "policy consistency and target acceptance",
+      "next": "Align source idle policy with domain configured TTL (current source core fixed 30 minutes); accept real PG/roles/concurrency/native evidence only after explicit authorization."
+    }
+  ],
+  "releaseSnapshot": {
+    "archive": "releases/AnyGrok-source-v0.5.0.zip",
+    "sha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+    "containsCurrentRound": false,
+    "note": "The released candidate and its final-status documents remain a historical validated snapshot. Round-1 working-tree changes are not silently included in it."
+  },
+  "constraints": {
+    "nativeKernelModified": false,
+    "nativeDatabaseAccessed": false,
+    "virtualizationStarted": false,
+    "realCredentialsUsed": false,
+    "realNativeOrCashCalls": false,
+    "browserUsedThisRound": false
+  },
+  "sources": [
+    {
+      "path": "packages/domain/src/native-key-transitions.ts",
+      "sha256": "78015d616adc58754d65ff5c10c06388f02d9307fbe6c7d8a58a0bd3866bfc48",
+      "bytes": 40968
+    },
+    {
+      "path": "packages/domain/src/native-key-transitions.test.ts",
+      "sha256": "22876076813efe0add11cf1608918fe78d36231a8a3a28d374e62e239ca7b7a5",
+      "bytes": 34339
+    },
+    {
+      "path": "packages/domain/src/index.ts",
+      "sha256": "a6bbadb1f52fe3f388c5c377245ef017ec46a22c5a70b4b4a19d51955305436f",
+      "bytes": 1752
+    },
+    {
+      "path": "apps/worker/src/native-key-source.ts",
+      "sha256": "dc1666763626df03fe99fd09b5bcd9e5b0903542e37b5f5bd9fd107e2472eacb",
+      "bytes": 22220
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "sha256": "22cc625bfe275dee0a509b986a414d34f1dfd9d71e00c031b6f05018a1d78ae0",
+      "bytes": 25663
+    },
+    {
+      "path": "apps/worker/src/native-key-integration.test.ts",
+      "sha256": "c2287375c62b464e46775a17fca5f66051261fa7dcdf6765a7132dab6a0987fd",
+      "bytes": 6298
+    },
+    {
+      "path": "packages/db/src/native-key-replay.ts",
+      "sha256": "db0a26d2df8efbf113df4e36d1b2311d36e2c6c3f5e9bb36366f9050f8906c33",
+      "bytes": 3125
+    },
+    {
+      "path": "packages/db/src/normalized-verifier-service.ts",
+      "sha256": "da27924055288669b46eb5e579380954d64cb4bf33fe8debb4c26a4d0efae9ec",
+      "bytes": 25178
+    },
+    {
+      "path": "packages/db/src/normalized-session-admission.ts",
+      "sha256": "3e0fcd61d2a80bebcf1650edf643517e7ecbff74e835993cf45b5e9efaaa4bfc",
+      "bytes": 7507
+    },
+    {
+      "path": "packages/db/src/normalized-proposal-context.ts",
+      "sha256": "73c18e31de60ff1934e169ed2cdeb70eba32b8380737c2c3388a6b0f1a072817",
+      "bytes": 2367
+    },
+    {
+      "path": "packages/db/src/prepared-unit-port.ts",
+      "sha256": "9c4be13e131832971b18e0a461d47213ace025db51f77468b39c33465a96a866",
+      "bytes": 3651
+    },
+    {
+      "path": "packages/db/tests/native-key-proof.test.ts",
+      "sha256": "7342811d86a73a6c7fabeb739fa09035134d53c88d3c1cc7740c1db00daadcaa",
+      "bytes": 5843
+    },
+    {
+      "path": "packages/db/tests/native-key-replay.test.ts",
+      "sha256": "1213b2638244b005dea4bb95c026948029635695c1af454138f6290b2e7de363",
+      "bytes": 9335
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.ts",
+      "sha256": "04891f678e04381f60a8bf1d36c757ee01c55039eee4ea72b880caefa99a9188",
+      "bytes": 4155
+    }
+  ]
+}

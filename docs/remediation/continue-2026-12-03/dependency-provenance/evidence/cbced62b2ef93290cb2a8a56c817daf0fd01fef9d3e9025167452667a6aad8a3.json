@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:29.648Z",
+  "sourceUrl": "https://registry.npmjs.org/esrecurse/4.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:30 GMT",
+  "responseSha256": "ac2df97d55c40cfcdb00de7101bbbc2ef0e308d011c7aec1caac1f6ed342b821",
+  "responseBytes": 2776,
+  "lockIdentity": {
+    "id": "esrecurse@4.3.0",
+    "name": "esrecurse",
+    "version": "4.3.0",
+    "integrity": "sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "esrecurse",
+    "version": "4.3.0",
+    "dist": {
+      "integrity": "sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==",
+      "tarball": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz"
+    },
+    "license": "BSD-2-Clause",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/estools/esrecurse.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

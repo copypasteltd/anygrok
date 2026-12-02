@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:57.298Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Frate-limit/10.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:52:58 GMT",
+  "responseSha256": "15eb37822fbad171a2b60e53cb9074ca9633b3c323bcde179aab1aa9e8a7fc32",
+  "responseBytes": 3459,
+  "lockIdentity": {
+    "id": "@fastify/rate-limit@10.3.0",
+    "name": "@fastify/rate-limit",
+    "version": "10.3.0",
+    "integrity": "sha512-eIGkG9XKQs0nyynatApA3EVrojHOuq4l6fhB4eeCk4PIOeadvOJz9/4w3vGI44Go17uaXOWEcPkaD8kuKm7g6Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/rate-limit",
+    "version": "10.3.0",
+    "dist": {
+      "integrity": "sha512-eIGkG9XKQs0nyynatApA3EVrojHOuq4l6fhB4eeCk4PIOeadvOJz9/4w3vGI44Go17uaXOWEcPkaD8kuKm7g6Q==",
+      "tarball": "https://registry.npmjs.org/@fastify/rate-limit/-/rate-limit-10.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/fastify-rate-limit.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

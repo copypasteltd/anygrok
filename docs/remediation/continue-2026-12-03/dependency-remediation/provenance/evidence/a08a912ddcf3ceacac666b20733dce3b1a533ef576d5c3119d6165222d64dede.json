@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:05.737Z",
+  "sourceUrl": "https://registry.npmjs.org/%40rollup%2Frollup-android-arm-eabi/4.69.2",
+  "responseDate": "Wed, 02 Dec 2026 22:53:06 GMT",
+  "responseSha256": "19f96c3d4457a64015df37a71cca5c8a23373d6ba8256a7024ad785028115ab1",
+  "responseBytes": 2002,
+  "lockIdentity": {
+    "id": "@rollup/rollup-android-arm-eabi@4.69.2",
+    "name": "@rollup/rollup-android-arm-eabi",
+    "version": "4.69.2",
+    "integrity": "sha512-4+JXsmNwJb6k+ZH8DbhAtOkDIMw4EF3ETid87fuJYHaWcDhJM3sivk6TdADS922fs1lZ8g6UAc52GWRJvmcJDA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@rollup/rollup-android-arm-eabi",
+    "version": "4.69.2",
+    "dist": {
+      "integrity": "sha512-4+JXsmNwJb6k+ZH8DbhAtOkDIMw4EF3ETid87fuJYHaWcDhJM3sivk6TdADS922fs1lZ8g6UAc52GWRJvmcJDA==",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.69.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/5.0.3",
+  "fetchedAt": "2026-12-02T22:23:57.860Z",
+  "responseDate": "Wed, 02 Dec 2026 22:23:58 GMT",
+  "responseSha256": "570864f02c11726d4c255213bc022bf70cc02f210eade9e1a6d2c1c810b4d6bc",
+  "responseBytes": 2716,
+  "record": {
+    "name": "@vitest/coverage-v8",
+    "version": "5.0.3",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-5.0.3.tgz",
+      "integrity": "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="
+    },
+    "dependencies": {
+      "obug": "^2.1.4",
+      "std-env": "^4.2.0",
+      "magicast": "^0.5.4",
+      "tinyrainbow": "^3.1.1",
+      "@bcoe/v8-coverage": "^1.0.2",
+      "ast-v8-to-istanbul": "^1.0.5",
+      "@vitest/istanbul-lib-report": "^1.0.0",
+      "@vitest/istanbul-lib-coverage": "^1.0.0"
+    },
+    "peerDependencies": {
+      "vitest": "5.0.3",
+      "@vitest/browser": "5.0.3"
+    },
+    "peerDependenciesMeta": {
+      "@vitest/browser": {
+        "optional": true
+      }
+    },
+    "optionalDependencies": {},
+    "engines": {},
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./*": "./*",
+      "./browser": {
+        "types": "./dist/browser.d.ts",
+        "default": "./dist/browser.js"
+      }
+    },
+    "license": "MIT",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

@@ -1,0 +1,53 @@
+{
+  "scope": "phase2 source and local synthetic finance only",
+  "externalExecution": "NOT_TESTED_NO_AUTHORIZATION",
+  "maxWorkers": 1,
+  "minWorkers": 1,
+  "dependenciesInstalled": false,
+  "test": {
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutMs": 120000,
+    "stdout": {
+      "text": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ packages/domain/src/financial-remediation.test.ts (54 tests) 298ms\n ✓ packages/domain/src/projections-remediation.test.ts (43 tests) 387ms\n   ✓ additional canonical-boundary regressions > snapshot membership survives arbitrary insertions and deletions in between pages  306ms\n ✓ packages/domain/src/supply-lifecycle.test.ts (48 tests) 148ms\n ✓ packages/domain/src/evidence-registry.test.ts (5 tests) 9ms\n\n Test Files  4 passed (4)\n      Tests  150 passed (150)\n   Start at  17:18:23\n   Duration  3.76s (transform 508ms, setup 0ms, collect 1.64s, tests 841ms, environment 1ms, prepare 328ms)\n\n",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    },
+    "status": "completed",
+    "kind": "foreground",
+    "signal": null,
+    "aborted": false,
+    "resolvedFrom": "D:\\dev\\copypaste\\anygrok",
+    "cwdSource": "workingDirectory"
+  },
+  "typecheck": {
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutMs": 120000,
+    "stdout": {
+      "text": "",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    },
+    "status": "completed",
+    "kind": "foreground",
+    "signal": null,
+    "aborted": false,
+    "resolvedFrom": "D:\\dev\\copypaste\\anygrok",
+    "cwdSource": "workingDirectory"
+  }
+}

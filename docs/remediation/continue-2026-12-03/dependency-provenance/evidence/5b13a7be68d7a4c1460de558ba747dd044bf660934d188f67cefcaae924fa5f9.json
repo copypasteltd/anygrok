@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:21.833Z",
+  "sourceUrl": "https://registry.npmjs.org/%40typescript-eslint%2Fscope-manager/8.73.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:22 GMT",
+  "responseSha256": "897e963875ff4304482adddcc038d367923696c0fc8fdd95d1d962925b05e0e1",
+  "responseBytes": 3049,
+  "lockIdentity": {
+    "id": "@typescript-eslint/scope-manager@8.73.0",
+    "name": "@typescript-eslint/scope-manager",
+    "version": "8.73.0",
+    "integrity": "sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@typescript-eslint/scope-manager",
+    "version": "8.73.0",
+    "dist": {
+      "integrity": "sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ==",
+      "tarball": "https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.73.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "directory": "packages/scope-manager"
+    },
+    "deprecated": null
+  }
+}

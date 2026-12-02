@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:31.851Z",
+  "sourceUrl": "https://registry.npmjs.org/has-flag/4.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:32 GMT",
+  "responseSha256": "0a45ddada39d4474160dbf7234843ef3d76afa404b9287dab32d92be0d734345",
+  "responseBytes": 2497,
+  "lockIdentity": {
+    "id": "has-flag@4.0.0",
+    "name": "has-flag",
+    "version": "4.0.0",
+    "integrity": "sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "has-flag",
+    "version": "4.0.0",
+    "dist": {
+      "integrity": "sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==",
+      "tarball": "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/has-flag.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "incremental": false,
+    "declaration": false,
+    "declarationMap": false,
+    "noEmit": true,
+    "rootDir": "../..",
+    "paths": {
+      "@anygrok/contracts": [
+        "../../packages/contracts/src/index.ts"
+      ],
+      "@anygrok/domain": [
+        "../../packages/domain/src/index.ts"
+      ],
+      "@anygrok/db": [
+        "../../packages/db/src/index.ts"
+      ],
+      "@anygrok/sub2api-adapter": [
+        "../../packages/sub2api-adapter/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "../../apps/worker/src/native-runtime.ts",
+    "../../apps/worker/src/supply-executor.ts",
+    "../../apps/worker/src/native-source-attestor.ts",
+    "../../apps/worker/src/native-source-attestor-main.ts",
+    "../../packages/sub2api-adapter/src/**/*.ts"
+  ],
+  "exclude": [
+    "../../**/*.test.ts"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "checkedAt": "2026-12-02",
+  "repository": "Wei-Shaw/sub2api",
+  "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "method": "web_fetch pinned raw source only",
+  "runtimeTests": "NOT_RUN",
+  "knownLimitations": [
+    "GitHub API release/tree endpoints returned 403; no latest release or Windows asset validation",
+    "No production services, browser, Docker or WSL used",
+    "Excerpts do not prove runtime compatibility or safe database rollback"
+  ],
+  "sources": [
+    {
+      "id": "U01",
+      "path": "README_CN.md",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/README_CN.md",
+      "status": 200,
+      "fullTextSha256": "d20366e9824be5d3f45fe3bf32d372c463fb66beb2f3a206ec1e498c5672ed59",
+      "totalLines": 879,
+      "ranges": [
+        [
+          269,
+          339
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U02",
+      "path": "deploy/install.sh",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/deploy/install.sh",
+      "status": 200,
+      "fullTextSha256": "d6ca89c38111041e392463bbe1637453cd1576cb99dee0005b441ff5a20f8477",
+      "totalLines": 1233,
+      "ranges": [
+        [
+          713,
+          751
+        ],
+        [
+          854,
+          891
+        ],
+        [
+          893,
+          967
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U03",
+      "path": "backend/internal/service/update_service.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/update_service.go",
+      "status": 200,
+      "fullTextSha256": "acf40afa0062de39d977a7e927f99a67c3188638016f440b04991ae40df42cc2",
+      "totalLines": 670,
+      "ranges": [
+        [
+          26,
+          47
+        ],
+        [
+          132,
+          176
+        ],
+        [
+          181,
+          241
+        ],
+        [
+          254,
+          304
+        ],
+        [
+          326,
+          361
+        ],
+        [
+          439,
+          443
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U04",
+      "path": "backend/internal/handler/admin/system_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/system_handler.go",
+      "status": 200,
+      "fullTextSha256": "95c376f7ff8aea22697831d53f2e1c045f933058e1169fbcff57b3a6692ba87d",
+      "totalLines": 266,
+      "ranges": [
+        [
+          26,
+          44
+        ],
+        [
+          63,
+          85
+        ],
+        [
+          88,
+          134
+        ],
+        [
+          149,
+          218
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U05",
+      "path": "backend/internal/repository/ent.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/repository/ent.go",
+      "status": 200,
+      "fullTextSha256": "e35a0cc74190abcf0e7723b745789a4e0e72f55862b64bd239f6ef98f2056efa",
+      "totalLines": 182,
+      "ranges": [
+        [
+          133,
+          156
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U06",
+      "path": "backend/internal/repository/migrations_runner.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/repository/migrations_runner.go",
+      "status": 200,
+      "fullTextSha256": "6b9593c76b507a2596fef092847283edc68dab603059a8f8ec0ac99bbcdbd0e1",
+      "totalLines": 606,
+      "ranges": [
+        [
+          18,
+          29
+        ],
+        [
+          48,
+          53
+        ],
+        [
+          141,
+          168
+        ],
+        [
+          198,
+          223
+        ],
+        [
+          229,
+          283
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U07",
+      "path": "backend/internal/config/config.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/config/config.go",
+      "status": 200,
+      "fullTextSha256": "108df3111ad8e6fb16e70c288570983f14873d2576ee70a856b8514f77717b69",
+      "totalLines": 4067,
+      "ranges": [
+        [
+          1919,
+          1930
+        ],
+        [
+          2117,
+          2135
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U08",
+      "path": "deploy/config.example.yaml",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/deploy/config.example.yaml",
+      "status": 200,
+      "fullTextSha256": "3baa389fbcb484e71b252bb58767e17f6d6e2300b6b9f2c2f7b33c9fa5d3b226",
+      "totalLines": 1363,
+      "ranges": [
+        [
+          14,
+          22
+        ],
+        [
+          41,
+          48
+        ],
+        [
+          139,
+          145
+        ],
+        [
+          489,
+          498
+        ],
+        [
+          808,
+          883
+        ],
+        [
+          978,
+          1005
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U09",
+      "path": "deploy/EDGE_SECURITY.md",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/deploy/EDGE_SECURITY.md",
+      "status": 200,
+      "fullTextSha256": "7b9c348ab3291566b4a07f000fe8fc05db9f00e51fe4b1e6e478f40ab6094f67",
+      "totalLines": 306,
+      "ranges": [
+        [
+          126,
+          163
+        ],
+        [
+          244,
+          302
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U10",
+      "path": "backend/internal/pkg/sysutil/restart.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/pkg/sysutil/restart.go",
+      "status": 200,
+      "fullTextSha256": "2ead99bf048ad23a6196d4f3756149a2925525e6c9e30587ee0db8e6df734168",
+      "totalLines": 49,
+      "ranges": [
+        [
+          11,
+          38
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U11",
+      "path": "backend/cmd/server/main.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/cmd/server/main.go",
+      "status": 200,
+      "fullTextSha256": "0d29c161513c785f7ce419aeee8fcfdd50f9dece99a1c53bcafedea37c92820d",
+      "totalLines": 196,
+      "ranges": [
+        [
+          59,
+          89
+        ],
+        [
+          178,
+          194
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    },
+    {
+      "id": "U12",
+      "path": "backend/internal/repository/security_secret_bootstrap.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/repository/security_secret_bootstrap.go",
+      "status": 200,
+      "fullTextSha256": "dae587774fc2822d8dd784629c3ca8e2afaf0c296095efebaa2960c12f7e30a8",
+      "totalLines": 178,
+      "ranges": [
+        [
+          27,
+          57
+        ]
+      ],
+      "coverage": "selected line excerpts; static source only"
+    }
+  ]
+}

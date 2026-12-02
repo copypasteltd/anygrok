@@ -1,0 +1,30 @@
+import { createCipheriv, createDecipheriv, createHash, randomBytes } from 'node:crypto';
+import { constants } from 'node:fs';
+import { mkdir, lstat, open, realpath, link, unlink } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import path from 'node:path';
+import type { ContactSecretStore } from './identity-service.js';
+const exec = promisify(execFile);
+/** This store has its own directory/key; never point it at native credentials or a business-state file. */
+export class EncryptedContactSecretStore implements ContactSecretStore {
+    private closed = false;
+    private constructor(private readonly root: string, private readonly key: Buffer) {}
+    static async open(directory: string, key: Uint8Array): Promise<EncryptedContactSecretStore> {
+        if (!path.isAbsolute(directory) || key.byteLength !== 32) throw new Error('CONTACT_SECRET_CONFIG_INVALID');
+        const root=path.resolve(directory);await mkdir(root,{recursive:true,mode:0o700});const store=new EncryptedContactSecretStore(root,Buffer.from(key));await store.check();return store;
+    }
+    private async check(target=this.root):Promise<void> {
+        if(this.closed)throw new Error('CONTACT_SECRET_STORE_CLOSED');const st=await lstat(target);if((target===this.root?!st.isDirectory():!st.isFile())||st.isSymbolicLink()||path.resolve(await realpath(target))!==target)throw new Error('CONTACT_SECRET_DIRECTORY_UNSAFE');
+        if(process.platform==='win32') {
+            const script="$ErrorActionPreference='Stop'; $p=$env:ANYGROK_CONTACT_ACL_ROOT; $acl=Get-Acl -LiteralPath $p; $me=[Security.Principal.WindowsIdentity]::GetCurrent().User.Value; $owner=$acl.GetOwner([Security.Principal.SecurityIdentifier]).Value; if($owner -notin @($me,'S-1-5-32-544','S-1-5-18')){exit 7}; foreach($r in $acl.GetAccessRules($true,$true,[Security.Principal.SecurityIdentifier])){if($r.AccessControlType -eq 'Allow' -and $r.IdentityReference.Value -notin @($me,'S-1-5-32-544','S-1-5-18')){exit 8}}; Write-Output 'PRIVATE'";
+            try{const result=await exec('powershell.exe',['-NoProfile','-NonInteractive','-Command',script],{env:{...process.env,ANYGROK_CONTACT_ACL_ROOT:target},timeout:10000,maxBuffer:4096,windowsHide:true});if(result.stdout.trim()!=='PRIVATE')throw new Error();}catch{throw new Error('CONTACT_SECRET_DIRECTORY_ACL_REQUIRED');}
+        } else if((st.mode&0o077)!==0||typeof process.getuid==='function'&&st.uid!==process.getuid())throw new Error('CONTACT_SECRET_DIRECTORY_ACL_REQUIRED');
+    }
+    private file(ref:string):string {if(!/^contact:[A-Za-z0-9:_-]{1,250}$/.test(ref))throw new Error('CONTACT_SECRET_REF_INVALID');return path.join(this.root,createHash('sha256').update(ref).digest('hex')+'.contact-secret');}
+    async put(ref:string,value:string,options?:{expiresAt?:string}):Promise<void>{await this.check();if(value.length>4096||!options?.expiresAt||!Number.isFinite(Date.parse(options.expiresAt)))throw new Error('CONTACT_SECRET_PAYLOAD_INVALID');const file=this.file(ref);try{await lstat(file);throw new Error('CONTACT_SECRET_REF_EXISTS');}catch(error){if((error as NodeJS.ErrnoException).code!=='ENOENT')throw error;}const iv=randomBytes(12),cipher=createCipheriv('aes-256-gcm',this.key,iv);cipher.setAAD(Buffer.from(ref));const plaintext=JSON.stringify({value,expires_at:options.expiresAt});const encrypted=Buffer.concat([cipher.update(plaintext,'utf8'),cipher.final()]);const temp=file+'.'+randomBytes(8).toString('hex')+'.tmp';const handle=await open(temp,'wx',0o600);try{await handle.writeFile(JSON.stringify({v:1,iv:iv.toString('base64url'),tag:cipher.getAuthTag().toString('base64url'),data:encrypted.toString('base64url')}));await handle.sync();}finally{await handle.close();}try{await link(temp,file);}catch(error){throw new Error((error as NodeJS.ErrnoException).code==='EEXIST'?'CONTACT_SECRET_REF_EXISTS':'CONTACT_SECRET_PUBLISH_FAILED');}finally{await unlink(temp).catch(()=>undefined);}}
+    async get(ref:string):Promise<string|undefined>{await this.check();const file=this.file(ref);let handle;try{await this.check(file);const st=await lstat(file);if(!st.isFile()||st.isSymbolicLink()||st.size>16384||process.platform!=='win32'&&(st.mode&0o077)!==0)throw new Error('CONTACT_SECRET_FILE_UNSAFE');handle=await open(file,constants.O_RDONLY|(constants.O_NOFOLLOW??0));const live=await handle.stat();if(live.ino!==st.ino||live.size!==st.size)throw new Error('CONTACT_SECRET_FILE_CHANGED');const blob=JSON.parse((await handle.readFile()).toString('utf8')) as{v:number;iv:string;tag:string;data:string};if(blob.v!==1)throw new Error('CONTACT_SECRET_VERSION_INVALID');const decipher=createDecipheriv('aes-256-gcm',this.key,Buffer.from(blob.iv,'base64url'));decipher.setAAD(Buffer.from(ref));decipher.setAuthTag(Buffer.from(blob.tag,'base64url'));const payload=JSON.parse(Buffer.concat([decipher.update(Buffer.from(blob.data,'base64url')),decipher.final()]).toString('utf8')) as{value:string;expires_at:string};if(!Number.isFinite(Date.parse(payload.expires_at))||Date.parse(payload.expires_at)<=Date.now()){await handle.close();handle=undefined;await unlink(file);return;}if(typeof payload.value!=='string')throw new Error('CONTACT_SECRET_PAYLOAD_INVALID');return payload.value;}catch(error){if((error as NodeJS.ErrnoException).code==='ENOENT')return;throw error;}finally{await handle?.close();}}
+    async delete(ref:string):Promise<void>{await this.check();await unlink(this.file(ref)).catch(error=>{if((error as NodeJS.ErrnoException).code!=='ENOENT')throw error;});}
+    close():void{this.closed=true;this.key.fill(0);}
+}
+export async function createContactSecretRuntime(env:NodeJS.ProcessEnv=process.env):Promise<EncryptedContactSecretStore|undefined>{const directory=env.CONTACT_SECRET_DIRECTORY,key=env.CONTACT_SECRET_KEY_BASE64;if(!directory&&!key)return;if(!directory||!key||!(/^[A-Za-z0-9+/]{43}=$/.test(key)))throw new Error('CONTACT_SECRET_CONFIG_INVALID');return EncryptedContactSecretStore.open(directory,Buffer.from(key,'base64'));}

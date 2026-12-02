@@ -1,0 +1,584 @@
+{
+  "page": "p04",
+  "status": "verified-renderer-paths",
+  "expected_edges": 12,
+  "matched_edges": 12,
+  "matches": [
+    {
+      "edge": "p04_e1",
+      "source": "p04_isolated",
+      "target": "p04_entitlement",
+      "path": "M 360 290 L 430 290 Q 440 290 440 295 L 440 297.5 Q 440 300 450 300 L 510.61 300",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e2",
+      "source": "p04_entitlement",
+      "target": "p04_approval",
+      "path": "M 820 300 L 900 300 Q 910 300 910 295 L 910 292.5 Q 910 290 920 290 L 990.61 290",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e3",
+      "source": "p04_approval",
+      "target": "p04_active",
+      "path": "M 1280 290 L 1470.61 290",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e4",
+      "source": "p04_approval",
+      "target": "p04_denied",
+      "path": "M 1140 360 L 1140 420 Q 1140 430 1145 430 L 1147.5 430 Q 1150 430 1150 440 L 1150 490.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e5",
+      "source": "p04_active",
+      "target": "p04_paused",
+      "path": "M 1620 340 L 1620 490.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e6",
+      "source": "p04_paused",
+      "target": "p04_request",
+      "path": "M 1620 620 L 1620 790.61",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e7",
+      "source": "p04_active",
+      "target": "p04_request",
+      "path": "M 1760 290 L 1820 290 Q 1830 290 1830 300 L 1830 845 Q 1830 855 1820 855 L 1769.39 855",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e8",
+      "source": "p04_request",
+      "target": "p04_halt",
+      "path": "M 1480 855 L 1309.39 855",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e9",
+      "source": "p04_halt",
+      "target": "p04_drain",
+      "path": "M 1040 855 L 869.39 855",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e10",
+      "source": "p04_drain",
+      "target": "p04_revoke",
+      "path": "M 600 855 L 429.39 855",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e11",
+      "source": "p04_revoke",
+      "target": "p04_done",
+      "path": "M 290 800 L 290 715 Q 290 705 295 705 L 297.5 705 Q 300 705 300 695 L 300 619.39",
+      "endpoint_distance_sum": 9.39
+    },
+    {
+      "edge": "p04_e12",
+      "source": "p04_revoke",
+      "target": "p04_unknown",
+      "path": "M 160 855 L 90 855 Q 80 855 80 845 L 80 740 Q 80 730 90 730 L 530 730 Q 540 730 540 720 L 540 570 Q 540 560 550 560 L 590.61 560",
+      "endpoint_distance_sum": 9.39
+    }
+  ],
+  "unmatched": [],
+  "axis_aligned_through_unrelated_vertex": [],
+  "svg_text_anchors": [
+    {
+      "text": "verifying / 隔离资源",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(220,267.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "schedulable = false",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(220,267.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "权益 / 归属 / 隐私核验",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(670,265.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "不消费额外付费余额",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(670,265.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "prepaid / on-demand",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(670,265.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "运营审核",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1140,267.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "许可 + 证据齐备？",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1140,267.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "active",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1620,267.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "确认分享范围后开启调度",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1620,267.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "pending_review / suspended",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1150,527.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "不满足条件：保持不可调度",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1150,527.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "paused / quota_exhausted",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1620,525.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "reauth / rate_limited",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1620,525.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "恢复需重新验证条件",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(1620,525.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "供给者撤销申请",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1620,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "revoking（不立即声称完成）",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1620,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "停止新调度",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(1170,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "等待内核与缓存确认",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(1170,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "在途请求",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(730,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "按政策结束 / 中止",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(730,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "撤销上游授权",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(290,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "删除 / 失效相应凭证",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(290,832.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "revoked / 确认完成",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(300,532.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "历史归属、结算和债务保留",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(300,532.2) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "45.599999999999994",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "撤销失败 / 未确认",
+      "x": "0",
+      "y": "19",
+      "ancestors": [
+        {
+          "transform": "translate(740,525.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "本地仍禁调度",
+      "x": "0",
+      "y": "41.8",
+      "ancestors": [
+        {
+          "transform": "translate(740,525.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    },
+    {
+      "text": "提示去官方撤销并核查",
+      "x": "0",
+      "y": "64.6",
+      "ancestors": [
+        {
+          "transform": "translate(740,525.8) scale(1)"
+        },
+        {
+          "fill": "#243447",
+          "font-family": "'Microsoft YaHei'",
+          "text-anchor": "middle",
+          "data-blocktextheight": "68.39999999999999",
+          "font-size": "19px",
+          "style": "fill: light-dark(rgb(36, 52, 71), rgb(182, 196, 212));"
+        }
+      ]
+    }
+  ],
+  "foreignObject_anchors": [],
+  "limits": "Endpoint association is coordinate-based; axis-aligned checks exclude rounded corners. Text anchors retained for visual review, not full glyph bounding-box proof. No runtime behavior claim."
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:08.397Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Fajv-compiler/4.0.8",
+  "responseDate": "Wed, 02 Dec 2026 22:08:09 GMT",
+  "responseSha256": "170993e4b2d8bddde5bf6f51816ff75b625361080e1cfd21b81e27dc8d56656a",
+  "responseBytes": 3195,
+  "lockIdentity": {
+    "id": "@fastify/ajv-compiler@4.0.8",
+    "name": "@fastify/ajv-compiler",
+    "version": "4.0.8",
+    "integrity": "sha512-xYcAFYoyP/NELMgj6I7LmMAmiqeXMal0wsM2SgueN9OyMr6bVKHomO9OxuStC7bIAEl4Z3JXBbDPwpXRp59NPQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/ajv-compiler",
+    "version": "4.0.8",
+    "dist": {
+      "integrity": "sha512-xYcAFYoyP/NELMgj6I7LmMAmiqeXMal0wsM2SgueN9OyMr6bVKHomO9OxuStC7bIAEl4Z3JXBbDPwpXRp59NPQ==",
+      "tarball": "https://registry.npmjs.org/@fastify/ajv-compiler/-/ajv-compiler-4.0.8.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/ajv-compiler.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

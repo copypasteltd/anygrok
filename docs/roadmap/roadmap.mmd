@@ -1,0 +1,55 @@
+gantt
+    title AnyGrok · ESTIMATE 草案 · 门禁未通过 · 非 GA 承诺
+    dateFormat YYYY-MM-DD
+    axisFormat %m/%d
+    tickInterval 2week
+    excludes weekends
+    todayMarker off
+    section G0 可行性 / 契约 / 安全 / 外部门禁
+        K0 [检查点 未执行] ESTIMATE 示例起点 :milestone, crit, K0, 2026-12-07, 0d
+        D01 [MOCK] 需求追踪与范围冻结草案 :crit, D01, after K0, 2d
+        D02 [MOCK] Sub2API 固定版本与 Adapter 契约 :crit, D02, after D01, 4d
+        D03 [MOCK] 复式账本与支付状态契约 :D03, after D01, 3d
+        D04 [MOCK] 授权威胁模型与隐私安全计划 :D04, after D01, 3d
+        E01 [材料准备] 合法供给及池化转售许可材料 :E01, after D01, 3d
+        E02 [材料准备] 自有 OAuth 客户端资格材料 :E02, after D01, 2d
+        E03 [材料准备] 隐私及收款出款许可材料 :E03, after D04, 3d
+        W01 [EXT 非估计] 外部供给许可等待占位窗 :W01, after E01, 10d
+        W02 [EXT 非估计] 外部 OAuth 资格等待占位窗 :W02, after E02, 10d
+        W03 [EXT 非估计] 外部隐私支付许可等待占位窗 :W03, after E03, 10d
+        GL [GATE 未通过] 供给许可证据检查 · 未通过 :milestone, GL, after W01, 0d
+        GO [GATE 未通过] 自有客户端证据检查 · 未通过 :milestone, GO, after W02, 0d
+        GP [GATE 未通过] 隐私支付证据检查 · 未通过 :milestone, GP, after W03, 0d
+        B0 [BUFFER] 契约及安全修订缓冲 :crit, B0, after D02 D03 D04, 2d
+        M0 [检查点 未执行] Mock 契约评审检查点 :milestone, crit, M0, after B0, 0d
+        G0P [GATE 未通过] 生产准入核验点 · 未通过 :milestone, G0P, after GL GO GP M0, 0d
+    section G1 消费闭环
+        C01 [MOCK] 官网与控制台及 BFF 模拟骨架 :C01, after D01, 3d
+        C02 [MOCK] X 身份与下游 user 同步模拟 :crit, C02, after M0 C01, 4d
+        C03 [MOCK] Key 委托与权限模拟 :C03, after C02, 3d
+        C04 [MOCK] 充值账本与幂等加额度模拟 :C04, after C02 D03, 5d
+        C05 [MOCK] 用量扣费证据与对账模拟 :C05, after C03, 4d
+        C06 [MOCK] 消费者控制台与 API 文档 :C06, after C01 M0, 4d
+        C07 [MOCK] 消费故障链路模拟验收 :C07, after C04 C05 C06, 4d
+        MC [检查点 未执行] 消费 Mock 评审检查点 :milestone, MC, after C07, 0d
+        C08 [PROD BLOCKED] 获准环境消费链路验证 :C08, after MC G0P, 3d
+        G1M [检查点 未执行] 消费受控验收检查点 :milestone, G1M, after C08, 0d
+    section G2 供给邀请试点
+        S01 [MOCK] 供给归属与 OAuth 流程模拟 :crit, S01, after M0 C02, 4d
+        S02 [MOCK] 暂停撤销与关联调度排除模拟 :crit, S02, after S01, 4d
+        S03 [MOCK] 容量及 attempt 归因证据模拟 :crit, S03, after S02 C05, 4d
+        S04 [MOCK] 供给控制台与匿名用量视图 :S04, after S01 C06, 3d
+        S05 [MOCK] 供给异常及隔离模拟验收 :S05, after S03 S04, 3d
+        MS [检查点 未执行] 供给 Mock 评审检查点 :milestone, MS, after S05, 0d
+        S06 [PROD BLOCKED] 获准供给邀请试点验证 :S06, after MS G1M G0P, 3d
+        G2M [检查点 未执行] 供给试点受控检查点 :milestone, G2M, after S06, 0d
+    section G3 周结提现与条件评审
+        F01 [MOCK] 收益分录与费率归属快照 :crit, F01, after C04 C05 S03, 5d
+        F02 [MOCK] 周结保留与迟到调整模拟 :F02, after F01, 4d
+        F03 [MOCK] 提现占款与拒付冲正模拟 :crit, F03, after F01, 5d
+        F04 [MOCK] 财务复核后台与审计模拟 :crit, F04, after F02 F03, 3d
+        F05 [MOCK] 资金反刷与跨租户回归模拟 :crit, F05, after F04 S05, 4d
+        MF [检查点 未执行] 完整模拟链路评审 · 非 GA :milestone, crit, MF, after F05, 0d
+        B1 [BUFFER] 联调证据修复缓冲 :crit, B1, after MF G2M, 3d
+        F06 [PROD BLOCKED] 获准周结提现与恢复验证 :crit, F06, after B1 G0P, 4d
+        MVP [检查点 未执行] MVP 条件评审点 · 非 GA :milestone, crit, MVP, after F06, 0d

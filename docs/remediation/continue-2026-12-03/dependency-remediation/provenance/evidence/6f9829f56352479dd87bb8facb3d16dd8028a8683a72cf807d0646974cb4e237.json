@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:34.243Z",
+  "sourceUrl": "https://registry.npmjs.org/iterare/1.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:35 GMT",
+  "responseSha256": "86f5f80ade31088ac9dad89defa3996965708739fd67125533e5d65fd5c4cf04",
+  "responseBytes": 3565,
+  "lockIdentity": {
+    "id": "iterare@1.2.1",
+    "name": "iterare",
+    "version": "1.2.1",
+    "integrity": "sha512-RKYVTCjAnRthyJes037NX/IiqeidgN1xc3j1RjFfECFp28A1GVwK9nA+i0rJPaHqSZwygLzRnFlzUuHFoWWy+Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "iterare",
+    "version": "1.2.1",
+    "dist": {
+      "integrity": "sha512-RKYVTCjAnRthyJes037NX/IiqeidgN1xc3j1RjFfECFp28A1GVwK9nA+i0rJPaHqSZwygLzRnFlzUuHFoWWy+Q==",
+      "tarball": "https://registry.npmjs.org/iterare/-/iterare-1.2.1.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/felixfbecker/iterare.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

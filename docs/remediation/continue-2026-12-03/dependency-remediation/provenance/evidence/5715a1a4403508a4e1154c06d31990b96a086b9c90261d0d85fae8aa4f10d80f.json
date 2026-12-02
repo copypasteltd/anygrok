@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:53.924Z",
+  "sourceUrl": "https://registry.npmjs.org/yocto-queue/0.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:54 GMT",
+  "responseSha256": "5f010104cfe7cd956f9bea5ccdbadc2685bc0a521e582acb325d2dd56777e0d5",
+  "responseBytes": 2555,
+  "lockIdentity": {
+    "id": "yocto-queue@0.1.0",
+    "name": "yocto-queue",
+    "version": "0.1.0",
+    "integrity": "sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "yocto-queue",
+    "version": "0.1.0",
+    "dist": {
+      "integrity": "sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==",
+      "tarball": "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/yocto-queue.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

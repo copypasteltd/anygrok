@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:52.519Z",
+  "sourceUrl": "https://registry.npmjs.org/%40esbuild%2Flinux-mips64el/0.28.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:53 GMT",
+  "responseSha256": "31556d1b10a407d3ebeb2de0bdeb756bbbbe82be17ceba849d527f0c865c69b9",
+  "responseBytes": 1823,
+  "lockIdentity": {
+    "id": "@esbuild/linux-mips64el@0.28.2",
+    "name": "@esbuild/linux-mips64el",
+    "version": "0.28.2",
+    "integrity": "sha512-ZVykbDyk7519VwiNb9Lcj9m8XM6v5V9uKPvrEMkkEedVewf+0itkhahp4HDpgERXhwLRpWFypsGbG/J8s0QjJA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@esbuild/linux-mips64el",
+    "version": "0.28.2",
+    "dist": {
+      "integrity": "sha512-ZVykbDyk7519VwiNb9Lcj9m8XM6v5V9uKPvrEMkkEedVewf+0itkhahp4HDpgERXhwLRpWFypsGbG/J8s0QjJA==",
+      "tarball": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.28.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-01T21:10:03.072Z",
+  "mode": "portable Markdown only; no browser opened",
+  "artifacts_unchanged": true,
+  "before": {
+    "tasks.json": "b27eb772b7cfd8ce90f8bc065d8b5ccd1f3790492470c6c91160e858cc784efd",
+    "roadmap.mmd": "1356e92ac65dc5c458baa6cd1cfc493932a6e9cde4f961584d3592ee58c1634b",
+    "roadmap.ics": "1591d7698ed2609c1b8383c904b42ebb7846c85b6f0b56332be7c9378b495b11",
+    "roadmap.svg": "01b193cbc9c882e796cbd25d48288bf569573b1b2d00710f9542731501ca2ec9",
+    "roadmap.html": "f45938b84e7c28980fd253b3461c8944fcf01567f00ec4a391594f88a89f692d",
+    "roadmap.png": "f95bffc15abee985e3dc0e948957d9d5a2d65e652c2545bcec32c6d91a233d66"
+  },
+  "after": {
+    "tasks.json": "b27eb772b7cfd8ce90f8bc065d8b5ccd1f3790492470c6c91160e858cc784efd",
+    "roadmap.mmd": "1356e92ac65dc5c458baa6cd1cfc493932a6e9cde4f961584d3592ee58c1634b",
+    "roadmap.ics": "1591d7698ed2609c1b8383c904b42ebb7846c85b6f0b56332be7c9378b495b11",
+    "roadmap.svg": "01b193cbc9c882e796cbd25d48288bf569573b1b2d00710f9542731501ca2ec9",
+    "roadmap.html": "f45938b84e7c28980fd253b3461c8944fcf01567f00ec4a391594f88a89f692d",
+    "roadmap.png": "f95bffc15abee985e3dc0e948957d9d5a2d65e652c2545bcec32c6d91a233d66"
+  }
+}

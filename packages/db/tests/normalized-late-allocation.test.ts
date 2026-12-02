@@ -1,0 +1,9 @@
+import {test,expect} from 'vitest';
+import {randomUUID} from 'node:crypto';
+import {createInitialState} from '@anygrok/domain';
+import {NormalizedMappingContext} from '../src/normalized-mapper.js';
+import {settlementMappings} from '../src/normalized-settlement-mapper.js';
+import {validateFinancialSources} from '../src/normalized-source-validation.js';
+const now='2026-12-02T00:00:00.000Z';
+test('new positive late-allocation stores truthful mirror/lot/proposal and null original rather than inventing an allocation',()=>{const before=createInitialState({demo:false,now}),after=structuredClone(before),aid=randomUUID(),mirror=randomUUID(),lot=randomUUID(),proposal=randomUUID();after.adjustments[aid]={adjustment_id:aid,kind:'funding_allocation_delta',mirror_id:mirror,lot_id:lot,proposal_id:proposal,signed_delta:'1',reason_key:'synthetic:fifo',approval_ids:['synthetic-approval'],evidence_ids:['synthetic-proof'],created_at:now};const context=new NormalizedMappingContext(before,after,'synthetic',now);settlementMappings(context);const row=context.output().find(c=>c.table==='funding_allocation_adjustments')!.row;expect(row).toMatchObject({original_allocation_id:null,mirror_id:mirror,lot_id:lot,proposal_ref:proposal,delta:'1'});after.adjustments[aid]!.signed_delta='-1';expect(()=>settlementMappings(new NormalizedMappingContext(before,after,'synthetic',now))).toThrow(/positive-delta/);});
+test('late delta requires real applied FIFO proposal and does not accept a table-row signature as proof',async()=>{const before=createInitialState({demo:false,now}),after=structuredClone(before);after.adjustments.a={kind:'funding_allocation_delta',mirror_id:'m',lot_id:'l',proposal_id:'absent',signed_delta:'1'};await expect(validateFinancialSources(before,after,'synthetic',now,async()=>undefined)).rejects.toThrow(/reviewed-plan-consumer-mirror-lot/);});

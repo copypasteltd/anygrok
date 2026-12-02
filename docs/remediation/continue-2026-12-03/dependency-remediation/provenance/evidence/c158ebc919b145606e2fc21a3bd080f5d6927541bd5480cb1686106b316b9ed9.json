@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:19.446Z",
+  "sourceUrl": "https://registry.npmjs.org/%40typescript-eslint%2Fparser/8.73.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:20 GMT",
+  "responseSha256": "0cc9a1c122e9702ed91c54159b35791892764da01febba572b171db6abac26d9",
+  "responseBytes": 3008,
+  "lockIdentity": {
+    "id": "@typescript-eslint/parser@8.73.0",
+    "name": "@typescript-eslint/parser",
+    "version": "8.73.0",
+    "integrity": "sha512-AuL45bVcmssHfZ3Di3cs9Q0l4gBm4ZFVrJOQEE7VpqW+PVgQaEwSwazz4TVIiFabXkk6U51EprYDwqw+HR8ePw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@typescript-eslint/parser",
+    "version": "8.73.0",
+    "dist": {
+      "integrity": "sha512-AuL45bVcmssHfZ3Di3cs9Q0l4gBm4ZFVrJOQEE7VpqW+PVgQaEwSwazz4TVIiFabXkk6U51EprYDwqw+HR8ePw==",
+      "tarball": "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.73.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "directory": "packages/parser"
+    },
+    "deprecated": null
+  }
+}

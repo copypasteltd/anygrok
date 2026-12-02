@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "method": "offline re-extraction from exact reviewed SRI archive",
+  "network": false,
+  "dependencyInstallation": false,
+  "preservedPreviousDirectory": "D:\\dev\\copypaste\\anygrok\\.tools\\pnpm10-preserved-a02a1c53-68be-471d-8c2c-c0102b78a8d3",
+  "evidence": {
+    "version": "10.34.9",
+    "integrity": "sha512-9JtajqD97bRLs8DB1ldQkqU8KVDZW3rRXfEfF5dId6LeOgHAfpNOmyjOcW5RwJqUlixzBtCb4uHksYqMh2L9Mg==",
+    "files": 1065,
+    "scope": "reviewed npm archive byte equality; publisher identity/signature not independently verified"
+  }
+}

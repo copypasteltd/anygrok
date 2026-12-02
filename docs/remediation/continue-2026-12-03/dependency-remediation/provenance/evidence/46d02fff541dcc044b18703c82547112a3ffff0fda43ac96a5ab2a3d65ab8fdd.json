@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:43.771Z",
+  "sourceUrl": "https://registry.npmjs.org/react-refresh/0.18.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:44 GMT",
+  "responseSha256": "ddaf79bee99ad25a5bb035c7a051a055caf30c4b4fd0341ee6728e158346d774",
+  "responseBytes": 1562,
+  "lockIdentity": {
+    "id": "react-refresh@0.18.0",
+    "name": "react-refresh",
+    "version": "0.18.0",
+    "integrity": "sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "react-refresh",
+    "version": "0.18.0",
+    "dist": {
+      "integrity": "sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw==",
+      "tarball": "https://registry.npmjs.org/react-refresh/-/react-refresh-0.18.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/facebook/react.git",
+      "directory": "packages/react"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/minimatch/11.0.8",
+  "fetchedAt": "2026-12-02T22:23:58.760Z",
+  "responseDate": "Wed, 02 Dec 2026 22:23:59 GMT",
+  "responseSha256": "67078f6f1d04a5938be67c62c33da19b241f698206af0bc79547884bf40d05f3",
+  "responseBytes": 2760,
+  "record": {
+    "name": "minimatch",
+    "version": "11.0.8",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.8.tgz",
+      "integrity": "sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig=="
+    },
+    "dependencies": {
+      "brace-expansion": "^5.0.12",
+      "@isaacs/nonrecursive-glob-match": "^1.1.0"
+    },
+    "peerDependencies": {},
+    "peerDependenciesMeta": {},
+    "optionalDependencies": {},
+    "engines": {
+      "node": "20 || >=22"
+    },
+    "exports": {
+      ".": {
+        "import": {
+          "types": "./dist/esm/index.d.ts",
+          "default": "./dist/esm/index.js"
+        },
+        "require": {
+          "types": "./dist/commonjs/index.d.ts",
+          "default": "./dist/commonjs/index.js"
+        }
+      },
+      "./package.json": "./package.json"
+    },
+    "license": "BlueOak-1.0.0",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

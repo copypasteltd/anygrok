@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:25.470Z",
+  "sourceUrl": "https://registry.npmjs.org/concat-map/0.0.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:26 GMT",
+  "responseSha256": "e0f1793ea0483b37b828938f6d5892ab6ec62a18d919511b3db838c4939bd435",
+  "responseBytes": 1335,
+  "lockIdentity": {
+    "id": "concat-map@0.0.1",
+    "name": "concat-map",
+    "version": "0.0.1",
+    "integrity": "sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "concat-map",
+    "version": "0.0.1",
+    "dist": {
+      "integrity": "sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==",
+      "tarball": "https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/substack/node-concat-map.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

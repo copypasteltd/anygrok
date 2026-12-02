@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:39.371Z",
+  "sourceUrl": "https://registry.npmjs.org/process-warning/5.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:40 GMT",
+  "responseSha256": "ab21625f6212f9da4db54ea0567e4f854ca5333cab6662d72f00d0977f20056d",
+  "responseBytes": 2884,
+  "lockIdentity": {
+    "id": "process-warning@5.1.1",
+    "name": "process-warning",
+    "version": "5.1.1",
+    "integrity": "sha512-oCkNVj4OKnKEcocVBcDfiIugN1/cE6rgfT3nCtzeqZPA8+rIxMaQ0xXzIkGP8Gj2qUaP1UR7uhJ1VD8lUCpzCg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "process-warning",
+    "version": "5.1.1",
+    "dist": {
+      "integrity": "sha512-oCkNVj4OKnKEcocVBcDfiIugN1/cE6rgfT3nCtzeqZPA8+rIxMaQ0xXzIkGP8Gj2qUaP1UR7uhJ1VD8lUCpzCg==",
+      "tarball": "https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/process-warning.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

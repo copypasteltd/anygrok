@@ -1,0 +1,3 @@
+apps/api/src/native-runtime.ts(22,41): error TS2540: Cannot assign to 'read' because it is a read-only property.
+apps/api/src/native-runtime.ts(23,42): error TS2540: Cannot assign to 'admin' because it is a read-only property.
+apps/api/src/native-runtime.ts(24,44): error TS2540: Cannot assign to 'billing' because it is a read-only property.

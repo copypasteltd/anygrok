@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:30.554Z",
+  "sourceUrl": "https://registry.npmjs.org/fast-levenshtein/2.0.6",
+  "responseDate": "Wed, 02 Dec 2026 22:53:31 GMT",
+  "responseSha256": "38e14a690e908bebee70f714e78d95ecdc43a639bfd7e3c121848bce9d4559c8",
+  "responseBytes": 1900,
+  "lockIdentity": {
+    "id": "fast-levenshtein@2.0.6",
+    "name": "fast-levenshtein",
+    "version": "2.0.6",
+    "integrity": "sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "fast-levenshtein",
+    "version": "2.0.6",
+    "dist": {
+      "integrity": "sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==",
+      "tarball": "https://registry.npmjs.org/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/hiddentao/fast-levenshtein.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

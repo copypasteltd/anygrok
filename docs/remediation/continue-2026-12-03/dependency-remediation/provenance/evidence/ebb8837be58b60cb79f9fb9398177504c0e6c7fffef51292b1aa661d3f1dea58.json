@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:18.751Z",
+  "sourceUrl": "https://registry.npmjs.org/%40types%2Fjson-schema/7.0.15",
+  "responseDate": "Wed, 02 Dec 2026 22:53:19 GMT",
+  "responseSha256": "67e7677c89bad74942fa45eca35d04287f8c6415a764071bced4921d70229114",
+  "responseBytes": 1703,
+  "lockIdentity": {
+    "id": "@types/json-schema@7.0.15",
+    "name": "@types/json-schema",
+    "version": "7.0.15",
+    "integrity": "sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@types/json-schema",
+    "version": "7.0.15",
+    "dist": {
+      "integrity": "sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==",
+      "tarball": "https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "directory": "types/json-schema"
+    },
+    "deprecated": null
+  }
+}

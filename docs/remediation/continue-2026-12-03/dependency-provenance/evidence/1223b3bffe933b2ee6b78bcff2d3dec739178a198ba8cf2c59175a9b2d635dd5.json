@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:38.311Z",
+  "sourceUrl": "https://registry.npmjs.org/p-locate/5.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:39 GMT",
+  "responseSha256": "415c08d1abee7886b436ebd7921c4dfa186d32b80c88c6e6761831d58beba844",
+  "responseBytes": 2716,
+  "lockIdentity": {
+    "id": "p-locate@5.0.0",
+    "name": "p-locate",
+    "version": "5.0.0",
+    "integrity": "sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "p-locate",
+    "version": "5.0.0",
+    "dist": {
+      "integrity": "sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw==",
+      "tarball": "https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/p-locate.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

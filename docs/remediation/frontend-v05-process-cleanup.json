@@ -1,0 +1,16 @@
+{
+  "scope": "D:/dev/copypaste/anygrok",
+  "inspection": "Get-CimInstance Win32_Process exact anygrok path and vite|esbuild|validate-remediation filter",
+  "firstObservation": {
+    "processId": 98004,
+    "parentProcessId": 126556,
+    "name": "esbuild.exe",
+    "note": "service process observed after final batch; did not infer parent ownership or kill unrelated process"
+  },
+  "secondObservation": {
+    "exitCode": 0,
+    "matches": [],
+    "note": "follow-up including parent identity found no matching build process"
+  },
+  "backgroundJobs": "All started front-end jobs collected; zero running. Two metadata-wait jobs explicitly killed; first final build timeout retained as failed; 600s retry completed exit0."
+}

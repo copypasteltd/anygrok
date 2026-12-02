@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:32.938Z",
+  "sourceUrl": "https://registry.npmjs.org/is-extglob/2.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:33 GMT",
+  "responseSha256": "e4a6757172482d848cbf34b749f0e67b17f2557f46b7a7888a042a0357b52b53",
+  "responseBytes": 1845,
+  "lockIdentity": {
+    "id": "is-extglob@2.1.1",
+    "name": "is-extglob",
+    "version": "2.1.1",
+    "integrity": "sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "is-extglob",
+    "version": "2.1.1",
+    "dist": {
+      "integrity": "sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ==",
+      "tarball": "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jonschlinkert/is-extglob.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

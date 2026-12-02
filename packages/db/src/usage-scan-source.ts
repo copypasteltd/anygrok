@@ -1,0 +1,12 @@
+import {createHash} from 'node:crypto';
+import type {UsageScanNamespace,UsageScanRequest} from '@anygrok/domain';
+import {parseUsageScanRawPage,type UsageScanReceiptPort,type UsageScanRawReceipt} from './usage-scan-replay.js';
+import {normalizedDigest} from './normalized-validation.js';
+export interface UsageScanRawTransport {read(query:UsageScanRequest['query']):Promise<{rawBody:string;status:number;observedAt:string}|undefined>;close():void;}
+export interface UsageScanSourceRuntimeOptions {namespace:UsageScanNamespace;transport:UsageScanRawTransport;now?:()=>string;}
+/** Verifier owns this port. The native adapter owns the fixed GET, credential and response-size/deadline enforcement. */
+export function createUsageScanSourceRuntime(options:UsageScanSourceRuntimeOptions):UsageScanReceiptPort&{close():void}{
+ const namespace=structuredClone(options.namespace),now=options.now??(()=>new Date().toISOString());let closed=false,readyUntil=0;const same=(ns:UsageScanNamespace)=>normalizedDigest(ns)===normalizedDigest(namespace);
+ async function get(request:UsageScanRequest):Promise<UsageScanRawReceipt|undefined>{if(request.method!=='GET'||request.operation!=='native.usage.list')throw Error('USAGE_SCAN_SOURCE_REQUEST_REJECTED');if(closed)return undefined;const result=await options.transport.read(request.query);if(!result||closed||result.status<200||result.status>=300)return undefined;try{parseUsageScanRawPage(result.rawBody,request);}catch{return undefined;}const digest=createHash('sha256').update(result.rawBody).digest('hex');return{namespace:structuredClone(namespace),request:structuredClone(request),sourceRef:'native-response-sha256:'+digest,rawDigest:'sha256:'+digest,...result};}
+ return{async ready(ns){if(closed||!same(ns))return false;if(readyUntil>Date.parse(now()))return true;const today=now().slice(0,10),result=await get({method:'GET',operation:'native.usage.list',query:{page:'1',page_size:'1',start_date:today,end_date:today,timezone:'UTC',sort_order:'asc'}});if(!result)return false;readyUntil=Date.parse(now())+30000;return true;},async lookup(input){if(closed||!same(input.namespace)||!/^sha256:[a-f0-9]{64}$/.test(input.rawDigest)||input.sourceRef!=='native-response-sha256:'+input.rawDigest.slice(7))return undefined;const result=await get(input.request);if(!result||result.sourceRef!==input.sourceRef||result.rawDigest!==input.rawDigest)return undefined;readyUntil=Date.parse(now())+30000;return result;},close(){closed=true;readyUntil=0;options.transport.close();}};
+}

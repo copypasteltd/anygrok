@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:54.912Z",
+  "sourceUrl": "https://registry.npmjs.org/%40eslint%2Fconfig-helpers/0.4.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:55 GMT",
+  "responseSha256": "23c3b03978b2db988aa7cffec8b702df8e78c48c40d21c4ff834a41b6078c19c",
+  "responseBytes": 2650,
+  "lockIdentity": {
+    "id": "@eslint/config-helpers@0.4.2",
+    "name": "@eslint/config-helpers",
+    "version": "0.4.2",
+    "integrity": "sha512-gBrxN88gOIf3R7ja5K9slwNayVcZgK6SOUORm2uBzTeIEfeVaIhOpCtTox3P6R7o2jLFwLFTLnC7kU/RGcYEgw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@eslint/config-helpers",
+    "version": "0.4.2",
+    "dist": {
+      "integrity": "sha512-gBrxN88gOIf3R7ja5K9slwNayVcZgK6SOUORm2uBzTeIEfeVaIhOpCtTox3P6R7o2jLFwLFTLnC7kU/RGcYEgw==",
+      "tarball": "https://registry.npmjs.org/@eslint/config-helpers/-/config-helpers-0.4.2.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "directory": "packages/config-helpers"
+    },
+    "deprecated": null
+  }
+}

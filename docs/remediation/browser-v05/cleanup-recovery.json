@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T10:33:19.297Z",
+  "runner_job_killed": true,
+  "exact_browser_pid": 121372,
+  "profiles": [
+    {
+      "profile": "D:\\dev\\copypaste\\anygrok\\docs\\qa\\roadmap-edge-profile-128488",
+      "process_matches": [],
+      "profile_removed": true
+    }
+  ],
+  "user_browser_touched": false
+}

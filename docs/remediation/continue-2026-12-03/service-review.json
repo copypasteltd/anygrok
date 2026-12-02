@@ -1,0 +1,62 @@
+{
+  "review": "firstrepairbatch-service",
+  "reviewer": "review-repair-service",
+  "mode": "bounded-source-read-only",
+  "sourceState": "pre-fix concurrent worktree; root fixes reported but not independently revalidated",
+  "findings": [
+    {
+      "id": "SR-R1",
+      "priority": "P1",
+      "title": "Non-null ordinary session selects weaker legacy settlement publication replay",
+      "status": "confirmed-pre-fix-root-fix-reported-not-revalidated",
+      "source": [
+        "packages/db/src/normalized-verifier-service.ts:28-31",
+        "packages/db/src/normalized-verifier-service.ts:68",
+        "packages/db/src/normalized-verifier-service.ts:77",
+        "packages/domain/src/settlement-service.ts:63-71",
+        "packages/domain/src/evidence-registry.ts:25-26"
+      ],
+      "minimalCondition": "Valid service bearer; real validating batch with real live facts and approvals; original reviewer active but publication permission revoked; ordinary active session ID; non-null session chooses legacy replay without sessionProof.",
+      "effect": "Batch can close despite current publication permission/original operation service guard. Not arbitrary after forgery or external-fact fabrication.",
+      "minimalFix": "Always route settlement_publish service kind to replayWeeklyProposal and reject non-null actorSessionId. Human review continues through engine.",
+      "testGap": "local-task-runtime.test.ts:122-130 only null actorSessionId."
+    },
+    {
+      "id": "SR-R2",
+      "priority": "P2",
+      "title": "Fully unchanged production scanner tick increments global revision",
+      "status": "confirmed-source-flow-root-fix-planned-not-revalidated",
+      "source": [
+        "apps/worker/src/main.ts:22-26",
+        "apps/worker/src/usage-scanner.ts:41-46",
+        "packages/domain/src/usage-scan-transitions.ts:75-77",
+        "packages/db/src/postgres-store.ts:225-252",
+        "packages/db/src/normalized-unit.ts:57-58"
+      ],
+      "minimalCondition": "Complete scan before minInterval; actual read tick creates equal before/after transaction; second store writer prepares at old revision.",
+      "effect": "No-work UPDATE/revision churn; source-constructible interleaving rejects real writer at final revision check. No claim of live PG test.",
+      "minimalFix": "Full canonical before/after equality early return with detached result; never infer no-op from empty normalized unit.",
+      "testGap": "Fake-Prisma actual production store boundary should check no UPDATE/revision on equality and preserve real-change checks."
+    }
+  ],
+  "execution": {
+    "targetCodeExecuted": false,
+    "testsRun": [],
+    "build": false,
+    "db": false,
+    "network": false,
+    "virtualization": false,
+    "install": false,
+    "jobsStarted": [],
+    "jobsAtEnd": [],
+    "sourceOrTestsModified": false
+  },
+  "coverageLimits": [
+    "No reviewer dynamic reproduction",
+    "No final root-fix revalidation",
+    "No live PostgreSQL/native deployment claims",
+    "Existing root positive suite results not rerun",
+    "No whole65audit expansion"
+  ],
+  "rootAcknowledgement": "Accepted both; reported legacy fallback removal, will add ordinary-session negative and full-state equality skip with fake-Prisma regression."
+}

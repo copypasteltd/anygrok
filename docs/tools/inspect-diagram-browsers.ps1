@@ -1,0 +1,1 @@
+$rows = Get-CimInstance Win32_Process | Where-Object { ($_.Name -eq 'msedge.exe' -or $_.Name -eq 'chrome.exe') -and ($_.CommandLine -match 'archify|anygrok') }; $rows | Select-Object ProcessId,ParentProcessId,Name,CommandLine | ConvertTo-Json -Depth 3

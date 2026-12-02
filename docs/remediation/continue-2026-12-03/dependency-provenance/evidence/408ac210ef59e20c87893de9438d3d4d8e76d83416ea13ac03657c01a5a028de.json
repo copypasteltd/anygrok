@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:32.954Z",
+  "sourceUrl": "https://registry.npmjs.org/isexe/2.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:33 GMT",
+  "responseSha256": "60b2eb066e1d7ab2e046396015057b67d5f47e2555d54445cc4153dc29fd0e22",
+  "responseBytes": 1513,
+  "lockIdentity": {
+    "id": "isexe@2.0.0",
+    "name": "isexe",
+    "version": "2.0.0",
+    "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "isexe",
+    "version": "2.0.0",
+    "dist": {
+      "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==",
+      "tarball": "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/isaacs/isexe.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

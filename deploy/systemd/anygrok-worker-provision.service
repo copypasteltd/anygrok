@@ -1,0 +1,48 @@
+[Unit]
+Description=AnyGrok compiled provision worker (isolated credential profile)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=anygrok-worker-provision
+Group=anygrok-worker-provision
+WorkingDirectory=/opt/anygrok/current
+EnvironmentFile=/etc/anygrok/worker-provision.env
+Environment=NODE_ENV=production
+Environment=ANYGROK_MODE=native
+Environment=STORE_DRIVER=postgres
+Environment=WORKER_SERVICE_PROFILE=native
+Environment=NATIVE_WORKER_PROFILE=provision
+ExecStart=/usr/bin/node --conditions=production /opt/anygrok/current/apps/worker/dist/main.js
+Restart=no
+RestartSec=10
+TimeoutStopSec=90
+KillSignal=SIGTERM
+UMask=0077
+StateDirectory=anygrok-worker-provision
+StateDirectoryMode=0700
+RuntimeDirectory=anygrok-worker-provision
+RuntimeDirectoryMode=0700
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+AmbientCapabilities=
+ReadOnlyPaths=/opt/anygrok /etc/anygrok
+ReadWritePaths=/var/lib/anygrok-worker-provision /run/anygrok-worker-provision
+InaccessiblePaths=-/etc/sub2api -/var/lib/sub2api -/var/lib/anygrok-release -/var/backups/anygrok
+# Exactly this profile only; inject no other native/payment/contact/release key domain.
+# Dedicated identity, env ACLs, business DB runtime role and fixed egress policy require operator review.
+
+[Install]
+WantedBy=multi-user.target

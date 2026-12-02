@@ -1,0 +1,47 @@
+{
+  "scope": "W54 structured immutable audit and authenticated denied command helpers, including precise reused-create target snapshots",
+  "tests": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run apps/api/src/denied-audit.test.ts packages/db/src/denied-audit-replay.test.ts packages/domain/src/audit-service.test.ts packages/domain/src/domain.test.ts packages/domain/src/risk-service.test.ts packages/domain/src/financial-remediation.test.ts --maxWorkers=1 --minWorkers=1",
+      "exitCode": 0,
+      "files": 6,
+      "passed": 165,
+      "suites": {
+        "audit": 21,
+        "api_denied": 7,
+        "verifier_denied": 6,
+        "domain": 58,
+        "risk": 14,
+        "financial": 59
+      }
+    }
+  ],
+  "noEmit": {
+    "command": "node docs/remediation/continue-2026-12-03/batch02-audit-typecheck.mjs",
+    "exitCode": 0,
+    "roots": 6,
+    "sourceFiles": 470,
+    "diagnostics": []
+  },
+  "reuseTargetProof": [
+    "Actual Engine createSupportTicket repeats a fresh idempotency key and retains exact owned business fingerprint target digest",
+    "Support reference aliases normalize before exact fingerprint selection; unrelated ticket remains uncaptured",
+    "Supply application exact owner/product/region/application-period business key reuses real target digest; foreign/different period uncaptured",
+    "Authorization repeat captures exact owned application candidates; unrelated owner/application remains uncaptured",
+    "Fresh linked audit appends with equal real business before/after and no duplicate business rows or financial mutation"
+  ],
+  "jobs": [],
+  "constraints": {
+    "fullBuild": false,
+    "distEmission": false,
+    "install": false,
+    "virtualization": false,
+    "browser": false,
+    "network": false
+  },
+  "remainingRootVerification": [
+    "Actual API catch and permission precheck routing with server-generated request ID",
+    "Existing normalized audit column preservation and native outcome dependency wiring"
+  ],
+  "proofLimits": "API helper regression uses a rollback-safe store fixture, not real PostgreSQL or a live HTTP request. Independent replay test exercises actual replayAuthoritativeProposal with real Ed25519 session admission. This worker does not claim the entire goal complete."
+}

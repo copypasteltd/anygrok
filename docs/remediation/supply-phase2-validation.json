@@ -1,0 +1,46 @@
+{
+  "scope": "W29-W39 second-phase supply domain orchestration; no live deployment acceptance",
+  "environment": "local synthetic only; preinstalled deps; no real credentials/resources/payments; no Docker/WSL",
+  "tests": {
+    "command": "node node_modules/vitest/vitest.mjs run packages/domain/src/supply-lifecycle.test.ts --maxWorkers=1 --minWorkers=1",
+    "jobId": "bash-0142a974673f49eb",
+    "status": "completed",
+    "exitCode": 0,
+    "testFilesPassed": 1,
+    "testsPassed": 48,
+    "testsFailed": 0,
+    "startedAt": "2026-12-02T17:11:39+08:00",
+    "duration": "1.31s",
+    "output": "RUN v3.2.7 D:/dev/copypaste/anygrok\npackages/domain/src/supply-lifecycle.test.ts (48 tests) 172ms\nTest Files 1 passed (1)\nTests 48 passed (48)"
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc --project packages/domain/tsconfig.json --pretty false --noEmit --incremental false --composite false",
+    "jobId": "bash-a6edfb1efffa4ba5",
+    "status": "completed",
+    "exitCode": 0,
+    "output": ""
+  },
+  "sourceFiles": [
+    "packages/domain/src/supply-lifecycle.ts",
+    "packages/domain/src/supply-jobs.ts",
+    "packages/domain/src/supply-lifecycle.test.ts"
+  ],
+  "localCoverage": [
+    "exact reviewed actor/native consumer graph and approval-bound plan",
+    "stop+independent drain before fullpaged legacy-Key inventory",
+    "official-only user groups+per-key inactive migration+full reread+independent propagation/enforcement",
+    "changed identity graph/extra Key/omitted page or Key/different consumer scope/unsupported native stop all fail closed",
+    "native_hard_window requires config+formal approval+independent execution evidence; closed activation rejected",
+    "unproven self-reservation denied",
+    "abort fences original and never replays; absence query not proof; local secret deletion not native destruction",
+    "same-owner reauthorization resets sharing false+new immutable epoch",
+    "authorization origin only approved and verified; demo URL/origin null"
+  ],
+  "limitations": [
+    "No external native user stop/key migration/cache/drain/hard window or upstream revocation PASS is claimed",
+    "Native worker/API changes belong to other agents and require root composition/tests",
+    "One initial origin projection assertion failed because shared publicFields did not yet expose origin; root notified; owned-row behavior validated in final run",
+    "Earlier phase-one legacy combined suite failures are not retroactively marked PASS by this scoped run",
+    "All background jobs started by this agent were collected"
+  ]
+}

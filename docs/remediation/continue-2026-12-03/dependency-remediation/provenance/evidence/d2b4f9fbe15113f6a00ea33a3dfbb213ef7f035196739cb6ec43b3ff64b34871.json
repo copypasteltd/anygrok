@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:24.354Z",
+  "sourceUrl": "https://registry.npmjs.org/callsites/3.1.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:25 GMT",
+  "responseSha256": "84010286387d217782be325e57736b9c6b0d405368fceb8b416099e3639e083a",
+  "responseBytes": 2450,
+  "lockIdentity": {
+    "id": "callsites@3.1.0",
+    "name": "callsites",
+    "version": "3.1.0",
+    "integrity": "sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "callsites",
+    "version": "3.1.0",
+    "dist": {
+      "integrity": "sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==",
+      "tarball": "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/callsites.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

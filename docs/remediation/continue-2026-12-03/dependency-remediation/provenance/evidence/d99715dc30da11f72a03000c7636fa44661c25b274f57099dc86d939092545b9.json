@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:45.383Z",
+  "sourceUrl": "https://registry.npmjs.org/scheduler/0.28.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:46 GMT",
+  "responseSha256": "64d2492ee21a0de21de22120f932c242b70a0ec8a3bc85a438a9903935a26f00",
+  "responseBytes": 1714,
+  "lockIdentity": {
+    "id": "scheduler@0.28.0",
+    "name": "scheduler",
+    "version": "0.28.0",
+    "integrity": "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "dist": {
+      "integrity": "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==",
+      "tarball": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/react/react.git",
+      "directory": "packages/scheduler"
+    },
+    "deprecated": null
+  }
+}

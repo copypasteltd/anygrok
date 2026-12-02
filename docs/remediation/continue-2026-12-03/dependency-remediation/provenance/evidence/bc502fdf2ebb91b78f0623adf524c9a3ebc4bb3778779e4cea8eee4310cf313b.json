@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:52.698Z",
+  "sourceUrl": "https://registry.npmjs.org/vite/7.3.8",
+  "responseDate": "Wed, 02 Dec 2026 22:53:53 GMT",
+  "responseSha256": "c797ecb600d68eccb7742e66783d8fd474aa696e1d45a24815cffbb5ab66bfd8",
+  "responseBytes": 5541,
+  "lockIdentity": {
+    "id": "vite@7.3.8",
+    "name": "vite",
+    "version": "7.3.8",
+    "integrity": "sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "vite",
+    "version": "7.3.8",
+    "dist": {
+      "integrity": "sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==",
+      "tarball": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/vitejs/vite.git",
+      "directory": "packages/vite"
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:48.614Z",
+  "sourceUrl": "https://registry.npmjs.org/ts-api-utils/2.5.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:49 GMT",
+  "responseSha256": "3cb10beab653b1272251f6ad14577e0739635795cac7fa7538953afa6abe3154",
+  "responseBytes": 3959,
+  "lockIdentity": {
+    "id": "ts-api-utils@2.5.0",
+    "name": "ts-api-utils",
+    "version": "2.5.0",
+    "integrity": "sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "ts-api-utils",
+    "version": "2.5.0",
+    "dist": {
+      "integrity": "sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA==",
+      "tarball": "https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/JoshuaKGoldberg/ts-api-utils.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

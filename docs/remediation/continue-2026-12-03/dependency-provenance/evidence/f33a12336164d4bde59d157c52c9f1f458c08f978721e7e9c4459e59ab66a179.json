@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:34.234Z",
+  "sourceUrl": "https://registry.npmjs.org/json5/2.2.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:35 GMT",
+  "responseSha256": "775402cf4d2ca885a5b12b103924f27f0d567cbf9ef33f528b5ee208629af866",
+  "responseBytes": 3521,
+  "lockIdentity": {
+    "id": "json5@2.2.3",
+    "name": "json5",
+    "version": "2.2.3",
+    "integrity": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "json5",
+    "version": "2.2.3",
+    "dist": {
+      "integrity": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==",
+      "tarball": "https://registry.npmjs.org/json5/-/json5-2.2.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/json5/json5.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

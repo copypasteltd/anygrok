@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:35.833Z",
+  "sourceUrl": "https://registry.npmjs.org/loupe/3.2.1",
+  "responseDate": "Wed, 02 Dec 2026 22:08:36 GMT",
+  "responseSha256": "b6b45091135da3d8e872504540b104396a7e502f7f118f5c789d39b10a7085f3",
+  "responseBytes": 2925,
+  "lockIdentity": {
+    "id": "loupe@3.2.1",
+    "name": "loupe",
+    "version": "3.2.1",
+    "integrity": "sha512-CdzqowRJCeLU72bHvWqwRBBlLcMEtIvGrlvef74kMnV2AolS9Y8xUv1I0U/MNAWMhBlKIoyuEgoJ0t/bbwHbLQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "loupe",
+    "version": "3.2.1",
+    "dist": {
+      "integrity": "sha512-CdzqowRJCeLU72bHvWqwRBBlLcMEtIvGrlvef74kMnV2AolS9Y8xUv1I0U/MNAWMhBlKIoyuEgoJ0t/bbwHbLQ==",
+      "tarball": "https://registry.npmjs.org/loupe/-/loupe-3.2.1.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/chaijs/loupe.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:13.868Z",
+  "sourceUrl": "https://registry.npmjs.org/%40pinojs%2Fredact/0.4.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:14 GMT",
+  "responseSha256": "acab7bbb597286bd64e40dc10c2b159f68fbc97830979c8509aefd4268998730",
+  "responseBytes": 2075,
+  "lockIdentity": {
+    "id": "@pinojs/redact@0.4.0",
+    "name": "@pinojs/redact",
+    "version": "0.4.0",
+    "integrity": "sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@pinojs/redact",
+    "version": "0.4.0",
+    "dist": {
+      "integrity": "sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==",
+      "tarball": "https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/pinojs/redact.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

@@ -1,0 +1,47 @@
+[Unit]
+Description=AnyGrok compiled control API (BFF credential domain)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=anygrok-api
+Group=anygrok-api
+WorkingDirectory=/opt/anygrok/current
+EnvironmentFile=/etc/anygrok/api.env
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=4100
+# Requires built workspace artifacts and generated business Prisma client; production export condition is explicit.
+# API env is BFF-only: no privileged native worker/payment/release credentials.
+ExecStart=/usr/bin/node --conditions=production /opt/anygrok/current/apps/api/dist/main.js
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=90
+KillSignal=SIGTERM
+UMask=0077
+StateDirectory=anygrok-api
+StateDirectoryMode=0700
+RuntimeDirectory=anygrok-api
+RuntimeDirectoryMode=0700
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+AmbientCapabilities=
+ReadOnlyPaths=/opt/anygrok /etc/anygrok
+ReadWritePaths=/var/lib/anygrok-api /run/anygrok-api
+InaccessiblePaths=-/etc/sub2api -/var/lib/sub2api -/var/lib/anygrok-release -/var/backups/anygrok
+# No native DB credentials, systemctl privilege, or release-directory writes.
+
+[Install]
+WantedBy=multi-user.target

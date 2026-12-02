@@ -1,0 +1,838 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AnyGrok//ESTIMATE dependency roadmap//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AnyGrok ESTIMATE 草案 非 GA 承诺
+BEGIN:VEVENT
+UID:K0@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:ESTIMATE K0 ESTIMATE 示例起点
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：无\n需求：01 §13 / 02 §6\n验收
+ ：仅锚定依赖场景，不表示项目已启动\nAll real accounts\, 
+ real customer data\, real model calls\, real receipt/payment/payout and p
+ roduction supply remain STOP until all gates have affirmative reviewed ev
+ idence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:D01@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261209
+SUMMARY:ESTIMATE D01 需求追踪与范围冻结草案
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：2；周一至
+ 五，不扣法定假日\n前置：K0\n需求：01 §1–4\,15\n验收：
+ user/account、消费/收益/容量分域及 MVP 范围可追溯\nAll rea
+ l accounts\, real customer data\, real model calls\, real receipt/payment
+ /payout and production supply remain STOP until all gates have affirmativ
+ e reviewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:D02@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261215
+SUMMARY:ESTIMATE D02 Sub2API 固定版本与 Adapter 契约
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：D01\n需求：01 §3.1\,10.3–10.4 / 
+ 02 §2\,4\n验收：明确 Key 委托、幂等、usage/attempt、补拉
+ 和最小补丁缺口\nAll real accounts\, real customer data\, real mode
+ l calls\, real receipt/payment/payout and production supply remain STOP u
+ ntil all gates have affirmative reviewed evidence. UI and mock work can c
+ ontinue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:D03@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+SUMMARY:ESTIMATE D03 复式账本与支付状态契约
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：D01\n需求：01 §5.2\,6–8 / 02 §5
+  D\n验收：消费唯一扣款者、资金来源、舍入、inbox/outbox
+  和未知出款规则成文\nAll real accounts\, real customer data\, re
+ al model calls\, real receipt/payment/payout and production supply remain
+  STOP until all gates have affirmative reviewed evidence. UI and mock wor
+ k can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:D04@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+SUMMARY:ESTIMATE D04 授权威胁模型与隐私安全计划
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：D01\n需求：01 §5.5–5.6\,9 / 02 
+ §5 B\,E\n验收：state/PKCE、凭证保护、租户隔离、上游历
+ 史检查与撤销验收计划\nAll real accounts\, real customer data\, 
+ real model calls\, real receipt/payment/payout and production supply rema
+ in STOP until all gates have affirmative reviewed evidence. UI and mock w
+ ork can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:E01@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+SUMMARY:ESTIMATE E01 合法供给及池化转售许可材料
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：D01\n需求：01 §3.2–3.3 / 02 §3.
+ 1\,6\n验收：列出商业模式、上游与开源许可的待确认事
+ 项，不宣称已获准\nAll real accounts\, real customer data\, real m
+ odel calls\, real receipt/payment/payout and production supply remain STO
+ P until all gates have affirmative reviewed evidence. UI and mock work ca
+ n continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,external_prep
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:E02@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261211
+SUMMARY:ESTIMATE E02 自有 OAuth 客户端资格材料
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：2；周一至
+ 五，不扣法定假日\n前置：D01\n需求：01 §2.2\,5.5 / 02 §4.3
+ \,5 B\n验收：确认自有 client、回调、scope、托管服务端与
+ 后台使用边界\nAll real accounts\, real customer data\, real model c
+ alls\, real receipt/payment/payout and production supply remain STOP unti
+ l all gates have affirmative reviewed evidence. UI and mock work can cont
+ inue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,external_prep
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:E03@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:ESTIMATE E03 隐私及收款出款许可材料
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：D04\n需求：01 §3.2\,8–9 / 02 §5
+  D\,E\n验收：上游内容可见性、地区、渠道/KYC/税务及拒
+ 付责任待确认清单\nAll real accounts\, real customer data\, real m
+ odel calls\, real receipt/payment/payout and production supply remain STO
+ P until all gates have affirmative reviewed evidence. UI and mock work ca
+ n continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,external_prep
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:W01@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261228
+SUMMARY:ESTIMATE W01 外部供给许可等待占位窗
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：外部等待无界；仅情景占位\n示例工作日：10；
+ 周一至五，不扣法定假日\n前置：E01\n需求：01 §3.2 / 02 
+ §6\n验收：10wd 仅图面占位，不是实际等待估计；真实等
+ 待无界，可拒绝或重排\n10 working days is a visual placeholder\,
+  NOT an estimate of external approval time\; actual wait is unbounded and
+  may be denied. Scenario gate dates never assert approval.\nAll real acco
+ unts\, real customer data\, real model calls\, real receipt/payment/payou
+ t and production supply remain STOP until all gates have affirmative revi
+ ewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,external_wait
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:W02@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261225
+SUMMARY:ESTIMATE W02 外部 OAuth 资格等待占位窗
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：外部等待无界；仅情景占位\n示例工作日：10；
+ 周一至五，不扣法定假日\n前置：E02\n需求：01 §3.2 / 02 
+ §6\n验收：10wd 仅图面占位，不是实际等待估计；真实等
+ 待无界，可拒绝或重排\n10 working days is a visual placeholder\,
+  NOT an estimate of external approval time\; actual wait is unbounded and
+  may be denied. Scenario gate dates never assert approval.\nAll real acco
+ unts\, real customer data\, real model calls\, real receipt/payment/payou
+ t and production supply remain STOP until all gates have affirmative revi
+ ewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,external_wait
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:W03@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261231
+SUMMARY:ESTIMATE W03 外部隐私支付许可等待占位窗
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：外部等待无界；仅情景占位\n示例工作日：10；
+ 周一至五，不扣法定假日\n前置：E03\n需求：01 §3.2 / 02 
+ §6\n验收：10wd 仅图面占位，不是实际等待估计；真实等
+ 待无界，可拒绝或重排\n10 working days is a visual placeholder\,
+  NOT an estimate of external approval time\; actual wait is unbounded and
+  may be denied. Scenario gate dates never assert approval.\nAll real acco
+ unts\, real customer data\, real model calls\, real receipt/payment/payou
+ t and production supply remain STOP until all gates have affirmative revi
+ ewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,external_wait
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:GL@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:ESTIMATE GL 供给许可证据检查 · 未通过
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：未核验 / 不得视为通过\n示例工作日：0；周一
+ 至五，不扣法定假日\n前置：W01\n需求：01 §3.2 / 02 §6\n
+ 验收：需负责人核验肯定证据；日期仅假设检查点，绝
+ 不表示审批必定通过\nAll real accounts\, real customer data\, rea
+ l model calls\, real receipt/payment/payout and production supply remain 
+ STOP until all gates have affirmative reviewed evidence. UI and mock work
+  can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,gate
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:GO@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:ESTIMATE GO 自有客户端证据检查 · 未通过
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：未核验 / 不得视为通过\n示例工作日：0；周一
+ 至五，不扣法定假日\n前置：W02\n需求：01 §3.2 / 02 §6\n
+ 验收：需负责人核验肯定证据；日期仅假设检查点，绝
+ 不表示审批必定通过\nAll real accounts\, real customer data\, rea
+ l model calls\, real receipt/payment/payout and production supply remain 
+ STOP until all gates have affirmative reviewed evidence. UI and mock work
+  can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,gate
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:GP@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ESTIMATE GP 隐私支付证据检查 · 未通过
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：未核验 / 不得视为通过\n示例工作日：0；周一
+ 至五，不扣法定假日\n前置：W03\n需求：01 §3.2 / 02 §6\n
+ 验收：需负责人核验肯定证据；日期仅假设检查点，绝
+ 不表示审批必定通过\nAll real accounts\, real customer data\, rea
+ l model calls\, real receipt/payment/payout and production supply remain 
+ STOP until all gates have affirmative reviewed evidence. UI and mock work
+  can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,gate
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:B0@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:ESTIMATE B0 契约及安全修订缓冲
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：2；周一至
+ 五，不扣法定假日\n前置：D02\, D03\, D04\n需求：01 §10.3–
+ 10.4 / 02 §4\n验收：显式修订窗口，不包含外部审批保障\
+ nAll real accounts\, real customer data\, real model calls\, real receipt
+ /payment/payout and production supply remain STOP until all gates have af
+ firmative reviewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,buffer
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:M0@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ESTIMATE M0 Mock 契约评审检查点
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：B0\n需求：01 §13 G0\n验收：仅
+ 拟定评审，不是已完成或许可通过\nAll real accounts\, real c
+ ustomer data\, real model calls\, real receipt/payment/payout and product
+ ion supply remain STOP until all gates have affirmative reviewed evidence
+ . UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:G0P@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ESTIMATE G0P 生产准入核验点 · 未通过
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：未核验 / 不得视为通过\n示例工作日：0；周一
+ 至五，不扣法定假日\n前置：GL\, GO\, GP\, M0\n需求：01 §3.
+ 2 / 02 §6\n验收：合法供给、自有 OAuth、隐私与支付许可
+ 均有明确证据才可能准入\nAll real accounts\, real customer data
+ \, real model calls\, real receipt/payment/payout and production supply r
+ emain STOP until all gates have affirmative reviewed evidence. UI and moc
+ k work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G0,gate
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C01@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+SUMMARY:ESTIMATE C01 官网与控制台及 BFF 模拟骨架
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：D01\n需求：01 §10–11\n验收：R
+ eact/Vite 官网、Dashboard；TS 控制面；全局估算/门禁提示\n
+ All real accounts\, real customer data\, real model calls\, real receipt/
+ payment/payout and production supply remain STOP until all gates have aff
+ irmative reviewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C02@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261223
+SUMMARY:ESTIMATE C02 X 身份与下游 user 同步模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：M0\, C01\n需求：01 §2.3\,5.1 / 02 
+ §5 A\n验收：稳定身份、重复回调、邮箱缺失和同步失败
+ 的 mock 验收\nAll real accounts\, real customer data\, real model call
+ s\, real receipt/payment/payout and production supply remain STOP until a
+ ll gates have affirmative reviewed evidence. UI and mock work can continu
+ e independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C03@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261228
+SUMMARY:ESTIMATE C03 Key 委托与权限模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：C02\n需求：01 §5.3 / 02 §4.3\n验
+ 收：受控委托创建/撤销、Key 仅一次展示、租户权限测
+ 试\nAll real accounts\, real customer data\, real model calls\, real rec
+ eipt/payment/payout and production supply remain STOP until all gates hav
+ e affirmative reviewed evidence. UI and mock work can continue independen
+ tly.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C04@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261230
+SUMMARY:ESTIMATE C04 充值账本与幂等加额度模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：5；周一至
+ 五，不扣法定假日\n前置：C02\, D03\n需求：01 §5.2\,6 / 02 
+ §5 D\n验收：重复回调、加额度未知、赠金本金与冲正均
+ 只记一次\nAll real accounts\, real customer data\, real model calls\,
+  real receipt/payment/payout and production supply remain STOP until all 
+ gates have affirmative reviewed evidence. UI and mock work can continue i
+ ndependently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C05@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:ESTIMATE C05 用量扣费证据与对账模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：C03\n需求：01 §5.4\,7\,10.4 / 02 
+ §5 C\,D\n验收：唯一扣费、分页/水位、迟到及重复 usage 
+ 不多扣不丢失\nAll real accounts\, real customer data\, real model c
+ alls\, real receipt/payment/payout and production supply remain STOP unti
+ l all gates have affirmative reviewed evidence. UI and mock work can cont
+ inue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C06@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261223
+SUMMARY:ESTIMATE C06 消费者控制台与 API 文档
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：C01\, M0\n需求：01 §11.1–11.2\n
+ 验收：价格、Key、日志、充值和同步时间以模拟数据可
+ 见\nAll real accounts\, real customer data\, real model calls\, real rec
+ eipt/payment/payout and production supply remain STOP until all gates hav
+ e affirmative reviewed evidence. UI and mock work can continue independen
+ tly.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C07@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270107
+SUMMARY:ESTIMATE C07 消费故障链路模拟验收
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：C04\, C05\, C06\n需求：01 §13.1 1
+ –5\,12 / 02 §5 A\,C\,D\n验收：并发余额、取消/SSE中断、支
+ 付重放与内核不可用模拟报告\nAll real accounts\, real custome
+ r data\, real model calls\, real receipt/payment/payout and production su
+ pply remain STOP until all gates have affirmative reviewed evidence. UI a
+ nd mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:MC@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ESTIMATE MC 消费 Mock 评审检查点
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：C07\n需求：01 §13 G1\n验收：模
+ 拟通过条件待执行；不是生产验收\nAll real accounts\, real c
+ ustomer data\, real model calls\, real receipt/payment/payout and product
+ ion supply remain STOP until all gates have affirmative reviewed evidence
+ . UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:C08@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+SUMMARY:ESTIMATE C08 获准环境消费链路验证
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：MC\, G0P\n需求：01 §13 G1 / 02 §5
+  A\,C\,D\n验收：仅门禁满足后做真实开户/Key/支付/调用与
+ 对账证据\nAll real accounts\, real customer data\, real model calls\,
+  real receipt/payment/payout and production supply remain STOP until all 
+ gates have affirmative reviewed evidence. UI and mock work can continue i
+ ndependently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,production
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:G1M@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ESTIMATE G1M 消费受控验收检查点
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：C08\n需求：01 §13 G1\n验收：仅
+ 条件场景里程碑；当前未执行\nAll real accounts\, real custome
+ r data\, real model calls\, real receipt/payment/payout and production su
+ pply remain STOP until all gates have affirmative reviewed evidence. UI a
+ nd mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G1,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:S01@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261229
+SUMMARY:ESTIMATE S01 供给归属与 OAuth 流程模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：M0\, C02\n需求：01 §5.5 / 02 §5 B
+ \n验收：多资源去重、串号、错 state、重复授权码与隔
+ 离建号模拟\nAll real accounts\, real customer data\, real model call
+ s\, real receipt/payment/payout and production supply remain STOP until a
+ ll gates have affirmative reviewed evidence. UI and mock work can continu
+ e independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:S02@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270104
+SUMMARY:ESTIMATE S02 暂停撤销与关联调度排除模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：S01\n需求：01 §5.6\,7.3 / 02 §4.3
+ \,5 B\n验收：未审核不调度、撤销不接新请求、本人/关
+ 联供给排除\nAll real accounts\, real customer data\, real model call
+ s\, real receipt/payment/payout and production supply remain STOP until a
+ ll gates have affirmative reviewed evidence. UI and mock work can continu
+ e independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:S03@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+SUMMARY:ESTIMATE S03 容量及 attempt 归因证据模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：S02\, C05\n需求：01 §6.3\,7.1 / 02
+  §5 B\,C\n验收：未知不当零、外部自用与超额现金隔离
+ 、失败尝试单独归因\nAll real accounts\, real customer data\, rea
+ l model calls\, real receipt/payment/payout and production supply remain 
+ STOP until all gates have affirmative reviewed evidence. UI and mock work
+  can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:S04@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270101
+SUMMARY:ESTIMATE S04 供给控制台与匿名用量视图
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：S01\, C06\n需求：01 §9.1\,11.2\n
+ 验收：只显示本人资源、匿名结算引用和数据来源时间\
+ nAll real accounts\, real customer data\, real model calls\, real receipt
+ /payment/payout and production supply remain STOP until all gates have af
+ firmative reviewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:S05@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270113
+SUMMARY:ESTIMATE S05 供给异常及隔离模拟验收
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：S03\, S04\n需求：01 §13.1 6–7\,1
+ 0–11 / 02 §5 B\,E\n验收：重绑/解绑后补记、导出越权和
+ 历史归属不串号\nAll real accounts\, real customer data\, real mode
+ l calls\, real receipt/payment/payout and production supply remain STOP u
+ ntil all gates have affirmative reviewed evidence. UI and mock work can c
+ ontinue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:MS@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ESTIMATE MS 供给 Mock 评审检查点
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：S05\n需求：01 §13 G2\n验收：模
+ 拟条件完成不等于真实供给已经获准\nAll real accounts\, rea
+ l customer data\, real model calls\, real receipt/payment/payout and prod
+ uction supply remain STOP until all gates have affirmative reviewed evide
+ nce. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:S06@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270118
+SUMMARY:ESTIMATE S06 获准供给邀请试点验证
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：MS\, G1M\, G0P\n需求：01 §13 G2 / 
+ 02 §5 B\,E\n验收：真实权益、上游历史可见性、撤销及容
+ 量须受控留证\nAll real accounts\, real customer data\, real model c
+ alls\, real receipt/payment/payout and production supply remain STOP unti
+ l all gates have affirmative reviewed evidence. UI and mock work can cont
+ inue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,production
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:G2M@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ESTIMATE G2M 供给试点受控检查点
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：S06\n需求：01 §13 G2\n验收：不
+ 代表全量招商或广泛销售批准\nAll real accounts\, real custome
+ r data\, real model calls\, real receipt/payment/payout and production su
+ pply remain STOP until all gates have affirmative reviewed evidence. UI a
+ nd mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G2,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:F01@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270115
+SUMMARY:ESTIMATE F01 收益分录与费率归属快照
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：5；周一至
+ 五，不扣法定假日\n前置：C04\, C05\, S03\n需求：01 §6–7 /
+  02 §5 C\,D\n验收：净实付口径、赠金排除、归因权重与
+ 历史版本不可回写\nAll real accounts\, real customer data\, real m
+ odel calls\, real receipt/payment/payout and production supply remain STO
+ P until all gates have affirmative reviewed evidence. UI and mock work ca
+ n continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:F02@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270121
+SUMMARY:ESTIMATE F02 周结保留与迟到调整模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：F01\n需求：01 §8.1 / 02 §5 D\n验
+ 收：UTC/展示时区、左闭右开、水位、重复周结与原周期
+ 调整\nAll real accounts\, real customer data\, real model calls\, real 
+ receipt/payment/payout and production supply remain STOP until all gates 
+ have affirmative reviewed evidence. UI and mock work can continue indepen
+ dently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:F03@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270122
+SUMMARY:ESTIMATE F03 提现占款与拒付冲正模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：5；周一至
+ 五，不扣法定假日\n前置：F01\n需求：01 §8.2 / 02 §5 D\n验
+ 收：并发提现、result_unknown、不重付、退款拒付与准备
+ 金\nAll real accounts\, real customer data\, real model calls\, real rec
+ eipt/payment/payout and production supply remain STOP until all gates hav
+ e affirmative reviewed evidence. UI and mock work can continue independen
+ tly.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:F04@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270127
+SUMMARY:ESTIMATE F04 财务复核后台与审计模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：F02\, F03\n需求：01 §9\,11.3\n验
+ 收：职责隔离、二次验证、结算及提现人工复核和审计
+ 轨迹\nAll real accounts\, real customer data\, real model calls\, real 
+ receipt/payment/payout and production supply remain STOP until all gates 
+ have affirmative reviewed evidence. UI and mock work can continue indepen
+ dently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:F05@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270202
+SUMMARY:ESTIMATE F05 资金反刷与跨租户回归模拟
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：F04\, S05\n需求：01 §13.1 8–12 /
+  02 §5 D\,E\n验收：不多加不多扣不多分不多付；关联自
+ 消费与凭证保护回归\nAll real accounts\, real customer data\, rea
+ l model calls\, real receipt/payment/payout and production supply remain 
+ STOP until all gates have affirmative reviewed evidence. UI and mock work
+  can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,mock
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:MF@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:ESTIMATE MF 完整模拟链路评审 · 非 GA
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：NOT STARTED · 模拟/准备\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：F05\n需求：01 §13 G1–G3\n验收
+ ：情景模拟检查点，不是业务已实测或上线承诺\nAll real
+  accounts\, real customer data\, real model calls\, real receipt/payment/
+ payout and production supply remain STOP until all gates have affirmative
+  reviewed evidence. UI and mock work can continue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:B1@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:ESTIMATE B1 联调证据修复缓冲
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：3；周一至
+ 五，不扣法定假日\n前置：MF\, G2M\n需求：01 §13.1 / 02 §6\
+ n验收：为缺陷/证据修订显式留窗；不是人力或审批保
+ 证\nAll real accounts\, real customer data\, real model calls\, real rec
+ eipt/payment/payout and production supply remain STOP until all gates hav
+ e affirmative reviewed evidence. UI and mock work can continue independen
+ tly.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,buffer
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:F06@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270211
+SUMMARY:ESTIMATE F06 获准周结提现与恢复验证
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：4；周一至
+ 五，不扣法定假日\n前置：B1\, G0P\n需求：01 §13 G3 / 02 §5
+  D\,E\,6\n验收：仅许可及渠道允许后以受控金额验证结算
+ 出款/退款/恢复\nAll real accounts\, real customer data\, real model
+  calls\, real receipt/payment/payout and production supply remain STOP un
+ til all gates have affirmative reviewed evidence. UI and mock work can co
+ ntinue independently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,production
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+BEGIN:VEVENT
+UID:MVP@anygrok-roadmap.local
+DTSTAMP:20261201T203701Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:ESTIMATE MVP MVP 条件评审点 · 非 GA
+DESCRIPTION:ESTIMATE · 示例日期 · 非工期/人力/上线承诺\n当
+ 前状态：BLOCKED · 门禁未通过\n示例工作日：0；周一至
+ 五，不扣法定假日\n前置：F06\n需求：01 §13 G3 / 02 §6\n验
+ 收：全部验收和门禁证据后另行决策；情景日期不能触
+ 发生产\nAll real accounts\, real customer data\, real model calls\, re
+ al receipt/payment/payout and production supply remain STOP until all gat
+ es have affirmative reviewed evidence. UI and mock work can continue inde
+ pendently.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ESTIMATE,G3,milestone
+X-ANYGROK-GATE-STATUS:UNVERIFIED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:41.065Z",
+  "sourceUrl": "https://registry.npmjs.org/perfect-debounce/1.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:42 GMT",
+  "responseSha256": "20d7d01e12a9cfe21b4abf81364273c7e560543319c2975573cbf1bb6fc74b96",
+  "responseBytes": 3190,
+  "lockIdentity": {
+    "id": "perfect-debounce@1.0.0",
+    "name": "perfect-debounce",
+    "version": "1.0.0",
+    "integrity": "sha512-xCy9V055GLEqoFaHoC1SoLIaLmWctgCUaBaWxDZ7/Zx4CTyX7cJQLJOok/orfjZAh9kEYpjJa4d0KcJmCbctZA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "perfect-debounce",
+    "version": "1.0.0",
+    "dist": {
+      "integrity": "sha512-xCy9V055GLEqoFaHoC1SoLIaLmWctgCUaBaWxDZ7/Zx4CTyX7cJQLJOok/orfjZAh9kEYpjJa4d0KcJmCbctZA==",
+      "tarball": "https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-1.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/unjs/perfect-debounce.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

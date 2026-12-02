@@ -1,0 +1,1398 @@
+{
+  "basis": "v0.2 requirements + v0.3 Native-first technical baseline; draft approval caveats retained",
+  "reviewMode": "read-only source and historical evidence; no target execution or real service calls",
+  "items": [
+    {
+      "id": "FR-ID-001",
+      "title": "X 登录、回调与稳定身份关联",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 20
+    },
+    {
+      "id": "FR-ID-002",
+      "title": "平台开户与 Sub2API 消费主体同步",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 30
+    },
+    {
+      "id": "FR-ID-003",
+      "title": "会话查看、退出与失效",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 40
+    },
+    {
+      "id": "FR-ID-004",
+      "title": "敏感操作二次验证与账户恢复",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 50
+    },
+    {
+      "id": "FR-ID-005",
+      "title": "角色、资格与账户状态门禁",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 60
+    },
+    {
+      "id": "FR-ID-006",
+      "title": "本人资料、规则记录与通知偏好",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 70
+    },
+    {
+      "id": "FR-CONS-001",
+      "title": "消费总览、模型能力与价格",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 82
+    },
+    {
+      "id": "FR-CONS-002",
+      "title": "创建 API Key 与首次明文交付",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 92
+    },
+    {
+      "id": "FR-CONS-003",
+      "title": "Key 查询、停用、撤销与轮换",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 102
+    },
+    {
+      "id": "FR-CONS-004",
+      "title": "Key 模型、有效期和预算/访问限制",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 111
+    },
+    {
+      "id": "FR-CONS-005",
+      "title": "API 接入、调用生命周期与错误说明",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 120
+    },
+    {
+      "id": "FR-CONS-006",
+      "title": "本人调用日志、详情与扣费凭证",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 130
+    },
+    {
+      "id": "FR-CONS-007",
+      "title": "用量聚合、筛选与受控导出",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 140
+    },
+    {
+      "id": "FR-CONS-008",
+      "title": "充值入口、订单状态与财务服务入口",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 149
+    },
+    {
+      "id": "FR-SUP-001",
+      "title": "供给申请、资格与协议同意",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 161
+    },
+    {
+      "id": "FR-SUP-002",
+      "title": "生成独立 Grok 授权会话与链接",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 171
+    },
+    {
+      "id": "FR-SUP-003",
+      "title": "授权结果校验、身份去重与绑定",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 181
+    },
+    {
+      "id": "FR-SUP-004",
+      "title": "资源列表、生命周期与健康/容量快照",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 191
+    },
+    {
+      "id": "FR-SUP-005",
+      "title": "权益审核、明确激活与调度资格",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 201
+    },
+    {
+      "id": "FR-SUP-006",
+      "title": "分享范围、并发/用量限制与现金保护",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 211
+    },
+    {
+      "id": "FR-SUP-007",
+      "title": "暂停分享、恢复与操作进度",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 221
+    },
+    {
+      "id": "FR-SUP-008",
+      "title": "撤销、解绑、重新授权与历史归属",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 230
+    },
+    {
+      "id": "FR-SUP-009",
+      "title": "本人资源用量、匿名请求记录与争议引用",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 240
+    },
+    {
+      "id": "FR-SUP-010",
+      "title": "收益概览、周结记录与提现进度入口",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 250
+    },
+    {
+      "id": "FR-OPS-001",
+      "title": "运营入口、职责授权与最小数据访问",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 262
+    },
+    {
+      "id": "FR-OPS-002",
+      "title": "资格审核、风险暂停及受控解除",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 271
+    },
+    {
+      "id": "FR-OPS-003",
+      "title": "用户工单、计费争议与申诉升级",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 280
+    },
+    {
+      "id": "FR-OPS-004",
+      "title": "模型、价格、分润及业务规则版本管理",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 289
+    },
+    {
+      "id": "FR-OPS-005",
+      "title": "告警、故障态与紧急控制",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 299
+    },
+    {
+      "id": "FR-OPS-006",
+      "title": "管理审计、查询与受控导出",
+      "file": "docs/requirements/01-functional-requirements.md",
+      "line": 309
+    },
+    {
+      "id": "FR-BILL-001",
+      "title": "支付订单与 quote 快照",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 80
+    },
+    {
+      "id": "FR-BILL-002",
+      "title": "支付服务端确认与重复通知",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 98
+    },
+    {
+      "id": "FR-BILL-003",
+      "title": "充值入额度、outbox 与跨系统幂等",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 116
+    },
+    {
+      "id": "FR-BILL-004",
+      "title": "实付、赠金与 bonus provenance",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 135
+    },
+    {
+      "id": "FR-BILL-005",
+      "title": "计费镜像、logical request 与 attempt",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 154
+    },
+    {
+      "id": "FR-BILL-006",
+      "title": "金额、费率、quote 精度与舍入",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 177
+    },
+    {
+      "id": "FR-BILL-007",
+      "title": "三方对账、差异与补偿",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 195
+    },
+    {
+      "id": "FR-BILL-008",
+      "title": "退款、拒付与已消费资金追溯",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 214
+    },
+    {
+      "id": "FR-SET-001",
+      "title": "实际供给归因与历史所有权",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 235
+    },
+    {
+      "id": "FR-SET-002",
+      "title": "净实付分润、缓存与专项补贴",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 253
+    },
+    {
+      "id": "FR-SET-003",
+      "title": "周结周期、关账与重复执行",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 272
+    },
+    {
+      "id": "FR-SET-004",
+      "title": "迟到记录、退款与结算调整",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 290
+    },
+    {
+      "id": "FR-SET-005",
+      "title": "风险保留、自买自卖与释放",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 308
+    },
+    {
+      "id": "FR-SET-006",
+      "title": "账单、结算报表与隐私",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 327
+    },
+    {
+      "id": "FR-PAY-001",
+      "title": "提现资格、收款主体与 quote",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 347
+    },
+    {
+      "id": "FR-PAY-002",
+      "title": "提现占款与并发控制",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 365
+    },
+    {
+      "id": "FR-PAY-003",
+      "title": "提现审核与受控提交",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 383
+    },
+    {
+      "id": "FR-PAY-004",
+      "title": "出款结果未知与防止重复打款",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 401
+    },
+    {
+      "id": "FR-PAY-005",
+      "title": "出款回调、最终结果与乱序冲突",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 420
+    },
+    {
+      "id": "FR-PAY-006",
+      "title": "撤销、取消与释放占款",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 438
+    },
+    {
+      "id": "IR-001",
+      "title": "身份、资源与数据所有权命名空间",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 12
+    },
+    {
+      "id": "IR-002",
+      "title": "技术栈与原生 Windows 开发边界",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 25
+    },
+    {
+      "id": "IR-003",
+      "title": "能力声明、adapter 契约与不可用行为",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 65
+    },
+    {
+      "id": "IR-004",
+      "title": "OAuth 与供给生命周期契约",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 85
+    },
+    {
+      "id": "IR-005",
+      "title": "公共契约、权限、幂等和错误",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 98
+    },
+    {
+      "id": "IR-006",
+      "title": "Webhook 验签、来源绑定与重放防护",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 174
+    },
+    {
+      "id": "IR-007",
+      "title": "归一化用量事件、时间与未知值",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 187
+    },
+    {
+      "id": "IR-008",
+      "title": "Outbox、Inbox 与回补对账",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 303
+    },
+    {
+      "id": "IR-009",
+      "title": "Credit operation 的查询和不确定效果",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 317
+    },
+    {
+      "id": "IR-010",
+      "title": "跨系统唯一扣费职责与财务事实",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 340
+    },
+    {
+      "id": "IR-011",
+      "title": "密钥管理、部署隔离与最小权限",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 355
+    },
+    {
+      "id": "IR-012",
+      "title": "集成策略、升级与兼容性门禁",
+      "file": "docs/requirements/05-system-and-api-contracts.md",
+      "line": 366
+    },
+    {
+      "id": "NFR-SEC-001",
+      "title": "身份会话、X 登录与 Grok 资源授权独立；state/PKCE、适用 OIDC 验证、精确回调、会话单次性、过期和跨主体绑定正确；Web 会话 HttpOnly/Secure，写操作 CSRF 防护",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 24
+    },
+    {
+      "id": "NFR-SEC-002",
+      "title": "所有 API、日志详情、导出、下载、异步任务与服务委托均执行租户/对象归属和 RBAC；高风险资金操作 step-up、职责分离和双人复核",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 25
+    },
+    {
+      "id": "NFR-SEC-003",
+      "title": "凭证分域、安全存储、最小权限、轮换和撤销；浏览器产物/代码/日志/错误/普通测试数据不含秘密；核实内核凭证与备份的真实加密路径",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 26
+    },
+    {
+      "id": "NFR-SEC-004",
+      "title": "输入和输出按 schema 白名单验证，参数化数据库查询、受控 HTML/CSP、CORS、请求大小/速率限制；OAuth/文件/URL 不产生 SSRF 或任意重定向",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 27
+    },
+    {
+      "id": "NFR-SEC-005",
+      "title": "Webhook 以原始字节按渠道正式协议验签，绑定环境、收款主体、订单、金额与币种，持久化防重放；来源签名有效但业务不匹配仍拒绝",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 28
+    },
+    {
+      "id": "NFR-SEC-006",
+      "title": "默认不保留请求正文，消费者/供应商/运营分层视图；缓存、线程、文件和导出隔离；上游自有账号可见性经人类验证，不能仅凭本平台脱敏宣称私密",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 29
+    },
+    {
+      "id": "NFR-SEC-007",
+      "title": "金融及反滥用控制覆盖永久业务唯一性、不可改账、实付/赠金/收益分域、自关联消费、恶意重试和提现占款；正式费率与币种需批准版本",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 30
+    },
+    {
+      "id": "NFR-SEC-008",
+      "title": "供应链、依赖和服务边界安全；生产/测试、内核管理面/公开数据面隔离；OAuth/商业/支付许可均有明确人类确认与变更失效机制",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 31
+    },
+    {
+      "id": "NFR-REL-001",
+      "title": "单次业务效果由数据库唯一约束和事务保证；Sub2API 唯一执行消费扣款，平台仅记录核实过的消费镜像；同键异载荷冲突",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 37
+    },
+    {
+      "id": "NFR-REL-002",
+      "title": "Outbox/inbox 可重放、可恢复、去重且带证据；乱序、迟到、分页和回补水位不丢记录；不宣称天然 exactly-once",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 38
+    },
+    {
+      "id": "NFR-REL-003",
+      "title": "网络超时和依赖故障保留 unknown；原 credit/payout 操作查询不触发新效果；缺少权威查询时人工核验，不按余额差推断",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 39
+    },
+    {
+      "id": "NFR-REL-004",
+      "title": "用量来源和 known/partial/estimated/unknown 明确；归属、费率、规则按发生时版本冻结；迟到和退款用关联调整，不静默改已关账周期",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 40
+    },
+    {
+      "id": "NFR-REL-005",
+      "title": "故障降级、恢复与灾备不得丢弃财务责任；故障时停止不安全操作，恢复后重放/渠道核对并标出证据缺口",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 41
+    },
+    {
+      "id": "NFR-PERF-001",
+      "title": "候选 profile 下，自有控制面普通查询与本地受理动作 P95≤500ms、P99≤1,500ms；外部 OAuth/支付等待不并入本地处理时间",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 49
+    },
+    {
+      "id": "NFR-PERF-002",
+      "title": "固定模拟上游响应时，网关引入的首字节额外延迟 P95≤100ms；SSE 附加帧延迟 P95≤100ms",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 50
+    },
+    {
+      "id": "NFR-PERF-003",
+      "title": "常态内部投递链中，已持久化计费事实到 Dashboard 可见 P95≤60 秒；建议在积压恢复演练中，处理速率至少达到测试持续事件产生速率的 2 倍",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 51
+    },
+    {
+      "id": "NFR-PERF-004",
+      "title": "候选记录规模下单页明细查询 P95≤1 秒，异步导出受理 P95≤500ms；建议试跑周期结算批次≤30分钟",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 52
+    },
+    {
+      "id": "NFR-OPS-001",
+      "title": "脱敏结构日志、指标和 trace 贯穿请求/attempt/订单/credit/事件/结算/提现；展示 observed_at、pending/unknown 和对账差异；告警有责任人与处理手册",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 60
+    },
+    {
+      "id": "NFR-OPS-002",
+      "title": "数据库、证据、配置和必要秘密备份分权加密；版本化保留、删除与归档策略由财务/法务批准；恢复后核对资金及授权状态",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 61
+    },
+    {
+      "id": "NFR-OPS-003",
+      "title": "固定版本、变更审批、迁移/前滚/回退、能力开关和紧急停机；升级不默默扩大模型、scope、地区、支付或供给范围",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 62
+    },
+    {
+      "id": "NFR-OPS-004",
+      "title": "原生 Windows 开发和隔离测试可复现；禁止本地 Docker/WSL/其他虚拟化；构建/测试依赖和配置可审查，许可与操作人工审批可追踪",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 63
+    },
+    {
+      "id": "TC-001",
+      "title": "同一稳定 X 身份并发授权回调、变更用户名；内核开户已成功但回执丢失",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 71
+    },
+    {
+      "id": "TC-002",
+      "title": "X 或 Grok 错 state、过期/重放 code、跨用户 session、伪造 token 声明",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 72
+    },
+    {
+      "id": "TC-003",
+      "title": "未批准 OAuth client/scope/redirect；输入任意 URL、loopback/私网或重定向链",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 73
+    },
+    {
+      "id": "TC-004",
+      "title": "使用他人 ID 访问 Key、订单、资源、日志、导出、下载、异步操作；服务身份越权代建 Key",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 74
+    },
+    {
+      "id": "TC-005",
+      "title": "Key 创建结果丢失、轮换/撤销、秘密 canary 搜索",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 75
+    },
+    {
+      "id": "TC-006",
+      "title": "重复/乱序支付回调、浏览器伪造成功；通知金额/币种/商户不匹配",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 76
+    },
+    {
+      "id": "TC-007",
+      "title": "Webhook 原始 body 被改序列化/篡改、签名失效、旧密钥、重放、同 event_id 异 payload",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 77
+    },
+    {
+      "id": "TC-008",
+      "title": "加额度成功后断开回执；查询暂时 404/超时/无查询能力，发生并发消费",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 78
+    },
+    {
+      "id": "TC-009",
+      "title": "幂等 key 同载荷并发、同键异载荷、响应缓存 TTL 到期或 coordinator 不可用",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 79
+    },
+    {
+      "id": "TC-010",
+      "title": "充值加款/退款扣回与两笔消费争抢最后执行余额",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 80
+    },
+    {
+      "id": "TC-011",
+      "title": "一次客户逻辑请求：attempt A 失败后 B 成功",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 81
+    },
+    {
+      "id": "TC-012",
+      "title": "SSE 已输出后断流、客户端取消、上游已处理但结果丢失、usage 缺失",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 82
+    },
+    {
+      "id": "TC-013",
+      "title": "平台整响应缓存与上游前缀缓存分别命中；另一租户尝试同输入",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 83
+    },
+    {
+      "id": "TC-014",
+      "title": "unknown/partial/estimated 用量、显式零、非法 decimal/float、epoch 秒混入毫秒",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 84
+    },
+    {
+      "id": "TC-015",
+      "title": "同事件多次、乱序、迟到投递，同 ID 不同 payload；新事件 ID 补全原扣款；轮询页间插入新记录",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 85
+    },
+    {
+      "id": "TC-016",
+      "title": "在本地事务提交/outbox 发出/远端成功/接收提交/ack 前后逐点终止 worker",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 86
+    },
+    {
+      "id": "TC-017",
+      "title": "同上游身份被两人绑定；归属审核期间有请求流量",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 87
+    },
+    {
+      "id": "TC-018",
+      "title": "资源暂停/撤销时缓存尚未失效、已有在途请求、上游撤权失败",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 88
+    },
+    {
+      "id": "TC-019",
+      "title": "供给解绑/重新绑定、请求期间归属或价格/规则变更、迟到历史事件",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 89
+    },
+    {
+      "id": "TC-020",
+      "title": "套餐容量未知、用户平台外自用、included 消耗完进入 prepaid/on-demand 风险",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 90
+    },
+    {
+      "id": "TC-021",
+      "title": "本人/关联受益人消费自己的供给；赠金、邀请奖励或探测产生用量",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 91
+    },
+    {
+      "id": "TC-022",
+      "title": "同周期周结重复执行、关闭前摄取有缺口、迟到记录/周结后退款拒付",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 92
+    },
+    {
+      "id": "TC-023",
+      "title": "待结算或风险冻结金额被用于提现；并发提交两笔超可用余额出款",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 93
+    },
+    {
+      "id": "TC-024",
+      "title": "出款渠道已成功后回执丢失/超时；重复/乱序成功回调",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 94
+    },
+    {
+      "id": "TC-025",
+      "title": "收款账户变更、本人审批自身受益出款、运营越权调账/删账",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 95
+    },
+    {
+      "id": "TC-026",
+      "title": "经授权使用内容 canary，检查供给者上游历史/文件/持久会话和平台多租户视图",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 96
+    },
+    {
+      "id": "TC-027",
+      "title": "数据库/Redis/内核短暂不可用、队列积压、存储满或 outbox/inbox 写失败",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 97
+    },
+    {
+      "id": "TC-028",
+      "title": "原生测试环境备份恢复，故障窗口内已有支付/用量/提现事件",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 98
+    },
+    {
+      "id": "TC-029",
+      "title": "凭证/签名密钥轮换、旧秘密撤销、生产配置误指向测试实例",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 99
+    },
+    {
+      "id": "TC-030",
+      "title": "内核/adapter 升级、schema 新主版本、未知状态枚举、数据库不兼容回退",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 100
+    },
+    {
+      "id": "TC-031",
+      "title": "执行经批准候选 profile 的控制面延迟与模型 SSE 对照压测",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 101
+    },
+    {
+      "id": "TC-032",
+      "title": "用量持续产生并制造积压，执行大日志查询/导出及周期结算",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 102
+    },
+    {
+      "id": "TC-033",
+      "title": "注入异常计量、结果未知、签名存储失效、凭证失效；触发紧急开关",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 103
+    },
+    {
+      "id": "TC-034",
+      "title": "Web/API 注入、恶意 URL/HTML、超大导出参数、未授权跨域、高成本请求",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 104
+    },
+    {
+      "id": "TC-035",
+      "title": "新套餐/模型/地区/渠道或客户端资格未有人类批准；隐私检查未定",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 105
+    },
+    {
+      "id": "TC-036",
+      "title": "检查开发/测试可复现性、财务证据归档后原日志清理、测试数据删除",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 106
+    },
+    {
+      "id": "TC-037",
+      "title": "登录后查看/撤销其他会话、退出、会话到期、权限被收回",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 114
+    },
+    {
+      "id": "TC-038",
+      "title": "修改资料、通知偏好、未验证联系渠道、查看已同意协议版本",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 115
+    },
+    {
+      "id": "TC-039",
+      "title": "键盘全流程、屏幕阅读标签、焦点顺序、错误关联、320/768/1440px 页面与低运动偏好",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 116
+    },
+    {
+      "id": "TC-040",
+      "title": "Key模型/期限/IP/预算约束、轮换重叠窗口、无合格模型或资源",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 117
+    },
+    {
+      "id": "TC-041",
+      "title": "查询目录、价格变更、模型停用、陈旧能力缓存、总览及统计口径",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 118
+    },
+    {
+      "id": "TC-042",
+      "title": "提交本人计费/供给工单、附恶意/敏感材料、越权工单访问、运营升级",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 119
+    },
+    {
+      "id": "TC-043",
+      "title": "配置草案/审核/未来生效、经办复核冲突、审核后规则变更、紧急停机",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 120
+    },
+    {
+      "id": "TC-044",
+      "title": "提现cancel_requested与worker发送竞争，未知后取消失败；已paid后收到失败/退汇",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 121
+    },
+    {
+      "id": "TC-045",
+      "title": "quote 金额/币种/digest/收款版本被篡改、接受后过期、已占款未发、过期后迟到实收",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 123
+    },
+    {
+      "id": "TC-046",
+      "title": "同 operation 两个合法 billing_item；补全事件更换event_id；内核数据重建后外部ID重用",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 124
+    },
+    {
+      "id": "TC-047",
+      "title": "请求接收后价格更新，attempt接纳后归属/分享更新，计量known但覆盖不全或多源冲突",
+      "file": "docs/requirements/06-quality-and-acceptance.md",
+      "line": 125
+    },
+    {
+      "id": "NG-001",
+      "title": "原子不可调度建account",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 11
+    },
+    {
+      "id": "NG-002",
+      "title": "对所有native操作细粒度权限",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 12
+    },
+    {
+      "id": "NG-003",
+      "title": "后台模式等于隐藏UI",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 13
+    },
+    {
+      "id": "NG-004",
+      "title": "轮询usage等于原子扣费事件",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 14
+    },
+    {
+      "id": "NG-005",
+      "title": "完整每次attempt记录",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 15
+    },
+    {
+      "id": "NG-006",
+      "title": "严格零透支硬余额",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 16
+    },
+    {
+      "id": "NG-007",
+      "title": "精确动态自用预留与paid保护",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 17
+    },
+    {
+      "id": "NG-008",
+      "title": "调度器逐请求排除owner",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 18
+    },
+    {
+      "id": "NG-009",
+      "title": "无限期native exactly-once资金操作",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 19
+    },
+    {
+      "id": "NG-010",
+      "title": "在线改价/所有权仍有每attempt快照",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 20
+    },
+    {
+      "id": "NG-011",
+      "title": "自动赠金批次与混合来源收益",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 21
+    },
+    {
+      "id": "NG-012",
+      "title": "原生一键latest更新可视作安全自动更新",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 22
+    },
+    {
+      "id": "DEV-001",
+      "title": "确认ADR与NG评审",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 32
+    },
+    {
+      "id": "DEV-002",
+      "title": "原生版本及能力清单",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 33
+    },
+    {
+      "id": "DEV-003",
+      "title": "Monorepo与CI",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 34
+    },
+    {
+      "id": "DEV-004",
+      "title": "业务schema与事务原语",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 35
+    },
+    {
+      "id": "DEV-005",
+      "title": "Native mock与HTTP adapter",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 36
+    },
+    {
+      "id": "DEV-006",
+      "title": "X身份/平台会话/step-up",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 37
+    },
+    {
+      "id": "DEV-007",
+      "title": "native user开户和Key委托",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 38
+    },
+    {
+      "id": "DEV-008",
+      "title": "数据面Caddy白名单",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 39
+    },
+    {
+      "id": "DEV-009",
+      "title": "Quote/收款mock与webhook",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 40
+    },
+    {
+      "id": "DEV-010",
+      "title": "Credit操作与unknown恢复",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 41
+    },
+    {
+      "id": "DEV-011",
+      "title": "usage轮询与证据分层",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 42
+    },
+    {
+      "id": "DEV-012",
+      "title": "消费账单与余额对账",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 43
+    },
+    {
+      "id": "DEV-013",
+      "title": "控制台消费页面",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 44
+    },
+    {
+      "id": "DEV-014",
+      "title": "分组隔离契约",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 45
+    },
+    {
+      "id": "DEV-015",
+      "title": "供给授权与审核",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 46
+    },
+    {
+      "id": "DEV-016",
+      "title": "所有权epoch与关联主体迁组",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 47
+    },
+    {
+      "id": "DEV-017",
+      "title": "收益候选、资金分配与核验",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 48
+    },
+    {
+      "id": "DEV-018",
+      "title": "周结与风险保留",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 49
+    },
+    {
+      "id": "DEV-019",
+      "title": "提现及退款mock",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 50
+    },
+    {
+      "id": "DEV-020",
+      "title": "运营/工单/审计",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 51
+    },
+    {
+      "id": "DEV-021",
+      "title": "可观测与故障演练",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 52
+    },
+    {
+      "id": "DEV-022",
+      "title": "原生部署与升级controller",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 53
+    },
+    {
+      "id": "DEV-023",
+      "title": "真实限定G1验收",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 54
+    },
+    {
+      "id": "DEV-024",
+      "title": "受控G2/G3放行",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 55
+    },
+    {
+      "id": "ND-001",
+      "title": "普通origin请求native /auth /admin /keys /UI /redeem /setup等",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 79
+    },
+    {
+      "id": "ND-002",
+      "title": "scoped读/余额权限与privileged worker任务注入",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 80
+    },
+    {
+      "id": "ND-003",
+      "title": "原生strict幂等与observe_only误配置",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 81
+    },
+    {
+      "id": "ND-004",
+      "title": "native首次create与BindGroups之间故障",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 82
+    },
+    {
+      "id": "ND-005",
+      "title": "账号为供给者/已识别关联主体但旧Key缓存仍market",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 83
+    },
+    {
+      "id": "ND-006",
+      "title": "原生扣费成功但usage写失败",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 84
+    },
+    {
+      "id": "ND-007",
+      "title": "同native请求重放或日志重复/更正",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 85
+    },
+    {
+      "id": "ND-008",
+      "title": "负余额及预占不可用",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 86
+    },
+    {
+      "id": "ND-009",
+      "title": "native token实际费用10位与余额Quantize8",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 87
+    },
+    {
+      "id": "ND-010",
+      "title": "加额度超时后TTL已过/actor轮换",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 88
+    },
+    {
+      "id": "ND-011",
+      "title": "native价格/rate变更与在途调用",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 89
+    },
+    {
+      "id": "ND-012",
+      "title": "release候选已测但上游又发布latest",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 90
+    },
+    {
+      "id": "ND-013",
+      "title": "新内核启动migration部分失败/DB已变化",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 91
+    },
+    {
+      "id": "ND-014",
+      "title": "源接口缺少proof但人工点“通过”",
+      "file": "docs/technical/10-implementation-and-traceability.md",
+      "line": 92
+    }
+  ],
+  "financialAcceptance": [
+    {
+      "id": "AC-BILL-001-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 94
+    },
+    {
+      "id": "AC-BILL-001-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 95
+    },
+    {
+      "id": "AC-BILL-001-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 96
+    },
+    {
+      "id": "AC-BILL-002-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 112
+    },
+    {
+      "id": "AC-BILL-002-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 113
+    },
+    {
+      "id": "AC-BILL-002-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 114
+    },
+    {
+      "id": "AC-BILL-003-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 131
+    },
+    {
+      "id": "AC-BILL-003-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 132
+    },
+    {
+      "id": "AC-BILL-003-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 133
+    },
+    {
+      "id": "AC-BILL-004-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 150
+    },
+    {
+      "id": "AC-BILL-004-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 151
+    },
+    {
+      "id": "AC-BILL-004-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 152
+    },
+    {
+      "id": "AC-BILL-005-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 171
+    },
+    {
+      "id": "AC-BILL-005-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 172
+    },
+    {
+      "id": "AC-BILL-005-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 173
+    },
+    {
+      "id": "AC-BILL-005-D",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 174
+    },
+    {
+      "id": "AC-BILL-005-E",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 175
+    },
+    {
+      "id": "AC-BILL-006-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 191
+    },
+    {
+      "id": "AC-BILL-006-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 192
+    },
+    {
+      "id": "AC-BILL-006-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 193
+    },
+    {
+      "id": "AC-BILL-007-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 210
+    },
+    {
+      "id": "AC-BILL-007-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 211
+    },
+    {
+      "id": "AC-BILL-007-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 212
+    },
+    {
+      "id": "AC-BILL-008-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 229
+    },
+    {
+      "id": "AC-BILL-008-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 230
+    },
+    {
+      "id": "AC-BILL-008-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 231
+    },
+    {
+      "id": "AC-SET-001-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 249
+    },
+    {
+      "id": "AC-SET-001-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 250
+    },
+    {
+      "id": "AC-SET-001-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 251
+    },
+    {
+      "id": "AC-SET-002-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 268
+    },
+    {
+      "id": "AC-SET-002-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 269
+    },
+    {
+      "id": "AC-SET-002-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 270
+    },
+    {
+      "id": "AC-SET-003-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 286
+    },
+    {
+      "id": "AC-SET-003-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 287
+    },
+    {
+      "id": "AC-SET-003-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 288
+    },
+    {
+      "id": "AC-SET-004-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 304
+    },
+    {
+      "id": "AC-SET-004-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 305
+    },
+    {
+      "id": "AC-SET-004-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 306
+    },
+    {
+      "id": "AC-SET-005-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 323
+    },
+    {
+      "id": "AC-SET-005-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 324
+    },
+    {
+      "id": "AC-SET-005-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 325
+    },
+    {
+      "id": "AC-SET-006-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 341
+    },
+    {
+      "id": "AC-SET-006-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 342
+    },
+    {
+      "id": "AC-SET-006-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 343
+    },
+    {
+      "id": "AC-PAY-001-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 361
+    },
+    {
+      "id": "AC-PAY-001-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 362
+    },
+    {
+      "id": "AC-PAY-001-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 363
+    },
+    {
+      "id": "AC-PAY-002-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 379
+    },
+    {
+      "id": "AC-PAY-002-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 380
+    },
+    {
+      "id": "AC-PAY-002-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 381
+    },
+    {
+      "id": "AC-PAY-003-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 397
+    },
+    {
+      "id": "AC-PAY-003-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 398
+    },
+    {
+      "id": "AC-PAY-003-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 399
+    },
+    {
+      "id": "AC-PAY-004-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 416
+    },
+    {
+      "id": "AC-PAY-004-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 417
+    },
+    {
+      "id": "AC-PAY-004-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 418
+    },
+    {
+      "id": "AC-PAY-005-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 434
+    },
+    {
+      "id": "AC-PAY-005-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 435
+    },
+    {
+      "id": "AC-PAY-005-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 436
+    },
+    {
+      "id": "AC-PAY-006-A",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 452
+    },
+    {
+      "id": "AC-PAY-006-B",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 453
+    },
+    {
+      "id": "AC-PAY-006-C",
+      "file": "docs/requirements/03-financial-rules.md",
+      "line": 454
+    }
+  ]
+}

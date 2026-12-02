@@ -1,0 +1,13 @@
+
+ RUN  v4.1.12 D:/dev/copypaste/anygrok
+      Coverage enabled with v8
+
+ ✓ packages/contracts/src/contracts.test.ts (52 tests | 51 skipped) 125ms
+ ✓ packages/contracts/src/headers.test.ts (16 tests | 13 skipped) 6ms
+ ✓ packages/ui/src/focus-restoration.test.ts (4 tests) 5ms
+
+ Test Files  3 passed (3)
+      Tests  8 passed | 64 skipped (72)
+   Start at  06:52:52
+   Duration  4.13s (transform 2.75s, setup 0ms, import 3.21s, tests 136ms, environment 0ms)
+

@@ -1,0 +1,19 @@
+{
+  "page": "p08",
+  "source_sha256": "83f70c37483339cde3c314bd958dbd0e17c44695405c84ab74e9d78d8a9024bf",
+  "exit_code": 0,
+  "duration_s": 13.5,
+  "dom_bytes": 47934,
+  "dom_svg_count": 1,
+  "dom_path_count": 28,
+  "png_exists": true,
+  "dimensions": [
+    2200,
+    1600
+  ],
+  "palette_pixels": 336447,
+  "render_gate_passed": true,
+  "strategy": "isolated headless Edge viewer DOM; no native drawio binary",
+  "cleanup": "natural exit",
+  "automatic_visual_repairs": 0
+}

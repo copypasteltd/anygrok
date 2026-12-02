@@ -1,0 +1,319 @@
+{
+  "page": "p05",
+  "path_segments": [
+    {
+      "d": "M 200 240 L 200 1190",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 200 240 L 200 1190",
+      "stroke": "#6c8ebf",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 600 240 L 600 1190",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 600 240 L 600 1190",
+      "stroke": "#6c8ebf",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1000 240 L 1000 1190",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1000 240 L 1000 1190",
+      "stroke": "#6c8ebf",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1400 240 L 1400 1190",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1400 240 L 1400 1190",
+      "stroke": "#6c8ebf",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1800 240 L 1800 1190",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1800 240 L 1800 1190",
+      "stroke": "#6c8ebf",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 199.5 309.99 L 591.38 309.99",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 199.5 309.99 L 591.38 309.99",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 598.38 309.99 L 591.38 313.49 L 591.38 306.49 Z",
+      "stroke": "#000000",
+      "fill": "#000000",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 379.98 L 991.38 379.98",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 379.98 L 991.38 379.98",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 998.38 379.98 L 991.38 383.48 L 991.38 376.48 Z",
+      "stroke": "#000000",
+      "fill": "#000000",
+      "transform": null
+    },
+    {
+      "d": "M 999.5 449.98 L 201.74 449.98",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 999.5 449.98 L 201.74 449.98",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 207.62 446.48 L 200.62 449.98 L 207.62 453.48",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 207.62 446.48 L 200.62 449.98 L 207.62 453.48",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 999.5 519.97 L 601.74 519.97",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 999.5 519.97 L 601.74 519.97",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 516.47 L 600.62 519.97 L 607.62 523.47",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 516.47 L 600.62 519.97 L 607.62 523.47",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 589.96 L 991.38 589.96",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 589.96 L 991.38 589.96",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 998.38 589.96 L 991.38 593.46 L 991.38 586.46 Z",
+      "stroke": "#000000",
+      "fill": "#000000",
+      "transform": null
+    },
+    {
+      "d": "M 999.5 659.95 L 601.74 659.95",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 999.5 659.95 L 601.74 659.95",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 656.45 L 600.62 659.95 L 607.62 663.45",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 656.45 L 600.62 659.95 L 607.62 663.45",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 730.05 L 1391.38 730.05",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 730.05 L 1391.38 730.05",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1398.38 730.05 L 1391.38 733.55 L 1391.38 726.55 Z",
+      "stroke": "#000000",
+      "fill": "#000000",
+      "transform": null
+    },
+    {
+      "d": "M 1399.5 800.04 L 601.74 800.04",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1399.5 800.04 L 601.74 800.04",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 796.54 L 600.62 800.04 L 607.62 803.54",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 796.54 L 600.62 800.04 L 607.62 803.54",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 870.03 L 1791.38 870.03",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 870.03 L 1791.38 870.03",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1798.38 870.03 L 1791.38 873.53 L 1791.38 866.53 Z",
+      "stroke": "#000000",
+      "fill": "#000000",
+      "transform": null
+    },
+    {
+      "d": "M 1799.5 940.02 L 601.74 940.02",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1799.5 940.02 L 601.74 940.02",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 936.52 L 600.62 940.02 L 607.62 943.52",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 607.62 936.52 L 600.62 940.02 L 607.62 943.52",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 1010.02 L 1391.38 1010.02",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 1010.02 L 1391.38 1010.02",
+      "stroke": "#000000",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 1398.38 1010.02 L 1391.38 1013.52 L 1391.38 1006.52 Z",
+      "stroke": "#000000",
+      "fill": "#000000",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 1080.01 L 201.74 1080.01",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 599.5 1080.01 L 201.74 1080.01",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 207.62 1076.51 L 200.62 1080.01 L 207.62 1083.51",
+      "stroke": "white",
+      "fill": "none",
+      "transform": null
+    },
+    {
+      "d": "M 207.62 1076.51 L 200.62 1080.01 L 207.62 1083.51",
+      "stroke": "#999999",
+      "fill": "none",
+      "transform": null
+    }
+  ],
+  "label_anchors": [],
+  "coverage": "actual viewer SVG paths and foreignObject anchors retained; geometric matching to XML reported separately"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:33.976Z",
+  "sourceUrl": "https://registry.npmjs.org/jose/6.2.19",
+  "responseDate": "Wed, 02 Dec 2026 22:08:34 GMT",
+  "responseSha256": "93868ee599eeacd72d3a2fe957907d72b0e03877f307f972a337011e79db2655",
+  "responseBytes": 3811,
+  "lockIdentity": {
+    "id": "jose@6.2.19",
+    "name": "jose",
+    "version": "6.2.19",
+    "integrity": "sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "jose",
+    "version": "6.2.19",
+    "dist": {
+      "integrity": "sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q==",
+      "tarball": "https://registry.npmjs.org/jose/-/jose-6.2.19.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/panva/jose.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

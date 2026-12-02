@@ -1,0 +1,927 @@
+{
+  "schema_version": "anygrok.native-compatibility.v1",
+  "document_status": "draft_not_runtime_validation",
+  "native": {
+    "repository": "https://github.com/Wei-Shaw/sub2api",
+    "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+    "source_authority": "../01-native-sub2api-contracts.md",
+    "billing_authority": "../evidence/native-billing-audit.md",
+    "runtime_verified": false
+  },
+  "integration_profile": {
+    "fork": false,
+    "native_database_reads": false,
+    "native_database_writes": false,
+    "cdc": false,
+    "native_outbox_required": false,
+    "transport": "private HTTP only",
+    "public_model_path": "explicit Caddy allowlist -> native; never BFF duplicate debit",
+    "backend_mode": "false_for_native_user_delegation; hide UI using network boundary"
+  },
+  "status_semantics": {
+    "source_only": "Pinned source supports described fact only; runtime/config/authorization/financial fitness NOT_RUN",
+    "not_tested": "Platform composition or runtime behavior not executed; not permission to enable",
+    "blocked": "Missing proof, contradicted requirement or unapproved prerequisite; affected production capability stays off, not claim repository-wide absence"
+  },
+  "runtime_test_result": "NOT_RUN",
+  "capability_counts": {
+    "source_only": 13,
+    "not_tested": 3,
+    "blocked": 8
+  },
+  "capabilities": [
+    {
+      "id": "consumer_provision",
+      "status": "source_only",
+      "adapter": "ensureConsumer",
+      "routes": [
+        {
+          "method": "POST",
+          "path": "/api/v1/admin/users",
+          "auth": "privileged_worker_full_access"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/admin/users",
+          "auth": "users.read"
+        }
+      ],
+      "source_facts": [
+        "CreateUserRequest requires email/password; explicitly set role=user,balance=0,restrict_public_groups=true and approved allowed_groups",
+        "User create handler has no observed idempotency wrapper",
+        "search is paginated candidate matching, not an exact unique lookup"
+      ],
+      "gates": [
+        "formal machine login config",
+        "per-consumer single dispatch and alias exact all-page recovery",
+        "zero default bonus/public groups"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/user_handler.go#L61-L92",
+        "../01-native-sub2api-contracts.md"
+      ],
+      "tests": [
+        "API-NC-01",
+        "API-NC-03"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "native_user_delegation",
+      "status": "source_only",
+      "adapter": "getConsumerSession",
+      "routes": [
+        {
+          "method": "POST",
+          "path": "/api/v1/auth/login",
+          "auth": "internal_native_email_password"
+        },
+        {
+          "method": "POST",
+          "path": "/api/v1/auth/refresh",
+          "auth": "native_refresh_token"
+        }
+      ],
+      "source_facts": [
+        "Native access/refresh are server-only, refresh may be absent",
+        "backend mode blocks ordinary user key/self-service and non-admin refresh",
+        "use backend_mode semantic false; do not invent environment variable names"
+      ],
+      "gates": [
+        "private-only native auth/UI",
+        "captcha/2FA not bypassed",
+        "per-consumer credential/session isolation and refresh single flight"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/auth_handler.go#L76-L100",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/middleware/backend_mode_guard.go#L12-L27",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/auth_handler.go#L698-L709"
+      ],
+      "tests": [
+        "API-NC-01",
+        "API-NC-02"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "consumer_key_crud",
+      "status": "source_only",
+      "adapter": "createConsumerKey/updateConsumerKey/revokeConsumerKey",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/api/v1/keys",
+          "auth": "native_user_bearer_jwt"
+        },
+        {
+          "method": "POST",
+          "path": "/api/v1/keys",
+          "auth": "native_user_bearer_jwt"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/keys/:id",
+          "auth": "native_user_bearer_jwt"
+        },
+        {
+          "method": "PUT",
+          "path": "/api/v1/keys/:id",
+          "auth": "native_user_bearer_jwt"
+        },
+        {
+          "method": "DELETE",
+          "path": "/api/v1/keys/:id",
+          "auth": "native_user_bearer_jwt"
+        }
+      ],
+      "source_facts": [
+        "Registered /keys; stale handler comment /api-keys is not route authority",
+        "JWT subject controls ownership",
+        "Create uses user.api_keys.create wrapper; PUT/DELETE wrapper not established",
+        "Native response secret storage/re-display is not one-time by source assumption"
+      ],
+      "gates": [
+        "platform one-time encrypted secret delivery",
+        "all keys explicitly standard group",
+        "single dispatch then owner/group/marker recovery; ambiguous name is not unique proof"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/user.go#L82-L90",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/api_key_handler.go#L180-L226",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/api_key_handler.go#L229-L317"
+      ],
+      "tests": [
+        "API-NC-02",
+        "API-NC-03",
+        "API-NC-04"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "admin_key_create",
+      "status": "blocked",
+      "adapter": "not_available",
+      "routes": [
+        {
+          "method": "PUT",
+          "path": "/api/v1/admin/api-keys/:id",
+          "auth": "admin_or_approved_scoped_policy"
+        }
+      ],
+      "source_facts": [
+        "Observed admin key route adjusts group, not generic create-on-behalf"
+      ],
+      "gates": [
+        "use native userJWT delegation instead of invented admin endpoint"
+      ],
+      "evidence": [
+        "../01-native-sub2api-contracts.md"
+      ],
+      "tests": [
+        "API-NC-02"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "scoped_read_and_credit",
+      "status": "source_only",
+      "adapter": "scopedRead/scopedCredit",
+      "routes": [],
+      "source_facts": [
+        "Exact method/path catalog has users.read,usage.read,users.balance.read,users.balance.write,accounts.status/accounts.groups",
+        "Restricted catalog did not register POST/PUT users or Grok; do not invent users.create/grok.oauth.write"
+      ],
+      "gates": [
+        "separate scoped read and credit credentials",
+        "fixed egress origin/method/path/schema",
+        "active creator admin and source IP controls"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/pkg/adminaccess/catalog.go#L20-L83"
+      ],
+      "tests": [
+        "API-NC-05"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "privileged_provision_supply",
+      "status": "not_tested",
+      "adapter": "privilegedTaskExecutor",
+      "routes": [],
+      "source_facts": [
+        "Native full_access admits broadly under admin prefix; platform egress allowlist is external containment, not native fine-grained permission"
+      ],
+      "gates": [
+        "dedicated isolated worker not frontend/BFF generic request",
+        "full_access key secret separation",
+        "signed/authorized typed tasks, egress allowlist, approval and audit",
+        "no arbitrary native URL/body proxy"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/pkg/adminaccess/catalog.go#L93-L123",
+        "../01-native-sub2api-contracts.md"
+      ],
+      "tests": [
+        "API-NC-05"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "native_write_idempotency",
+      "status": "source_only",
+      "adapter": "singleDispatchWrite",
+      "routes": [],
+      "source_facts": [
+        "Default ObserveOnly=true; default write TTL=86400 seconds may be configured",
+        "coordinator absent can execute without enforced key",
+        "effect write and MarkSucceeded are not proven atomic; strict does not close crash gap",
+        "expired idempotency entry can reclaim/reexecute; actor includes key/policy hash"
+      ],
+      "gates": [
+        "observe_only=false and effective coordinator/storage verified",
+        "persist same native actor/key/payload permanently",
+        "default no automatic retry after may_have_sent including same key within TTL",
+        "TTL expiry never authorizes a new financial effect"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/idempotency.go#L70-L78",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/idempotency.go#L122-L135",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/idempotency.go#L299-L353",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/idempotency.go#L413-L455"
+      ],
+      "tests": [
+        "API-NC-03",
+        "API-NC-06"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "execution_balance",
+      "status": "source_only",
+      "adapter": "getExecutionBalance",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/api/v1/admin/users/:id",
+          "auth": "users.read"
+        }
+      ],
+      "source_facts": [
+        "Native execution balance is authoritative for model runtime; not platform cash balance",
+        "Negative execution balance is possible"
+      ],
+      "gates": [
+        "lossless number lexeme mapping",
+        "observed_at/staleness",
+        "no balance-difference per-operation inference"
+      ],
+      "evidence": [
+        "../evidence/native-billing-audit.md",
+        "../evidence/native-billing-audit.md"
+      ],
+      "tests": [
+        "API-NC-07"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "credit_add_subtract",
+      "status": "source_only",
+      "adapter": "applyCredit",
+      "routes": [
+        {
+          "method": "POST",
+          "path": "/api/v1/admin/users/:id/balance",
+          "auth": "users.balance.write"
+        }
+      ],
+      "source_facts": [
+        "Native body balance:number>0,operation:set/add/subtract,notes",
+        "Platform only approved add/subtract, never set repair",
+        "Atomic AdjustBalance differs from response/idempotency-success/history atomicity"
+      ],
+      "gates": [
+        "positive amount and native numeric serialization checked",
+        "single dispatch; timeout/5xx -> result_unknown/manual_hold",
+        "strict config necessary but insufficient",
+        "permanent original order/business uniqueness"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/user_handler.go#L403-L430",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L531-L599",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/repository/user_repo.go#L953-L975"
+      ],
+      "tests": [
+        "API-NC-06",
+        "API-NC-07"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "native_original_credit_query",
+      "status": "blocked",
+      "adapter": "queryCreditOperationIntent",
+      "routes": [],
+      "source_facts": [
+        "Observed route inventory did not establish an HTTP query by original Idempotency-Key or usage_billing_dedup",
+        "No route is invented for this query intent"
+      ],
+      "gates": [
+        "return unsupported/evidence_unavailable while platform status remains result_unknown/manual_hold",
+        "ordinary not_found, missing history and TTL expiry are not non-application proof"
+      ],
+      "evidence": [
+        "../evidence/native-billing-audit.md"
+      ],
+      "tests": [
+        "API-NC-06"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "balance_history",
+      "status": "source_only",
+      "adapter": "listBalanceHistoryEvidence",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/api/v1/admin/users/:id/balance-history",
+          "auth": "users.balance.read"
+        }
+      ],
+      "source_facts": [
+        "History write is best-effort after balance update",
+        "Matching notes can be auxiliary positive evidence; absence never proves not_applied"
+      ],
+      "gates": [
+        "unique original operation receipt/independent review",
+        "no automatic result_unknown resolution from aggregate balance"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L575-L595",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L714-L744"
+      ],
+      "tests": [
+        "API-NC-06"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "grok_oauth",
+      "status": "source_only",
+      "adapter": "beginSupplyAuthorization/completeSupplyAuthorization",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/api/v1/admin/grok/oauth/capabilities",
+          "auth": "privileged_worker_full_access"
+        },
+        {
+          "method": "POST",
+          "path": "/api/v1/admin/grok/oauth/auth-url",
+          "auth": "privileged_worker_full_access"
+        },
+        {
+          "method": "POST",
+          "path": "/api/v1/admin/grok/oauth/exchange-code",
+          "auth": "privileged_worker_full_access"
+        }
+      ],
+      "source_facts": [
+        "capabilities password_auth_enabled does not prove client eligibility",
+        "Exchange returns sensitive TokenInfo; expires_at credential conversion must follow pinned BuildAccountCredentials",
+        "Native OAuth session sharing across multi-instance not established"
+      ],
+      "gates": [
+        "human client/scope/redirect/commercial permission",
+        "independent platform actor-bound session/state/PKCE",
+        "single-use exchange no blind retry",
+        "short encrypted secret envelope not ordinary outbox",
+        "quarantine reachability proof before exchange/create"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go#L494-L510",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/grok_oauth_service.go#L344-L384"
+      ],
+      "tests": [
+        "API-NC-08",
+        "API-NC-09"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "account_generic_create",
+      "status": "source_only",
+      "adapter": "createQuarantinedAccountCandidate",
+      "routes": [
+        {
+          "method": "POST",
+          "path": "/api/v1/admin/accounts",
+          "auth": "privileged_worker_full_access"
+        }
+      ],
+      "source_facts": [
+        "Create DTO has no schedulable/status false field",
+        "Service creates active/schedulable=true then BindGroups; ungrouped window",
+        "Empty group_ids may assign default group",
+        "Wrapper exists but no crash-safe replay guarantee"
+      ],
+      "gates": [
+        "explicit nonempty quarantine group only",
+        "ungrouped unreachable through every enabled production route",
+        "single dispatch with ambiguous marker -> hold/disable suspicious objects",
+        "setSchedulable(false) and readback after create are not atomic quarantine proof"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/account_handler.go#L122-L141",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_account.go#L418-L445",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_account.go#L511-L563"
+      ],
+      "tests": [
+        "API-NC-09",
+        "API-NC-03"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "atomic_create_unschedulable",
+      "status": "blocked",
+      "adapter": "not_available",
+      "routes": [],
+      "source_facts": [
+        "False-in-create contract contradicted by pinned DTO/service"
+      ],
+      "gates": [
+        "do not send unsupported fields or claim atomic quarantine",
+        "no production supply binding until equivalent route isolation is proven"
+      ],
+      "evidence": [
+        "../01-native-sub2api-contracts.md"
+      ],
+      "tests": [
+        "API-NC-09"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "strict_group_quarantine",
+      "status": "blocked",
+      "adapter": "assertIsolationProfile",
+      "routes": [],
+      "source_facts": [
+        "Standard group composition is a candidate; whole-route runtime reachability not tested"
+      ],
+      "gates": [
+        "all valid keys explicit standard group",
+        "disable ungrouped keys/simple/subscription/composite/fallback",
+        "quarantine no production key binding",
+        "negative tests including aliases/sticky/previous_response/cache/group migration",
+        "prove temporary ungrouped resource cannot be selected; otherwise supply binding stays off"
+      ],
+      "evidence": [
+        "../01-native-sub2api-contracts.md",
+        "../04-identity-keys-and-authorization.md"
+      ],
+      "tests": [
+        "API-NC-09",
+        "API-NC-10"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "pause_revoke",
+      "status": "source_only",
+      "adapter": "setSupplyPolicy/disableSupply",
+      "routes": [
+        {
+          "method": "POST",
+          "path": "/api/v1/admin/accounts/:id/schedulable",
+          "auth": "accounts.status_or_privileged_worker"
+        },
+        {
+          "method": "PUT",
+          "path": "/api/v1/admin/accounts/:id",
+          "auth": "accounts.groups_or_privileged_worker"
+        }
+      ],
+      "source_facts": [
+        "Dedicated schedulable endpoint supports false/true",
+        "HTTP result not proof of all caches/inflight completion or upstream grant revocation"
+      ],
+      "gates": [
+        "persistent platform barrier",
+        "readback/cache propagation/verified conservative drain",
+        "no complete attempt API assumed",
+        "upstream revoke unknown -> revocation_pending/manual instructions"
+      ],
+      "evidence": [
+        "../01-native-sub2api-contracts.md",
+        "../04-identity-keys-and-authorization.md"
+      ],
+      "tests": [
+        "API-NC-11"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "usage_http_projection",
+      "status": "source_only",
+      "adapter": "listNativeUsagePages",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/api/v1/admin/usage",
+          "auth": "usage.read"
+        }
+      ],
+      "source_facts": [
+        "page/page_size with date/timezone/sort/object filters; LIMIT/OFFSET, not native cursor",
+        "Projection contains row id,user_id,api_key_id,account_id,request_id,total_cost,actual_cost",
+        "Usage log best-effort after atomic debit/dedup, row != committed debit receipt"
+      ],
+      "gates": [
+        "platform ScanRun cursor, overlap windows, all pages, mature bucket rescan",
+        "namespace+usage row id transport uniqueness",
+        "request_id,key_id candidate only; valid multiple billitems not swallowed on upgrade",
+        "state source_only/provisional/reconciled/held",
+        "source observation cannot automatically post"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/scoped_admin_usage_response.go#L10-L61",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/usage_handler.go#L162-L216",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/repository/usage_log_repo_query.go#L185-L243",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/gateway_usage_billing.go#L862-L902"
+      ],
+      "tests": [
+        "API-NC-12",
+        "API-NC-13",
+        "API-NC-14"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "atomic_native_usage_event",
+      "status": "blocked",
+      "adapter": "not_available",
+      "routes": [],
+      "source_facts": [
+        "No native atomic debit+usage+outbox webhook established in HTTP profile",
+        "Platform-normalized polling events are not native atomic events"
+      ],
+      "gates": [
+        "no native DB writes/CDC/outbox dependency",
+        "financial consumption posted and automatic earnings release off without per-item proof"
+      ],
+      "evidence": [
+        "../evidence/native-billing-audit.md"
+      ],
+      "tests": [
+        "API-NC-12",
+        "API-NC-14"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "actual_debit_precision",
+      "status": "source_only",
+      "adapter": "normalizeNativeMoney",
+      "routes": [],
+      "source_facts": [
+        "Standard wallet debit Quantize8(ActualCost); raw usage actual_cost may have different scale",
+        "Native Go/JSON float64; source/log decimal precision not automatically posting precision",
+        "total_cost/account_stats/account multiplier not supplier payable"
+      ],
+      "gates": [
+        "lossless-json original lexeme plus Decimal, never JSON.parse Number round trip",
+        "native request amount must numeric token not string",
+        "cannot repair float error already introduced in native",
+        "half-away-from-zero/boundary/native DB persistence precision tests",
+        "source precision and posted monetary policy independently checked"
+      ],
+      "evidence": [
+        "../evidence/native-billing-audit.md",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/usage_billing.go#L52-L107"
+      ],
+      "tests": [
+        "API-NC-07"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "complete_attempt_api",
+      "status": "blocked",
+      "adapter": "not_available",
+      "routes": [],
+      "source_facts": [
+        "Final usage account_id does not establish all failed/successful attempts or per-attempt ownership freeze",
+        "Some partial results produce usage; failed failover result=nil is not complete coverage"
+      ],
+      "gates": [
+        "do not invent attempts endpoint or failed cost rows",
+        "show not_complete coverage and hold ambiguous attribution"
+      ],
+      "evidence": [
+        "../evidence/native-billing-audit.md"
+      ],
+      "tests": [
+        "API-NC-14"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "hard_zero_overdraft",
+      "status": "blocked",
+      "adapter": "not_available",
+      "routes": [],
+      "source_facts": [
+        "Final native deduction may create negative balance",
+        "Inflight estimate/TTL/cache has fail-open branches; specialized image frozen balance not universal"
+      ],
+      "gates": [
+        "no zero-overdraft promise",
+        "approved bounded risk or hard requirement remains blocked",
+        "no BFF duplicate debit"
+      ],
+      "evidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/repository/usage_billing_repo.go#L245-L274",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/billing_inflight_reservation.go#L248-L348"
+      ],
+      "tests": [
+        "API-NC-15"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "capacity_and_paid_boundary",
+      "status": "not_tested",
+      "adapter": "getCapacitySnapshot",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/api/v1/admin/grok/accounts/:id/quota",
+          "auth": "privileged_worker_full_access"
+        }
+      ],
+      "source_facts": [
+        "Quota route exists, not full upstream remaining/cash-boundary guarantee"
+      ],
+      "gates": [
+        "official client/product/plan approval",
+        "included/prepaid/on-demand hard isolation proven",
+        "unknown capacity remains null; no blue-badge inference",
+        "not validated -> supply pool off"
+      ],
+      "evidence": [
+        "../01-native-sub2api-contracts.md"
+      ],
+      "tests": [
+        "API-NC-08",
+        "API-NC-16"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "public_model_data_plane",
+      "status": "not_tested",
+      "adapter": "CaddyExplicitNativeRoutes",
+      "routes": [],
+      "source_facts": [
+        "Native gateway remains sole runtime model forwarding and debit authority; exact model routes/auth from 01 only"
+      ],
+      "gates": [
+        "explicit method/path/protocol/model allowlist; deny default",
+        "no /v1/* catch-all/admin/auth/UI/proxy",
+        "native consumer key not browser cookie",
+        "Caddy -> native without Nest/BFF charging",
+        "no automatic non-idempotent POST retries or cross-account SSE continuation"
+      ],
+      "evidence": [
+        "../00-stack-and-architecture.md",
+        "../01-native-sub2api-contracts.md"
+      ],
+      "tests": [
+        "API-NC-10",
+        "API-NC-15"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    },
+    {
+      "id": "provider_payments_payouts",
+      "status": "blocked",
+      "adapter": "PaymentProvider/PayoutProvider",
+      "routes": [],
+      "source_facts": [
+        "Platform providers not chosen; no native integration claim"
+      ],
+      "gates": [
+        "human merchant/legal/KYC/region/currency approval",
+        "formal raw-byte signature/ack/query/cancel contracts",
+        "unknown original transaction never reissue"
+      ],
+      "evidence": [
+        "../../requirements/05-system-and-api-contracts.md"
+      ],
+      "tests": [
+        "TC-006",
+        "TC-007",
+        "TC-024",
+        "TC-044"
+      ],
+      "runtime_test_result": "NOT_RUN",
+      "automatic_enable": false
+    }
+  ],
+  "state_mapping": {
+    "credit_economic_states": [
+      "queued",
+      "submitting",
+      "applied",
+      "result_unknown",
+      "definitively_not_applied",
+      "conflict_quarantined"
+    ],
+    "processing_disposition": [
+      "normal",
+      "manual_hold",
+      "blocked"
+    ],
+    "remote_effect": [
+      "not_sent",
+      "may_have_sent",
+      "verified"
+    ],
+    "public_effect_state": [
+      "none",
+      "confirmed",
+      "unknown"
+    ],
+    "mapping": {
+      "not_sent": "none",
+      "may_have_sent": "unknown",
+      "verified_success_receipt": "confirmed",
+      "verified_terminal_non_application_receipt": "none",
+      "verified_without_decisive_receipt": "unknown"
+    },
+    "usage_observation": [
+      "source_only",
+      "provisional",
+      "reconciled",
+      "held"
+    ],
+    "billing_mirror": [
+      "candidate",
+      "verified",
+      "posted",
+      "held"
+    ],
+    "reconciled_implies_posted": false,
+    "manual_hold_is_economic_state": false
+  },
+  "identity": {
+    "external_namespace": [
+      "environment",
+      "gateway_instance_id",
+      "gateway_epoch",
+      "object_type",
+      "external_id"
+    ],
+    "database_mapping": {
+      "gateway_instance_id": "integration_instances.instance_key",
+      "gateway_epoch": "integration_instances.generation rendered canonical decimal string with instance identity",
+      "binding_epoch": "binding_epochs.epoch rendered positive decimal string, distinct from gateway_epoch",
+      "destination_version": "financial_quotes.destination_version_id / payout_destination_versions.id immutable opaque UUID, not numeric destination version ordinal",
+      "quote_version": "financial_quotes.version rendered decimal string",
+      "quote_digest": "financial_quotes.payload_digest: DB digest256 bare64 lowercase hex; public sha256:<hex>; explicit validate/strip prefix inbound and add prefix outbound",
+      "revision": "aggregate DB revision starts at 0; public nonnegative decimal string; quote_version and binding_epoch remain positive"
+    },
+    "transport_identity": "external namespace with object_type=usage_log and row.id",
+    "economic_candidate": [
+      "source namespace",
+      "request_id",
+      "api_key_id"
+    ],
+    "economic_candidate_is_authoritative_receipt": false,
+    "upgrade_billitem_rule": "If native gains multiple legitimate billitems per request/key, version adapter identity mapping and retain every valid item; no aggressive row swallowing"
+  },
+  "safety_defaults": {
+    "bonus_enabled": false,
+    "mixed_funding_enabled": false,
+    "financial_consumption_posting_enabled": false,
+    "automatic_earnings_release_enabled": false,
+    "currency_config_selected": false,
+    "sharing_rule_selected": false,
+    "native_write_automatic_replay_after_possible_send": false
+  },
+  "required_runtime_tests": [
+    {
+      "id": "API-NC-01",
+      "description": "internal native user provision/login/refresh/keys, backend_mode, captcha and subject isolation",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-02",
+      "description": "key CRUD cross-owner/admin impersonation, raw DTO secret clipping and one-time platform delivery",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-03",
+      "description": "create key/account crash between effect and idempotency mark; ambiguous marker recovery without retry",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-04",
+      "description": "key group/expiry/IP/budget enforced at all allowed data routes",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-05",
+      "description": "scoped route denial, privileged-worker egress task bounds and key/policy rotation",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-06",
+      "description": "credit effect lost response/5xx/MarkSucceeded failure, strict coordinator/observe_only/TTL and unknown holds",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-07",
+      "description": "money lexemes, native numeric input, 8-vs-source scale, half ties, overflow and negative balance",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-08",
+      "description": "approved OAuth client/scopes/callback; no password/Cookie/manual URL SSRF",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-09",
+      "description": "ungrouped create-time window and quarantine no-reachability, explicit standard keys only",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-10",
+      "description": "all enabled method/path/protocol/alias/cache/sticky/previous response/fallback/group migration isolation",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-11",
+      "description": "pause/revoke cache propagation/conservative drain/restart; preserve historical ownership",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-12",
+      "description": "offset pages shift, overlap and mature rescan, source cleanup/late rows and coverage gaps",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-13",
+      "description": "source row ID vs economic request/key/item uniqueness; legitimate multi-item upgrade",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-14",
+      "description": "usage row zero/missing/log drop vs atomic debit, partial stream and missing failed attempts",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-15",
+      "description": "concurrent runtime debit/reservation fail-open; no zero-overdraft or BFF duplicate debit",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "API-NC-16",
+      "description": "included/prepaid/on-demand and upstream content visibility human signoff",
+      "result": "NOT_RUN"
+    }
+  ],
+  "limitations": [
+    "This JSON is a documentation manifest, not discovered runtime health or an implementation of any endpoint.",
+    "No app/database/browser/Docker/WSL was run for this artifact.",
+    "Unknown operations remain financially unresolved; original obligations and holds are retained.",
+    "Source route facts are limited to cited 01 and billing audit; unresolved lookups do not prove global absence."
+  ]
+}

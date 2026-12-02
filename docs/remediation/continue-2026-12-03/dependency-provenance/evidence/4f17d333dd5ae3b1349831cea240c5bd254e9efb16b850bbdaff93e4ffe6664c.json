@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:11.469Z",
+  "sourceUrl": "https://registry.npmjs.org/%40jridgewell%2Ftrace-mapping/0.3.31",
+  "responseDate": "Wed, 02 Dec 2026 22:08:12 GMT",
+  "responseSha256": "0a92d9d204cf3f795c26cda50ad692e6cc537beb508989209d58996fbfd3d358",
+  "responseBytes": 2877,
+  "lockIdentity": {
+    "id": "@jridgewell/trace-mapping@0.3.31",
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "integrity": "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "dist": {
+      "integrity": "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==",
+      "tarball": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jridgewell/sourcemaps.git",
+      "directory": "packages/trace-mapping"
+    },
+    "deprecated": null
+  }
+}

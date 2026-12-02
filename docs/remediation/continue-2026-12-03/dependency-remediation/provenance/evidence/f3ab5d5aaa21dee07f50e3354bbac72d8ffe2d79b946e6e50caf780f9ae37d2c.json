@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:25.060Z",
+  "sourceUrl": "https://registry.npmjs.org/cluster-key-slot/1.1.1",
+  "responseDate": "Wed, 02 Dec 2026 22:53:26 GMT",
+  "responseSha256": "78a5b0d66cd4dee76a97753d26e31706fd4e82865821422a56c54b55631e3388",
+  "responseBytes": 3128,
+  "lockIdentity": {
+    "id": "cluster-key-slot@1.1.1",
+    "name": "cluster-key-slot",
+    "version": "1.1.1",
+    "integrity": "sha512-rwHwUfXL40Chm1r08yrhU3qpUvdVlgkKNeyeGPOxnW8/SyVDvgRaed/Uz54AqWNaTCAThlj6QAs3TZcKI0xDEw=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "cluster-key-slot",
+    "version": "1.1.1",
+    "dist": {
+      "integrity": "sha512-rwHwUfXL40Chm1r08yrhU3qpUvdVlgkKNeyeGPOxnW8/SyVDvgRaed/Uz54AqWNaTCAThlj6QAs3TZcKI0xDEw==",
+      "tarball": "https://registry.npmjs.org/cluster-key-slot/-/cluster-key-slot-1.1.1.tgz"
+    },
+    "license": "Apache-2.0",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Salakar/cluster-key-slot.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

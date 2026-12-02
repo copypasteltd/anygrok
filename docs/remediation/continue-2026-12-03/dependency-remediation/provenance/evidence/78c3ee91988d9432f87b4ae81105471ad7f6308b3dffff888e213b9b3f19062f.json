@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:59.398Z",
+  "sourceUrl": "https://registry.npmjs.org/%40msgpackr-extract%2Fmsgpackr-extract-darwin-x64/3.0.7",
+  "responseDate": "Wed, 02 Dec 2026 22:53:00 GMT",
+  "responseSha256": "f8f80dc1f5937194a8fb5ffb560045b90dadada6471b893de96825c4978a5859",
+  "responseBytes": 1632,
+  "lockIdentity": {
+    "id": "@msgpackr-extract/msgpackr-extract-darwin-x64@3.0.7",
+    "name": "@msgpackr-extract/msgpackr-extract-darwin-x64",
+    "version": "3.0.7",
+    "integrity": "sha512-of1miwFfEdgs5nythewsEoocfpbjzUf8PC996YDe3kAyv0ZJiMJs5NXlYhE6IdjxfNEPqUXj/BYBnpD8kRdfeQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@msgpackr-extract/msgpackr-extract-darwin-x64",
+    "version": "3.0.7",
+    "dist": {
+      "integrity": "sha512-of1miwFfEdgs5nythewsEoocfpbjzUf8PC996YDe3kAyv0ZJiMJs5NXlYhE6IdjxfNEPqUXj/BYBnpD8kRdfeQ==",
+      "tarball": "https://registry.npmjs.org/@msgpackr-extract/msgpackr-extract-darwin-x64/-/msgpackr-extract-darwin-x64-3.0.7.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://github.com/kriszyp/msgpackr-extract.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

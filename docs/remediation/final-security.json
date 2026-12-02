@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "review": "AnyGrok 0.5 final bounded source security review",
+  "reviewed_at": "2026-12-02T10:55:31.497Z",
+  "scope": [
+    "apps/api sensitive identity and receipt composition",
+    "packages/db normalized verifier authority",
+    "domain governance approval and payout first-send"
+  ],
+  "no_source_edits": true,
+  "no_network": true,
+  "no_target_execution": true,
+  "old_v04_findings_repeated": false,
+  "findings": [
+    {
+      "id": "FS-01",
+      "priority": "P1",
+      "severity": "High",
+      "title": "Verifier accepts unsigned user commands authenticated only by a public session ID",
+      "status": "open_source_confirmed_not_executed",
+      "preconditions": [
+        "Attacker controls the scoped normalized verifier service token (for example compromised API/worker service principal), can reach the verifier, and knows an unrevoked not-absolutely-expired privileged session ID.",
+        "This is an internal service-to-user trust-boundary violation, not an unauthenticated Internet exploit."
+      ],
+      "evidence": [
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "lines": [
+            15,
+            16,
+            54,
+            57
+          ],
+          "fact": "The same bearer token authenticates the verifier. /proposals accepts kind=session_command without signed() for engine; only actorSessionId presence is required."
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "lines": [
+            22,
+            48
+          ],
+          "fact": "Replay finds a session by public sessionId, derives all current user roles, then calls PlatformEngine. No original session cookie/token hash, CSRF, user-intent signature, OIDC grant linkage or per-service allowed-action check is required."
+        },
+        {
+          "path": "apps/api/src/auth-service.ts",
+          "lines": [
+            82,
+            112
+          ],
+          "fact": "session_id is explicitly returned in user-facing session responses; it is not the opaque authentication secret."
+        },
+        {
+          "path": "packages/db/src/prepared-unit-port.ts",
+          "lines": [
+            16,
+            18
+          ],
+          "fact": "Runtime posts these unsigned proposals using only scoped service authorization."
+        }
+      ],
+      "impact": "A service credential can select another principal and authorize domain mutations as that user. For example registerConfigArtifact requires config:prepare but no step-up, so an attacker can register caller-selected configuration payloads under another preparer's identity. Exact step-up action/intent binding still limits sensitive operations requiring step-up; this finding does not claim arbitrary financial approval without matching evidence.",
+      "minimalFix": "For user/ops engine and session-revoke proposals require an independently verified request authorization bound to session credential, environment, operation, canonical input, nonce and fresh timestamp. Limit bearer-only service proposals to specific job claims/source receipts, never allow a public session ID to act as bearer authority. Revalidate live session policy/idle/key-version and personnel grant in the verifier.",
+      "negativeTest": "With a valid service token and an existing ops sessionId, submit unsigned engine registerConfigArtifact with no end-user credential/signature; reject before persist/replay even if permissions, request digest and output state digest are otherwise correct. Add legitimate independently authenticated request control.",
+      "execution": "source-only; no target code or network executed"
+    },
+    {
+      "id": "FS-02",
+      "priority": "P1",
+      "severity": "High",
+      "title": "Caller-controlled occurredAt backdates approval and step-up expiry during authoritative replay",
+      "status": "open_source_confirmed_not_executed",
+      "preconditions": [
+        "Attacker can submit normalized proposals using the service authorization.",
+        "A payout/job remains queued with an approval expired at real verifier time, while its provider policy and underlying original evidence remain valid."
+      ],
+      "evidence": [
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "lines": [
+            19,
+            20,
+            57
+          ],
+          "fact": "Proposal expiry is checked against verifier now, but occurredAt has no freshness/future bound or trusted source and becomes deps.now for every replayed transition."
+        },
+        {
+          "path": "packages/db/src/normalized-verifier-service.ts",
+          "lines": [
+            24,
+            48
+          ],
+          "fact": "Unsigned payment_claim and engine use that deps clock."
+        },
+        {
+          "path": "packages/domain/src/connector-dispatch.ts",
+          "lines": [
+            8,
+            10,
+            16
+          ],
+          "fact": "Connector approval checks and claimFinancialJob use deps.now."
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "lines": [
+            173,
+            178,
+            181,
+            183,
+            184,
+            191
+          ],
+          "fact": "The payout first-send branch checks approvals with deps.now and then sets may_have_sent/first_send_at."
+        },
+        {
+          "path": "packages/domain/src/evidence-registry.ts",
+          "lines": [
+            23,
+            26
+          ],
+          "fact": "Evidence/approval expiration is compared with supplied now, so a historical timestamp can make expired approval valid again."
+        },
+        {
+          "path": "packages/domain/src/context.ts",
+          "lines": [
+            59,
+            60,
+            61
+          ],
+          "fact": "Engine step-up receipt expiry also uses supplied this.now."
+        }
+      ],
+      "impact": "A newly submitted proposal can have a future proposal expiry but historical occurredAt; an expired approval/step-up is accepted as valid at replay time. Independent source validation uses actual time for receipts, but does not revalidate approval expiry, so valid still-current source evidence does not stop revival of expired human authorization.",
+      "minimalFix": "Validate occurredAt against trusted verifier time with a tightly bounded allowed skew and bind it to independently authenticated original intent. For permissions, revocations, session liveness, step-up, approvals, policy gates and first-send eligibility use real verifier time; keep historical event time only for immutable source-event/accounting semantics.",
+      "negativeTest": "Create approved queued payout with approval.expires_at<T_real and valid policy/receipts until>T_real. Submit payment_claim with occurredAt<T_expiry but proposal.expiresAt>T_real; reject and preserve remote_effect=not_sent/send_fence unchanged. Test stale and future engine timestamps similarly.",
+      "execution": "source-only; no target code or network executed"
+    },
+    {
+      "id": "FS-03",
+      "priority": "P1",
+      "severity": "High",
+      "title": "Payout first-send retains authority from revoked finance personnel approvals",
+      "status": "open_source_confirmed_not_executed",
+      "preconditions": [
+        "Payout was independently approved and is queued but not yet sent.",
+        "Before first dispatch the approving user loses the relevant finance/personnel grant or role, while the user account remains active and approval row itself is unrevoked.",
+        "Connector is explicitly configured and enabled; otherwise live remains off."
+      ],
+      "evidence": [
+        {
+          "path": "packages/domain/src/governance.ts",
+          "lines": [
+            70
+          ],
+          "fact": "revokePersonnel revokes the personnel grant and ops sessions, but does not revoke approvals issued using that authority."
+        },
+        {
+          "path": "packages/domain/src/evidence-registry.ts",
+          "lines": [
+            26
+          ],
+          "fact": "assertApprovalRecords requires approval state/scope/expiry and approver user.active, but never current permission or live personnel grant."
+        },
+        {
+          "path": "packages/domain/src/financial-jobs.ts",
+          "lines": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            191
+          ],
+          "fact": "Payout first-send calls assertApprovalRecords and risk/cash proof checks, then claims send rights. No current permission/grant validation for approval reviewers or row.approved_by."
+        },
+        {
+          "path": "packages/domain/src/financial-evidence.ts",
+          "lines": [
+            14,
+            15,
+            16
+          ],
+          "fact": "Other two-finance-approver paths check distinct reviewer IDs, not their current finance authority."
+        },
+        {
+          "path": "apps/worker/src/payment-runtime.ts",
+          "lines": [
+            64,
+            65,
+            66,
+            73
+          ],
+          "fact": "Actual worker path claims via claimApprovedConnectorDispatch then calls adapter.execute; no extra reviewer authority check intervenes."
+        },
+        {
+          "path": "packages/domain/src/risk-service.ts",
+          "lines": [
+            26
+          ],
+          "fact": "Risk release already explicitly revalidates reviewer current permission and personnel proof, showing finance path lacks the equivalent guard."
+        }
+      ],
+      "impact": "Revoking a finance staff member stops interactive login but does not stop an already queued payout from using their stale authorization for its first external send. Account status can intentionally remain active for other duties; deactivating the whole user should not be required to enforce staff revocation.",
+      "minimalFix": "At payout/refund/settlement first-send or money-release boundaries validate each approving actor and decision actor against current action-specific permission, target-scoped active personnel grant and its evidence/approval chain. Store authority/grant/version in approval provenance or revoke affected approvals when grant is revoked; keep original unknown operations held and never reinterpret an already sent result as not-applied.",
+      "negativeTest": "Approve queued payout with scoped finance personnel, revoke only approving grant (keep user.active), then run claimFinancialJob/worker with injected connector. Expect blocked before adapter.execute and unchanged not_sent/fence/funds reservation. Positive control with current grant sends once. Cover role downgrade as well as grant.revoked_at.",
+      "execution": "source-only; no target code or network executed"
+    }
+  ],
+  "limitations": [
+    "P1 findings are source-confirmed with explicit internal/queue preconditions; they are not executed exploits.",
+    "No statement that real payments, external identity providers, databases or commercial approval are enabled.",
+    "No P0 anonymous exploit established. Root owns final regression and closure."
+  ]
+}

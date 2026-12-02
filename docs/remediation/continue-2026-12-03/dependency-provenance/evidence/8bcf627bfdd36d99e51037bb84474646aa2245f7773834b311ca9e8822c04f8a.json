@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:36.911Z",
+  "sourceUrl": "https://registry.npmjs.org/minimatch/9.0.9",
+  "responseDate": "Wed, 02 Dec 2026 22:08:37 GMT",
+  "responseSha256": "5f350c96c5c1482fb84f3e486d1c5af0d121fe4cdec262e90d9321ddca6f4899",
+  "responseBytes": 2554,
+  "lockIdentity": {
+    "id": "minimatch@9.0.9",
+    "name": "minimatch",
+    "version": "9.0.9",
+    "integrity": "sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "minimatch",
+    "version": "9.0.9",
+    "dist": {
+      "integrity": "sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==",
+      "tarball": "https://registry.npmjs.org/minimatch/-/minimatch-9.0.9.tgz"
+    },
+    "license": "ISC",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/isaacs/minimatch.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

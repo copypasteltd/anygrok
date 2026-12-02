@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/3.2.7",
+  "fetchedAt": "2026-12-02T22:23:57.377Z",
+  "responseDate": "Wed, 02 Dec 2026 22:23:58 GMT",
+  "responseSha256": "1aaa0d573c1158e45185d407e0209a4c1a3bcec7aa460cbf17db093a6c421489",
+  "responseBytes": 3114,
+  "record": {
+    "name": "@vitest/coverage-v8",
+    "version": "3.2.7",
+    "dist": {
+      "tarball": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-3.2.7.tgz",
+      "integrity": "sha512-NEGWJS2XNu2PfRLQwOO3CTKj1tTETxNBdk454vDxVBhxJYhPaA/eS0nAI0c+1El1P7a60z8+i+ZrQoGESweGKg=="
+    },
+    "dependencies": {
+      "debug": "^4.4.1",
+      "std-env": "^3.9.0",
+      "magicast": "^0.3.5",
+      "tinyrainbow": "^2.0.0",
+      "magic-string": "^0.30.17",
+      "test-exclude": "^7.0.1",
+      "istanbul-reports": "^3.1.7",
+      "@bcoe/v8-coverage": "^1.0.2",
+      "ast-v8-to-istanbul": "^0.3.3",
+      "istanbul-lib-report": "^3.0.1",
+      "@ampproject/remapping": "^2.3.0",
+      "istanbul-lib-coverage": "^3.2.2",
+      "istanbul-lib-source-maps": "^5.0.6"
+    },
+    "peerDependencies": {
+      "vitest": "3.2.7",
+      "@vitest/browser": "3.2.7"
+    },
+    "peerDependenciesMeta": {
+      "@vitest/browser": {
+        "optional": true
+      }
+    },
+    "optionalDependencies": {},
+    "engines": {},
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./*": "./*",
+      "./browser": {
+        "types": "./dist/browser.d.ts",
+        "default": "./dist/browser.js"
+      }
+    },
+    "license": "MIT",
+    "deprecated": null
+  },
+  "validation": "Exact official registry name/version/canonical tarball/SRI syntax. Candidate is NOT current-lock verified, approved, installed or tested."
+}

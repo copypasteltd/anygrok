@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "review": "batch02-receipt-review",
+  "reviewer": "review-batch02-receipts",
+  "started_at": "2026-12-03T05:08:51+08:00",
+  "finished_at": "2026-12-02T21:13:25.257Z",
+  "budget_minutes": 10,
+  "mode": "bounded_read_only_source_review",
+  "result": "no_new_confirmed_P1_or_P2",
+  "findings": [],
+  "coverage": [
+    {
+      "topic": "Full namespace and cross-kind conflict quarantine",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/db/src/receipt-registry.ts:65-108",
+        "packages/db/src/normalized-verifier-service.ts:85",
+        "packages/db/prisma/migrations/202612030002_receipt_namespace/migration.sql:17-24"
+      ],
+      "reason": "Event tuple and DB event index exclude kind, include issuer/environment/instance/epoch/event; caller awaits transaction completion before responding 409. Conflicts append observations and do not revoke or overwrite the original."
+    },
+    {
+      "topic": "Historical ACK and accepted duplicate versus revocation",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/db/src/receipt-registry.ts:50-62",
+        "packages/db/src/receipt-registry.ts:79-88",
+        "packages/db/src/receipt-registry.ts:112-120",
+        "apps/api/src/receipt-ingress.ts:29-45",
+        "packages/db/src/original-receipt-http.ts:106-123"
+      ],
+      "reason": "API accepted exact-raw duplicate returns only stored receipt identity/status/effect after signature/authority authentication; it does not execute a business transition or renew TTL. Registry historical verification uses stored registered_at and current revocation/expiry-filtered lookup. Recovery independently checks current authority/expiry and never treats ACK as new authorization."
+    },
+    {
+      "topic": "Current independent proof before economic commit",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/db/src/normalized-verifier-service.ts:60-61",
+        "packages/db/src/receipt-replay.ts:7-12",
+        "packages/db/src/normalized-unit.ts:35-49",
+        "packages/db/src/normalized-source-validation.ts:11-40",
+        "packages/db/src/postgres-store.ts:231-240"
+      ],
+      "reason": "Ingress/replay resolve the original independently, root reexecutes the command and reconstructs the unit, and VerifierPersistencePort validates current financial sources before persisting the prepared unit. A proposed aggregate flag is not the authorization."
+    },
+    {
+      "topic": "Held dependency changes and duplicate debit suppression",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/domain/src/trusted-receipt.ts:23-74",
+        "packages/domain/src/receipt-recovery.ts:12-22",
+        "packages/domain/src/receipt-recovery.ts:74-104",
+        "packages/domain/src/revenue.ts:28-69",
+        "apps/worker/src/receipt-recovery-runtime.ts:128-165"
+      ],
+      "reason": "Unchanged held dependency digest skips replay; missing legacy baseline is established without effects. Cases reuse business identity and deduplicate failure entries. Replay stores the post-attempt dependency digest. Posted economic debit items short-circuit before allocation/debit and journal business key is stable."
+    },
+    {
+      "topic": "Actual worker composition and independent HTTP port",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "apps/worker/src/main.ts:16-24",
+        "apps/worker/src/service-runtime.ts:25-36",
+        "apps/worker/src/service-runtime.ts:42-44",
+        "apps/worker/src/service-runtime.ts:69-70",
+        "packages/db/src/original-receipt-http.ts:64-123"
+      ],
+      "reason": "Local service and native-read paths call recovery; credentials are rejected on other profiles. Configured recovery must pass registry readiness. HTTPS endpoint is fixed and cannot come from receipt source_ref; redirects are rejected, response size and timeout are bounded, keys are public Ed25519 and current."
+    },
+    {
+      "topic": "Receipt inbox supplements, DDL immutability, and legacy scope",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/db/src/receipt-inbox-mapper.ts:16-46",
+        "packages/db/src/normalized-unit.ts:20-21",
+        "packages/db/prisma/migrations/202612030003_receipt_inbox/migration.sql:17-51",
+        "packages/domain/src/trusted-receipt.ts:35-51",
+        "apps/worker/src/receipt-recovery-runtime.ts:70-98"
+      ],
+      "reason": "Mapper derives missing legacy metadata only from the referenced original evidence and preserves immutable identity; root replay checks full/legacy key and original fingerprint. Receipt-only unit includes receipt evidence ID. SQL requires matching prepared row, current original, applied core unit and allows no mutation after accepted."
+    },
+    {
+      "topic": "Ordinary source cannot forge after-state",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/db/src/normalized-session-admission.ts:13-19",
+        "packages/db/src/normalized-verifier-service.ts:29-41",
+        "packages/db/src/normalized-verifier-service.ts:79-88",
+        "packages/db/src/normalized-unit.ts:35-49"
+      ],
+      "reason": "Public proposal shape rejects undeclared after-state; source/command signatures or session admission govern entry. Root reexecutes named transitions from current snapshot and compares the reconstructed unit. Verifier persistence repeats authoritative replay."
+    },
+    {
+      "topic": "Denied audit proof, safe replay input, event-only prepared unit",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "apps/api/src/denied-audit.ts:15-54",
+        "packages/db/src/normalized-session-admission.ts:23-42",
+        "packages/db/src/denied-audit-replay.ts:9-42",
+        "packages/domain/src/engine.ts:109-116",
+        "packages/db/src/audit-mapper.ts:6-7",
+        "packages/db/src/normalized-plan.ts:12-13",
+        "packages/db/src/postgres-store.ts:225-240"
+      ],
+      "reason": "API validates real token HMAC, CSRF, origin, live session and current actor; independent admission signs proposal, then root verifies admission and current binding. Typed input whitelist rejects unknown/free text/secret fields. Domain actually reexecutes denial on a clone and matches expected code; root restricts persisted change to audit only. audit_events mapping makes audit-only unit nonempty and therefore requires prepare/apply."
+    },
+    {
+      "topic": "Config independent source hook",
+      "verdict": "no_new_finding",
+      "evidence": [
+        "packages/db/src/config-source-validation.ts:17-28",
+        "packages/db/src/config-source-validation.ts:31-81",
+        "packages/db/src/normalized-verifier-service.ts:77-78"
+      ],
+      "reason": "Engine replay invokes source validation before shadow/current command: current original proof binds complete immutable scope, artifact/reviews/approval evidence and applicable native activation receipt; desired observed state is not taken as proof."
+    }
+  ],
+  "limitations": [
+    "No tests, target code, build, dependency installs, network, database, browser or virtualization were run.",
+    "Real PostgreSQL migration/role/transaction checks NOT RUN; this is a validation boundary, not a new defect.",
+    "Focused batch02 review, not the complete historical 65-item audit or a global security assurance.",
+    "Source was concurrently touched before this review. Hashes record final observed core sources; existing earlier test reports are not represented as proof of these exact hashes.",
+    "Repository HEAD is unborn: git rev-parse HEAD reported no revision; local source paths and hashes identify the reviewed snapshot."
+  ],
+  "source_sha256": {
+    "packages/db/src/receipt-registry.ts": "957712c883245bafafa11eecc12c8486228ddd894ae3a172499d096f08b16b01",
+    "packages/db/src/original-receipt-http.ts": "f8f4ef6d9927bb1c0f8344d9cf279a73610f3231e73656e8614499b55ba7417c",
+    "packages/db/src/receipt-inbox-mapper.ts": "247d15e236a3b5378f3da304bc2287cac0baa76ce82e0d302270cb7ebc7d65ba",
+    "packages/db/src/receipt-replay.ts": "fa213d266c73abea179423dc9a62b310e22321c721890f3bb983ff4bed406a79",
+    "packages/db/src/normalized-verifier-service.ts": "2bb5e0c4418060b4cef682b76116bd61ff40cecd7080460ee8430217046faec7",
+    "packages/domain/src/trusted-receipt.ts": "1ee5d2d9649d43337a91b86144e5eee83e64a121efd0a977e02d9f759bd22c6f",
+    "packages/domain/src/receipt-recovery.ts": "38a5ebbc93cbdfaffaa838f4e4a2de5f03a6bdf24d241c1245395ed2a499f027",
+    "apps/worker/src/main.ts": "e1fef840f03b5f8faaa272e02bb64cc7e4e683c35ec85d4d15bef225870df5e2",
+    "apps/worker/src/service-runtime.ts": "15eabd72a2b0de3f0a66353af1d2b97f060d6e128af84d7f89df514f0204729f",
+    "apps/worker/src/receipt-recovery-runtime.ts": "3383b20ce5d70425f029b146f47edc02a028dd52cb59b7a9b37d8ae696831e30",
+    "apps/api/src/receipt-ingress.ts": "33a27ec38aeb3b9e06e2cda115eb91e8c322367a9ed19cb1069a3528e43b4e01",
+    "packages/db/src/denied-audit-replay.ts": "5007732fa2a689259f01ddfb4042e51f5a25a76614bb83505bc765e289b19f32",
+    "packages/db/src/config-source-validation.ts": "2c98b1d021f637a0b312acb503c1c587d7dd92b19a296773f8a41b71570fe4b3"
+  },
+  "changes_made": [
+    "docs/remediation/continue-2026-12-03/batch02-receipt-review.md",
+    "docs/remediation/continue-2026-12-03/batch02-receipt-review.json"
+  ]
+}

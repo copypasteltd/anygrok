@@ -1,0 +1,62 @@
+{
+  "scope": "Local synthetic source-level tests only; no real resources/credentials/payments/native servers/DB/Docker/WSL",
+  "recordedAt": "2026-12-02T08:28:58.697Z",
+  "tests": {
+    "command": "node node_modules/vitest/vitest.mjs run packages/domain/src/projections-remediation.test.ts --maxWorkers=1",
+    "exitCode": 0,
+    "status": "completed",
+    "stdout": "\n RUN  v3.2.7 D:/dev/copypaste/anygrok\n\n ✓ packages/domain/src/projections-remediation.test.ts (43 tests) 320ms\n\n Test Files  1 passed (1)\n      Tests  43 passed (43)\n   Start at  16:28:47\n   Duration  1.68s (transform 274ms, setup 0ms, collect 1.04s, tests 320ms, environment 0ms, prepare 85ms)\n\n",
+    "stderr": "",
+    "truncated": false
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc -p packages/domain/tsconfig.json --noEmit --incremental false --composite false",
+    "exitCode": 0,
+    "status": "completed",
+    "stdout": "",
+    "stderr": "",
+    "truncated": false
+  },
+  "priorCompatibilityRun": {
+    "command": "node node_modules/vitest/vitest.mjs run packages/domain/src/domain.test.ts packages/domain/src/projections-remediation.test.ts --maxWorkers=1",
+    "jobId": "bash-3195b698b29348cb",
+    "jobCollected": true,
+    "exitCode": 1,
+    "tests": {
+      "passed": 85,
+      "failed": 9,
+      "total": 94
+    },
+    "failures": [
+      "Old forged ops role test expects AUDIENCE_MISMATCH but new access-control returns FORBIDDEN",
+      "Old supply activation fixture throws BINDING_EPOCH_MISMATCH in supply-jobs",
+      "Seven old synthetic finance fixtures supply random approval IDs; new settlement/refund services reject APPROVAL_NOT_FOUND"
+    ],
+    "notOwnedFilesChanged": false
+  },
+  "locallyRemediatedGapIds": [
+    "GAP-031",
+    "GAP-047",
+    "GAP-039",
+    "GAP-036",
+    "GAP-037",
+    "GAP-061",
+    "GAP-173"
+  ],
+  "partialWorkPackages": [
+    "W-20: API/frontend/native mapping integration owned by root and other agents",
+    "W-22: source scanner integration/coverage only consumed here",
+    "W-25: worker/API integrated execution owned by root and native runtime agent",
+    "W-57: cursor/schema-safe exports only, not all API response enforcement"
+  ],
+  "externalValidation": "NOT_RUN_NOT_AUTHORIZED",
+  "needsExternalAuthorization": [
+    "Approved query policy and independent activation approval for native environments",
+    "Stable server-only cursor signing key and persistent snapshot store",
+    "Authorized HTTP native fixtures/real deployment integration plus source-retention/namespace and scan semantics",
+    "Independent original-debit and ledger linkage before any proven_posted_amount total",
+    "Retention/export policy and production permission/session revocation acceptance"
+  ],
+  "finalTestCount": 43,
+  "sourceFrozen": true
+}

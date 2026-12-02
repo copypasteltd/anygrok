@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:52:56.501Z",
+  "sourceUrl": "https://registry.npmjs.org/%40fastify%2Fforwarded/3.1.2",
+  "responseDate": "Wed, 02 Dec 2026 22:52:57 GMT",
+  "responseSha256": "fe796189306c6523ce321c8772b2d58bfc17d01b5ef2e8a952b5b69163d37b97",
+  "responseBytes": 2662,
+  "lockIdentity": {
+    "id": "@fastify/forwarded@3.1.2",
+    "name": "@fastify/forwarded",
+    "version": "3.1.2",
+    "integrity": "sha512-89WiRG+hW3VQSfCwg4Hb8b43PeyEX15K5+lEfsZ4EUth/FyOjS/lv8HsVuswUNXWiSnxMGNouE/fq/0w3VumHQ=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@fastify/forwarded",
+    "version": "3.1.2",
+    "dist": {
+      "integrity": "sha512-89WiRG+hW3VQSfCwg4Hb8b43PeyEX15K5+lEfsZ4EUth/FyOjS/lv8HsVuswUNXWiSnxMGNouE/fq/0w3VumHQ==",
+      "tarball": "https://registry.npmjs.org/@fastify/forwarded/-/forwarded-3.1.2.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/fastify/forwarded.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

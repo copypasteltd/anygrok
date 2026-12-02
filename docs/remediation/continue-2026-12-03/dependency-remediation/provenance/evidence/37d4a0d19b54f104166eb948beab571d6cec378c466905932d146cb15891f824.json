@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:41.071Z",
+  "sourceUrl": "https://registry.npmjs.org/path-to-regexp/9.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:42 GMT",
+  "responseSha256": "10c546b0031ba5db88e7bd74a4c570f3dc411fca95ac03f2c02e81915876139b",
+  "responseBytes": 2759,
+  "lockIdentity": {
+    "id": "path-to-regexp@9.0.0",
+    "name": "path-to-regexp",
+    "version": "9.0.0",
+    "integrity": "sha512-kfo5HIFCfEH24bcHSWEFIfrwiCsm/DXR+j1fc0696VIdWkICdAcKH2LxRClvz5HQcG4iCQpb4qBZ7pttGPG/dA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "path-to-regexp",
+    "version": "9.0.0",
+    "dist": {
+      "integrity": "sha512-kfo5HIFCfEH24bcHSWEFIfrwiCsm/DXR+j1fc0696VIdWkICdAcKH2LxRClvz5HQcG4iCQpb4qBZ7pttGPG/dA==",
+      "tarball": "https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-9.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/pillarjs/path-to-regexp.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

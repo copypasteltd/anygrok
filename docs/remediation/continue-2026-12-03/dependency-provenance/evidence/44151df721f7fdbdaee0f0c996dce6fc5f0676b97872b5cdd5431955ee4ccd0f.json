@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:10.224Z",
+  "sourceUrl": "https://registry.npmjs.org/%40jridgewell%2Fgen-mapping/0.3.13",
+  "responseDate": "Wed, 02 Dec 2026 22:08:11 GMT",
+  "responseSha256": "8d6579337ef8a2b88374cd0c4f59c7108f59c3a092d001a9a01b6ea953f33711",
+  "responseBytes": 2816,
+  "lockIdentity": {
+    "id": "@jridgewell/gen-mapping@0.3.13",
+    "name": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "integrity": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "dist": {
+      "integrity": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==",
+      "tarball": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jridgewell/sourcemaps.git",
+      "directory": "packages/gen-mapping"
+    },
+    "deprecated": null
+  }
+}

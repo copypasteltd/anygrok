@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.candidate-registry-evidence.v1",
+  "sourceUrl": "https://registry.npmjs.org/deepmerge-ts/7.1.5",
+  "fetchedAt": "2026-12-02T22:25:20.881Z",
+  "responseDate": "Wed, 02 Dec 2026 22:25:21 GMT",
+  "responseSha256": "158ee77f3d0c8ae0ddc7cc8b8d0bba2146f68be808e0499c8c1ea211a1925bad",
+  "responseBytes": 5367,
+  "record": {
+    "name": "deepmerge-ts",
+    "version": "7.1.5",
+    "dependencies": {},
+    "peerDependencies": {},
+    "optionalDependencies": {},
+    "engines": {
+      "node": ">=16.0.0"
+    },
+    "exports": {
+      "types": {
+        "import": "./dist/index.d.mts",
+        "require": "./dist/index.d.cts"
+      },
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "dist": {
+      "tarball": "https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-7.1.5.tgz",
+      "integrity": "sha512-HOJkrhaYsweh+W+e74Yn7YStZOilkoPb6fycpwNLKzSPtruFs48nYis0zy5yJz1+ktUhHxoRDJ27RQAWLIJVJw=="
+    }
+  },
+  "validation": "Exact name/version from official registry; additional selected dependency/API constraint evidence, not compatibility approval or installation."
+}

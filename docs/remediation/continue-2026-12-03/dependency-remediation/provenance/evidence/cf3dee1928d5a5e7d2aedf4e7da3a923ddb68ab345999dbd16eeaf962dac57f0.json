@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:53:28.266Z",
+  "sourceUrl": "https://registry.npmjs.org/escape-string-regexp/4.0.0",
+  "responseDate": "Wed, 02 Dec 2026 22:53:29 GMT",
+  "responseSha256": "cfbd7efcc741f2d13af53ded700fff0d8d5dac45c7e436258972d4b86427bb10",
+  "responseBytes": 2584,
+  "lockIdentity": {
+    "id": "escape-string-regexp@4.0.0",
+    "name": "escape-string-regexp",
+    "version": "4.0.0",
+    "integrity": "sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "escape-string-regexp",
+    "version": "4.0.0",
+    "dist": {
+      "integrity": "sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==",
+      "tarball": "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/sindresorhus/escape-string-regexp.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

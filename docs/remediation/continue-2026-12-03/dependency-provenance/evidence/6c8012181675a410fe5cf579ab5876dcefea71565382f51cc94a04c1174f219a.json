@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:29.640Z",
+  "sourceUrl": "https://registry.npmjs.org/estree-walker/3.0.3",
+  "responseDate": "Wed, 02 Dec 2026 22:08:30 GMT",
+  "responseSha256": "c725fe1a4b3e637450130ad7cb2bf36267bbe7520165b7ec78f0ec63344711cb",
+  "responseBytes": 2602,
+  "lockIdentity": {
+    "id": "estree-walker@3.0.3",
+    "name": "estree-walker",
+    "version": "3.0.3",
+    "integrity": "sha512-7RUKfXgSMMkzt6ZuXmqapOurLGPPfgj6l9uRZ7lRGolvk0y2yocc35LdcxKC5PQZdn2DMqioAQ2NoWcrTKmm6g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "estree-walker",
+    "version": "3.0.3",
+    "dist": {
+      "integrity": "sha512-7RUKfXgSMMkzt6ZuXmqapOurLGPPfgj6l9uRZ7lRGolvk0y2yocc35LdcxKC5PQZdn2DMqioAQ2NoWcrTKmm6g==",
+      "tarball": "https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Rich-Harris/estree-walker.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

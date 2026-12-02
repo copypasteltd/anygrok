@@ -1,0 +1,57 @@
+{
+  "scope": "prepared-unit user session authentication P1",
+  "implemented": true,
+  "sourceTests": [
+    {
+      "report": "docs/remediation/storage-session-admission-release-tests.json",
+      "passed": 17,
+      "includes": [
+        "8 session security/actual HTTP admission",
+        "6 typed mapper and authenticated engine replay",
+        "3 original credit claim/unknown/receipt replay"
+      ]
+    },
+    {
+      "report": "docs/remediation/storage-session-admission-endpoint-tests.json",
+      "passed": 8,
+      "note": "Overlaps final release suite; do not add counts"
+    }
+  ],
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc -p packages/db --noEmit --incremental false --composite false --pretty false",
+    "exitCode": 0,
+    "jobId": "bash-3d58c7cce4f94e59"
+  },
+  "securityBoundary": {
+    "transientSessionProof": [
+      "token",
+      "csrfToken",
+      "origin"
+    ],
+    "lookup": "HMAC-SHA256 independent identity session key -> exact sessions dictionary key; public sessionId not authority",
+    "currentSession": [
+      "active user",
+      "exact session ID",
+      "audience",
+      "exact origin",
+      "CSRF",
+      "absolute/idle expiry",
+      "revocation",
+      "ops oidc_mfa and current exact personnel grant"
+    ],
+    "admission": "Verifier Ed25519 signs bounded sanitized whole proposal; no raw token or CSRF persisted",
+    "clock": "occurredAt in server time [-30s,+1s]; server-current reference checks and shadow engine authorization before exact deterministic replay",
+    "serviceProposals": "Only scoped fixed claim or independently verified source kinds bypass user admission, never engine/auth-session-revoke"
+  },
+  "externalChecksNotRun": [
+    "PostgreSQL role or permission integration",
+    "TLS deployment and independent verifier key distribution",
+    "Real identity provider or payment resource"
+  ],
+  "remainingReleaseHolds": [
+    {
+      "scope": "NativeControlFacade native key effects",
+      "reason": "Requires source-complete approved runtime intent and independent source key proof + exact authoritative transition. Do not route caller after-state through a generic exemption. Owner/root gate before dispatch if unavailable."
+    }
+  ]
+}

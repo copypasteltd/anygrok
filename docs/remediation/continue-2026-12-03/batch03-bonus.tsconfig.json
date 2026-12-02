@@ -1,0 +1,38 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
+    "baseUrl": "../../..",
+    "paths": {
+      "@anygrok/domain": [
+        "packages/domain/src/index.ts"
+      ],
+      "@anygrok/db": [
+        "packages/db/src/index.ts"
+      ],
+      "@anygrok/contracts": [
+        "packages/contracts/src/index.ts"
+      ],
+      "@anygrok/sub2api-adapter": [
+        "packages/sub2api-adapter/src/index.ts"
+      ],
+      "@anygrok/payment-adapters": [
+        "packages/payment-adapters/src/index.ts"
+      ],
+      "@anygrok/testkit": [
+        "packages/testkit/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "../../../packages/domain/src/bonus-subsidy.ts",
+    "../../../packages/domain/src/bonus-subsidy-ops.ts",
+    "../../../packages/domain/src/bonus-subsidy.test.ts",
+    "../../../packages/domain/src/fixtures/bonus-subsidy.ts",
+    "../../../packages/db/src/bonus-subsidy*.ts",
+    "../../../apps/worker/src/bonus-subsidy-runtime*.ts"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:43.328Z",
+  "sourceUrl": "https://registry.npmjs.org/strip-ansi/7.2.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:44 GMT",
+  "responseSha256": "1f410ffed9adfdda18a1e0ffa7985464e427ee32d47056135eec109ae4c9181d",
+  "responseBytes": 1824,
+  "lockIdentity": {
+    "id": "strip-ansi@7.2.0",
+    "name": "strip-ansi",
+    "version": "7.2.0",
+    "integrity": "sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "strip-ansi",
+    "version": "7.2.0",
+    "dist": {
+      "integrity": "sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==",
+      "tarball": "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/chalk/strip-ansi.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}

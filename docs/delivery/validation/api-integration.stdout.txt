@@ -1,0 +1,41 @@
+
+ RUN  v3.2.7 D:/dev/copypaste/anygrok
+
+ ✓ tests/integration/api.test.ts > contract driven API security > returns public health and explicit simulation context 596ms
+ × tests/integration/api.test.ts > contract driven API security > requires session for private balance 34ms
+   → expected 500 to be 401 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > rejects login without CSRF or unapproved Origin 16ms
+   → expected 500 to be 403 // Object.is equality
+ ✓ tests/integration/api.test.ts > contract driven API security > authenticates opaque cookie without exposing native credentials 20ms
+ × tests/integration/api.test.ts > contract driven API security > does not let browser choose ops audience on app origin 24ms
+   → expected 500 to be 403 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > requires independent ops origin and ops cookie 11ms
+   → expected 404 to be 401 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > blocks app-origin reads using an existing ops cookie 10ms
+   → expected 500 to be 403 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > rejects a CSRF token from another user 22ms
+   → expected 404 to be 403 // Object.is equality
+ ✓ tests/integration/api.test.ts > contract driven API security > does not expose kernel management routes 21ms
+ × tests/integration/api.test.ts > contract driven API security > fails closed for unconfigured X OAuth 40ms
+   → expected 500 to be 503 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > fails closed for raw payment webhooks without configured provider 23ms
+   → expected 500 to be 503 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > fails closed for internal observation ingestion from a browser 17ms
+   → expected 500 to be 503 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > supports authenticated logout and rejects old cookie afterwards 32ms
+   → expected 500 to be 401 // Object.is equality
+ × tests/integration/api.test.ts > contract driven API security > rejects unknown body properties before side effects 48ms
+   → expected [ 400, 422 ] to include 500
+ ✓ tests/integration/api.test.ts > contract driven API security > catalog has service-supplied demo configuration ids 18ms
+ ✓ tests/integration/api.test.ts > contract driven API security > records no secret in audit or normal operation listing 31ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects initial enrollment without explicit independent approval 5ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects consumed or revoked approval before reserving a ceremony 2ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > allows only one concurrent reservation for the same approval 3ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects self-approval and wrong subject 1ms
+ ✓ tests/integration/webauthn.test.ts > WebAuthn bootstrap isolation > rejects authentication challenge with no enrolled authenticator 1ms
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  11 failed | 10 passed (21)
+   Start at  13:24:06
+   Duration  3.97s (transform 464ms, setup 0ms, collect 2.33s, tests 976ms, environment 0ms, prepare 166ms)
+

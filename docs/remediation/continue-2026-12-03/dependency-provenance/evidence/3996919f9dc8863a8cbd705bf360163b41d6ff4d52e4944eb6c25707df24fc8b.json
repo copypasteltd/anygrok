@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "anygrok.registry-evidence.v1",
+  "fetchedAt": "2026-12-02T22:08:19.043Z",
+  "sourceUrl": "https://registry.npmjs.org/%40standard-schema%2Futils/0.3.0",
+  "responseDate": "Wed, 02 Dec 2026 22:08:19 GMT",
+  "responseSha256": "816f8ec0b2432436dc21567cfae689b2ef09a50762143f15bf7deee999150a27",
+  "responseBytes": 2440,
+  "lockIdentity": {
+    "id": "@standard-schema/utils@0.3.0",
+    "name": "@standard-schema/utils",
+    "version": "0.3.0",
+    "integrity": "sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g=="
+  },
+  "validation": "Exact name/version, dist.integrity equality and official npm tarball origin/path. Lock v9 inventory contains no resolved URL; no tarball downloaded or independent publisher-signature validation.",
+  "record": {
+    "name": "@standard-schema/utils",
+    "version": "0.3.0",
+    "dist": {
+      "integrity": "sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==",
+      "tarball": "https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz"
+    },
+    "license": "MIT",
+    "legacyLicenses": [],
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/standard-schema/standard-schema.git",
+      "directory": null
+    },
+    "deprecated": null
+  }
+}
