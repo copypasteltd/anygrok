@@ -1,153 +1,73 @@
-# AnyGrok
+# Admin branch — independent operations, finance and governance
 
-**A consumption, supply and operations Web platform around unmodified Sub2API.**
+[中文](<README.md>) · [Shared Console](<apps/console/README.en.md>) · [Customer APP](<docs/branches/app/README.en.md>) · [Integration SDKs](<docs/branches/plugins/README.en.md>)
 
-[简体中文](<README.md>) · [Documentation](<docs/README.en.md>) · [Usage](<docs/guides/usage.en.md>) · [Deployment and isolation](<docs/guides/deployment.en.md>) · [Changelog](<docs/releases/CHANGELOG.en.md>)
+Admin shares apps/console source with APP, but uses its own origin, ops audience, sessions, OIDC MFA and personnel permissions. Ordinary customers do not become administrators; menus and role labels are not server authority. It is not the native Grok admin UI or a browser extension.
 
-AnyGrok provides a traceable control plane for model access, API keys, contributed resources, payments and review. **Unmodified Sub2API remains the authority for model execution and execution balance.** Integrations use HTTP: no kernel fork, no direct kernel database access and no second model debit for the same request.
+## Branch and workdir separation
 
-> **Source candidate, not a production release approval.** The repository version is 0.5.0. Later worktree changes include original Key-response capture, one-time secret delivery, rotation, refund control and bonus/subsidy mechanisms. Demo flows and synthetic tests do not establish acceptance of real PostgreSQL, upstream services, identity, payment or commercial approvals. Production remains **HOLD**. Historical reports describe their own snapshots, not permanent current-state claims.
+Retain the complete monorepo: Admin needs shared UI, contracts, API and service packages. Deleting directories is not isolation. Merge canonical changes into main before propagating to component branches; branch landing pages focus on their component. Separate workdirs do not automatically isolate ports, databases or secret files. Two launchers must not compete for the same defaults.
 
-## Three product entry points
+## Run and select production audience
 
-| Entry | Purpose | Implementation |
-| --- | --- | --- |
-| Public site | Product information, onboarding and public pages | [apps/site](<apps/site/package.json>) |
-| User App | Browser workspace for keys, usage, top-up orders, supply resources, earnings, payouts, settings and support | app audience of [apps/console](<apps/console/src/App.tsx>); **not a native installer** |
-| Admin / Ops | Supply review, refunds/payouts, settlements, risk, reconciliation, identity, configuration and audit | ops audience of the same console, separate origin and [dist-ops build](<apps/console/vite.config.ts>); no default-admin backdoor |
+From the workdir root with Node.js 24, pnpm 10.34.9 and installed dependencies:
 
-The plugins branch focuses on integration SDKs: native Sub2API HTTP adapters, payment/payout connectors and shared contracts. **There is currently no Chrome/Edge extension UI, browser-extension manifest or extension installation package.** Do not describe these SDKs as a browser extension.
-
-## Architecture and operating logic
-
-~~~mermaid
-flowchart LR
-  Site[Public site] --> App[User Web App]
-  App --> API[AnyGrok API / BFF]
-  Ops[Separate Ops origin] --> API
-  API --> Business[(Separate business PostgreSQL)]
-  API --> Verifier[Independent verifier / receipt registry]
-  Workers[Least-privilege workers] --> Business
-  Workers --> Verifier
-  Workers --> Connectors[Payment / notification / reconciliation]
-  Edge[Fixed model entry /v1/responses] --> Stop[Private global stop gate]
-  Stop --> Native[Unmodified Sub2API]
-  Native --> Upstream[Approved upstream resources]
-  Native --> Billing[Sole model debit and execution balance]
-~~~
-
-1. **Authenticate and authorize.** Users use an approved X login; operators use separate OIDC/MFA. Current user/session/permission/configuration state and, where required, intent-bound WebAuthn step-up determine admission.
-2. **Commit intent before external action.** Persist the original operation, idempotency, object revision, owner and namespace first. Independent source verification and before-state replay/CAS admit effects; caller-supplied successful after-images do not.
-3. **Do not infer Key creation from a name.** Formal creation requires an isolated executor's original response receipt plus independent readback. A separate encrypted store supports one-time original-session or strictly verified server-rotated-session delivery. Source consumption is not proof that the browser received the secret.
-4. **Keep financial domains separate.** Principal, bonus, ordinary earnings, platform subsidies, risk holds and payouts are distinct. A bonus lifecycle in source is not a deployed native writer. Refunds require stop/drain and original subtract evidence before independently confirmed cash processing.
-5. **Unknown is not a retry button.** Timeouts, lost acknowledgements and uncertain receipt/registry/apply outcomes retain the original operation and permanent fence. Query the original reference; do not resend with a new key or infer success from balance differences.
-
-See [architecture and lifecycles](<docs/guides/architecture.en.md>) and the [historical requirements baseline](<docs/requirements/00-scope-and-decisions.md>). Commercial permission, upstream privacy, OAuth clients, financial rules and production promotion require separate approvals. Code merge and button availability grant none of them.
-
-## Quick start: local demo only
-
-Use **native Node.js 24 LTS** and exact **pnpm 10.34.9**, as pinned in [package.json](<package.json>). Do not provision local Docker, WSL, containers or VMs for this workflow.
-
-~~~sh
-# Prepared environment: validate only; no automatic download or installation
+~~~bash
 node scripts/bootstrap.mjs --check
-node scripts/verify-lock.mjs
-
-# Explicit demo: starts a local API and three frontend processes
 node scripts/pnpm.mjs dev
+# Admin alone; run the API separately
+node scripts/pnpm.mjs --filter @anygrok/console dev:ops
+node scripts/pnpm.mjs --filter @anygrok/console build:ops
 ~~~
 
-| Default demo address | Entry |
+Admin is http://127.0.0.1:5175/ops, APP http://127.0.0.1:5174/app, site 5173, API 4100. Ops mode explicitly selects VITE_AUDIENCE=ops and outputs dist-ops. Development sessions also recognize fixed port 5175. Custom deployments must select ops audience and independent approved HTTPS OPS_ORIGIN rather than infer authority from a port. Dev uses synthetic simulation, not real operator/channel permission.
+
+## Navigation and decisions
+
+| Page | Reads and decisions |
 | --- | --- |
-| http://127.0.0.1:5173 | Public site |
-| http://127.0.0.1:5174 | User Web App |
-| http://127.0.0.1:5175 | Ops demo |
-| http://127.0.0.1:4100 | Local API |
+| /ops | Review, finance, risk and support work scoped by current operation permissions |
+| /ops/supply | Eligibility, agreements, authorization and resource isolation/health; an authorization button is not commercial permission |
+| /ops/payouts, /ops/refunds | Original intent, amounts, target/version, independent approvals and original-operation state; no resend after uncertainty |
+| /ops/settlements | Settlement evidence and release conditions; estimated earnings are not cash |
+| /ops/reconciliation | Discrepancies, original receipts/liabilities and recovery; not-found does not automatically prove not paid |
+| /ops/risk | Risk cases and holds/blocks; risk decisions do not replace channel/native facts |
+| /ops/config | Versioned configuration, target digests, validity and publication prerequisites, not arbitrary server execution |
+| /ops/governance | Artifacts, evidence and independent approvals bound to current targets/policies |
+| /ops/identity | Personnel, bootstrap/recovery review, not default all-powerful admin creation |
+| /ops/audit, /ops/support | Audit correlation, support and escalation without secrets or buyer content |
 
-These are launcher defaults, not a claim that this documentation update started services. Demo uses separate file state and simulated login/payment/upstream data, not connected real accounts. Select a demo identity and explore keys/usage, orders, supply and review. Stop the launcher with Ctrl+C and close task-owned tabs. Restart generates new development session keys, so old sessions require login again.
+Alerts/incidents correlate with observability, risk, finance and audit. There is no standalone /ops/alerts page. Delivery does not prove human receipt or resolution: acknowledgement/disposition needs precise permission and current evidence.
 
-**Preparing a new machine?** Review [bootstrap](<scripts/bootstrap.mjs>) first and run the following only with download/install authorization:
+## Real identity and bootstrap
 
-~~~sh
-# Explicit network download of SRI-pinned pnpm and exact locked dependencies
-node scripts/bootstrap.mjs --download --install-dependencies
+Real OIDC MFA, personnel grants and required WebAuthn step-up are separate from APP. [Operation metadata](<apps/console/src/route-meta.ts>) and server capabilities filter routes; backend operations remain individually authorized. Financial/sensitive changes check independent approval, CSRF, idempotency, If-Match/CAS, target digest and expiry. Self-reported verified values confer no authority.
+
+See the [two-person signed bootstrap](<docs/remediation/operations-bootstrap.md>) for the first operator. The real source command is:
+
+~~~bash
+node --import tsx scripts/bootstrap-operations.ts --artifact /absolute/local/operator-approved-artifact.json
 ~~~
 
-Existing tools are not silently overwritten. Inspect failures first; --download-replace requires an explicit replacement decision. Installation disables lifecycle scripts; generating the business Prisma client is a separate authorized step. Do not substitute floating latest or an unverified PATH pnpm for the wrapper.
+Default dry-run does not connect to the database. --apply requires separate authorization, fixed trust/deployment binding and an empty-domain check. The script creates no sessions, authenticators, funds or native mappings; real login/enrollment remains necessary. There is no default administrator password.
 
-## Development and validation
+## Configuration and recovery
 
-~~~sh
-node scripts/pnpm.mjs typecheck
-node scripts/pnpm.mjs test
-node scripts/pnpm.mjs check:boundaries
-node scripts/pnpm.mjs test:release
+| Variables | Boundary |
+| --- | --- |
+| VITE_AUDIENCE, VITE_OPS_ORIGIN, VITE_APP_ORIGIN, VITE_SITE_ORIGIN | Public build values; no secrets |
+| OPS_ORIGIN, OPS_OIDC_CONFIG_JSON, IDENTITY_POLICY_JSON | API-side origin, IdP and identity policy; see the [API-only template](<deploy/env.production.example>) |
+| OPERATIONS_BOOTSTRAP_* | Offline operator domain, not ordinary frontend/API runtime configuration |
 
-# Generate only when authorized; this is not a database migration
-node scripts/pnpm.mjs db:generate
-node scripts/pnpm.mjs build
+Do not source the [root variable index](<.env.example>) wholesale. API/worker/native/payment/signer credentials belong to separate processes. Query original references after uncertainty, never replace idempotency keys to resend payouts/refunds/credits. Evidence expiry/revocation, current gates and CAS conflicts require fresh reads/decisions instead of stale approval reuse.
 
-# Preview built static resources; start the API separately
-node scripts/pnpm.mjs preview
-~~~
+## Real-page media and limits
 
-[Root scripts](<package.json>) also expose test:storage, test:e2e and test:browser. Counts across runners and overlapping scopes must not be added into a unique requirements total. Browser checks need approved local services and cleanup of owned tabs/processes/profiles. The integrated delivery separately ran native builds, actual browser capture and regression checks; see the [verification record](<docs/releases/verification.en.md>). No real business database or production service was used.
+![Independent Admin workspace](<docs/media/screenshots/admin-overview.png>)
+![Admin demonstration](<docs/media/gif/admin-flow.gif>)
 
-## Repository map
+These are stable real-page capture paths. Missing media is not completed recording evidence; demonstrated funds/personnel are synthetic. Responsive/keyboard-navigation support is described in [Console](<apps/console/README.en.md>), not proof of complete accessibility acceptance.
 
-~~~text
-apps/        site · console(app + ops) · api · worker
-packages/    contracts · domain · db · sub2api-adapter · payment-adapters · testkit · ui
-scripts/     toolchain, validation, demo, packaging and controlled release tools
-deploy/      scoped env, systemd and reverse-proxy templates, not installed services
-config/      non-secret policy examples and version constraints
-docs/        guides, requirements, technical, development, review/remediation, releases
-~~~
+[Admin implementation](<apps/console/src/ops.tsx>) · [Governance](<apps/console/src/governance.tsx>) · [Identity review](<apps/console/src/ops-identity.tsx>) · [Runbook](<docs/remediation/v05-runbook.md>).
 
-[Source map](<docs/development/source-map.md>) · [Technical manual](<docs/technical/README.md>) · [Runtime runbook](<docs/remediation/v05-runbook.md>)
-
-## One repository, five focused branches
-
-Repository: **copypasteltd/anygrok**. SSH remote: git@github.com:copypasteltd/anygrok.git.
-
-| Branch | Focus | Shared rule |
-| --- | --- | --- |
-| [main](<https://github.com/copypasteltd/anygrok/tree/main>) | Canonical platform and overview | Integration baseline |
-| [docs](<https://github.com/copypasteltd/anygrok/tree/docs>) | Solution, guides, evidence and media | Full monorepo, not a documentation-only partial checkout |
-| [app](<https://github.com/copypasteltd/anygrok/tree/app>) | User Web App | Retains shared API/domain/contracts |
-| [admin](<https://github.com/copypasteltd/anygrok/tree/admin>) | Separate Ops entry and governance | Retains build dependencies and security boundaries |
-| [plugins](<https://github.com/copypasteltd/anygrok/tree/plugins>) | Server-side SDKs and adapters | Not a browser extension |
-
-Use separate worktrees without splitting the product into incompatible repositories. Do not force-push to manufacture synchronization. See [branch and directory conventions](<docs/guides/branch-layout.en.md>).
-
-## Screenshots, GIFs and video
-
-Captured from the actual local in-memory demo, without real upstream resources or funds. MP4 files are actual interaction recordings; GIFs are sequences of actual screenshots, not continuous video. See [media provenance and hashes](<docs/media/README.en.md>) and [redacted HTTP responses](<docs/media/responses/README.en.md>).
-
-| Surface | Screenshots | GIF preview | Actual recording |
-| --- | --- | --- | --- |
-| APP | [Overview](<docs/media/screenshots/app-overview.png>) · [Key policy](<docs/media/screenshots/app-key-policy.png>) · [Usage](<docs/media/screenshots/app-usage.png>) | [APP preview](<docs/media/gif/app-flow.gif>) | [MP4](<docs/media/video/app-flow.mp4>) |
-| Admin | [Overview](<docs/media/screenshots/admin-overview.png>) · [Configuration](<docs/media/screenshots/admin-config.png>) | [Admin preview](<docs/media/gif/admin-flow.gif>) | [MP4](<docs/media/video/admin-flow.mp4>) |
-| Integrations/SDK | [Developer contracts](<docs/media/screenshots/integrations.png>) | [Integration preview](<docs/media/gif/integrations-flow.gif>) | [MP4](<docs/media/video/integrations-flow.mp4>) |
-
-![Actual APP interface](<docs/media/screenshots/app-overview.png>)
-
-![APP preview: actual screenshot sequence](<docs/media/gif/app-flow.gif>)
-
-The integration screenshot shows the actual developer-contract page, **not an unimplemented browser-extension UI**. Unpublished model routes remain closed. Media does not establish real payment, upstream billing, PostgreSQL durability or production security acceptance.
-
-## Before production
-
-The [deployment guide](<docs/guides/deployment.en.md>) covers scoped credentials/env, X/OIDC/WebAuthn, verifier/registry/attestor separation, business database roles, financial gates, refund control, pinned upgrades and recovery.
-
-- Production requires native mode and PostgreSQL with separate API/worker/kernel identities. Never source the entire root env inventory.
-- Protect the independent Ops origin. Page origin and hidden buttons do not replace server authorization.
-- Complete attempts, atomic debit, zero overdraft, hard budgets, isolation and drain guarantees require target evidence or formal requirement decisions. Usage mirrors cannot invent them.
-- Real PG/Redis, Linux/systemd/Caddy/TLS, upstream, OAuth/IdP/hardware passkeys, payment/banks, backup/restore and commercial/financial approvals remain NOT_RUN unless independent evidence covers that exact version.
-- The [current ledger](<docs/remediation/current-progress.json>) is a navigation aid. The [older delivery status](<docs/remediation/final-status.md>) and later batches are bounded historical evidence, not automatic current release approval. No blanket all-tests/security/production-passed assertion is made.
-
-## Maintenance and licensing
-
-Each feature change updates both languages, actual commands, source links, media status and [changelog](<docs/releases/CHANGELOG.en.md>). Validation records identify commit, time, runner, scope, exit code and exclusions. Commit, push, version release and production promotion are separate actions within the current user's authorization; do not create automatic schedules.
-
-No root project LICENSE declaration is present. **Do not assume MIT, Apache or commercial-use permission.** Maintainers must choose the project license; third-party and upstream licenses require separate review. Exact locks and SBOMs are not completed vulnerability or legal reviews.
+Real PG/Redis, IdP, payment/cash/KYC and native tests were NOT_RUN in this documentation task. Upstream commercial permission, legality of market sharing and privacy/cash isolation require independent acceptance. Pages, source and mocks do not validate native debits, real payouts or approved legal texts.
