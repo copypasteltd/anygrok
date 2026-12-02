@@ -1,153 +1,81 @@
-# AnyGrok
+# Plugins branch — server integrations and SDKs, not a browser extension
 
-**A consumption, supply and operations Web platform around unmodified Sub2API.**
+[中文](<README.md>) · [Sub2API SDK](<packages/sub2api-adapter/README.en.md>) · [Payment SDK](<packages/payment-adapters/README.en.md>) · [Worker](<apps/worker/README.en.md>)
 
-[简体中文](<README.md>) · [Documentation](<docs/README.en.md>) · [Usage](<docs/guides/usage.en.md>) · [Deployment and isolation](<docs/guides/deployment.en.md>) · [Changelog](<docs/releases/CHANGELOG.en.md>)
+**The repository currently ships no Chrome extension, extension manifest/background/content script or plugin UI.** Plugins is a branch/documentation focus for server-side Sub2API/payment SDKs and connectors, not native Grok UI or a modified/forked kernel. A developer-page/documentation screenshot is not a running plugin screenshot.
 
-AnyGrok provides a traceable control plane for model access, API keys, contributed resources, payments and review. **Unmodified Sub2API remains the authority for model execution and execution balance.** Integrations use HTTP: no kernel fork, no direct kernel database access and no second model debit for the same request.
+## Branch/workdir separation
 
-> **Source candidate, not a production release approval.** The repository version is 0.5.0. Later worktree changes include original Key-response capture, one-time secret delivery, rotation, refund control and bonus/subsidy mechanisms. Demo flows and synthetic tests do not establish acceptance of real PostgreSQL, upstream services, identity, payment or commercial approvals. Production remains **HOLD**. Historical reports describe their own snapshots, not permanent current-state claims.
+Keep the complete monorepo: business gates, durable claims, signed evidence and API dependencies cannot be reproduced by copying one package. Integrate canonical changes into main before propagating to app/admin/plugins branches. Branch landing pages focus on components without deleting shared source. Separate workdirs need separate ports, environments, state and private configuration; never combine all service secrets in one environment.
 
-## Three product entry points
+## Integration map
 
-| Entry | Purpose | Implementation |
-| --- | --- | --- |
-| Public site | Product information, onboarding and public pages | [apps/site](<apps/site/package.json>) |
-| User App | Browser workspace for keys, usage, top-up orders, supply resources, earnings, payouts, settings and support | app audience of [apps/console](<apps/console/src/App.tsx>); **not a native installer** |
-| Admin / Ops | Supply review, refunds/payouts, settlements, risk, reconciliation, identity, configuration and audit | ops audience of the same console, separate origin and [dist-ops build](<apps/console/vite.config.ts>); no default-admin backdoor |
-
-The plugins branch focuses on integration SDKs: native Sub2API HTTP adapters, payment/payout connectors and shared contracts. **There is currently no Chrome/Edge extension UI, browser-extension manifest or extension installation package.** Do not describe these SDKs as a browser extension.
-
-## Architecture and operating logic
-
-~~~mermaid
-flowchart LR
-  Site[Public site] --> App[User Web App]
-  App --> API[AnyGrok API / BFF]
-  Ops[Separate Ops origin] --> API
-  API --> Business[(Separate business PostgreSQL)]
-  API --> Verifier[Independent verifier / receipt registry]
-  Workers[Least-privilege workers] --> Business
-  Workers --> Verifier
-  Workers --> Connectors[Payment / notification / reconciliation]
-  Edge[Fixed model entry /v1/responses] --> Stop[Private global stop gate]
-  Stop --> Native[Unmodified Sub2API]
-  Native --> Upstream[Approved upstream resources]
-  Native --> Billing[Sole model debit and execution balance]
-~~~
-
-1. **Authenticate and authorize.** Users use an approved X login; operators use separate OIDC/MFA. Current user/session/permission/configuration state and, where required, intent-bound WebAuthn step-up determine admission.
-2. **Commit intent before external action.** Persist the original operation, idempotency, object revision, owner and namespace first. Independent source verification and before-state replay/CAS admit effects; caller-supplied successful after-images do not.
-3. **Do not infer Key creation from a name.** Formal creation requires an isolated executor's original response receipt plus independent readback. A separate encrypted store supports one-time original-session or strictly verified server-rotated-session delivery. Source consumption is not proof that the browser received the secret.
-4. **Keep financial domains separate.** Principal, bonus, ordinary earnings, platform subsidies, risk holds and payouts are distinct. A bonus lifecycle in source is not a deployed native writer. Refunds require stop/drain and original subtract evidence before independently confirmed cash processing.
-5. **Unknown is not a retry button.** Timeouts, lost acknowledgements and uncertain receipt/registry/apply outcomes retain the original operation and permanent fence. Query the original reference; do not resend with a new key or infer success from balance differences.
-
-See [architecture and lifecycles](<docs/guides/architecture.en.md>) and the [historical requirements baseline](<docs/requirements/00-scope-and-decisions.md>). Commercial permission, upstream privacy, OAuth clients, financial rules and production promotion require separate approvals. Code merge and button availability grant none of them.
-
-## Quick start: local demo only
-
-Use **native Node.js 24 LTS** and exact **pnpm 10.34.9**, as pinned in [package.json](<package.json>). Do not provision local Docker, WSL, containers or VMs for this workflow.
-
-~~~sh
-# Prepared environment: validate only; no automatic download or installation
-node scripts/bootstrap.mjs --check
-node scripts/verify-lock.mjs
-
-# Explicit demo: starts a local API and three frontend processes
-node scripts/pnpm.mjs dev
-~~~
-
-| Default demo address | Entry |
+| Boundary | Implementation and responsibility |
 | --- | --- |
-| http://127.0.0.1:5173 | Public site |
-| http://127.0.0.1:5174 | User Web App |
-| http://127.0.0.1:5175 | Ops demo |
-| http://127.0.0.1:4100 | Local API |
+| BFF/API | Same-origin identity/authorization/business control plane, native read/user delegation, without generic admin/billing or worker write keys |
+| Sub2API SDK | Fixed HTTP contracts, lossless IDs/money, capability manifests, scope-bound secrets and single-dispatch interfaces, not native DB access |
+| read/provision/supply/credit worker | One NATIVE_WORKER_PROFILE per process, with durable claim/send fence/CAS |
+| refund_control | Standalone writer CLI, separate from the refund source attestor, not a normal worker profile |
+| source-verifier | Independent read-only source plus signer/registry, not a runtimeBindingSchema profile or worker-self-reported original proof |
+| Standalone key create/delivery | bff binding, separate credentials and secret/receipt/delegation stores, without inventing a key_create enum |
+| Payment SDK/worker | Disabled defaults; synthetic mock and controlled signed connector, not a built-in named cash channel |
+| Normalized verifier/source registry | Independent authoritative prepare-unit and original signed receipt sources; callers cannot prove themselves with shared authority |
 
-These are launcher defaults, not a claim that this documentation update started services. Demo uses separate file state and simulated login/payment/upstream data, not connected real accounts. Select a demo identity and explore keys/usage, orders, supply and review. Stop the launcher with Ctrl+C and close task-owned tabs. Restart generates new development session keys, so old sessions require login again.
+[SDK types](<packages/sub2api-adapter/src/types.ts>) allow NativeClientConfig.profile values bff/read/provision/supply/credit/refund_control/source-verifier. [Runtime bindings](<packages/sub2api-adapter/src/capability-manifest.ts>) allow only bff/read/provision/supply/credit/refund_control, and the [normal native worker](<apps/worker/src/native-runtime.ts>) accepts read/provision/supply/credit. These enums are not interchangeable.
 
-**Preparing a new machine?** Review [bootstrap](<scripts/bootstrap.mjs>) first and run the following only with download/install authorization:
+## Build and actual standalone CLIs
 
-~~~sh
-# Explicit network download of SRI-pinned pnpm and exact locked dependencies
-node scripts/bootstrap.mjs --download --install-dependencies
+From the monorepo root with Node.js 24 / pnpm 10.34.9 and installed dependencies:
+
+~~~bash
+node scripts/bootstrap.mjs --check
+node scripts/pnpm.mjs --filter @anygrok/sub2api-adapter build
+node scripts/pnpm.mjs --filter @anygrok/payment-adapters build
+node scripts/pnpm.mjs --filter @anygrok/worker build
 ~~~
 
-Existing tools are not silently overwritten. Inspect failures first; --download-replace requires an explicit replacement decision. Installation disables lifecycle scripts; generating the business Prisma client is a separate authorized step. Do not substitute floating latest or an unverified PATH pnpm for the wrapper.
+Packages are private workspace packages, with source exports by default and compiled output under the production condition. Their READMEs document actual exports, money/outcome types and configuration examples without fake credentials; this page does not duplicate unsafe enabled/verified examples.
 
-## Development and validation
+Actual standalone commands (paths are operator-controlled private placeholders, not bundled configuration):
 
-~~~sh
-node scripts/pnpm.mjs typecheck
-node scripts/pnpm.mjs test
-node scripts/pnpm.mjs check:boundaries
-node scripts/pnpm.mjs test:release
-
-# Generate only when authorized; this is not a database migration
-node scripts/pnpm.mjs db:generate
-node scripts/pnpm.mjs build
-
-# Preview built static resources; start the API separately
-node scripts/pnpm.mjs preview
+~~~bash
+node --import tsx apps/worker/src/native-key-create-main.ts --check-config /absolute/private/key-create.json
+node --import tsx apps/worker/src/refund-control-main.ts --check-config /absolute/private/refund-control.json
+node --import tsx apps/worker/src/native-source-attestor-main.ts --check-config /absolute/private/source-attestor.json
 ~~~
 
-[Root scripts](<package.json>) also expose test:storage, test:e2e and test:browser. Counts across runners and overlapping scopes must not be added into a unique requirements total. Browser checks need approved local services and cleanup of owned tabs/processes/profiles. The integrated delivery separately ran native builds, actual browser capture and regression checks; see the [verification record](<docs/releases/verification.en.md>). No real business database or production service was used.
+Each also accepts --serve, which requires separate authorization. [Worker](<apps/worker/README.en.md>) explains check strength: check-config is not production readiness; some checks read operator signer/manifest files but connect to no DB/native service. This task ran none and read no secrets. There is no --profile plugins, --verify-live or extension-install command.
 
-## Repository map
+## Configuration domains, names/references only
 
-~~~text
-apps/        site · console(app + ops) · api · worker
-packages/    contracts · domain · db · sub2api-adapter · payment-adapters · testkit · ui
-scripts/     toolchain, validation, demo, packaging and controlled release tools
-deploy/      scoped env, systemd and reverse-proxy templates, not installed services
-config/      non-secret policy examples and version constraints
-docs/        guides, requirements, technical, development, review/remediation, releases
-~~~
+| Process | Variables/template |
+| --- | --- |
+| API/BFF | NATIVE_RUNTIME_CONFIG, NATIVE_CAPABILITY_PUBLIC_KEYS, SUB2API_READ_KEY; [API-only template](<deploy/env.production.example>) |
+| Native worker | NATIVE_WORKER_PROFILE and matching NATIVE_<PROFILE>_CONFIG/KEY; [read](<deploy/env.worker-read.example>) / [provision](<deploy/env.worker-provision.example>) / [supply](<deploy/env.worker-supply.example>) / [credit](<deploy/env.worker-credit.example>) |
+| Native evidence/scanner | NATIVE_EVIDENCE_RUNTIME_CONFIG, NATIVE_EVIDENCE_ATTESTOR_TOKEN, NATIVE_EVIDENCE_REGISTRY_TOKEN, NATIVE_USAGE_SCAN_SOURCE_CONFIG, NATIVE_USAGE_SCAN_SOURCE_READ_KEY |
+| Payment | PAYMENT_CONNECTOR_POLICY, PAYMENT_REQUEST_PRIVATE_KEY; [payment template](<deploy/env.worker-payment.example>) |
+| Standalone writer/source | REFUND_CONTROL_*, NATIVE_KEY_CREATE_*, NATIVE_SOURCE_*; exact variables/file schemas in [Worker entries](<apps/worker/README.en.md>) |
+| Verifier | Clients use NORMALIZED_VERIFIER_ENDPOINT/SERVICE_TOKEN; NORMALIZED_USAGE_READ_KEY belongs only to the independent verifier, never API/workers |
 
-[Source map](<docs/development/source-map.md>) · [Technical manual](<docs/technical/README.md>) · [Runtime runbook](<docs/remediation/v05-runbook.md>)
+The [root .env index](<.env.example>) is deliberately blank and must not be sourced wholesale. Configuration references, signed policies and public keys may be documented; real tokens/private keys/native JWTs/passwords/key plaintext never belong in source, frontend, logs, tickets or media. Scopes must also match environment/instance/epoch, native commit/artifact, config digest, adapter/schema, expiry and current business approvals.
 
-## One repository, five focused branches
+## Execution and recovery rules
 
-Repository: **copypasteltd/anygrok**. SSH remote: git@github.com:copypasteltd/anygrok.git.
+- Native RemoteOutcome.effectState is none/confirmed/unknown; connectors return receipt/unknown. HTTP 200, balance differences, usage rows and SDK mocks are not transaction-level financial proof.
+- Persist the frozen original operation/actor/key/payload/send_fence before network. Apply afterward only with the same fence, CAS, current policy, unexpired/unrevoked evidence and every gate. Memory dispatch/replay stores are test-only.
+- Timeout, write 401, interrupted stream or lost receipt is unknown. Query the original reference, never replace keys to resend. Native credit-operation query is explicitly unsupported; hold without proof instead of inventing endpoints.
+- Continuously check key/delegation/authorization/evidence expiry. Lost one-time delivery permits neither redisplay nor recreation. Scheduling pause is not upstream revocation or proof all in-flight work stopped.
+- Real supply needs commercial permission, lawful sharing terms, privacy isolation and cash isolation. Real collection/refund/payout needs channel approval, KYC and independent cash acceptance. Frontend gates and synthetic manifests cannot bypass those conditions.
 
-| Branch | Focus | Shared rule |
-| --- | --- | --- |
-| [main](<https://github.com/copypasteltd/anygrok/tree/main>) | Canonical platform and overview | Integration baseline |
-| [docs](<https://github.com/copypasteltd/anygrok/tree/docs>) | Solution, guides, evidence and media | Full monorepo, not a documentation-only partial checkout |
-| [app](<https://github.com/copypasteltd/anygrok/tree/app>) | User Web App | Retains shared API/domain/contracts |
-| [admin](<https://github.com/copypasteltd/anygrok/tree/admin>) | Separate Ops entry and governance | Retains build dependencies and security boundaries |
-| [plugins](<https://github.com/copypasteltd/anygrok/tree/plugins>) | Server-side SDKs and adapters | Not a browser extension |
+## Visible media: developer/integration documentation, not plugin UI
 
-Use separate worktrees without splitting the product into incompatible repositories. Do not force-push to manufacture synchronization. See [branch and directory conventions](<docs/guides/branch-layout.en.md>).
+![Server integration reference](<docs/media/screenshots/integrations.png>)
+![Integration demonstration](<docs/media/gif/integrations-flow.gif>)
 
-## Screenshots, GIFs and video
+These stable paths are filled by real-page recording workflows. Missing files are not completed evidence. Actual entries are site http://127.0.0.1:5173/developers, APP 5174, Admin 5175 and API 4100. Demonstrations show public documentation/control-plane pages, not an installed extension, native request or cash transaction.
 
-Captured from the actual local in-memory demo, without real upstream resources or funds. MP4 files are actual interaction recordings; GIFs are sequences of actual screenshots, not continuous video. See [media provenance and hashes](<docs/media/README.en.md>) and [redacted HTTP responses](<docs/media/responses/README.en.md>).
+## Sources and acceptance status
 
-| Surface | Screenshots | GIF preview | Actual recording |
-| --- | --- | --- | --- |
-| APP | [Overview](<docs/media/screenshots/app-overview.png>) · [Key policy](<docs/media/screenshots/app-key-policy.png>) · [Usage](<docs/media/screenshots/app-usage.png>) | [APP preview](<docs/media/gif/app-flow.gif>) | [MP4](<docs/media/video/app-flow.mp4>) |
-| Admin | [Overview](<docs/media/screenshots/admin-overview.png>) · [Configuration](<docs/media/screenshots/admin-config.png>) | [Admin preview](<docs/media/gif/admin-flow.gif>) | [MP4](<docs/media/video/admin-flow.mp4>) |
-| Integrations/SDK | [Developer contracts](<docs/media/screenshots/integrations.png>) | [Integration preview](<docs/media/gif/integrations-flow.gif>) | [MP4](<docs/media/video/integrations-flow.mp4>) |
+[Sub2API SDK](<packages/sub2api-adapter/README.en.md>) · [Payment SDK](<packages/payment-adapters/README.en.md>) · [Native wiring](<docs/development/native-connection.md>) · [Runbook](<docs/remediation/v05-runbook.md>).
 
-![Actual APP interface](<docs/media/screenshots/app-overview.png>)
-
-![APP preview: actual screenshot sequence](<docs/media/gif/app-flow.gif>)
-
-The integration screenshot shows the actual developer-contract page, **not an unimplemented browser-extension UI**. Unpublished model routes remain closed. Media does not establish real payment, upstream billing, PostgreSQL durability or production security acceptance.
-
-## Before production
-
-The [deployment guide](<docs/guides/deployment.en.md>) covers scoped credentials/env, X/OIDC/WebAuthn, verifier/registry/attestor separation, business database roles, financial gates, refund control, pinned upgrades and recovery.
-
-- Production requires native mode and PostgreSQL with separate API/worker/kernel identities. Never source the entire root env inventory.
-- Protect the independent Ops origin. Page origin and hidden buttons do not replace server authorization.
-- Complete attempts, atomic debit, zero overdraft, hard budgets, isolation and drain guarantees require target evidence or formal requirement decisions. Usage mirrors cannot invent them.
-- Real PG/Redis, Linux/systemd/Caddy/TLS, upstream, OAuth/IdP/hardware passkeys, payment/banks, backup/restore and commercial/financial approvals remain NOT_RUN unless independent evidence covers that exact version.
-- The [current ledger](<docs/remediation/current-progress.json>) is a navigation aid. The [older delivery status](<docs/remediation/final-status.md>) and later batches are bounded historical evidence, not automatic current release approval. No blanket all-tests/security/production-passed assertion is made.
-
-## Maintenance and licensing
-
-Each feature change updates both languages, actual commands, source links, media status and [changelog](<docs/releases/CHANGELOG.en.md>). Validation records identify commit, time, runner, scope, exit code and exclusions. Commit, push, version release and production promotion are separate actions within the current user's authorization; do not create automatic schedules.
-
-No root project LICENSE declaration is present. **Do not assume MIT, Apache or commercial-use permission.** Maintainers must choose the project license; third-party and upstream licenses require separate review. Exact locks and SBOMs are not completed vulnerability or legal reviews.
+Real PG/Redis, IdP, native authorization/cache/isolation/billing, payment channels, cash/KYC and legal permission verification were NOT_RUN in this documentation task. Source, synthetic tests and page media establish only their respective scopes. An SDK specification is neither a native kernel fork nor production readiness.
