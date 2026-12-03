@@ -1,0 +1,47 @@
+{
+  "schema_version": "anygrok.bonus-cli-validation.v1",
+  "executedAt": "2026-12-03T03:58:22.495Z",
+  "status": "PASS",
+  "scope": "Actual source executable configuration parse only; no authority/key/journal/DB/native or registry read, no server/listener",
+  "checks": [
+    {
+      "entry": "apps/worker/src/bonus-issue-main.ts",
+      "args": [
+        "--check-config",
+        "<synthetic-public-config>"
+      ],
+      "exitCode": 0,
+      "response": {
+        "status": "configuration-parsed-not-ready",
+        "profile": "bonus_issue",
+        "database": "not-connected",
+        "native": "not-contacted",
+        "registry": "not-contacted",
+        "journal": "not-opened",
+        "signed_manifest": "not-verified",
+        "source": "independent-signed-readiness-required"
+      },
+      "stderr": ""
+    },
+    {
+      "entry": "apps/worker/src/bonus-issue-source-main.ts",
+      "args": [
+        "--check-config",
+        "<synthetic-public-config>"
+      ],
+      "exitCode": 0,
+      "response": {
+        "status": "configuration-parsed",
+        "ready": false,
+        "profile": "bonus_issue",
+        "listen": "127.0.0.1:8449",
+        "database": "not-connected",
+        "native": "not-contacted",
+        "journal": "not-opened",
+        "signing_key": "not-read",
+        "runtime_policy": "not-loaded"
+      },
+      "stderr": ""
+    }
+  ]
+}

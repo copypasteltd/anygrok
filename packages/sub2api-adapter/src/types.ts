@@ -53,7 +53,7 @@ export interface NativeClientConfig {
     /** Operator configuration, fixed at construction. No method accepts a destination URL. */
     readonly baseURL: string;
     /** Exact process profile; production factories always set it. */
-    readonly profile?: 'bff' | 'read' | 'provision' | 'supply' | 'credit' | 'refund_control' | 'source-verifier';
+    readonly profile?: 'bff' | 'read' | 'provision' | 'supply' | 'credit' | 'refund_control' | 'bonus_issue' | 'source-verifier';
     readonly secretTTLms?: number;
     readonly capabilityExpiresAt?: string;
     readonly capabilityScopes?: readonly string[];
@@ -79,6 +79,10 @@ export interface NativeClientConfig {
         readonly evidenceRef: string;
     };
     readonly dispatchStore?: SingleDispatchStore;
+    /** Revalidate exact original admission after the permanent transport fence, before HTTP. */
+    readonly bonusIssueBeforeDispatch?: (request:Readonly<{operation:WriteOperation;method:'POST';path:string;requestBody:string}>)=>Promise<void>;
+    /** Private original HTTP capture. Only bonus_issue accepts it; never returned in public DTOs. */
+    readonly bonusIssueCapture?: (capture:Readonly<{operation:WriteOperation;method:'POST';path:string;requestBody:string;responseBodyBase64:string;httpStatus:200;sourceRef:string}>)=>Promise<void>;
     readonly groups?: NativeGroupsConfig;
     readonly quarantine?: QuarantinePrecondition;
     /** Fixed registered callback/proxy; methods cannot override either. */

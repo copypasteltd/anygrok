@@ -21,7 +21,7 @@ Keep the complete monorepo: business gates, durable claims, signed evidence and 
 | Payment SDK/worker | Disabled defaults; synthetic mock and controlled signed connector, not a built-in named cash channel |
 | Normalized verifier/source registry | Independent authoritative prepare-unit and original signed receipt sources; callers cannot prove themselves with shared authority |
 
-[SDK types](<packages/sub2api-adapter/src/types.ts>) allow NativeClientConfig.profile values bff/read/provision/supply/credit/refund_control/source-verifier. [Runtime bindings](<packages/sub2api-adapter/src/capability-manifest.ts>) allow only bff/read/provision/supply/credit/refund_control, and the [normal native worker](<apps/worker/src/native-runtime.ts>) accepts read/provision/supply/credit. These enums are not interchangeable.
+[SDK types](<packages/sub2api-adapter/src/types.ts>) allow NativeClientConfig.profile values bff/read/provision/supply/credit/refund_control/bonus_issue/source-verifier. [Runtime bindings](<packages/sub2api-adapter/src/capability-manifest.ts>) allow only bff/read/provision/supply/credit/refund_control/bonus_issue, and the [normal native worker](<apps/worker/src/native-runtime.ts>) accepts read/provision/supply/credit. These enums are not interchangeable.
 
 ## Build and actual standalone CLIs
 

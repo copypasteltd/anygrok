@@ -71,7 +71,7 @@ node scripts/pnpm.mjs build
 - **Key**：原始 create capture + 独立 readback，ready/consumption 与当前会话续接严格绑定；120秒秘密 TTL 不重置。非零 overlap 无真实 native expiry 强保证则关闭。receipt 过期不续签原事实。
 - **付款/出款**：[connector](<../../packages/payment-adapters/src/connector.ts>)是通用受控协议，不是命名商户已接入。商户/币种/beneficiary、hosted checkout allowlist、原签名与独立 registry、双人审批/冷却、KYC/银行均需逐项就绪。
 - **退款**：原付款/credit、原 namespace/actor/contract/native IDs 冻结；完整 stop/inactive inventory/cache deadline 与独立 inflight drain；原 subtract capture/query 与现金确认分开。现有 unknown 禁止二次 subtract/refund。
-- **赠金/补贴**：policy、双人批准、独立预算/历史成功 attempt、原生专用原收据与独立账本。[真实 bonus sender 未配置](<../remediation/continue-2026-12-03/batch03-bonus.md>)，不得以领域已实现宣称业务已开放。
+- **赠金/补贴**：policy、双人批准、独立预算/历史成功 attempt、原生专用原收据与独立账本。[新批准赠金正向发放writer](<bonus-issue.md>)已实现显式政策、单次准入、原始回执和独立签名，默认不接真实目标。原生推荐返利副作用需独立批准；历史未知命令不重发，共享余额扣回／换币未启用。代码通过不表示业务已开放。
 - **运维**：未知依赖观测不是健康；恢复证据、告警实际投递、审计/retention 和持久 callback/outbox 需端到端验收。
 
 经营许可、上游池化/转售和隐私授权、OAuth 客户端、财务政策、商户渠道、生产发布是不同门禁。Git push/源码测试不授予其中任何批准。

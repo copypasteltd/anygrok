@@ -1,4 +1,4 @@
-import {BONUS_SUBSIDY_COLLECTIONS,digest,type DomainRecord,type PlatformState} from '@anygrok/domain';
+import {BONUS_SUBSIDY_COLLECTIONS,bonusIssueDispatchPlan,digest,object,str,type DomainRecord,type PlatformState} from '@anygrok/domain';
 import {StoreError} from './errors.js';
 import {canonicalJson} from './json.js';
 import type {TrustedEvidenceLookup,TrustedNormalizedEvidence} from './normalized-source-validation.js';
@@ -19,6 +19,15 @@ function exactProof(row:DomainRecord,source:TrustedNormalizedEvidence,environmen
  const stored=Object.fromEntries(fields.map(k=>[k,row[k]??null]));
  if(source.environment!==environment||source.revokedAt!==null||!['provider_signature','native_http_verifier','independent_reconciliation'].includes(source.method)||!sha.test(source.rawDigest??'')||!sha.test(source.targetDigest??'')||!source.eventId||!Number.isFinite(Date.parse(source.issuedAt))||!Number.isFinite(Date.parse(source.expiresAt))||source.issuedAt>at||source.expiresAt<=at||source.issuedAt>=source.expiresAt||digest(source.payload)!==source.payloadDigest||row.evidence_id!==source.id||row.issuer_id!==source.issuer||row.verification_method!==source.method||row.status!=='verified'||row.revoked_at!==null||row.source_raw_digest!==undefined&&row.source_raw_digest!==source.rawDigest||digest(stored)!==digest(immutable)||row.receipt_digest!==digest(immutable))fail('BONUS_SUBSIDY_INDEPENDENT_ORIGINAL_SOURCE_MISMATCH:'+source.id);
 }
+
+/** Live original-source admission for a newly approved ISSUE; snapshot verified flags are not authority. */
+export async function validateBonusIssueDispatchSources(state:PlatformState,environment:string,at:string,lookup:TrustedEvidenceLookup,commandId:string,options:{allowReserved?:boolean;admissionId?:string;writerInstanceId?:string}={}):Promise<void>{
+ const snapshot=structuredClone(state);bonusIssueDispatchPlan(snapshot,{environment,demo:false,now:()=>at,id:()=>fail('BONUS_DISPATCH_NO_IDS')},commandId,options);
+ const closure=bonusSubsidyEvidenceClosure(snapshot),used=new Map<string,TrustedNormalizedEvidence>();
+ for(const id of closure.evidenceIds){const source=await lookup(id),row=snapshot.evidenceRecords[id];if(!source||!row)fail('BONUS_SUBSIDY_INDEPENDENT_SOURCE_REQUIRED:'+id);exactProof(row!,source!,environment,at);used.set(id,source!);}
+ for(const id of closure.approvalIds){const row=snapshot.approvals[id];if(!row||row.status!=='approved'||row.revoked_at||String(row.expires_at)<=at||!Array.isArray(row.evidence_refs)||!row.evidence_refs.length)fail('BONUS_SUBSIDY_INDEPENDENT_APPROVAL_REQUIRED:'+id);for(const eid of row!.evidence_refs as string[]){const p=used.get(String(eid));if(!p||!['policy_approval','financial_approval','config_review'].includes(p.kind)||p.subjectId!==row!.subject_id||p.targetDigest!==row!.target_digest||p.payload.approval_id!==id||p.payload.action!==row!.action||canonicalJson(p.payload.approved_by)!==canonicalJson(row!.approved_by)||p.payload.requested_by!==row!.requested_by)fail('BONUS_SUBSIDY_APPROVAL_SOURCE_SCOPE_MISMATCH:'+id);}}
+}
+
 /** Independent verifier rebuild: hydrate only externally resolved original facts, then replay from before. */
 export async function validateBonusSubsidySources(before:PlatformState,after:PlatformState,environment:string,at:string,lookup:TrustedEvidenceLookup):Promise<TrustedNormalizedEvidence[]> {
  const events=newBonusSubsidyEvents(before,after),changed=BONUS_SUBSIDY_COLLECTIONS.some(n=>canonicalJson(before[n])!==canonicalJson(after[n]));
@@ -34,5 +43,9 @@ export async function validateBonusSubsidySources(before:PlatformState,after:Pla
  }
  for(const name of ['configs','financialPolicies','users','roleGrants','consumers','suppliers','attempts','logicalRequests','bindingEpochs','risks','reconciliationCases','chargebacks'] as const)if(canonicalJson(before[name])!==canonicalJson(after[name]))fail('BONUS_SUBSIDY_PREREQUISITE_MUST_PREEXIST:'+name);
  for(const e of events)if(String(e.occurred_at)>at||String(e.occurred_at)<String(before.createdAt))fail('BONUS_SUBSIDY_EVENT_CLOCK_INVALID');
- const replayed=replayBonusSubsidyEvents(base,events,environment);assertBonusSubsidyReplay(before,after,replayed);return [...used.values()];
+ const replayed=replayBonusSubsidyEvents(base,events,environment);assertBonusSubsidyReplay(before,after,replayed);
+ // Replay establishes the immutable event; current-clock admission independently
+ // rechecks expiry, current ownership, risk, policy, approvals and every source.
+ for(const event of events){const command=object(event.command);if(command.kind==='bonus_dispatch_reserve')bonusIssueDispatchPlan(replayed,{environment,demo:replayed.demo,now:()=>at,id:()=>fail('BONUS_DISPATCH_UNDECLARED_ID')},str(command,'commandId'),{allowReserved:true,admissionId:str(command,'admissionId'),writerInstanceId:str(command,'writerInstanceId')});}
+ return [...used.values()];
 }

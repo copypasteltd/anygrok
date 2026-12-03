@@ -21,7 +21,7 @@
 | Payment SDK/worker | 默认关闭；合成 mock 与受控签名 connector，不内置命名现金渠道 |
 | normalized verifier / source registry | 独立 authoritative prepare-unit 与原始签名收据来源，不与调用者共用权限证明自己 |
 
-[SDK 类型](<packages/sub2api-adapter/src/types.ts>)的 NativeClientConfig.profile 为 bff/read/provision/supply/credit/refund_control/source-verifier；[runtime binding](<packages/sub2api-adapter/src/capability-manifest.ts>)仅为 bff/read/provision/supply/credit/refund_control；[通用 worker](<apps/worker/src/native-runtime.ts>)只接受 read/provision/supply/credit。这些枚举不可互换。
+[SDK 类型](<packages/sub2api-adapter/src/types.ts>)的 NativeClientConfig.profile 为 bff/read/provision/supply/credit/refund_control/bonus_issue/source-verifier；[runtime binding](<packages/sub2api-adapter/src/capability-manifest.ts>)仅为 bff/read/provision/supply/credit/refund_control/bonus_issue；[通用 worker](<apps/worker/src/native-runtime.ts>)只接受 read/provision/supply/credit。这些枚举不可互换。
 
 ## 启动、构建与真实 CLI
 
