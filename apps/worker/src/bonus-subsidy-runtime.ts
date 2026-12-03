@@ -5,6 +5,8 @@ export interface BonusSubsidyRuntimeOptions {
  resolveOriginalEffect:(command:Readonly<DomainRecord>)=>Promise<string|undefined>;
  lookup:TrustedEvidenceLookup;
  limit?:number;
+ /** Explicit original command subset; dedicated writer recovery must not touch unrelated pending commands. */
+ commandIds?:readonly string[];
 }
 export interface BonusSubsidyRuntimeResult {selected:number;applied:number;held:number;blocked:number;skipped:number;externalDispatch:'NOT_RUN';}
 const sha=/^sha256:[a-f0-9]{64}$/;
@@ -15,9 +17,10 @@ function sourceValid(source:TrustedNormalizedEvidence|undefined,command:DomainRe
 }
 /** Bounded, original-effect-only recovery. All source I/O occurs outside the store transaction. */
 export async function runBonusSubsidyOnce(store:PlatformStore,deps:EngineDependencies,options:BonusSubsidyRuntimeOptions):Promise<BonusSubsidyRuntimeResult>{
- if(!deps.environment||deps.demo||typeof options?.lookup!=='function'||typeof options?.resolveOriginalEffect!=='function'||Object.keys(options).some(k=>!['lookup','resolveOriginalEffect','limit'].includes(k)))throw new PlatformError('BONUS_SUBSIDY_RUNTIME_CONFIG_REQUIRED',503);
+ if(!deps.environment||deps.demo||typeof options?.lookup!=='function'||typeof options?.resolveOriginalEffect!=='function'||Object.keys(options).some(k=>!['lookup','resolveOriginalEffect','limit','commandIds'].includes(k)))throw new PlatformError('BONUS_SUBSIDY_RUNTIME_CONFIG_REQUIRED',503);
  const limit=options.limit??10;if(!Number.isSafeInteger(limit)||limit<1||limit>20)throw new PlatformError('BONUS_SUBSIDY_RUNTIME_LIMIT_INVALID',422);
- const state=await store.read(),ids=Object.entries(state.bonusCommands).filter(([,r])=>['claimed','held'].includes(String(r.status))&&r.effect_state==='unknown').map(([id])=>id).sort().slice(0,limit),total:BonusSubsidyRuntimeResult={selected:ids.length,applied:0,held:0,blocked:0,skipped:0,externalDispatch:'NOT_RUN'};
+ if(options.commandIds&&(!Array.isArray(options.commandIds)||options.commandIds.length<1||options.commandIds.length>20||new Set(options.commandIds).size!==options.commandIds.length||options.commandIds.some(id=>typeof id!=='string'||!id||id.length>200)))throw new PlatformError('BONUS_SUBSIDY_RUNTIME_COMMAND_SCOPE_INVALID',422);
+ const state=await store.read(),ids=Object.entries(state.bonusCommands).filter(([id,r])=>(!options.commandIds||options.commandIds.includes(id))&&['claimed','held'].includes(String(r.status))&&r.effect_state==='unknown').map(([id])=>id).sort().slice(0,limit),total:BonusSubsidyRuntimeResult={selected:ids.length,applied:0,held:0,blocked:0,skipped:0,externalDispatch:'NOT_RUN'};
  for(const id of ids){const current=await store.read(),command=current.bonusCommands[id];if(!command||!['claimed','held'].includes(String(command.status))){total.skipped++;continue;}
   let source:TrustedNormalizedEvidence|undefined;try{const evidenceId=await options.resolveOriginalEffect(Object.freeze(structuredClone(command)));if(evidenceId){const found=await options.lookup(evidenceId);if(found?.id===evidenceId)source=structuredClone(found);}}catch{total.blocked++;continue;}
   const at=deps.now(),validSource=sourceValid(source,command,deps.environment,at)?source:undefined,eventId=digest({runtime:'bonus-original-effect/v1',command:id,source:validSource?validSource.id:null,raw:validSource?validSource.rawDigest:null}),action:BonusSubsidyCommand=validSource?{kind:'bonus_apply',eventId,commandId:id,evidenceId:validSource.id}:{kind:'bonus_hold',eventId,commandId:id,reasonCode:'ORIGINAL_NATIVE_BONUS_EFFECT_UNCONFIRMED'};

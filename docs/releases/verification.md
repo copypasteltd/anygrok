@@ -21,6 +21,10 @@
 
 [本轮证据](<../remediation/capacity-refresh-2026-12-03/README.md>)记录15文件182/182相关回归、全仓tsc构建、190当前源码闭包严格测试类型与27源码文件ESLint通过。真实API路由产生3种容量响应，明确保留unknown/stale/held；来源为合成HTTP与内存状态，不是实时上游或PG验收。修复执行中撤权无法持久化hold和内部policy字段引起的公开DTO500；旧失败报告保留。
 
+## 新批准赠金正向发放
+
+[本轮证据](<../remediation/bonus-native-2026-12-03/README.md>)记录15文件140/140相关回归、全仓构建、161当前源码闭包严格测试类型和33源码文件ESLint通过。包括原始HTTP加额ACK、永久日志、独立签名／原始registry、prepared-unit权威重演与fake SQL持久化、日志等待期间过期及历史未知不重发。真实原生推荐返利副作用、推广预算、目标PG和商业／财务批准仍未验收；本writer不发送共享余额扣回或换币。
+
 ## 供应链与未执行项
 
 [当前依赖复核](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>)核对494个精确依赖元数据，并完成494个版本的OSV查询，未返回公告匹配。原533个依赖、12组受影响关系的历史记录保留。扫描结果不等于无漏洞保证或法律批准。
