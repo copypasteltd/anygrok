@@ -1,0 +1,43 @@
+{
+  "schema_version": "anygrok.native-pg-candidate.v1",
+  "status": "IMMUTABLE_FIXED_SOURCE_AND_INDEPENDENT_REBUILD_PASS",
+  "sourceCommit": "b528c6488bc182346622f79281b4e239d72fb9df",
+  "candidate": "candidate-20261203-b528c64",
+  "archive": "AnyGrok-source-v0.5.0-candidate-20261203-b528c64.zip",
+  "archiveBytes": 26738971,
+  "archiveSha256": "2304ceafb94ac6209503e20687a0e46232673aa106f36997b49fef6b190590e3",
+  "files": 2722,
+  "archiveEntries": 2723,
+  "staticVerification": {
+    "status": "PASS",
+    "sourceFiles": 2722,
+    "testFiles": 177,
+    "declaredCases": 1910,
+    "testExecution": "NOT_RUN; static inventory only",
+    "verificationScope": "exact selected source set; excluded runtime/dependency/tool directories are not assessed by this command",
+    "parser": {
+      "version": "5.9.3",
+      "source": "explicit_external_parser",
+      "execution": "static_AST_only"
+    }
+  },
+  "independentReconstruction": {
+    "status": "PASS",
+    "steps": 13,
+    "startedAt": "2026-12-03T05:53:59.711Z",
+    "completedAt": "2026-12-03T06:02:08.357Z",
+    "scope": "Fresh source extraction, independently installed frozen dependencies, service/app/admin/site builds, source+compiled synthetic in-memory smoke, archive regressions; no production or database acceptance"
+  },
+  "preservedOldArtifacts": 22,
+  "publishedValidation": {
+    "originalSha256": "b388255510d7ef7a03a80f6e47b4028dab07847fdeeb19dcb244e5bc6b3b5618",
+    "publishedSha256": "7deb399ad8b39e17442bb2905d1794598b984b312f64207ecef50fc0153fe705",
+    "normalization": "Public copy UTF8/LF serialized with unchanged JSON values; immutable release original unchanged"
+  },
+  "productionRelease": "HOLD",
+  "limits": [
+    "Later evidence-only documentation commits are outside these fixed source bytes",
+    "Selected real local nativePG migration/role/transaction/bonus/restart/restore checks passed separately; production target PG/TLS/HA and unexercised transitions remain unaccepted",
+    "Actual native/IdP/payment/treasury effects and commercial/legal/privacy/financial approvals remain missing"
+  ]
+}

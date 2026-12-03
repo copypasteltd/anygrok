@@ -1,0 +1,12 @@
+{
+  "status": "VERIFIED_NATIVE_RUNTIME_EXTRACTED",
+  "archiveSha256": "520c8c6f19abb3b31fa83ec5e486e2f769eedd7593d94e60a7cda8a5bfb4df91",
+  "files": 1572,
+  "bytes": 143282220,
+  "executed": "NOT_RUN",
+  "roots": [
+    "bin",
+    "lib",
+    "share"
+  ]
+}

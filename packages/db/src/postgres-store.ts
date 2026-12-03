@@ -73,7 +73,7 @@ export async function openReadOnlyBusinessDatabase(databaseUrl:string,nativeIden
 /** Production service login must not own tables or inherit financial/verifier powers. */
 export async function assertRuntimeDatabaseRole(tx: PrismaTransaction): Promise<void> {
     const rows = await tx.$queryRaw<{ safe: boolean }[]>`SELECT (
-      NOT r.rolsuper AND NOT r.rolcreatedb AND NOT r.rolcreaterole
+      NOT r.rolsuper AND NOT r.rolcreatedb AND NOT r.rolcreaterole AND NOT r.rolbypassrls
       AND pg_has_role(current_user,'anygrok_runtime','MEMBER')
       AND NOT pg_has_role(current_user,'anygrok_ledger_builder','MEMBER')
       AND NOT pg_has_role(current_user,'anygrok_evidence_verifier','MEMBER')

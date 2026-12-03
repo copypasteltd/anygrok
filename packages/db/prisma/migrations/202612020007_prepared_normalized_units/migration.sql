@@ -10,7 +10,7 @@ GRANT SELECT ON anygrok_business.normalized_evidence_registry,anygrok_business.n
 CREATE TRIGGER prepared_unit_immutable BEFORE UPDATE OR DELETE ON anygrok_business.normalized_prepared_units FOR EACH ROW EXECUTE FUNCTION anygrok_business.reject_history_mutation();
 CREATE TRIGGER applied_unit_immutable BEFORE UPDATE OR DELETE ON anygrok_business.normalized_applied_units FOR EACH ROW EXECUTE FUNCTION anygrok_business.reject_history_mutation();
 -- Defer business foreign keys to commit: source/journal/receipt cycles remain atomic, never disabled.
-DO $$ DECLARE c record; BEGIN FOR c IN SELECT n.nspname,t.relname,c.conname FROM pg_constraint c JOIN pg_class t ON t.oid=c.conrelid JOIN pg_namespace n ON n.oid=t.relnamespace WHERE n.nspname='anygrok_business' AND c.contype='f' LOOP EXECUTE format('ALTER TABLE %I.%I ALTER CONSTRAINT %I DEFERRABLE INITIALLY DEFERRED',c.nspname,c.relname,c.conname);END LOOP;END $$;
+DO $$ DECLARE foreign_key record; BEGIN FOR foreign_key IN SELECT n.nspname,t.relname,con.conname FROM pg_catalog.pg_constraint con JOIN pg_catalog.pg_class t ON t.oid=con.conrelid JOIN pg_catalog.pg_namespace n ON n.oid=t.relnamespace WHERE n.nspname='anygrok_business' AND con.contype='f' LOOP EXECUTE format('ALTER TABLE %I.%I ALTER CONSTRAINT %I DEFERRABLE INITIALLY DEFERRED',foreign_key.nspname,foreign_key.relname,foreign_key.conname);END LOOP;END $$;
 CREATE FUNCTION anygrok_business.apply_prepared_unit_root(p_id uuid,p_digest anygrok_business.digest256,p_revision bigint,p_environment text) RETURNS uuid LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,anygrok_business AS $$
 DECLARE u anygrok_business.normalized_prepared_units%ROWTYPE; item jsonb; r jsonb; prior jsonb; name text; scope text; source_id text; jid uuid;
 BEGIN

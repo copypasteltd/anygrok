@@ -25,6 +25,10 @@
 
 [本轮证据](<../remediation/bonus-native-2026-12-03/README.md>)记录15文件140/140相关回归、全仓构建、161当前源码闭包严格测试类型和33源码文件ESLint通过。包括原始HTTP加额ACK、永久日志、独立签名／原始registry、prepared-unit权威重演与fake SQL持久化、日志等待期间过期及历史未知不重发。真实原生推荐返利副作用、推广预算、目标PG和商业／财务批准仍未验收；本writer不发送共享余额扣回或换币。
 
+## 真实本机原生PG验收
+
+[最终run-17](<../remediation/postgres-native-2026-12-03/run-17/status.json>)在真实Windows原生PostgreSQL17.12执行21份迁移，23项实际角色／事务／财务路径检查及实例重启、pg_dump／pg_restore通过。原始测试Ed25519凭证、赠金准入／入账／重复拒绝／撤销拒绝、正式store重开和聚合journal篡改拒绝已真实执行；任务进程已停止。源码相关回归92/92、全仓构建、126源码严格类型和10文件ESLint通过。详见[本轮范围与失败记录](<../remediation/postgres-native-2026-12-03/README.md>)；生产目标和真实上游仍未验收。
+
 ## 供应链与未执行项
 
 [当前依赖复核](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>)核对494个精确依赖元数据，并完成494个版本的OSV查询，未返回公告匹配。原533个依赖、12组受影响关系的历史记录保留。扫描结果不等于无漏洞保证或法律批准。

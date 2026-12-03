@@ -1,0 +1,206 @@
+{
+  "status": "FAIL",
+  "startedAt": "2026-12-03T04:57:19.567Z",
+  "scope": "Actual native PostgreSQL17 with generated Prisma and distinct login roles; no fake SQL/native DB/native HTTP",
+  "checks": [
+    {
+      "name": "engine-and-actual-login-identities",
+      "status": "PASS",
+      "durationMs": 240,
+      "facts": {
+        "version": "170012",
+        "roles": [
+          "anygrok_fixture_runtime",
+          "anygrok_fixture_verifier",
+          "anygrok_fixture_source"
+        ]
+      }
+    },
+    {
+      "name": "runtime-role-guard-low-privilege",
+      "status": "PASS",
+      "durationMs": 23
+    },
+    {
+      "name": "runtime-journal-DML",
+      "status": "PASS",
+      "durationMs": 12,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table journals",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table journals`"
+      }
+    },
+    {
+      "name": "runtime-ledger-DML",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table ledger_balances",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table ledger_balances`"
+      }
+    },
+    {
+      "name": "runtime-prepared-forgery",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table normalized_prepared_units",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table normalized_prepared_units`"
+      }
+    },
+    {
+      "name": "runtime-registry-DML",
+      "status": "PASS",
+      "durationMs": 4,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table normalized_evidence_registry",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table normalized_evidence_registry`"
+      }
+    },
+    {
+      "name": "runtime-audit-update",
+      "status": "PASS",
+      "durationMs": 4,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table audit_events",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table audit_events`"
+      }
+    },
+    {
+      "name": "runtime-business-DDL",
+      "status": "PASS",
+      "durationMs": 2,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for schema anygrok_business",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for schema anygrok_business`"
+      }
+    },
+    {
+      "name": "runtime-database-DDL",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for database anygrok_acceptance_production",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for database anygrok_acceptance_production`"
+      }
+    },
+    {
+      "name": "runtime-temp-DDL",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied to create temporary tables in database \"anygrok_acceptance_production\"",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied to create temporary tables in database \"anygrok_acceptance_production\"`"
+      }
+    },
+    {
+      "name": "runtime-protected-ALTER",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: must be owner of table journals",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: must be owner of table journals`"
+      }
+    },
+    {
+      "name": "runtime-role-escalation",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied to set role \"anygrok_owner\"",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied to set role \"anygrok_owner\"`"
+      }
+    },
+    {
+      "name": "runtime-direct-bonus-helper",
+      "status": "PASS",
+      "durationMs": 4,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for function apply_prepared_bonus_subsidy",
+        "message": "\nInvalid `prisma.$queryRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for function apply_prepared_bonus_subsidy`"
+      }
+    },
+    {
+      "name": "verifier-cannot-apply-unit",
+      "status": "PASS",
+      "durationMs": 4,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for function apply_prepared_unit_root",
+        "message": "\nInvalid `prisma.$queryRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for function apply_prepared_unit_root`"
+      }
+    },
+    {
+      "name": "source-cannot-write-runtime",
+      "status": "PASS",
+      "durationMs": 7,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table runtime_state",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table runtime_state`"
+      }
+    },
+    {
+      "name": "source-role-and-native-identity-isolation",
+      "status": "PASS",
+      "durationMs": 64
+    },
+    {
+      "name": "runtime-role-rejects-BYPASSRLS",
+      "status": "PASS",
+      "durationMs": 29
+    },
+    {
+      "name": "amount-domain-precision-and-finite",
+      "status": "PASS",
+      "durationMs": 6
+    },
+    {
+      "name": "real-FK-unique-and-row-lock",
+      "status": "PASS",
+      "durationMs": 131
+    },
+    {
+      "name": "PostgresStore-demo-rollback-concurrency-and-reopen",
+      "status": "PASS",
+      "durationMs": 350
+    },
+    {
+      "name": "production-runtime-verifier-prepared-unit-atomic",
+      "status": "FAIL",
+      "durationMs": 76,
+      "error": {
+        "code": "ERR_ASSERTION",
+        "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+      }
+    }
+  ],
+  "error": {
+    "code": "ERR_ASSERTION",
+    "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+  }
+}

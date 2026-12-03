@@ -25,6 +25,10 @@
 
 [Evidence](<../remediation/bonus-native-2026-12-03/README.en.md>) records15files140/140related regressions,full build,161current-source strict test closure and33-file ESLint passing. It covers original HTTP add ACK,permanent journal,independent signing/original registry,prepared-unit authoritative replay with fake SQL,expiry during journal waits and no resend of historical unknown commands. Actual native affiliate effects,treasury,target PG and commercial/financial approval remain unaccepted. This writer sends neither shared-balance subtract nor conversion.
 
+## Actual local native PostgreSQL acceptance
+
+[Final run17](<../remediation/postgres-native-2026-12-03/run-17/status.json>) executed21migrations and23real role/transaction/financial checks on native Windows/PostgreSQL17.12,plus restart and pg_dump/pg_restore. Original test Ed25519receipts,bonus reserve/apply/duplicate/revocation rejection,formal store reopen and aggregate journal tamper denial actually ran. Owned engine processes stopped. Related source regressions92/92,full build,126source strict types and10-file ESLint passed. [Scope/failures](<../remediation/postgres-native-2026-12-03/README.en.md>) remain explicit; production targets/real upstream are not accepted.
+
 ## Supply chain and unexecuted acceptance
 
 [Current dependency evidence](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>) verifies494 exact metadata records and OSV queries for494 versions with no returned advisory matches. The old533-package/12-affected-pair snapshot remains. This is neither a vulnerability-free guarantee nor legal approval.

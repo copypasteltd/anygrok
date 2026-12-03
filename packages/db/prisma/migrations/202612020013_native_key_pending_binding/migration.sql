@@ -141,7 +141,7 @@ BEGIN
   OR intent->>'credential_version_ref' IS DISTINCT FROM op.credential_version_ref OR intent->>'native_contract_digest' IS DISTINCT FROM op.route_contract_ref
   OR intent->>'native_contract_digest' IS DISTINCT FROM 'sha256:'||ns.contract_digest
   OR intent->>'idempotency_key' IS DISTINCT FROM op.native_idempotency_key OR op.native_idempotency_key IS DISTINCT FROM 'native-control:'||op.id::text
-  OR intent->>'action' IS DISTINCT FROM CASE op.kind WHEN 'create_key' THEN 'createKey' WHEN 'update_key' THEN 'updateKey' ELSE 'revokeKey' END
+  OR intent->>'action' IS DISTINCT FROM (CASE op.kind WHEN 'create_key' THEN 'createKey' WHEN 'update_key' THEN 'updateKey' ELSE 'revokeKey' END)
   OR intent->>'key_revision' IS NULL OR intent->>'key_revision' !~ '^[1-9][0-9]*$'
   OR intent->>'native_key_policy_digest' IS NULL OR intent->>'native_key_policy_digest' !~ '^sha256:[a-f0-9]{64}$'
   OR intent->>'fixed_plan_digest' IS NULL OR intent->>'fixed_plan_digest' !~ '^[a-f0-9]{64}$'
@@ -230,7 +230,7 @@ BEGIN
    ELSE
     IF op.state<>'applied' OR op.remote_effect<>'verified' OR fact->>'group_id' IS DISTINCT FROM intent->>'expected_group'
      OR fact->>'status' IS DISTINCT FROM intent->>'expected_native_status'
-     OR k.state IS DISTINCT FROM CASE WHEN op.kind='revoke_key' THEN 'revoked' WHEN fact->>'status'='active' THEN 'active' ELSE 'disabled' END
+     OR k.state IS DISTINCT FROM (CASE WHEN op.kind='revoke_key' THEN 'revoked' WHEN fact->>'status'='active' THEN 'active' ELSE 'disabled' END)
      OR fact->>'status' NOT IN ('active','inactive')
      OR op.kind='revoke_key' AND (k.revoked_at IS NULL OR k.revoked_at IS DISTINCT FROM (fact->>'observed_at')::timestamptz)
      OR op.kind<>'revoke_key' AND k.revoked_at IS NOT NULL

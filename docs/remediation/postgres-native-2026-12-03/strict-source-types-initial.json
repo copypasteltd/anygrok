@@ -1,0 +1,35 @@
+{
+  "status": "FAIL",
+  "scope": "Strict noEmit source closure for all changed native PG TS source and acceptance tests, package exports mapped to sources",
+  "roots": [
+    "packages/db/src/postgres-store.ts",
+    "packages/db/src/receipt-registry.ts",
+    "packages/db/src/relational.ts",
+    "packages/db/tests/relational.test.ts",
+    "packages/domain/src/fixtures/bonus-subsidy.ts",
+    "packages/db/tests/fixtures/pg-bonus-fixture.ts",
+    "packages/db/tests/native-pg-acceptance.ts",
+    "packages/db/tests/native-pg-bonus.ts"
+  ],
+  "sourceFiles": 126,
+  "diagnostics": [
+    {
+      "file": "packages/db/tests/native-pg-acceptance.ts",
+      "line": 32,
+      "code": 2322,
+      "message": "Type 'Promise<{ before: any; after: any; }>' is not assignable to type 'Promise<{ before: PlatformState; after: PlatformState; now: string; }>'.   Property 'now' is missing in type '{ before: any; after: any; }' but required in type '{ before: PlatformState; after: PlatformState; now: string; }'."
+    },
+    {
+      "file": "packages/db/tests/native-pg-acceptance.ts",
+      "line": 34,
+      "code": 2345,
+      "message": "Argument of type '{ now: () => string; runtimeUrl: any; nativeIdentity: any; }' is not assignable to parameter of type 'NativePgBonusAcceptanceOptions'.   Type '{ now: () => string; runtimeUrl: any; nativeIdentity: any; }' is missing the following properties from type 'NativePgBonusAcceptanceOptions': owner, runtime, verifier, source"
+    },
+    {
+      "file": "packages/db/tests/native-pg-bonus.ts",
+      "line": 37,
+      "code": 2353,
+      "message": "Object literal may only specify known properties, and 'environment' does not exist in type 'Pick<EngineDependencies, \"id\" | \"now\">'."
+    }
+  ]
+}

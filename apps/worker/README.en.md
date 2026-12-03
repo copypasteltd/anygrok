@@ -26,6 +26,10 @@ The last two commands are alternatives, not simultaneous services. Start uses co
 
 The [native factory](<src/native-runtime.ts>), [service factory](<src/service-runtime.ts>) and [main entry](<src/main.ts>) are authoritative. Queues are wakeup hints while database polling remains; queue failures never bypass claims or send fences. Ticks avoid reentry, and shutdown awaits in-flight work and resource cleanup.
 
+## Actual business PostgreSQL acceptance
+
+[Native PG guide](<../../docs/guides/postgres-native-acceptance.en.md>) records actual low-privilege runtime,independent verifier and read-only source execution,including bonus reserve/apply/reopen.21migrations,23checks,restart and dump/restore passed; not every worker transition,production target or actual upstream effect is accepted.
+
 ## New bonus issues and original acknowledgements
 
 [Isolated bonus deployment](<../../docs/guides/bonus-issue.en.md>) uses separate [writer](<src/bonus-issue-main.ts>) and [read-only original source signer](<src/bonus-issue-source-main.ts>). New explicit policy, exact intent/admission, permanent private journal and current original registry are mandatory. Authorization is rechecked after journal lock/fsync waits. Historical unknown commands never resend; recovery is command-scoped and writer has no signing key. Only positive add is enabled, without shared-balance subtract/conversion.
