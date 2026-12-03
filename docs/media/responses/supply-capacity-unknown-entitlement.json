@@ -1,0 +1,58 @@
+{
+  "captured_at": "2026-12-03T02:16:42.942Z",
+  "transport": "Actual authenticated Fastify inject through Nest application routing and strict response schema",
+  "scope": "Synthetic in-memory source observations for public response verification; NOT live native/entitlement or production acceptance",
+  "method": "GET",
+  "route": "/api/v1/supply/accounts/{id}/status",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "cache-control": "no-store"
+  },
+  "body": {
+    "resource": {
+      "resource_id": "6cc31184-5737-4d2c-8324-dcc2bd622aeb",
+      "binding_epoch": "1",
+      "ownership_version_id": "c3821d45-f2cd-49eb-8566-d8cd18097707",
+      "lifecycle": "pending_review",
+      "sharing": "paused",
+      "health": "healthy",
+      "risk_eligibility": "pending",
+      "paid_isolation": "included_only_verified",
+      "effective_schedulability": "blocked",
+      "native_sync": "observed",
+      "policy": {
+        "policy_version_id": "23908544-6666-4462-afc5-67e78aac9b67",
+        "sharing_enabled": false,
+        "access_profile_id": "986c68ff-698e-4b38-9a0f-32fed9e06fff",
+        "commercial_permission_version_id": "7726a4dc-cc66-4c1f-996c-2826db84864e",
+        "paid_boundary": "included_only",
+        "concurrency_limit": 1,
+        "window_policy_version_id": null
+      },
+      "observed_at": "2026-12-02T00:00:00.000Z",
+      "revision": "1",
+      "blocking_reasons": [
+        "OPS_REVIEW_REQUIRED"
+      ],
+      "alias": null,
+      "masked_identity": "••••ct-1",
+      "allowed_capabilities": null,
+      "last_used_at": null,
+      "authorization_updated_at": null
+    },
+    "capacity": {
+      "status": "unknown",
+      "source": "native_grok_usage_snapshot",
+      "observed_at": "2026-12-03T01:00:00.000Z",
+      "included_remaining": null,
+      "unit": null,
+      "hard_self_reservation_supported": false,
+      "as_of": "2026-12-03T01:00:00.000Z",
+      "source_updated_at": "2026-12-03T01:00:00.000Z",
+      "stale": false,
+      "unknown_reason": "CAPACITY_ENTITLEMENT_NOT_VERIFIED"
+    },
+    "last_operation_id": null
+  }
+}

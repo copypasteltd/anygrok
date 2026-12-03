@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T01:08:13.598Z",
-  "latestGoalRound": 4,
-  "latestReport": "docs/remediation/source-candidate-2026-12-03/README.md",
+  "updatedAt": "2026-12-03T02:45:09.723Z",
+  "latestGoalRound": 3,
+  "latestReport": "docs/remediation/capacity-refresh-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -58,12 +58,12 @@
       "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
     }
   ],
-  "releaseArchive": "releases/AnyGrok-source-v0.5.0.zip",
+  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-315ed85.zip",
   "archiveIncludesLatest": false,
   "next": [
     {
       "priority": 1,
-      "work": "Real target acceptance: business PG migrations/roles/concurrency/recovery, native source/IdP/payment, backup and deployed process isolation."
+      "work": "Real target acceptance: native supply snapshot scope, independent included-capacity/entitlement authority, business PG migrations/roles/concurrency/recovery, native/IdP/payment, backup and deployed isolation."
     },
     {
       "priority": 2,
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
+  "verificationState": "NATIVE_SUPPLY_REFRESH_AND_FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -116,15 +116,24 @@
     "sourceDelivery": "Bilingual README/guide system, actual media, redacted responses and synchronization tooling committed and pushed"
   },
   "sourceArchive": {
-    "candidate": "candidate-20261203-bca938d",
-    "sourceCommit": "bca938d9d3fff5ab31ed148d5ba65f2a626fe772",
-    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-bca938d.zip",
-    "bytes": 25729021,
-    "sha256": "610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724",
-    "scope": "Fixed source commit; later evidence-only documentation not included",
+    "candidate": "candidate-20261203-315ed85",
+    "sourceCommit": "315ed8597711f1a373dd2cdd3c76474d65fc58ab",
+    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-315ed85.zip",
+    "bytes": 26062654,
+    "sha256": "6c041e816e25d92612d3ead35a6eae4563fe1477580e6e02f226ab512a8984f6",
+    "scope": "Fixed native supply refresh source commit; subsequent evidence-only documentation excluded",
     "staticVerification": "PASS",
     "independentRebuild": "PASS_13_EXECUTED_STEPS",
-    "result": "docs/remediation/source-candidate-2026-12-03/status.json",
-    "oldArtifactsUnchanged": 10
+    "result": "docs/remediation/capacity-refresh-2026-12-03/archive/status.json",
+    "oldArtifactsUnchanged": 13
+  },
+  "nativeSupplyObservation": {
+    "source": "docs/remediation/capacity-refresh-2026-12-03/status.json",
+    "testsPassed": 182,
+    "testsFailed": 0,
+    "nativeCommit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+    "includedCapacity": "unknown",
+    "entitlementVerified": false,
+    "scope": "Fixed native GET + independent source signer + original receipt replay + normalized persistence; synthetic HTTP/fake SQL/API routes only"
   }
 }

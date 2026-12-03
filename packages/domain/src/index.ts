@@ -40,6 +40,7 @@ export * from './key-rotation.js';
 export * from './refund-control.js';
 export * from './bonus-subsidy.js';
 export * from './secret-content.js';
+export * from './supply-refresh.js';
 export {verifiedSessionContinuation} from './session-continuity.js';
 export {digest,object,str} from './utils.js';
 

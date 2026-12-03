@@ -20,6 +20,8 @@ MP4是BrowserSkill记录的真实页面操作，无音轨。GIF由实际PNG截�
 
 响应文件来自浏览器观察到的已完成真实HTTP响应，仅保留method/path/status和经过字段过滤的JSON。Cookie、会话/CSRF令牌、Authorization、秘密、完整Key、签名原文和请求头不公开。没有提交原始认证HAR。二进制媒体按哈希登记，文本扫描无法证明图像中的秘密不存在，因此采集时主动避免敏感屏幕并进行人工视觉核对。
 
+本轮新增供给容量响应来自真实Nest/Fastify路由注入、已认证合成supplier会话与严格DTO校验：[权益未核实](<responses/supply-capacity-unknown-entitlement.json>)、[源过期](<responses/supply-capacity-stale-source.json>)、[来源失败](<responses/supply-capacity-held-source.json>)。它们验证合成源观测的API公开响应，不是浏览器新录屏、实时native刷新或生产验收；既有页面组件未变，旧截图不改称新能力证明。
+
 ## 更新
 
 界面改变时重采受影响截图/视频，运行原生Python+Pillow脚本 `scripts/render-publication-gifs.py` 更新预览，再更新本目录清单和双语README。清单绑定采集相关源码哈希；Git提交为最终版本绑定，生产验收另行记录。所有任务页与服务在采集完成后关闭。

@@ -319,8 +319,9 @@ export function bindingEpochAt(state: PlatformState, resourceId: string, epoch: 
 export function capacityView(c: Context, r: DomainRecord): DomainRecord {
     const last = r.capacity_observation && object(r.capacity_observation);
     const observed = last && typeof last.observed_at === 'string' ? last.observed_at : null;
-    const stale = observed === null || Date.parse(c.now) - Date.parse(observed) > 300000 || r.capacity_refresh_failed === true;
-    return { status: last ? last.status ?? 'unknown' : 'unknown', source: last ? last.source ?? 'unavailable' : c.state.demo ? 'simulation' : 'unavailable', observed_at: observed, source_updated_at: last ? last.source_updated_at ?? null : null, as_of: c.now, stale, included_remaining: last ? last.included_remaining ?? null : null, unit: last ? last.unit ?? null : null, hard_self_reservation_supported: false,unknown_reason:(()=>{const op=c.state.operations[String(r.last_operation_id)],error=op?.error?object(op.error):{},wrapped=error.error?object(error.error):{},code=wrapped.code??error.code;return typeof code==='string'&&/^[A-Z][A-Z0-9_]{0,99}$/.test(code)?code:!last?'CAPACITY_AUTHORITY_UNAVAILABLE':stale?'CAPACITY_OBSERVATION_STALE':null;})() };
+    const upstream=last&&last.upstream_observation?object(last.upstream_observation):{},age=Number(upstream.max_snapshot_age_ms),nativeSnapshot=upstream.classification==='upstream_snapshot_only',sourceTime=last?last.source_updated_at:null;
+    const stale = observed === null || Date.parse(c.now) - Date.parse(observed) > 300000 || r.capacity_refresh_failed === true || nativeSnapshot&&(typeof sourceTime!=='string'||!Number.isSafeInteger(age)||age<1000||age>600000||Date.parse(c.now)-Date.parse(sourceTime)>age);
+    return { status: last ? last.status ?? 'unknown' : 'unknown', source: last ? last.source ?? 'unavailable' : c.state.demo ? 'simulation' : 'unavailable', observed_at: observed, source_updated_at: last ? last.source_updated_at ?? null : null, as_of: c.now, stale, included_remaining: last ? last.included_remaining ?? null : null, unit: last ? last.unit ?? null : null, hard_self_reservation_supported: false,unknown_reason:(()=>{const op=c.state.operations[String(r.last_operation_id)],error=op?.error?object(op.error):{},wrapped=error.error?object(error.error):{},code=wrapped.code??error.code;return typeof code==='string'&&/^[A-Z][A-Z0-9_]{0,99}$/.test(code)?code:!last?'CAPACITY_AUTHORITY_UNAVAILABLE':stale?'CAPACITY_OBSERVATION_STALE':nativeSnapshot?'CAPACITY_ENTITLEMENT_NOT_VERIFIED':null;})() };
 }
 export function requestSupplyRefresh(c: Context, resource: DomainRecord): EngineResult {
     assert(resource.user_id === c.user.id || c.actor?.audience === 'ops', 'NOT_FOUND', 404);
@@ -328,7 +329,7 @@ export function requestSupplyRefresh(c: Context, resource: DomainRecord): Engine
     if (prior) return c.accepted(prior);
     const config = approvedSupplyPolicy(c, str(resource, 'policy_config_id'));
     const operation = c.operation('supply_refresh', 'supply', str(resource, 'resource_id'), { resource_id: resource.resource_id!, binding_epoch: resource.binding_epoch!, policy_config_id: config.config_id!, namespace: resource.native_namespace!, native_account_id: resource.native_account_id! }, str(resource, 'user_id'));
-    operation.binding_epoch = resource.binding_epoch!;
+    operation.binding_epoch = resource.binding_epoch!;resource.last_operation_id=operation.operation_id!;bump(resource);
     setSupplyStage(c, operation, 'supply_refresh', { resource_id: resource.resource_id!, binding_epoch: resource.binding_epoch!, native_account_id: resource.native_account_id! });
     return c.accepted(operation);
 }

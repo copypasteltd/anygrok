@@ -1,0 +1,1 @@
+{"status":"PASS","sourceFiles":2526,"testFiles":170,"declaredCases":1870,"testExecution":"NOT_RUN; static inventory only","verificationScope":"exact selected source set; excluded runtime/dependency/tool directories are not assessed by this command","parser":{"version":"5.9.3","source":"resolved_dependencies","execution":"static_AST_only"}}

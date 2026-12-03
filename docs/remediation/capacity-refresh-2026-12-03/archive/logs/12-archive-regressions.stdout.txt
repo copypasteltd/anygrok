@@ -1,0 +1,21 @@
+✔ source policy excludes runtime, reviewtmp, secrets, builds, artifacts and old archives (1.5061ms)
+✔ candidate labels and archive identities reject traversal, aliases and unknown options before writing (125.5047ms)
+✔ unsafe member paths are rejected including Windows aliases and path normalization (0.2437ms)
+✔ AST inventory counts aliased tests but not comments, strings, or describe blocks (7.531ms)
+✔ selected root tests and CI are mandatory, and source symlinks cannot leak targets (21.177ms)
+✔ new archive reads package version, verifies exact set and clean extracted AST inventory (1726.2571ms)
+✔ failure removes stale PASS and cannot replace a previously verified archive (690.1357ms)
+✔ missing Python is actionable and removes stale validation without claiming success (77.9377ms)
+✔ Python independently rejects traversal, duplicate/case-colliding paths, digest drift and false test totals (2410.1645ms)
+✔ native packaging stdout preserves Unicode test paths independent of Windows console encoding (732.6966ms)
+✔ the archived verifier entry is executed after exact external member and hash checks (663.7306ms)
+✔ external source-only CLI gives an actionable dependency error instead of borrowing repository modules (182.6161ms)
+✔ clean extraction verification rejects added source files and changed declarations (713.3028ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7650.593
