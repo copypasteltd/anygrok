@@ -4,6 +4,15 @@
 
 本记录区分当前未发布工作与历史归档。package.version、Git commit/push、tag/release、外部商业批准和生产 promote 是不同事实。未记录的版本不推测其发布日期或完成度。
 
+## 不可变源码候选与重建工具 · 2026-12-03
+
+- 候选ZIP、manifest和validation使用独立不可变名称，拒绝同名覆盖；候选绑定完整Git提交，要求干净工作树与精确跟踪成员。
+- 修复Windows控制台默认编码下含中文路径的JSON输出失败；终端JSON采用ASCII转义保持Unicode可逆，13项归档测试通过，失败候选不覆盖。
+- 在外部校验成员/CRC/哈希后执行解包后的检查入口，明确记录外部解析器来源；静态声明计数排除Playwright分组和step。
+- 新增独立解包、隔离环境与依赖store、ignore-scripts锁定安装、服务/三端构建、源码与编译烟测工具。构建与包边界扫描共同使用随机合成环境标记，仅记录其哈希；缺少标记的首次失败报告保留。实际候选和重建结果另行记录，不预先声明PASS。
+- 实际候选candidate-20261203-bca938d已完成13步独立重建，旧10个归档/证据文件哈希未变；[结果与失败尝试](<../remediation/source-candidate-2026-12-03/README.md>)分别记录，后续证据提交不冒称包含在固定源码ZIP内。
+- 指南与测试见[源码重建](<../guides/source-reconstruction.md>)。真实数据库/上游/商业批准仍未验收。
+
 ## 源码文档发布 · 2026-12-03
 
 五个分支已实际推送并逐一核对远端哈希，见[发布回执](<publication.md>)及[初次原子推送记录](<publication-initial.json>)。这不是生产放行或正式tag/release。

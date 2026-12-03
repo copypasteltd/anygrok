@@ -1,7 +1,14 @@
 import { createHash } from 'node:crypto';
 import { readFile, lstat, realpath } from 'node:fs/promises';
 import path from 'node:path';
-import ts from 'typescript';
+import { pathToFileURL } from 'node:url';
+const explicitParser = process.env.ANYGROK_ARCHIVE_TYPESCRIPT_PATH;
+if (explicitParser !== undefined && (!path.isAbsolute(explicitParser) || !process.argv.includes('--verify-extracted'))) throw new Error('Explicit archive parser is permitted only for extracted-source verification');
+if (explicitParser !== undefined && (!(await lstat(explicitParser)).isFile() || (await lstat(explicitParser)).isSymbolicLink())) throw new Error('Explicit archive parser must be a regular file');
+let ts;
+try { const loaded = await import(explicitParser === undefined ? 'typescript' : pathToFileURL(explicitParser).href); ts = loaded.default ?? loaded; } catch { throw new Error('TypeScript5.9.3 parser required: install locked dependencies, or explicitly supply ANYGROK_ARCHIVE_TYPESCRIPT_PATH for --verify-extracted'); }
+if (ts.version !== '5.9.3') throw new Error('Archive inventory requires exact TypeScript5.9.3');
+export const parserEvidence = Object.freeze({version:ts.version,source:explicitParser===undefined?'resolved_dependencies':'explicit_external_parser',execution:'static_AST_only'});
 
 export const REQUIRED_TESTS = Object.freeze([
   'tests/integration/api.test.ts',
@@ -44,7 +51,8 @@ export function declaredCases(file, source) {
     if (bindings && ts.isNamedImports(bindings)) for (const element of bindings.elements) if (['it', 'test'].includes((element.propertyName ?? element.name).text)) names.add(element.name.text);
   }
   let count = 0;
-  const isTest = expression => ts.isIdentifier(expression) ? names.has(expression.text) : ts.isPropertyAccessExpression(expression) ? isTest(expression.expression) : ts.isCallExpression(expression) ? isTest(expression.expression) : false;
+  const modifiers = new Set(['only','skip','todo','fails','concurrent','sequential','each','for','skipIf','runIf']);
+  const isTest = expression => ts.isIdentifier(expression) ? names.has(expression.text) : ts.isPropertyAccessExpression(expression) ? modifiers.has(expression.name.text) && isTest(expression.expression) : ts.isCallExpression(expression) ? isTest(expression.expression) : false;
   const walk = node => {
     if (ts.isCallExpression(node) && isTest(node.expression) && node.arguments.length >= 1 && (ts.isStringLiteralLike(node.arguments[0]) || ts.isTemplateExpression(node.arguments[0]))) count++;
     ts.forEachChild(node, walk);
