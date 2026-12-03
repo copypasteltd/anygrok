@@ -2,7 +2,7 @@
 
 **A consumption, supply and operations Web platform around unmodified Sub2API.**
 
-[简体中文](<README.md>) · [Documentation](<docs/README.en.md>) · [Usage](<docs/guides/usage.en.md>) · [Deployment and isolation](<docs/guides/deployment.en.md>) · [Changelog](<docs/releases/CHANGELOG.en.md>)
+[简体中文](<README.md>) · [Documentation](<docs/README.en.md>) · [Usage](<docs/guides/usage.en.md>) · [Deployment and isolation](<docs/guides/deployment.en.md>) · [Changelog](<docs/releases/CHANGELOG.en.md>) · [GitHub publication receipt](<docs/releases/publication.en.md>)
 
 AnyGrok provides a traceable control plane for model access, API keys, contributed resources, payments and review. **Unmodified Sub2API remains the authority for model execution and execution balance.** Integrations use HTTP: no kernel fork, no direct kernel database access and no second model debit for the same request.
 

@@ -51,6 +51,10 @@ origin 的 fetch URL 与 push URL 都必须只有一个且精确等于上面的 
 
 对象与引用更新是不同阶段。CAS 拒绝可能留下无引用对象；worktree 创建/reset 或 push 失败也可能发生在本地引用已更新之后。错误时先检查 git status、git log --graph --all 和 git worktree list；不要用清理/强推来“修复”。已知仍干净的目录可重新运行预览再应用。
 
+## 有界超时与完成证据
+
+普通元数据命令限时60秒；worktree/reset/read-tree/push使用有限10分钟预算，适应本机已测的Windows文件展开。命令超时不表示其子进程或部分效果已消失；先检查进程、引用和工作目录，不能立即删除锁或重复提交。2026-12-03首轮发布已核对五个GitHub引用且四个本地worktree均干净，见[发布回执](<../releases/publication.md>)。
+
 ## 只在临时仓库运行回归测试
 
 ~~~sh

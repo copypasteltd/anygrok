@@ -2,7 +2,7 @@
 
 **围绕原生 Sub2API 的消费、供给与运营 Web 平台。**
 
-[English](<README.en.md>) · [文档中心](<docs/README.md>) · [使用指南](<docs/guides/usage.md>) · [部署与权限隔离](<docs/guides/deployment.md>) · [更新记录](<docs/releases/CHANGELOG.md>)
+[English](<README.en.md>) · [文档中心](<docs/README.md>) · [使用指南](<docs/guides/usage.md>) · [部署与权限隔离](<docs/guides/deployment.md>) · [更新记录](<docs/releases/CHANGELOG.md>) · [GitHub发布回执](<docs/releases/publication.md>)
 
 AnyGrok 将模型消费、API Key、资源供给、收付与审核放进一个可追踪的控制面；模型请求和执行余额仍由**未经修改的 Sub2API**处理。平台通过 HTTP 适配原生能力，不 fork 内核、不直接读取或修改内核数据库、不对同一模型请求再扣一次费。
 
