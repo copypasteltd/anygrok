@@ -1,0 +1,33 @@
+{
+  "schema_version": "anygrok.native-pg-migration-probe.v1",
+  "status": "FAIL",
+  "startedAt": "2026-12-03T04:39:57.219Z",
+  "engine": "postgres (PostgreSQL) 17.12",
+  "scope": "New task-owned native PG17 cluster on loopback only, no Windows service/native DB/virtualization",
+  "runtimeFolder": "<private-task-data>",
+  "port": 52055,
+  "steps": [
+    {
+      "name": "initdb",
+      "status": "PASS"
+    },
+    {
+      "name": "native-loopback-start",
+      "status": "PASS"
+    }
+  ],
+  "migrations": [],
+  "cleanup": "STOP_UNCONFIRMED",
+  "error": {
+    "message": "PG_STEP_FAILED:psql",
+    "exit": 2,
+    "stdout": "",
+    "stderr": "psql: error: connection to server at \"127.0.0.1\", port 52055 failed: Connection refused (0x0000274D/10061)\r\n\tIs the server running on that host and accepting TCP/IP connections?\r\n"
+  },
+  "completedAt": "2026-12-03T04:41:18.233Z",
+  "cleanupError": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "pg_ctl: PID file \"C:/Users/carzy/AppData/Local/Temp/anygrok-pg17-DSmCgz/data/postmaster.pid\" does not exist\r\nIs server running?\r\n"
+  }
+}

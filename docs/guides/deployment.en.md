@@ -2,7 +2,7 @@
 
 [简体中文](<deployment.md>) · [Guide index](<README.en.md>) · [Architecture](<architecture.en.md>) · [Usage](<usage.en.md>)
 
-> This is a source-backed deployment map, not a copy-and-run production installer. **This documentation update performs no downloads/installs, service startup, database migration, network access, browser execution or production release.** Local Docker, WSL, containers and VMs are prohibited. Real hosts, identities, funds and external capabilities require separate authorization and acceptance.
+> This is a source-backed deployment map,not an automatic production installer. [Isolated native PG acceptance](<postgres-native-acceptance.en.md>) has actually run locally; it does not approve a production target. Startup,network and migration commands apply only to operator-selected targets. Local Docker,WSL,containers and VMs remain prohibited. Real hosts,identities,funds and external capabilities require separate acceptance.
 
 ## 1. Target topology
 
@@ -51,7 +51,7 @@ This table is not a complete env schema. Follow the [runtime runbook](<../remedi
 
 ## 5. Current authorization, original source and business PG
 
-[Configuration](<../../apps/api/src/config.ts>) requires PostgreSQL in formal mode and validates business/kernel database separation. The [migration tree](<../../packages/db/package.json>) defines runtime, ledger_builder, evidence_verifier, audit_reader/backup_reader and later prepared-unit/receipt/bonus guards. **DDL text and TypeScript fake-SQL tests do not validate real roles, RLS, triggers, transactions or concurrency.**
+[Configuration](<../../apps/api/src/config.ts>) requires PostgreSQL in formal mode and validates business/kernel database separation. The [migration tree](<../../packages/db/package.json>) defines runtime, ledger_builder, evidence_verifier, audit_reader/backup_reader and later prepared-unit/receipt/bonus guards. **DDL/fake SQL alone does not validate database behavior.** [Actual native PG evidence](<../remediation/postgres-native-2026-12-03/README.en.md>) now covers21migrations,23real checks,original-receipt/bonus prepared units,restart and restore. Production targets,other business transitions and RLS policies remain scope-specific acceptance. See [native PG guide](<postgres-native-acceptance.en.md>) for migration-history/upgrade limits.
 
 Financial/protected-Key paths require:
 

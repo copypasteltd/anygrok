@@ -1,0 +1,80 @@
+{
+  "schema_version": "anygrok.native-pg-validation-summary.v1",
+  "updatedAt": "2026-12-03T05:41:36.412Z",
+  "status": "ACTUAL_NATIVE_PG_ACCEPTANCE_PASS_PRODUCTION_TARGET_NOT_RUN",
+  "engine": "postgres (PostgreSQL) 17.12",
+  "platform": "native Windows x64",
+  "officialArchive": {
+    "source": "verified-tool.json",
+    "sha256": "520c8c6f19abb3b31fa83ec5e486e2f769eedd7593d94e60a7cda8a5bfb4df91",
+    "bytes": 386262342
+  },
+  "actualAcceptance": {
+    "report": "run-17/status.json",
+    "businessChecks": "run-17/acceptance.json",
+    "migrationCount": 21,
+    "migrationsPassed": 21,
+    "checksPassed": 23,
+    "topLevelPhases": 8,
+    "bonusChecksAreNested": true,
+    "restart": "PASS",
+    "pgDumpPgRestore": "PASS",
+    "productionStoreReopen": "PASS",
+    "aggregateTamperRejection": "PASS",
+    "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+  },
+  "sourceVerification": {
+    "relatedRegression": {
+      "path": "final-related-regression.json",
+      "total": 92,
+      "passed": 92,
+      "failed": 0,
+      "files": 9
+    },
+    "build": {
+      "status": "PASS",
+      "command": "node node_modules/typescript/bin/tsc -b --force --pretty false"
+    },
+    "strictTypes": {
+      "path": "strict-source-types.json",
+      "status": "PASS",
+      "sourceClosure": 126
+    },
+    "eslint": {
+      "path": "eslint-final.json",
+      "status": "PASS",
+      "files": 10
+    }
+  },
+  "fixes": [
+    "PLpgSQL foreign-key loop variable and table alias collision in pristine migration007",
+    "Explicit CASE-expression grouping in pristine Key migration013",
+    "Runtime role guard now rejects BYPASSRLS",
+    "Prisma-compatible scalar return from original-receipt transaction advisory locks",
+    "Forward006 corrects JSONB subtraction precedence and unused source_id collision",
+    "Forward007 matches aggregate posted-journal IDs/policy/owner to exact deterministic normalized mapping and rejects duplicate aliases",
+    "TypeScript normalized journal verification matches legacy/uppercase owner identity mapping"
+  ],
+  "actualEffects": "Actual business PostgreSQL execution; synthetic business prerequisites, original test Ed25519 receipts and native HTTP effect data; no real upstream/native/financial service request",
+  "unverified": [
+    "Production PostgreSQL deployment/upgrade and remote TLS",
+    "Linux production host/permissions/HA and crash/power-loss recovery",
+    "End-to-end real native/IdP/payment/treasury effects and business/legal/privacy/financial approvals",
+    "Production encrypted offsite backup/key custody and target restore drills",
+    "All other unexercised Key/scan/weekly runtime financial PostgreSQL transitions remain separate"
+  ],
+  "productionRelease": "HOLD",
+  "nativeDatabaseAccess": false,
+  "localVirtualization": false,
+  "windowsServiceRegistered": false,
+  "sourceToolsInArchive": false,
+  "archive": {
+    "path": "archive/status.json",
+    "candidate": "candidate-20261203-b528c64",
+    "sourceCommit": "b528c6488bc182346622f79281b4e239d72fb9df",
+    "sha256": "2304ceafb94ac6209503e20687a0e46232673aa106f36997b49fef6b190590e3",
+    "bytes": 26738971,
+    "independentRebuild": "PASS_13_EXECUTED_STEPS",
+    "oldArtifactsUnchanged": 22
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "anygrok.native-pg-migration-probe.v1",
+  "status": "FAIL",
+  "startedAt": "2026-12-03T04:43:08.542Z",
+  "engine": "postgres (PostgreSQL) 17.12",
+  "scope": "New task-owned native PG17 cluster on loopback only, no Windows service/native DB/virtualization",
+  "runtimeFolder": "<private-task-data>",
+  "port": 50546,
+  "steps": [
+    {
+      "name": "initdb",
+      "status": "PASS"
+    },
+    {
+      "name": "native-loopback-start",
+      "status": "PASS"
+    },
+    {
+      "name": "business-btree-gist",
+      "status": "PASS"
+    }
+  ],
+  "migrations": [
+    {
+      "name": "202612010001_runtime_aggregate",
+      "sha256": "d79f345c90c53e7f225b1fd1444518f01c15cdbd2c2291c1dd695339d44c1027",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020002_normalized_core",
+      "sha256": "5cf0b8ad40ac36d29fdc552fd6296e6e5b600ae4e229f97d1e9beb5ae8f76dc8",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020003_storage_guards",
+      "sha256": "46d602b1884bd6e2a6edc1ee08e96f4bc2edad8057e8c3c593d451d8880db3a3",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020004_restricted_builders",
+      "sha256": "5930e0e9496c7f8eb0b5646c2dde942237e1efa0a967d6e97596d4f9e3dc2491",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020005_namespace_and_bridge_guards",
+      "sha256": "60f0e9834a6f1832da907643af91e7a0ee23f3f8e2c4238587715870dfc4a2c9",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020006_financial_source_roles",
+      "sha256": "2d580bdb1899613664635ec9491973feecbd7574a92096d61d072d945421e4e0",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020007_prepared_normalized_units",
+      "sha256": "7592aba891ac899532bffe582c6de65a0dbeee44a08a25579787ba3296119c71",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020008_verifier_command_proposals",
+      "sha256": "c90158c14d53a4fce2bf69114adeb5cdc7683cb191ab1a792eb1083bff380154",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020009_identity_runtime_columns",
+      "sha256": "a744f60bd685ba6be6f9d0bedf7a4ecc75a32b1284462bcf1948ecbc4fa21454",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020010_financial_supplemental_sources",
+      "sha256": "a9f294b5fe9b98efe9d01755734acc2f342361621df305aa940dd27937a0342c",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020011_dispatch_runtime_columns",
+      "sha256": "81aa1487494356f295ae9bdf41676b1212233a9440ed670c3572430db6af85a7",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020012_reconciliation_diagnostic_proposals",
+      "sha256": "92aa3a1a5d32279937680ec36a8e04a288eb594a785c5f25c69e2dd1392707b7",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020013_native_key_pending_binding",
+      "sha256": "ec5ec2db2e50bae5379522b1c7ae56a660d4bc543224b6d79353749f24b88281",
+      "status": "FAIL",
+      "error": {
+        "exit": 3,
+        "stdout": "BEGIN\r\nALTER TABLE\r\nCOMMENT\r\nCOMMENT\r\nCOMMENT\r\nALTER TABLE\r\nALTER TABLE\r\nALTER TABLE\r\nALTER TABLE\r\nCREATE FUNCTION\r\nCREATE TRIGGER\r\nCREATE FUNCTION\r\nCREATE TRIGGER\r\nREVOKE\r\n",
+        "stderr": "psql:<source-checkout>/packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql:252: ERROR:  syntax error at end of input\r\nLINE 64: ...n' IS DISTINCT FROM CASE op.kind WHEN 'create_key' THEN 'cre...\r\n                                                              ^\r\n"
+      }
+    }
+  ],
+  "cleanup": "OWNED_NATIVE_SERVER_STOPPED",
+  "error": {
+    "message": "PG_STEP_FAILED:psql",
+    "exit": 3,
+    "stdout": "BEGIN\r\nALTER TABLE\r\nCOMMENT\r\nCOMMENT\r\nCOMMENT\r\nALTER TABLE\r\nALTER TABLE\r\nALTER TABLE\r\nALTER TABLE\r\nCREATE FUNCTION\r\nCREATE TRIGGER\r\nCREATE FUNCTION\r\nCREATE TRIGGER\r\nREVOKE\r\n",
+    "stderr": "psql:<source-checkout>/packages/db/prisma/migrations/202612020013_native_key_pending_binding/migration.sql:252: ERROR:  syntax error at end of input\r\nLINE 64: ...n' IS DISTINCT FROM CASE op.kind WHEN 'create_key' THEN 'cre...\r\n                                                              ^\r\n"
+  },
+  "completedAt": "2026-12-03T04:43:19.399Z"
+}

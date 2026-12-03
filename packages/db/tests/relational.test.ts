@@ -1,7 +1,7 @@
 import {test,expect} from 'vitest';
 import {readFile} from 'node:fs/promises';
 import {randomUUID} from 'node:crypto';
-import {RelationalRepositories,RelationalUnitOfWork,syncNormalizedIdentityAndAudit,requireNormalizedJournals,NORMALIZED_CORE_TABLES,type RelationalTransaction} from '../src/relational.js';
+import {RelationalRepositories,RelationalUnitOfWork,syncNormalizedIdentityAndAudit,requireNormalizedJournals,NORMALIZED_CORE_TABLES,stableUuid,type RelationalTransaction} from '../src/relational.js';
 import {syncNormalizedNamespaces} from '../src/namespace-repository.js';
 import {seed} from './store-cases.js';
 import {assertRuntimeDatabaseRole} from '../src/postgres-store.js';
@@ -17,7 +17,7 @@ test('financial receipt write persists merchant, namespace, original transaction
  expect(calls[0]!.sql).toContain('provider_transaction_ref,currency,gross');expect(calls[0]!.values).toContain('12.340000000001');expect(calls[0]!.sql).not.toContain('synthetic:cash-1');
 });
 test('production role gate fails closed for owner, missing result or effective financial privileges',async()=>{
- for(const answer of [[],[{safe:false}]]){const {tx,answers,calls}=fake();answers.push(answer);await expect(assertRuntimeDatabaseRole(tx)).rejects.toMatchObject({code:'INVALID_CONFIG'});expect(calls[0]!.sql).toContain('has_any_column_privilege');}
+ for(const answer of [[],[{safe:false}]]){const {tx,answers,calls}=fake();answers.push(answer);await expect(assertRuntimeDatabaseRole(tx)).rejects.toMatchObject({code:'INVALID_CONFIG'});expect(calls[0]!.sql).toContain('has_any_column_privilege');expect(calls[0]!.sql).toContain('NOT r.rolbypassrls');}
  const {tx,answers}=fake();answers.push([{safe:true}]);await expect(assertRuntimeDatabaseRole(tx)).resolves.toBeUndefined();
 });
 test('all 66 documented table names exist in executable migration; none is a generic record JSON table',async()=>{
@@ -45,6 +45,12 @@ test('identity normalization writes actual typed table and rejects same identity
 test('production journal cannot be copied into runtime JSON without actual normalized posted row',async()=>{
  const {tx}=fake(),before=seed(),after=seed();before.demo=after.demo=false;after.journals[randomUUID()]={business_key:'invented',currency:'SYNTHETIC',lines:[]};await expect(requireNormalizedJournals(tx,before,after)).rejects.toMatchObject({code:'INVALID_STATE'});
 });
+test('opaque deterministic journal IDs are verified against the same mapped posted row and every immutable line',async()=>{
+ const before=seed(),after=seed();before.demo=after.demo=false;const journalId='synthetic-bonus-journal-original',policy=randomUUID(),owner=randomUUID(),line={owner,account:'prepaid_bonus',side:'credit',normal:'credit',amount:'10'};after.financialPolicies[policy]={payload:{currency_code:'SYNTHETIC'}};after.journals[journalId]={business_key:'synthetic-bonus/original',policy_id:policy,lines:[line]};
+ const a=fake();a.answers.push([{business_key:'synthetic-bonus/original',state:'posted',currency:'SYNTHETIC'}],[line]);await expect(requireNormalizedJournals(a.tx,before,after)).resolves.toBeUndefined();const mapped=stableUuid('platform-opaque-id/v2',journalId);expect(a.calls[0]!.values).toEqual([mapped]);expect(a.calls[1]!.values).toEqual([mapped]);
+ const b=fake();b.answers.push([{business_key:'synthetic-bonus/original',state:'posted',currency:'SYNTHETIC'}],[{...line,amount:'11'}]);await expect(requireNormalizedJournals(b.tx,before,after)).rejects.toMatchObject({code:'INVALID_STATE'});
+});
+test('normalized journal owners preserve platform and map legacy or uppercase UUID source identities exactly',async()=>{for(const owner of ['platform','synthetic-legacy-owner',randomUUID().toUpperCase()]){const before=seed(),after=seed();before.demo=after.demo=false;const id=randomUUID(),policy=randomUUID(),mapped=owner==='platform'?owner:/^[a-f0-9-]{36}$/i.test(owner)?owner.toLowerCase():stableUuid('platform-opaque-id/v2',owner);after.financialPolicies[policy]={payload:{currency_code:'SYNTHETIC'}};after.journals[id]={business_key:'synthetic-owner/'+owner,policy_id:policy,lines:[{owner,account:'prepaid_bonus',side:'credit',normal:'credit',amount:'10'}]};const {tx,answers}=fake();answers.push([{business_key:'synthetic-owner/'+owner,state:'posted',currency:'SYNTHETIC'}],[{owner:mapped,account:'prepaid_bonus',side:'credit',normal:'credit',amount:'10'}]);await expect(requireNormalizedJournals(tx,before,after)).resolves.toBeUndefined();}});
 test('unit of work bounds lock wait and forwards callback once, never retries uncertain commit',async()=>{
  let transactions=0,callbacks=0;const {tx,calls}=fake();const db={...tx,async $transaction<T>(fn:(t:RelationalTransaction)=>Promise<T>){transactions++;await fn(tx);throw Error('synthetic lost ACK');}};
  await expect(new RelationalUnitOfWork(db).transaction(async()=>{callbacks++;return true;})).rejects.toMatchObject({code:'DATABASE_ERROR'});expect(transactions).toBe(1);expect(callbacks).toBe(1);expect(calls[0]!.sql).toContain('lock_timeout');

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-03",
+  "observed_at": "2026-12-03T04:29:52.964Z",
+  "status": "official_source_and_checksum_observed_archive_access_not_probed",
+  "scope": "Read-only bounded research; no archive download, extraction, installation, database engine execution, virtualization, credentials or database access.",
+  "issuer": {
+    "distribution_publisher": "EDB / EnterpriseDB",
+    "basis": "PostgreSQL official Windows page links EDB's ZIP archive page; EDB describes archives of files installed by its installers.",
+    "authenticode_signer": null,
+    "certificate_issuer": null
+  },
+  "artifact": {
+    "postgresql_version": "17.12",
+    "packaging_revision": "2 (from checksum filename)",
+    "platform": "Windows x86-64",
+    "archive_filename": "postgresql-17.12-2-windows-x64-binaries.zip",
+    "official_launcher": "https://sbp.enterprisedb.com/getfile.jsp?fileid=1260728",
+    "direct_archive_url": null,
+    "size_bytes": null,
+    "archive_reachability": "not tested within three fetched-URL bound",
+    "sha256": "520c8c6f19abb3b31fa83ec5e486e2f769eedd7593d94e60a7cda8a5bfb4df91",
+    "sha256_publisher_url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip.sha256",
+    "downloaded": false,
+    "archive_digest_verified": false
+  },
+  "evidence": [
+    {
+      "url": "https://www.postgresql.org/download/windows/",
+      "method": "web_fetch",
+      "status": 200,
+      "facts": [
+        "Advanced users can download an EDB ZIP archive of binaries without the installer.",
+        "PostgreSQL 17 EDB-tested 64-bit Windows platforms: Server 2022 and 2019; comparable desktop releases generally expected."
+      ]
+    },
+    {
+      "url": "https://www.enterprisedb.com/download-postgresql-binaries",
+      "method": "web_fetch",
+      "status": 200,
+      "facts": [
+        "Version 17.12 row Windows x86-64 links official_launcher and checksum sidecar.",
+        "Page describes archives of files installed by EDB PostgreSQL installers.",
+        "No archive byte size observed in listing or inspected Next serialized data."
+      ]
+    },
+    {
+      "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip.sha256",
+      "method": "curl.exe GET to stdout after web_fetch small-text failure",
+      "exit_code": 0,
+      "exact_body": "520c8c6f19abb3b31fa83ec5e486e2f769eedd7593d94e60a7cda8a5bfb4df91  postgresql-17.12-2-windows-x64-binaries.zip\n",
+      "limitation": "curl was invoked with --fail; exit 0 establishes successful HTTP fetch, but status and headers were not printed."
+    }
+  ],
+  "verification": {
+    "published_checksum_obtained": true,
+    "archive_bytes_obtained": false,
+    "authenticode_verified": false,
+    "detached_signature_found": false,
+    "tls_based_publisher_checksum_only": true,
+    "executable_dll_inventory": null,
+    "dependency_vc_runtime_installed": null,
+    "vc_runtime_note": "Visual C++ x64 redistributable dependency is a follow-up hypothesis, not established from these pages or host inspection. Do not install or assume it is present.",
+    "root_next_steps": [
+      "Probe exact official_launcher headers and record each redirect, final URL, status, Content-Length, Last-Modified and ETag without guessing a CDN URL.",
+      "Download using root's own authorized script, compute SHA-256, compare exactly to published hash before extraction or execution.",
+      "After authorized extraction, inventory executable/DLL signatures with Windows Get-AuthenticodeSignature; record Status, SignerCertificate Subject/Issuer/Thumbprint and timestamp certificate. Do not infer every DLL is signed or carries the EDB signer.",
+      "Check dependencies and existing Visual C++ x64 runtime before engine invocation. Missing original signature or dependency facts remain unknown."
+    ]
+  },
+  "limitations": [
+    "Three distinct URLs fetched; official_launcher is extracted from official HTML but not itself requested.",
+    "No exact archive size or current archive reachability confirmed.",
+    "No independent signature or certificate chain inspected.",
+    "No DB availability or AnyGrok PostgreSQL acceptance established.",
+    "Search results were noisy; conclusions use fetched official pages and exact official checksum only."
+  ]
+}

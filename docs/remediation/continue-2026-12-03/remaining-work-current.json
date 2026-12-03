@@ -3164,7 +3164,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "Fixed native Grok snapshot GET, explicit signed scope/config, independent source readback/signing, raw registry receipts, normalized authoritative persistence and typed revoked-policy holds implemented;182 related tests passed. Real included allowance/entitlement source, target native capability execution and PG acceptance remain unavailable/unexecuted. Native counts remain unknown included capacity.",
+      "remaining": "Fixed native Grok snapshot GET, explicit signed scope/config, independent source readback/signing, raw registry receipts, normalized authoritative persistence and typed revoked-policy holds implemented;182 related tests passed. Real included allowance/entitlement source, target native capability execution and supply-refresh-specific PG acceptance remain unavailable/unexecuted; common local nativePG migrations/roles/transactions now passed. Native counts remain unknown included capacity.",
       "evidence": [
         {
           "path": "apps/worker/src/supply-executor.ts",
@@ -3309,7 +3309,7 @@
       "types": [
         "开发"
       ],
-      "remaining": "Explicitly approved NEW positive native bonus issue writer,permanent admission/original capture,independent source signer and authoritative persistence implemented locally;140related tests passed. Existing policies/historical unknown sends remain recovery-only. Actual native/affiliate effect,target PG/ACL and commercial/financial approval unaccepted. Shared-balance expiry subtract and native conversion dispatch remain unsupported.",
+      "remaining": "Explicitly approved NEW positive native bonus issue writer,permanent admission/original capture,independent source signer and authoritative persistence implemented locally;140related tests passed. Existing policies/historical unknown sends remain recovery-only. Actual native/affiliate effect,production target PG/ACL and commercial/financial approval unaccepted; selected local real-PG bonus reserve/apply/reopen now passed. Shared-balance expiry subtract and native conversion dispatch remain unsupported.",
       "evidence": [
         {
           "path": "packages/domain/src/financial-jobs.ts",
@@ -3324,7 +3324,8 @@
       "currentCodeStatus": "implemented_new_native_issue_sender_external_effect_and_other_actions_pending",
       "closureEvidence": "docs/remediation/bonus-native-2026-12-03/status.json",
       "historicalRemaining": "正式bonus发放、到期/转换来源链及独立补贴预算—审批—支出生命周期。",
-      "validation": "15files140/140;full tsc build;161current-source strict test closure;33changed source/test files real ESLint"
+      "validation": "15files140/140;full tsc build;161current-source strict test closure;33changed source/test files real ESLint",
+      "actualLocalPostgresEvidence": "docs/remediation/postgres-native-2026-12-03/status.json"
     },
     {
       "id": "U-19",
@@ -3641,7 +3642,8 @@
       "currentCodeStatus": "published_source_and_independent_candidate_rebuild_verified",
       "latestProgress": "Currentsource drift resolved by new full regression+manifest and frontend builds; new source package not yet produced.",
       "historicalRemaining": "冻结当前源码并重验新original-create机制；更新测试与source manifest，再打包新版并独立干净解压/重建。",
-      "closureEvidence": "docs/remediation/source-candidate-2026-12-03/status.json"
+      "closureEvidence": "docs/remediation/source-candidate-2026-12-03/status.json",
+      "actualLocalPostgresEvidence": "docs/remediation/postgres-native-2026-12-03/status.json"
     }
   ],
   "refutation": {
@@ -3668,6 +3670,16 @@
     "Do not call observation time a query time; capacityView separates observation/as_of, real source positive path still missing.",
     "Do not say append-only, export download audit, configuration rollback UI or incident ACK API do not exist; remaining gaps are specific fields/call paths/activation."
   ],
-  "updatedAt": "2026-12-03T03:57:22.719Z",
-  "updatedByImplementationBatch": "02+03+publication+immutable-candidate+native-supply-observation+native-new-bonus-issue"
+  "updatedAt": "2026-12-03T05:47:51.543Z",
+  "updatedByImplementationBatch": "02+03+publication+native-supply+native-bonus+actual-native-pg",
+  "localNativePostgresAcceptance": {
+    "status": "PASS_SELECTED_LOCAL_BUSINESS_PATHS",
+    "report": "docs/remediation/postgres-native-2026-12-03/status.json",
+    "engine": "PostgreSQL17.12 native Windows",
+    "migrations": 21,
+    "businessChecks": 23,
+    "restart": "PASS",
+    "pgDumpRestore": "PASS",
+    "productionTarget": "NOT_RUN"
+  }
 }

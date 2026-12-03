@@ -1,0 +1,1 @@
+{"stage":"sql005-bonus-dispatch-reserve","completedBonusSteps":[{"step":"persist-original-prerequisites","status":"passed","originalCount":21},{"step":"owner-normalized-fixture-seed","status":"passed"}],"code":"INVALID_STATE","message":"NORMALIZED_UNIT_STALE_OR_SUBSTITUTED"}

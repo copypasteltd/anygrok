@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T04:22:17.862Z",
-  "latestGoalRound": 4,
-  "latestReport": "docs/remediation/bonus-native-2026-12-03/README.md",
+  "updatedAt": "2026-12-03T06:05:12.378Z",
+  "latestGoalRound": 5,
+  "latestReport": "docs/remediation/postgres-native-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -58,12 +58,12 @@
       "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
     }
   ],
-  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-720bb37.zip",
+  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-b528c64.zip",
   "archiveIncludesLatest": false,
   "next": [
     {
       "priority": 1,
-      "work": "Real target acceptance: native bonus positive addition and affiliate effects,explicit signed production approval/treasury,PG migrations/roles/concurrency,recovery; independent included-capacity/entitlement source,native/IdP/payment/backup/host acceptance."
+      "work": "Production target acceptance remains: remote PostgreSQL/TLS/roles/concurrency/backup and unexercised financial transitions; actual native bonus/affiliate/treasury,identity/payment,independent included-capacity/entitlement and legal/commercial approvals. Selected local nativePG migrations,roles,bonus paths,restart and restore now passed."
     },
     {
       "priority": 2,
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "NEW_NATIVE_BONUS_ISSUE_AND_FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
+  "verificationState": "ACTUAL_LOCAL_PG_ACCEPTANCE_AND_FIXED_SOURCE_REBUILD_PASS_PRODUCTION_TARGET_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -116,16 +116,16 @@
     "sourceDelivery": "Bilingual README/guide system, actual media, redacted responses and synchronization tooling committed and pushed"
   },
   "sourceArchive": {
-    "candidate": "candidate-20261203-720bb37",
-    "sourceCommit": "720bb37aa93b6b548b8b6cc6eaf02d2088237441",
-    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-720bb37.zip",
-    "bytes": 26379683,
-    "sha256": "123953a1fdaa9b215bfb9eb3494c84359cef0368f5117fda37a5a76c123d9b13",
-    "scope": "Fixed exact-request native bonus source commit; later evidence-only documentation excluded",
+    "candidate": "candidate-20261203-b528c64",
+    "sourceCommit": "b528c6488bc182346622f79281b4e239d72fb9df",
+    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-b528c64.zip",
+    "bytes": 26738971,
+    "sha256": "2304ceafb94ac6209503e20687a0e46232673aa106f36997b49fef6b190590e3",
+    "scope": "Fixed actual-native-PG repair source; later evidence-only documentation excluded",
     "staticVerification": "PASS",
     "independentRebuild": "PASS_13_EXECUTED_STEPS",
-    "result": "docs/remediation/bonus-native-2026-12-03/archive/status.json",
-    "oldArtifactsUnchanged": 19
+    "result": "docs/remediation/postgres-native-2026-12-03/archive/status.json",
+    "oldArtifactsUnchanged": 22
   },
   "nativeSupplyObservation": {
     "source": "docs/remediation/capacity-refresh-2026-12-03/status.json",
@@ -146,5 +146,18 @@
     "conversion": "unsupported",
     "nativeKernelModified": false,
     "liveAcceptance": "NOT_RUN"
+  },
+  "nativePostgresAcceptance": {
+    "report": "docs/remediation/postgres-native-2026-12-03/status.json",
+    "engine": "PostgreSQL17.12 native Windows",
+    "migrationsPassed": 21,
+    "businessChecksPassed": 23,
+    "actualPreparedBonus": "PASS",
+    "productionStoreReopen": "PASS",
+    "restart": "PASS",
+    "pgDumpRestore": "PASS",
+    "sourceRegressionPassed": 92,
+    "productionTarget": "NOT_RUN",
+    "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
   }
 }
