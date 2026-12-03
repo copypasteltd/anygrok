@@ -2,7 +2,7 @@
 
 [English](<deployment.en.md>) · [指南索引](<README.md>) · [架构](<architecture.md>) · [使用](<usage.md>)
 
-> 本文是当前源码的部署地图，不是可直接复制执行的生产安装器。**不在本次文档更新中下载/安装、启动服务、迁移 DB、联网、运行浏览器或生产发布。** 禁止调度本地 Docker、WSL、容器或 VM。真实宿主、账户、资金与外部能力按各自授权另行验收。
+> 本文是当前源码的部署地图，不是自动生产安装器。本机已执行[隔离原生PG验收](<postgres-native-acceptance.md>)，不代表目标生产放行。指南中的启动、联网与迁移命令须按操作者具体目标执行；禁止本地Docker、WSL、容器或VM。真实宿主、账户、资金与外部能力分别验收。
 
 ## 1. 目标拓扑
 
@@ -51,7 +51,7 @@ node scripts/pnpm.mjs build
 
 ## 5. 当前授权、原始来源与业务 PG
 
-[配置实现](<../../apps/api/src/config.ts>)强制正式 PostgreSQL 并验证业务/内核库区分。[迁移树](<../../packages/db/package.json>)含 runtime、ledger_builder、evidence_verifier、audit_reader/backup_reader 及后续 prepared-unit/receipt/bonus guards；**DDL文本和 TypeScript fake-SQL 测试不证明真实角色、RLS、trigger、事务或并发正确**。
+[配置实现](<../../apps/api/src/config.ts>)强制正式 PostgreSQL 并验证业务/内核库区分。[迁移树](<../../packages/db/package.json>)含 runtime、ledger_builder、evidence_verifier、audit_reader/backup_reader 及后续 prepared-unit/receipt/bonus guards；**DDL文本和fake-SQL本身不证明数据库行为**。[本机原生PG实证](<../remediation/postgres-native-2026-12-03/README.md>)现已覆盖21迁移、23项实际检查、原始凭证／赠金prepared-unit、重启和恢复；生产目标、所有其他业务转移与RLS策略仍按具体范围验收。迁移历史与升级注意事项见[原生PG指南](<postgres-native-acceptance.md>)。
 
 资金/受保护 Key 路径要求：
 

@@ -4,6 +4,15 @@
 
 本记录区分当前未发布工作与历史归档。package.version、Git commit/push、tag/release、外部商业批准和生产 promote 是不同事实。未记录的版本不推测其发布日期或完成度。
 
+## 真实原生PG验收与SQL兼容修复 · 2026-12-03
+
+- 官方校验的原生PG17.12在本机新临时实例执行21份迁移、23项权限／事务／财务持久化检查，重启和pg_dump／pg_restore通过；无Docker／WSL／VM，无原生内核DB访问。
+- 修复全新迁移的PL/pgSQL变量遮蔽和CASE语法、Prisma读取void锁结果、runtime漏检BYPASSRLS；向前006／007修复JSONB优先级、未使用变量冲突及journal／policy／owner映射。
+- 真实原始测试凭证、单次赠金准入／入账／撤销／重复拒绝、正式store重开与journal篡改拒绝通过。92项相关回归、全仓构建、严格类型和ESLint通过。
+- 旧失败报告逐次保留；任务PG全部停止，私有凭据／dump不公开。生产迁移历史须DBA审查，不静默改旧摘要。见[本轮实证](<../remediation/postgres-native-2026-12-03/README.md>)。
+
+本轮候选candidate-20261203-b528c64绑定源提交b528c648…，26,738,971字节，[13步独立重建与22个旧归档／证据不变证明](<../remediation/postgres-native-2026-12-03/archive/status.json>)通过。真实PG验收单独记录，后续证据提交不回写固定源码ZIP。
+
 ## 新赠金原生发放与独立原始回执 · 2026-12-03
 
 - 新增显式政策协议、两人原始批准、永久发送admission与prepared-unit事件；历史未知claim不能转为新发送。

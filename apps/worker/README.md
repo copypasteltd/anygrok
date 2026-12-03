@@ -26,6 +26,10 @@ node scripts/pnpm.mjs --filter @anygrok/worker start
 
 以 [native factory](<src/native-runtime.ts>)、[service factory](<src/service-runtime.ts>)、[主入口](<src/main.ts>)为准。队列只是唤醒提示，DB polling 保留；队列故障不允许绕过业务 claim/send fence。主循环按 tick 防重入，关闭时等待在途执行并清理资源。
 
+## 真实业务PG验收
+
+[原生PG指南](<../../docs/guides/postgres-native-acceptance.md>)记录低权runtime、独立verifier与只读source的真实数据库验收，含单次赠金准入／入账与重开。21迁移、23项实际检查、重启和dump恢复通过；不代表所有worker状态、生产目标或真实上游资金通过。
+
 ## 新赠金发放与原始回执
 
 [隔离赠金部署](<../../docs/guides/bonus-issue.md>)使用独立[writer入口](<src/bonus-issue-main.ts>)和[只读原始source签名入口](<src/bonus-issue-source-main.ts>)。新批准政策与精确原intent、单次admission、私有永久日志和当前原始registry缺一不可；日志锁／fsync等待之后仍重新核验授权。历史未知命令不重发，单笔恢复不触碰其他命令，writer无签名私钥。仅正向add；共享余额subtract／convert不启用。
