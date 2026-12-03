@@ -67,5 +67,14 @@
   "nativeDatabaseAccess": false,
   "localVirtualization": false,
   "windowsServiceRegistered": false,
-  "sourceToolsInArchive": false
+  "sourceToolsInArchive": false,
+  "archive": {
+    "path": "archive/status.json",
+    "candidate": "candidate-20261203-b528c64",
+    "sourceCommit": "b528c6488bc182346622f79281b4e239d72fb9df",
+    "sha256": "2304ceafb94ac6209503e20687a0e46232673aa106f36997b49fef6b190590e3",
+    "bytes": 26738971,
+    "independentRebuild": "PASS_13_EXECUTED_STEPS",
+    "oldArtifactsUnchanged": 22
+  }
 }

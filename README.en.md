@@ -150,11 +150,11 @@ Fixed Grok usage GETs, independent attestation and authoritative persistence are
 
 ## Source candidates and reconstruction
 
-Latest verified candidate:`candidate-20261203-720bb37`, containing exact-request single-dispatch bonus issue at source commit`720bb37aa93b6b548b8b6cc6eaf02d2088237441`,26,379,683bytes. All13independent clean reconstruction steps passed. See [candidate hashes and reconstruction proof](<docs/remediation/bonus-native-2026-12-03/archive/status.json>). The earlier [315ed85supply snapshot candidate](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>) and bca938d below remain unchanged historical evidence for their fixed source commits.
+Latest verified candidate:`candidate-20261203-b528c64`, containing actual native PG acceptance and SQL/persistence repairs at source commit`b528c6488bc182346622f79281b4e239d72fb9df`,26,738,971bytes. All13independent clean reconstruction steps passed. See [candidate hashes and reconstruction proof](<docs/remediation/postgres-native-2026-12-03/archive/status.json>). Earlier [720bb37bonus](<docs/remediation/bonus-native-2026-12-03/archive/status.json>),[315ed85supply](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>) and bca938d candidates remain unchanged for their fixed source commits.
 
 [Immutable candidates and independent clean reconstruction](<docs/guides/source-reconstruction.en.md>) covers fixed-commit archives, preservation of old bytes, fresh dependency installation, builds and in-memory smoke. CRC/hashes and AST declarations are not executed tests or production acceptance; actual results are recorded separately.
 
-Verified candidate: `candidate-20261203-bca938d`, source commit`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`,25,729,021 bytes. All13 independent installation/build/smoke/archive-regression steps passed. See [candidate reconstruction evidence](<docs/remediation/source-candidate-2026-12-03/README.en.md>). Later evidence documentation commits do not rewrite the ZIP; old archive hashes remain unchanged.
+Retained historical verified candidate: `candidate-20261203-bca938d`, source commit`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`,25,729,021 bytes. All13 independent installation/build/smoke/archive-regression steps passed. See [candidate reconstruction evidence](<docs/remediation/source-candidate-2026-12-03/README.en.md>). Later evidence documentation commits do not rewrite the ZIP; old archive hashes remain unchanged.
 
 ## Before production
 

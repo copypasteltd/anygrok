@@ -11,6 +11,8 @@
 - 真实原始测试凭证、单次赠金准入／入账／撤销／重复拒绝、正式store重开与journal篡改拒绝通过。92项相关回归、全仓构建、严格类型和ESLint通过。
 - 旧失败报告逐次保留；任务PG全部停止，私有凭据／dump不公开。生产迁移历史须DBA审查，不静默改旧摘要。见[本轮实证](<../remediation/postgres-native-2026-12-03/README.md>)。
 
+本轮候选candidate-20261203-b528c64绑定源提交b528c648…，26,738,971字节，[13步独立重建与22个旧归档／证据不变证明](<../remediation/postgres-native-2026-12-03/archive/status.json>)通过。真实PG验收单独记录，后续证据提交不回写固定源码ZIP。
+
 ## 新赠金原生发放与独立原始回执 · 2026-12-03
 
 - 新增显式政策协议、两人原始批准、永久发送admission与prepared-unit事件；历史未知claim不能转为新发送。

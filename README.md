@@ -150,11 +150,11 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 ## 源码候选与重建
 
-最新已验证候选为`candidate-20261203-720bb37`，包含精确请求绑定的新赠金单次发放，绑定源提交`720bb37aa93b6b548b8b6cc6eaf02d2088237441`，26,379,683字节，13步独立干净重建通过。见[候选哈希与重建证明](<docs/remediation/bonus-native-2026-12-03/archive/status.json>)。前轮[315ed85供给刷新候选](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>)与下述bca938d候选保持原样，不包含之后新增源码。
+最新已验证候选为`candidate-20261203-b528c64`，包含真实原生PG验收及SQL／持久化修复，绑定源提交`b528c6488bc182346622f79281b4e239d72fb9df`，26,738,971字节，13步独立干净重建通过。见[候选哈希与重建证明](<docs/remediation/postgres-native-2026-12-03/archive/status.json>)。前轮[720bb37赠金候选](<docs/remediation/bonus-native-2026-12-03/archive/status.json>)、[315ed85供给刷新候选](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>)和bca938d均保持原样，只绑定各自源提交。
 
 [不可变候选与独立干净重建](<docs/guides/source-reconstruction.md>)说明固定提交打包、旧归档不覆盖、独立依赖安装、构建与内存烟测。CRC/哈希和AST声明清单不是已执行测试或生产验收；实际候选结果单独记录。
 
-当前已验证候选：`candidate-20261203-bca938d`，源提交`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`，25,729,021字节；独立目录安装、服务/三端构建、烟测和归档回归13步全部通过。详见[候选与重建实证](<docs/remediation/source-candidate-2026-12-03/README.md>)。后续证据文档提交不回写候选ZIP，旧包哈希保持不变。
+保留的历史已验证候选：`candidate-20261203-bca938d`，源提交`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`，25,729,021字节；独立目录安装、服务/三端构建、烟测和归档回归13步全部通过。详见[候选与重建实证](<docs/remediation/source-candidate-2026-12-03/README.md>)。后续证据文档提交不回写候选ZIP，旧包哈希保持不变。
 
 ## 生产前必须读
 

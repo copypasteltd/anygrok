@@ -11,6 +11,8 @@ This record separates current unreleased work from historical archives. package.
 - Original test receipts,single bonus reserve/apply/revoked/duplicate rejection,formal store reopen and journal tamper denial passed.92related regressions,full build,strict types and ESLint passed.
 - Earlier failures remain. Owned PG instances stopped; private credentials/dumps are not published. Production migration history requires DBA review,not silent checksum edits. See [evidence](<../remediation/postgres-native-2026-12-03/README.en.md>).
 
+Candidate candidate-20261203-b528c64 binds sourceb528c648… at26,738,971bytes. [All13independent reconstruction steps and preservation of22older archive/evidence files](<../remediation/postgres-native-2026-12-03/archive/status.json>) passed. Actual PG acceptance remains separate; later evidence commits do not rewrite the fixed ZIP.
+
 ## New native bonus issue and independent original capture · 2026-12-03
 
 - Added explicit protocol policy,two-person original approval,permanent dispatch admission and prepared-unit events. Historical unknown claims cannot become new sends.

@@ -46,3 +46,7 @@ Two old syntax fixes enable pristine installation that had never succeeded in th
 ## Remaining work
 
 This establishes local real PG migrations and the listed role/atomic financial paths. It does not accept every Key,scan,weekly or refund transition on PG. Production deployment,remote TLS,Linux/HA,crash/power-loss recovery,actual upstream/identity/payment/treasury,commercial/privacy/financial approvals and offsite encrypted backup/key custody remain outstanding. Production stays HOLD. UI components did not change; existing screenshots/recordings are not relabeled as real PG execution proof. This round’s evidence is database execution output.
+
+## Source candidate
+
+Final candidate`candidate-20261203-b528c64` binds source commit`b528c6488bc182346622f79281b4e239d72fb9df`:26,738,971bytes,SHA-256`2304ceafb94ac6209503e20687a0e46232673aa106f36997b49fef6b190590e3`. [All13independent reconstruction steps passed](<archive/clean-rebuild.json>); [22older archive/evidence files remain unchanged](<archive/preservation.json>). [Source manifest](<archive/archive-manifest.json>) and [archive verification](<archive/archive-validation.json>) remain separate. The177test files/1910declarations are static inventory,not executed passes. Actual PG acceptance is separately recorded in run17; reconstruction does not restart PG. Published logs normalize private paths/newlines and scrub secret content,with original/published hashes kept separate. Later evidence commits do not rewrite the fixed ZIP.

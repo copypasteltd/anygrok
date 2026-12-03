@@ -1,8 +1,8 @@
 {
   "schema_version": "anygrok.publication-readiness.v1",
-  "created_at": "2026-12-03T05:49:52.735Z",
-  "sourceFiles": 2722,
-  "totalBytes": 74765299,
+  "created_at": "2026-12-03T06:06:00.161Z",
+  "sourceFiles": 2753,
+  "totalBytes": 75587177,
   "largest": [
     {
       "path": "docs/media/video/app-walkthrough-full.mp4",
@@ -66,7 +66,7 @@
     }
   ],
   "readmes": 48,
-  "linksChecked": 802,
+  "linksChecked": 804,
   "missingLinks": [],
   "files": [
     {
@@ -96,13 +96,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 15076,
-      "sha256": "385b371c4d2aa9f3dd634c5f7990043b1ddcb774e3469b09f45b1b365b504799"
+      "bytes": 15154,
+      "sha256": "ca052f495b14d77ef5b3bb66f48d3da6f87671bd0df5a0d77a97e2f0e6a57ee8"
     },
     {
       "path": "README.md",
-      "bytes": 13682,
-      "sha256": "8a13d4a858066872616364bb28b4b7ec7130fb7ebb9dd87450654856a4860130"
+      "bytes": 13772,
+      "sha256": "e7bbf77b354936380ebc07d2442de785c0df2add7ccc7f1e2035b761faf50554"
     },
     {
       "path": "apps/api/README.en.md",
@@ -2626,13 +2626,13 @@
     },
     {
       "path": "docs/releases/CHANGELOG.en.md",
-      "bytes": 10662,
-      "sha256": "147b856772da1a925f88e02a49e089c0a89da0317bae4fd169638fe617192619"
+      "bytes": 10998,
+      "sha256": "2f538b6c1be41eee57303460c0e37b6531e459dcf2fd3dea8a9701962f32ddf9"
     },
     {
       "path": "docs/releases/CHANGELOG.md",
-      "bytes": 9348,
-      "sha256": "fbb5bffd270a8fb72cdd970631eb3ca84b5ad534e31de0fd297db5f901230a1d"
+      "bytes": 9641,
+      "sha256": "4c011f93caa276bf5a6f4356193505622ab598a94e2cb27b112cab2d59f4a751"
     },
     {
       "path": "docs/releases/manifest.json",
@@ -2651,8 +2651,8 @@
     },
     {
       "path": "docs/releases/publication-readiness.json",
-      "bytes": 582848,
-      "sha256": "7a2c8f7c101a8f388df304286b0134dba2b8c731222dad3065d3f43f2c00a755"
+      "bytes": 601777,
+      "sha256": "88525ca71f4fea1c9a22b87d1888a31b911665c711de2b9781915adaa1b583c0"
     },
     {
       "path": "docs/releases/publication.en.md",
@@ -9542,7 +9542,7 @@
     {
       "path": "docs/remediation/continue-2026-12-03/final-secret-scan.json",
       "bytes": 52672,
-      "sha256": "6994a2991960ef6274a7120e8702861bb57a797311a8dc64b5e9eeee49b2cde1"
+      "sha256": "c1bc48d9176459d02ecee6932a8bfc7bcd3a6c4d7080c4822ee6283038711a67"
     },
     {
       "path": "docs/remediation/continue-2026-12-03/final-session-policy.md",
@@ -9746,8 +9746,8 @@
     },
     {
       "path": "docs/remediation/current-progress.json",
-      "bytes": 7154,
-      "sha256": "d5d9e25b801a9177838fca5958d45a6a958c6e07c1496ce0fb9ccef168942ffd"
+      "bytes": 7135,
+      "sha256": "e11e3ed5bc0c933fdb3f1d54fd346f5be4a1329c6b01c769ed69159eed3d1076"
     },
     {
       "path": "docs/remediation/delivery.md",
@@ -10331,13 +10331,168 @@
     },
     {
       "path": "docs/remediation/postgres-native-2026-12-03/README.en.md",
-      "bytes": 6200,
-      "sha256": "180e7da8e8835dce36907c78f9612b9aed883ecb5f9b6499fdb7d9a5e0a1b768"
+      "bytes": 7045,
+      "sha256": "3954fd634e5f74b8a3f738452920fac96a8dd04d5dfa2ae823f2e3e0d93457a7"
     },
     {
       "path": "docs/remediation/postgres-native-2026-12-03/README.md",
-      "bytes": 5954,
-      "sha256": "2072c1783e448dab36251a7037482afb48fbdffe43b3446a7974b596a4142889"
+      "bytes": 6735,
+      "sha256": "289d9b1cb7dbafd8c3076b77972ba013d095f4c87eb0224521b7361d806d13ed"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/archive-manifest.json",
+      "bytes": 668956,
+      "sha256": "27d3ff3a1193b5a2103f1bd51cbab16f99c9eed3195a3e910a6a6a19d82c1ed7"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/archive-validation.json",
+      "bytes": 70653,
+      "sha256": "7deb399ad8b39e17442bb2905d1794598b984b312f64207ecef50fc0153fe705"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/clean-rebuild.json",
+      "bytes": 16913,
+      "sha256": "1d666b0eb8753227aaf12cd0b5cea35c5795c29c03745e64459c05c8b07f4c0f"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/0-extract.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/0-extract.stdout.txt",
+      "bytes": 278,
+      "sha256": "65c0ae942bf1d8d1f2fdeba60b491829fa7dec32c1094e3ba9a471bccd3555b0"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/1-bootstrap.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/1-bootstrap.stdout.txt",
+      "bytes": 298,
+      "sha256": "e7beaa9e3febf3372642cf2d7f70460ce604a8c51790ce088b75db54ef2c8451"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/10-compiled-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/10-compiled-smoke.stdout.txt",
+      "bytes": 1902,
+      "sha256": "c6c8a740c3575e8169571398d827bfaf5ebc21dac6628723e10c40a20dff4f23"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/11-bundle-boundary.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/11-bundle-boundary.stdout.txt",
+      "bytes": 7810,
+      "sha256": "c9ee58cfa0b9c072032b7ab8c9b6971a78c6ed81d1bbcf3784209c3739e5c8e9"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/12-archive-regressions.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/12-archive-regressions.stdout.txt",
+      "bytes": 1480,
+      "sha256": "d29a5d09c84d9047d91830e63663466430fe45e589c4a834efa8790bdc1fba26"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/2-install.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/2-install.stdout.txt",
+      "bytes": 11971,
+      "sha256": "6e0b35be1342b60c384040a4c2d0a1bcd7ce1abc737b19b3bf3345d1b2d7c5a9"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/3-locked-source.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/3-locked-source.stdout.txt",
+      "bytes": 1701,
+      "sha256": "ba4accc6d26e09690c3772ac6379eb1180b448b2ae89e7116291664854437b3a"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/4-extracted-verifier.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/4-extracted-verifier.stdout.txt",
+      "bytes": 342,
+      "sha256": "a5a56af2c614fdfaae8b96afc3fc8479fa535981e70cf723747608d46bc080a6"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/5-typecheck.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/5-typecheck.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/6-site-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/6-site-build.stdout.txt",
+      "bytes": 543,
+      "sha256": "9c9b9030a315bd66872c35d670fac6b1166d7c7a45253e4ff7045fe5e9e083da"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/7-app-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/7-app-build.stdout.txt",
+      "bytes": 3134,
+      "sha256": "dfe54a3b32740000990005a5a586900fd94f1cbc70435ed6ef7dfba265fa67d8"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/8-admin-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/8-admin-build.stdout.txt",
+      "bytes": 3223,
+      "sha256": "a9b95708396eb01374103a5ed6b27422ec22b838c82c9d54cd5513782fb29087"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/9-source-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/logs/9-source-smoke.stdout.txt",
+      "bytes": 1898,
+      "sha256": "8caa6ecb5070e5fa0b35750613613196f976c97c0535ea7e440b07cd16640387"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/preservation.json",
+      "bytes": 4841,
+      "sha256": "2f7f162d97f15bc2ca57522c9e2b2cda61c09a91f7b18986cdc5200990663834"
+    },
+    {
+      "path": "docs/remediation/postgres-native-2026-12-03/archive/status.json",
+      "bytes": 2085,
+      "sha256": "544f884f37fd77f2b84af7c2d1ca472b6e93ed78f1661b720a8ec6e839feb5b3"
     },
     {
       "path": "docs/remediation/postgres-native-2026-12-03/cleanup-verification.json",
@@ -10706,8 +10861,8 @@
     },
     {
       "path": "docs/remediation/postgres-native-2026-12-03/status.json",
-      "bytes": 2870,
-      "sha256": "f0c49e1ef21b64060c5cfb6013ada6fee64b82e95d7a0b42290e3ec8779cb96e"
+      "bytes": 3225,
+      "sha256": "d5e4a2ff5922aec8bc6d798b84d422fc6a0e82e12d12bad8af205d2bb2a639ec"
     },
     {
       "path": "docs/remediation/postgres-native-2026-12-03/strict-source-types-initial.json",
