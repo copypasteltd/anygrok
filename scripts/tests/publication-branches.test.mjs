@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BRANCHES, README_FILES, REMOTE, buildPushArgs, planPublication, relocateMarkdownLinks, syncPublication } from '../sync-publication-branches.mjs';
+import { BRANCHES, README_FILES, REMOTE, buildPushArgs, publicationGitTimeout, planPublication, relocateMarkdownLinks, syncPublication } from '../sync-publication-branches.mjs';
 
 const script = fileURLToPath(new URL('../sync-publication-branches.mjs', import.meta.url));
 const silent = () => {};
@@ -128,6 +128,14 @@ test('push requires explicit apply and a clean main checkout', (t) => {
   assert.throws(() => syncPublication({ repo, push: true, log: silent }), /requires --apply/);
   assert.throws(() => planPublication({ repo, push: true }), /Dirty main checkout/);
   assert.deepEqual(snapshot(base), before);
+});
+
+test('metadata commands stay bounded and native checkout/push receive a finite longer deadline', () => {
+  assert.equal(publicationGitTimeout(['status', '--porcelain']), 60_000);
+  assert.equal(publicationGitTimeout(['ls-tree', '-r', 'main']), 60_000);
+  assert.equal(publicationGitTimeout(['worktree', 'add', 'owned', 'docs']), 600_000);
+  assert.equal(publicationGitTimeout(['reset', '--hard', 'main']), 600_000);
+  assert.equal(publicationGitTimeout(['push', '--atomic', 'origin']), 600_000);
 });
 
 test('push command is atomic, exact five full refspecs, strict SSH, and never force', () => {

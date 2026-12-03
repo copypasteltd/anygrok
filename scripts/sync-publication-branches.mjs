@@ -17,13 +17,17 @@ const samePath = (a, b) => process.platform === 'win32'
   ? path.resolve(a).toLowerCase() === path.resolve(b).toLowerCase()
   : path.resolve(a) === path.resolve(b);
 
+/** Bounded native writes/checkouts may exceed one minute on a verified Windows workspace. */
+export function publicationGitTimeout(args) {
+  return args.some(arg => ['worktree', 'reset', 'read-tree', 'push'].includes(arg)) ? 600_000 : 60_000;
+}
 function git(repo, args, { input, env = {}, allowFailure = false } = {}) {
   const environment = { ...process.env };
   for (const key of Object.keys(environment)) {
     if (key.startsWith('GIT_')) delete environment[key];
   }
   const result = spawnSync('git', ['--no-optional-locks', '-C', repo, ...args], {
-    encoding: 'utf8', windowsHide: true, timeout: 60_000, maxBuffer: 32 * 1024 * 1024,
+    encoding: 'utf8', windowsHide: true, timeout: publicationGitTimeout(args), maxBuffer: 32 * 1024 * 1024,
     env: { ...environment, GIT_OPTIONAL_LOCKS: '0', GIT_TERMINAL_PROMPT: '0', ...env }, input,
   });
   if (result.error) throw result.error;
