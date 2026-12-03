@@ -51,6 +51,10 @@ The branch names, origin, remote URL, and sibling directory names are fixed allo
 
 Object creation and ref updates are separate phases. A rejected CAS may leave unreachable objects; worktree creation/reset or push may fail after local refs have advanced. Inspect git status, git log --graph --all, and git worktree list before recovery. Do not “repair” by deleting work or forcing a push. Preview and reapply only after confirming all dedicated directories remain clean.
 
+## Bounded deadlines and completion evidence
+
+Metadata commands retain a60-second bound; worktree/reset/read-tree/push receive a finite10-minute budget for measured Windows checkout costs. A timeout does not establish that child work or partial effects disappeared. Inspect processes, refs and checkout state before lock cleanup or any retry. The2026-12-03 initial delivery verified all five GitHub refs and four clean local worktrees: [publication receipt](<../releases/publication.en.md>).
+
 ## Local regression tests only
 
 ~~~sh

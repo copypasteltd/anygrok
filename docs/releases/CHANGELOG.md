@@ -4,7 +4,9 @@
 
 本记录区分当前未发布工作与历史归档。package.version、Git commit/push、tag/release、外部商业批准和生产 promote 是不同事实。未记录的版本不推测其发布日期或完成度。
 
-## 未发布 · 2026-12-03
+## 源码文档发布 · 2026-12-03
+
+五个分支已实际推送并逐一核对远端哈希，见[发布回执](<publication.md>)及[初次原子推送记录](<publication-initial.json>)。这不是生产放行或正式tag/release。
 
 ### 本次集成交付
 
