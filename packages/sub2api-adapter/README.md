@@ -40,9 +40,11 @@ node scripts/pnpm.mjs --filter @anygrok/sub2api-adapter build
 
 ## profile 与 capability：准确枚举
 
-签名 runtime binding/policy 支持 bff、read、provision、supply、credit、refund_control；普通 native worker 只接受 read/provision/supply/credit。source-verifier 只在 NativeClientConfig 的独立只读来源进程使用，不在 runtimeBindingSchema 枚举内。Key create 独立执行器使用 bff binding，并不创造 key_create profile。
+签名 runtime binding/policy 支持 bff、read、provision、supply、credit、refund_control、bonus_issue；普通 native worker 只接受 read/provision/supply/credit。source-verifier 只在 NativeClientConfig 的独立只读来源进程使用，不在 runtimeBindingSchema 枚举内。Key create 独立执行器使用 bff binding，并不创造 key_create profile。
 
 绑定包含 environment、instance、epoch、native_commit、native_artifact_sha256、config_sha256、adapter_version 与 schema_version；manifest 还绑定 scope、签名、执行证据和 expiry。静态配置或手写 passed/verified 不等于授权测试。生产默认拒绝 synthetic manifest；过期、撤销、当前 policy/gate 与目标摘要还须由业务层持续核查。
+
+专用bonus_issue profile只允许固定原生余额POST add，要求native.bonus.issue、原始响应私有采集和永久transport栅栏之后的最新业务准入回调。不能复用为普通credit、原生读取或subtract。原始HTTP200只证明准确加额ACK，不是上游交易ID／专用赠金bucket；部署见[赠金指南](<../../docs/guides/bonus-issue.md>)。
 
 ## 只读配置示例：无假凭据、无写开关
 

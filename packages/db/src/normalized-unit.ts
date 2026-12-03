@@ -1,6 +1,7 @@
 import {createHash,sign,verify,type KeyLike} from 'node:crypto';
 import type {DomainRecord,PlatformState,JsonValue} from '@anygrok/domain';
 import {canonicalJson} from './json.js';
+import {mappedId} from './normalized-mapper.js';
 import {StoreError} from './errors.js';
 import type {RelationalTransaction} from './relational.js';
 import {stableUuid} from './relational.js';
@@ -41,11 +42,11 @@ export class VerifierPersistencePort {
   const rebuilt=createNormalizedStoreUnit(context.before,context.after,{environment:u.environment,expectedRevision:u.expectedRevision,issuedAt:u.issuedAt,expiresAt:u.expiresAt});if(rebuilt.digest!==u.digest||rebuilt.id!==u.id||canonicalJson(rebuilt.changes)!==canonicalJson(u.changes)||canonicalJson(rebuilt.evidenceIds)!==canonicalJson(u.evidenceIds)||canonicalJson(rebuilt.rootKeys)!==canonicalJson(u.rootKeys)||canonicalJson(rebuilt.journalOrder)!==canonicalJson(u.journalOrder)||canonicalJson(rebuilt.supplemental)!==canonicalJson(u.supplemental))throw new StoreError('INVALID_STATE','NORMALIZED_UNIT_CONTENT_MISMATCH');
   // Policy approval authority is independently registered, not inferred from a JSON state='active'.
   for(const policyId of [...new Set(u.changes.filter(c=>c.table==='currency_policies').map(c=>String((c.row as unknown as DomainRecord).id)))]){
-   const row=Object.values(context.after.financialPolicies).find(p=>p.policy_id===policyId);if(!row)mappingRequired('policy/'+policyId,'authoritative-policy');
+   const originals=Object.entries(context.after.financialPolicies).filter(([id,p])=>p.policy_id===id&&mappedId(id)===policyId);if(originals.length!==1)mappingRequired('policy/'+policyId,'authoritative-policy');const [originalId,row]=originals[0]!;
    const approvalIds=Array.isArray(row.approval_ids)?row.approval_ids as string[]:[];
    const sourceIds=approvalIds.flatMap(id=>{const a=context.after.approvals[id];return a&&Array.isArray(a.evidence_refs)?a.evidence_refs as string[]:[];});
    if(!sourceIds.length)mappingRequired('policy/'+policyId,'independent-approval-evidence');
-   for(const eid of sourceIds){const proof=await this.lookup(eid);if(!proof||proof.environment!==this.environment||proof.revokedAt||!['config_review','policy_approval'].includes(proof.kind)||proof.subjectId!==policyId||proof.targetDigest!==row.payload_digest)mappingRequired('policy/'+policyId,'source-approval-scope/'+eid);}
+   for(const eid of sourceIds){const proof=await this.lookup(eid);if(!proof||proof.environment!==this.environment||proof.revokedAt||!['config_review','policy_approval'].includes(proof.kind)||proof.subjectId!==originalId||proof.targetDigest!==row.payload_digest)mappingRequired('policy/'+policyId,'source-approval-scope/'+eid);}
   }
   const facts=[...await validateKeyRotationSources(context.before,context.after,this.environment,context.now,this.lookup),...await validateBonusSubsidySources(context.before,context.after,this.environment,context.now,this.lookup),...await validateFinancialSources(context.before,context.after,this.environment,context.now,this.lookup),...await validateNativeKeySources(context.before,context.after,this.environment,context.now,this.lookup)];
   for(const eid of u.evidenceIds){const fact=facts.find(f=>f.id===eid)??await this.lookup(eid);if(!fact||fact.environment!==this.environment||fact.revokedAt||fact.expiresAt<=context.now)mappingRequired('prepared-unit/'+u.id,'trusted-evidence/'+eid);}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "Strict noEmit current-source closure for new and changed bonus test entrypoints; package exports mapped to sources",
+  "roots": [
+    "packages/db/src/bonus-subsidy.test.ts",
+    "apps/worker/src/bonus-issue-config.test.ts",
+    "apps/worker/src/bonus-issue-integration.test.ts",
+    "apps/worker/src/bonus-issue-journal.test.ts",
+    "apps/worker/src/bonus-issue-source-config.test.ts",
+    "apps/worker/src/bonus-issue-source.test.ts",
+    "packages/domain/src/bonus-subsidy-dispatch.test.ts"
+  ],
+  "sourceFiles": 161,
+  "diagnostics": []
+}

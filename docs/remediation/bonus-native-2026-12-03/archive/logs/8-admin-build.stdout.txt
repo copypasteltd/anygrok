@@ -1,0 +1,30 @@
+[36mvite v7.3.8 [32mbuilding client environment for ops...[36m[39m
+transforming...
+[32m✓[39m 2004 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist-ops/[22m[32mindex.html                            [39m[1m[2m  0.95 kB[22m[1m[22m[2m │ gzip:  0.53 kB[22m
+[2mdist-ops/[22m[35massets/index-nok4Ik-H.css             [39m[1m[2m 29.98 kB[22m[1m[22m[2m │ gzip:  7.31 kB[22m
+[2mdist-ops/[22m[36massets/plus-CUV0N72q.js               [39m[1m[2m  0.16 kB[22m[1m[22m[2m │ gzip:  0.16 kB[22m
+[2mdist-ops/[22m[36massets/arrow-right-BjJy7iZb.js        [39m[1m[2m  0.18 kB[22m[1m[22m[2m │ gzip:  0.17 kB[22m
+[2mdist-ops/[22m[36massets/passkeys-j9dqp1C6.js           [39m[1m[2m  1.96 kB[22m[1m[22m[2m │ gzip:  0.90 kB[22m
+[2mdist-ops/[22m[36massets/query-state-C_kVTPvL.js        [39m[1m[2m  2.25 kB[22m[1m[22m[2m │ gzip:  1.03 kB[22m
+[2mdist-ops/[22m[36massets/governance-state-BH20vkvY.js   [39m[1m[2m  4.31 kB[22m[1m[22m[2m │ gzip:  1.95 kB[22m
+[2mdist-ops/[22m[36massets/query-ui-CjxFINap.js           [39m[1m[2m  6.31 kB[22m[1m[22m[2m │ gzip:  3.16 kB[22m
+[2mdist-ops/[22m[36massets/ops-identity-B8uD_nZq.js       [39m[1m[2m  7.44 kB[22m[1m[22m[2m │ gzip:  3.17 kB[22m
+[2mdist-ops/[22m[36massets/passkey-browser-xMvotxKb.js    [39m[1m[2m  8.87 kB[22m[1m[22m[2m │ gzip:  2.91 kB[22m
+[2mdist-ops/[22m[36massets/governance-BSuSaDcA.js         [39m[1m[2m  9.86 kB[22m[1m[22m[2m │ gzip:  3.87 kB[22m
+[2mdist-ops/[22m[36massets/finance-BatbnZKJ.js            [39m[1m[2m 21.91 kB[22m[1m[22m[2m │ gzip:  7.55 kB[22m
+[2mdist-ops/[22m[36massets/supply-CP5AFtl9.js             [39m[1m[2m 22.55 kB[22m[1m[22m[2m │ gzip:  8.14 kB[22m
+[2mdist-ops/[22m[36massets/ops-rrR-R12C.js                [39m[1m[2m 23.71 kB[22m[1m[22m[2m │ gzip:  8.14 kB[22m
+[2mdist-ops/[22m[36massets/settings-B0hPGp71.js           [39m[1m[2m 28.73 kB[22m[1m[22m[2m │ gzip:  9.66 kB[22m
+[2mdist-ops/[22m[36massets/consumer-iiXBl1RD.js           [39m[1m[2m 32.34 kB[22m[1m[22m[2m │ gzip: 11.75 kB[22m
+[2mdist-ops/[22m[36massets/query-runtime-DWZGckC6.js      [39m[1m[2m 34.01 kB[22m[1m[22m[2m │ gzip: 10.27 kB[22m
+[2mdist-ops/[22m[36massets/forms-TE-ZL0rD.js              [39m[1m[2m 39.16 kB[22m[1m[22m[2m │ gzip: 14.11 kB[22m
+[2mdist-ops/[22m[36massets/accessible-dialog-x8TnFAKg.js  [39m[1m[2m 39.95 kB[22m[1m[22m[2m │ gzip: 13.54 kB[22m
+[2mdist-ops/[22m[36massets/router-DwQgA4eO.js             [39m[1m[2m 40.01 kB[22m[1m[22m[2m │ gzip: 14.51 kB[22m
+[2mdist-ops/[22m[36massets/index-CLF8FDAV.js              [39m[1m[2m 53.96 kB[22m[1m[22m[2m │ gzip: 18.89 kB[22m
+[2mdist-ops/[22m[36massets/schema-runtime-Cpr-cWgj.js     [39m[1m[2m 98.09 kB[22m[1m[22m[2m │ gzip: 27.92 kB[22m
+[2mdist-ops/[22m[36massets/react-dom-fAgXxJ0N.js          [39m[1m[2m221.30 kB[22m[1m[22m[2m │ gzip: 68.85 kB[22m
+[2mdist-ops/[22m[36massets/wire-contracts-BONQKFwQ.js     [39m[1m[2m284.37 kB[22m[1m[22m[2m │ gzip: 38.98 kB[22m
+[32m✓ built in 2.97s[39m

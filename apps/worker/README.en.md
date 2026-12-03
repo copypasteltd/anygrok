@@ -22,9 +22,13 @@ The last two commands are alternatives, not simultaneous services. Start uses co
 | --- | --- | --- |
 | WORKER_SERVICE_PROFILE=native plus NATIVE_WORKER_PROFILE | read, provision, supply, credit | Read scan/recovery; consumer provisioning; supply authorization/isolation/scheduling; controlled credit |
 | WORKER_SERVICE_PROFILE | payment, notification, observability, local, reconciliation | Channel connector; contact delivery; telemetry/alerts; local tasks/recovery; discrepancy scanning |
-| Standalone CLI | refund_control, source-verifier, key create | Not values of the four-value NATIVE_WORKER_PROFILE selector or invented generic worker flags |
+| Standalone CLI | refund_control, bonus_issue, source-verifier, key create | Not values of the four-value NATIVE_WORKER_PROFILE selector or invented generic worker flags |
 
 The [native factory](<src/native-runtime.ts>), [service factory](<src/service-runtime.ts>) and [main entry](<src/main.ts>) are authoritative. Queues are wakeup hints while database polling remains; queue failures never bypass claims or send fences. Ticks avoid reentry, and shutdown awaits in-flight work and resource cleanup.
+
+## New bonus issues and original acknowledgements
+
+[Isolated bonus deployment](<../../docs/guides/bonus-issue.en.md>) uses separate [writer](<src/bonus-issue-main.ts>) and [read-only original source signer](<src/bonus-issue-source-main.ts>). New explicit policy, exact intent/admission, permanent private journal and current original registry are mandatory. Authorization is rechecked after journal lock/fsync waits. Historical unknown commands never resend; recovery is command-scoped and writer has no signing key. Only positive add is enabled, without shared-balance subtract/conversion.
 
 ## Supply snapshots and independent source
 

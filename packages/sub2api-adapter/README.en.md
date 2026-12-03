@@ -40,9 +40,11 @@ Optional readGrokUsage requires explicit grokUsageReadback, native.supply.observ
 
 ## Exact profiles and capabilities
 
-Signed runtime bindings/policies support bff, read, provision, supply, credit, refund_control. The normal native worker accepts only read/provision/supply/credit. source-verifier exists only in NativeClientConfig for the separate read-source process and is not in runtimeBindingSchema. The standalone key-create executor uses a bff binding, not a new key_create profile.
+Signed runtime bindings/policies support bff, read, provision, supply, credit, refund_control, bonus_issue. The normal native worker accepts only read/provision/supply/credit. source-verifier exists only in NativeClientConfig for the separate read-source process and is not in runtimeBindingSchema. The standalone key-create executor uses a bff binding, not a new key_create profile.
 
 Bindings include environment, instance, epoch, native_commit, native_artifact_sha256, config_sha256, adapter_version and schema_version. Manifests also bind scopes, signature, execution evidence and expiry. Static configuration or handwritten passed/verified values are not authorized test evidence. Production rejects synthetic manifests by default; the business layer must continually check revocation, current policies/gates and target digests as well.
+
+Dedicated bonus_issue permits only a fixed native balance POST add, requiring native.bonus.issue, private original-response capture and fresh business admission after the permanent transport fence. It cannot be reused for credit/read/subtract. HTTP200 establishes the exact add acknowledgement, not an upstream transaction ID or native bonus bucket. See [bonus deployment](<../../docs/guides/bonus-issue.en.md>).
 
 ## Read-only configuration example: no fake credential or write switch
 

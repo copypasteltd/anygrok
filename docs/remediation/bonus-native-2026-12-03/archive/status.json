@@ -1,0 +1,43 @@
+{
+  "schema_version": "anygrok.native-bonus-candidate.v1",
+  "status": "IMMUTABLE_FIXED_SOURCE_AND_INDEPENDENT_REBUILD_PASS",
+  "sourceCommit": "720bb37aa93b6b548b8b6cc6eaf02d2088237441",
+  "candidate": "candidate-20261203-720bb37",
+  "archive": "AnyGrok-source-v0.5.0-candidate-20261203-720bb37.zip",
+  "archiveBytes": 26379683,
+  "archiveSha256": "123953a1fdaa9b215bfb9eb3494c84359cef0368f5117fda37a5a76c123d9b13",
+  "files": 2597,
+  "archiveEntries": 2598,
+  "staticVerification": {
+    "status": "PASS",
+    "sourceFiles": 2597,
+    "testFiles": 176,
+    "declaredCases": 1907,
+    "testExecution": "NOT_RUN; static inventory only",
+    "verificationScope": "exact selected source set; excluded runtime/dependency/tool directories are not assessed by this command",
+    "parser": {
+      "version": "5.9.3",
+      "source": "explicit_external_parser",
+      "execution": "static_AST_only"
+    }
+  },
+  "independentReconstruction": {
+    "status": "PASS",
+    "steps": 13,
+    "startedAt": "2026-12-03T04:14:03.913Z",
+    "completedAt": "2026-12-03T04:20:45.790Z",
+    "scope": "Fresh source extraction, independently installed frozen dependencies, service/app/admin/site builds, source+compiled synthetic in-memory smoke, archive regressions; no production or database acceptance"
+  },
+  "preservedOldArtifacts": 19,
+  "publishedValidation": {
+    "originalSha256": "194003c79bb01149f79c21847d083e699d53295bc18dc94008e5f9da268d7e06",
+    "publishedSha256": "5b06dbd31158896e7a1251c4d5f89dcac749f71f2a2813f96549908fe015ccae",
+    "normalization": "Public copy UTF8/LF serialized with unchanged JSON values; immutable release original unchanged"
+  },
+  "productionRelease": "HOLD",
+  "limits": [
+    "Later evidence-only documentation commits are outside these fixed source bytes",
+    "No real PG migration/role/concurrency or native/IdP/payment/backup/host acceptance",
+    "Actual native positive bonus/affiliate effect,treasury,commercial/financial approvals and subtraction/conversion guarantees remain missing"
+  ]
+}
