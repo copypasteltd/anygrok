@@ -1,0 +1,206 @@
+Scope: all 12 workspace projects
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +419
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 419, reused 0, downloaded 1, added 1
+Progress: resolved 419, reused 0, downloaded 10, added 10
+ WARN  Tarball download average speed 28 KiB/s (size 28 KiB) is below 50 KiB/s: https://registry.npmjs.org/@fastify/rate-limit/-/rate-limit-10.3.0.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 16, added 15
+Progress: resolved 419, reused 0, downloaded 18, added 17
+Progress: resolved 419, reused 0, downloaded 19, added 17
+Progress: resolved 419, reused 0, downloaded 20, added 17
+Progress: resolved 419, reused 0, downloaded 21, added 17
+Progress: resolved 419, reused 0, downloaded 22, added 17
+Progress: resolved 419, reused 0, downloaded 23, added 17
+Progress: resolved 419, reused 0, downloaded 23, added 18
+Progress: resolved 419, reused 0, downloaded 23, added 19
+Progress: resolved 419, reused 0, downloaded 25, added 20
+Progress: resolved 419, reused 0, downloaded 25, added 21
+Progress: resolved 419, reused 0, downloaded 28, added 22
+Progress: resolved 419, reused 0, downloaded 28, added 23
+Progress: resolved 419, reused 0, downloaded 31, added 25
+Progress: resolved 419, reused 0, downloaded 34, added 27
+Progress: resolved 419, reused 0, downloaded 38, added 33
+Progress: resolved 419, reused 0, downloaded 39, added 33
+Progress: resolved 419, reused 0, downloaded 43, added 37
+Progress: resolved 419, reused 0, downloaded 43, added 38
+Progress: resolved 419, reused 0, downloaded 48, added 40
+Progress: resolved 419, reused 0, downloaded 49, added 40
+Progress: resolved 419, reused 0, downloaded 54, added 44
+Progress: resolved 419, reused 0, downloaded 54, added 45
+Progress: resolved 419, reused 0, downloaded 62, added 52
+Progress: resolved 419, reused 0, downloaded 67, added 57
+Progress: resolved 419, reused 0, downloaded 72, added 61
+Progress: resolved 419, reused 0, downloaded 73, added 61
+Progress: resolved 419, reused 0, downloaded 74, added 63
+Progress: resolved 419, reused 0, downloaded 77, added 64
+Progress: resolved 419, reused 0, downloaded 84, added 71
+Progress: resolved 419, reused 0, downloaded 84, added 72
+Progress: resolved 419, reused 0, downloaded 88, added 77
+Progress: resolved 419, reused 0, downloaded 91, added 86
+Progress: resolved 419, reused 0, downloaded 99, added 99
+Progress: resolved 419, reused 0, downloaded 107, added 107
+Progress: resolved 419, reused 0, downloaded 108, added 108
+Progress: resolved 419, reused 0, downloaded 110, added 108
+Progress: resolved 419, reused 0, downloaded 112, added 109
+Progress: resolved 419, reused 0, downloaded 112, added 110
+Progress: resolved 419, reused 0, downloaded 114, added 110
+Progress: resolved 419, reused 0, downloaded 116, added 111
+Progress: resolved 419, reused 0, downloaded 117, added 111
+Progress: resolved 419, reused 0, downloaded 121, added 115
+Progress: resolved 419, reused 0, downloaded 125, added 120
+Progress: resolved 419, reused 0, downloaded 126, added 120
+Progress: resolved 419, reused 0, downloaded 129, added 123
+Progress: resolved 419, reused 0, downloaded 134, added 128
+Progress: resolved 419, reused 0, downloaded 137, added 136
+Progress: resolved 419, reused 0, downloaded 138, added 137
+ WARN  Tarball download average speed 42 KiB/s (size 122 KiB) is below 50 KiB/s: https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.27.1.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 139, added 138
+Progress: resolved 419, reused 0, downloaded 143, added 142
+Progress: resolved 419, reused 0, downloaded 146, added 145
+Progress: resolved 419, reused 0, downloaded 148, added 147
+Progress: resolved 419, reused 0, downloaded 149, added 148
+Progress: resolved 419, reused 0, downloaded 150, added 148
+Progress: resolved 419, reused 0, downloaded 153, added 152
+Progress: resolved 419, reused 0, downloaded 156, added 153
+Progress: resolved 419, reused 0, downloaded 156, added 156
+Progress: resolved 419, reused 0, downloaded 160, added 156
+Progress: resolved 419, reused 0, downloaded 161, added 156
+Progress: resolved 419, reused 0, downloaded 164, added 159
+Progress: resolved 419, reused 0, downloaded 164, added 160
+Progress: resolved 419, reused 0, downloaded 167, added 161
+Progress: resolved 419, reused 0, downloaded 171, added 164
+ WARN  Tarball download average speed 5 KiB/s (size 5 KiB) is below 50 KiB/s: https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 177, added 177
+ WARN  Tarball download average speed 23 KiB/s (size 35 KiB) is below 50 KiB/s: https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.496.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 183, added 181
+Progress: resolved 419, reused 0, downloaded 186, added 186
+Progress: resolved 419, reused 0, downloaded 197, added 197
+Progress: resolved 419, reused 0, downloaded 206, added 205
+Progress: resolved 419, reused 0, downloaded 209, added 209
+ WARN  Tarball download average speed 41 KiB/s (size 78 KiB) is below 50 KiB/s: https://registry.npmjs.org/magicast/-/magicast-0.5.5.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 216, added 216
+ WARN  Tarball download average speed 13 KiB/s (size 44 KiB) is below 50 KiB/s: https://registry.npmjs.org/@vitest/utils/-/utils-4.1.12.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 225, added 225
+Progress: resolved 419, reused 0, downloaded 229, added 229
+Progress: resolved 419, reused 0, downloaded 232, added 232
+Progress: resolved 419, reused 0, downloaded 234, added 234
+ WARN  Tarball download average speed 10 KiB/s (size 47 KiB) is below 50 KiB/s: https://registry.npmjs.org/@vitest/runner/-/runner-4.1.12.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 236, added 236
+Progress: resolved 419, reused 0, downloaded 238, added 238
+Progress: resolved 419, reused 0, downloaded 239, added 239
+ WARN  Tarball download average speed 13 KiB/s (size 68 KiB) is below 50 KiB/s: https://registry.npmjs.org/decimal.js/-/decimal.js-10.6.0.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 240, added 239
+ WARN  Tarball download average speed 14 KiB/s (size 72 KiB) is below 50 KiB/s: https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.4.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 245, added 240
+Progress: resolved 419, reused 0, downloaded 245, added 241
+Progress: resolved 419, reused 0, downloaded 255, added 255
+Progress: resolved 419, reused 0, downloaded 262, added 261
+Progress: resolved 419, reused 0, downloaded 273, added 273
+Progress: resolved 419, reused 0, downloaded 282, added 282
+ WARN  Tarball download average speed 31 KiB/s (size 131 KiB) is below 50 KiB/s: https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 293, added 293
+Progress: resolved 419, reused 0, downloaded 305, added 305
+Progress: resolved 419, reused 0, downloaded 306, added 306
+ WARN  Tarball download average speed 45 KiB/s (size 82 KiB) is below 50 KiB/s: https://registry.npmjs.org/lossless-json/-/lossless-json-4.3.4.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 307, added 307
+Progress: resolved 419, reused 0, downloaded 309, added 307
+Progress: resolved 419, reused 0, downloaded 310, added 308
+Progress: resolved 419, reused 0, downloaded 311, added 308
+Progress: resolved 419, reused 0, downloaded 312, added 308
+Progress: resolved 419, reused 0, downloaded 314, added 310
+Progress: resolved 419, reused 0, downloaded 315, added 310
+Progress: resolved 419, reused 0, downloaded 316, added 313
+Progress: resolved 419, reused 0, downloaded 321, added 320
+Progress: resolved 419, reused 0, downloaded 324, added 324
+ WARN  Tarball download average speed 42 KiB/s (size 43 KiB) is below 50 KiB/s: https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.73.0.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 329, added 329
+Progress: resolved 419, reused 0, downloaded 333, added 333
+Progress: resolved 419, reused 0, downloaded 337, added 337
+Progress: resolved 419, reused 0, downloaded 341, added 341
+Progress: resolved 419, reused 0, downloaded 343, added 343
+Progress: resolved 419, reused 0, downloaded 346, added 346
+Progress: resolved 419, reused 0, downloaded 348, added 348
+Progress: resolved 419, reused 0, downloaded 352, added 352
+Progress: resolved 419, reused 0, downloaded 354, added 354
+Progress: resolved 419, reused 0, downloaded 355, added 355
+Progress: resolved 419, reused 0, downloaded 359, added 359
+Progress: resolved 419, reused 0, downloaded 360, added 360
+Progress: resolved 419, reused 0, downloaded 361, added 360
+Progress: resolved 419, reused 0, downloaded 363, added 360
+Progress: resolved 419, reused 0, downloaded 363, added 361
+Progress: resolved 419, reused 0, downloaded 366, added 363
+ WARN  Tarball download average speed 8 KiB/s (size 9 KiB) is below 50 KiB/s: https://registry.npmjs.org/use-callback-ref/-/use-callback-ref-1.3.3.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 367, added 363
+Progress: resolved 419, reused 0, downloaded 367, added 365
+Progress: resolved 419, reused 0, downloaded 368, added 365
+Progress: resolved 419, reused 0, downloaded 371, added 365
+Progress: resolved 419, reused 0, downloaded 373, added 366
+Progress: resolved 419, reused 0, downloaded 373, added 367
+Progress: resolved 419, reused 0, downloaded 379, added 370
+Progress: resolved 419, reused 0, downloaded 379, added 372
+Progress: resolved 419, reused 0, downloaded 384, added 375
+Progress: resolved 419, reused 0, downloaded 385, added 375
+Progress: resolved 419, reused 0, downloaded 390, added 383
+Progress: resolved 419, reused 0, downloaded 390, added 384
+Progress: resolved 419, reused 0, downloaded 402, added 397
+Progress: resolved 419, reused 0, downloaded 410, added 408
+Progress: resolved 419, reused 0, downloaded 413, added 411
+Progress: resolved 419, reused 0, downloaded 417, added 416
+ WARN  Tarball download average speed 3 KiB/s (size 9 KiB) is below 50 KiB/s: https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.73.0.tgz (GET)
+Progress: resolved 419, reused 0, downloaded 418, added 417
+Progress: resolved 419, reused 0, downloaded 418, added 418
+Progress: resolved 419, reused 0, downloaded 419, added 418
+Progress: resolved 419, reused 0, downloaded 419, added 419, done
+
+devDependencies:
++ @anygrok/contracts 0.5.0 <- packages\contracts
++ @anygrok/db 0.5.0 <- packages\db
++ @anygrok/domain 0.5.0 <- packages\domain
++ @anygrok/payment-adapters 0.5.0 <- packages\payment-adapters
++ @anygrok/sub2api-adapter 0.5.0 <- packages\sub2api-adapter
++ @anygrok/testkit 0.5.0 <- packages\testkit
++ @fastify/cookie 11.1.5
++ @fastify/helmet 13.2.0
++ @fastify/rate-limit 10.3.0
++ @hookform/resolvers 5.9.2
++ @nestjs/common 11.2.12
++ @nestjs/core 11.2.12
++ @nestjs/platform-fastify 11.2.12
++ @playwright/test 1.65.2
++ @radix-ui/react-dialog 1.3.1
++ @simplewebauthn/browser 13.3.0
++ @simplewebauthn/server 13.3.3
++ @tailwindcss/vite 4.3.5
++ @tanstack/react-query 5.108.4
++ @types/node 24.19.4
++ @types/react 19.3.3
++ @types/react-dom 19.3.0
++ @vitejs/plugin-react 5.2.0
++ @vitest/coverage-v8 4.1.12
++ bullmq 5.81.6
++ decimal.js 10.6.0
++ eslint 9.39.5
++ fast-check 4.11.0
++ fastify 5.12.8
++ ioredis 5.11.1
++ jose 6.2.19
++ lossless-json 4.3.4
++ lucide-react 0.577.0
++ pino 10.4.0
++ react 19.3.1
++ react-dom 19.3.1
++ react-hook-form 7.92.0
++ react-router-dom 7.18.7
++ reflect-metadata 0.2.2
++ rxjs 7.8.2
++ tailwindcss 4.3.5
++ tsx 4.23.15
++ typescript 5.9.3
++ typescript-eslint 8.73.0
++ vite 7.3.8
++ vitest 4.1.12
++ zod 4.6.7
+
+Done in 4m 1.9s using pnpm v10.34.9

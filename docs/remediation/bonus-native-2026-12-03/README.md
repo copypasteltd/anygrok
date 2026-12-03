@@ -46,3 +46,5 @@ U-18发放sender代码、部署入口和独立原始回执核验已实现；真�
 现有315ed85源码包只绑定前轮提交。本轮验证后将生成独立名称、完整Git提交绑定的新候选，保留旧ZIP／manifest／validation字节。后续证据文档提交不回写固定源码包。界面未变，既有媒体不改称真实赠金运行证明。
 
 最终发送回调同时核验操作ID、actor/idempotency、实际HTTP方法、账户路径与原始请求体。错目标、错金额或换notes即使复用了合法操作ID，也在HTTP前拒绝；[精确请求回归](<exact-request-boundary.json>)9/9通过，[最终相关回归](<final-exact-request-regression.json>)140/140通过。中间a17b4f2候选原样保留，最终交付绑定之后的修正提交，不把中间验证冒称最终源码。
+
+最终交付候选已验证：`candidate-20261203-720bb37`，源提交`720bb37aa93b6b548b8b6cc6eaf02d2088237441`，26,379,683字节，SHA-256为`123953a1fdaa9b215bfb9eb3494c84359cef0368f5117fda37a5a76c123d9b13`。[13步独立重建全部通过](<archive/clean-rebuild.json>)，[19个旧文件哈希未变](<archive/preservation.json>)，[精确源码manifest](<archive/archive-manifest.json>)和[归档验证](<archive/archive-validation.json>)分别保留。176个测试文件、1907个声明只是静态清单，不是执行通过数。公开日志标准化本机路径与换行，原始与公开版本哈希分开；后续证据提交不回写固定ZIP。

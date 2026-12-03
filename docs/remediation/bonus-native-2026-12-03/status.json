@@ -63,5 +63,14 @@
   "nativeDatabaseAccess": false,
   "secondModelDebit": false,
   "localVirtualization": false,
-  "media": "UI unchanged; no existing screenshot/recording relabeled as live bonus execution"
+  "media": "UI unchanged; no existing screenshot/recording relabeled as live bonus execution",
+  "archive": {
+    "path": "archive/status.json",
+    "candidate": "candidate-20261203-720bb37",
+    "sourceCommit": "720bb37aa93b6b548b8b6cc6eaf02d2088237441",
+    "sha256": "123953a1fdaa9b215bfb9eb3494c84359cef0368f5117fda37a5a76c123d9b13",
+    "bytes": 26379683,
+    "independentRebuild": "PASS_13_EXECUTED_STEPS",
+    "oldArtifactsUnchanged": 19
+  }
 }

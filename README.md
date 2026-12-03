@@ -146,7 +146,7 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 ## 源码候选与重建
 
-最新已验证候选为`candidate-20261203-315ed85`，包含本轮Grok供给刷新实现，绑定源提交`315ed8597711f1a373dd2cdd3c76474d65fc58ab`，26,062,654字节，13步独立干净重建通过。见[候选哈希与重建证明](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>)。下述bca938d是保留的前轮候选，不包含本轮新增源码。
+最新已验证候选为`candidate-20261203-720bb37`，包含精确请求绑定的新赠金单次发放，绑定源提交`720bb37aa93b6b548b8b6cc6eaf02d2088237441`，26,379,683字节，13步独立干净重建通过。见[候选哈希与重建证明](<docs/remediation/bonus-native-2026-12-03/archive/status.json>)。前轮[315ed85供给刷新候选](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>)与下述bca938d候选保持原样，不包含之后新增源码。
 
 [不可变候选与独立干净重建](<docs/guides/source-reconstruction.md>)说明固定提交打包、旧归档不覆盖、独立依赖安装、构建与内存烟测。CRC/哈希和AST声明清单不是已执行测试或生产验收；实际候选结果单独记录。
 

@@ -1,8 +1,8 @@
 {
   "schema_version": "anygrok.publication-readiness.v1",
-  "created_at": "2026-12-03T04:11:06.114Z",
-  "sourceFiles": 2597,
-  "totalBytes": 73438721,
+  "created_at": "2026-12-03T04:22:19.138Z",
+  "sourceFiles": 2628,
+  "totalBytes": 74215097,
   "largest": [
     {
       "path": "docs/media/video/app-walkthrough-full.mp4",
@@ -66,7 +66,7 @@
     }
   ],
   "readmes": 44,
-  "linksChecked": 772,
+  "linksChecked": 774,
   "missingLinks": [],
   "files": [
     {
@@ -96,13 +96,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 14451,
-      "sha256": "40d7052938180de208160747663245b8ad2453a322cc679508f5e94a8b29186b"
+      "bytes": 14552,
+      "sha256": "fbdd1162ea844b18b01258e920b1e0c0c938436f5bfcae09c9446da933a8bdec"
     },
     {
       "path": "README.md",
-      "bytes": 13067,
-      "sha256": "dbddd7bd0189de91e710d0694ea34d7fbf960411cf77c5bda9e31f101fce232a"
+      "bytes": 13175,
+      "sha256": "fb4dde82efc201cce2fd415e86c13146233e87b38d807239f478d81a63f0f12d"
     },
     {
       "path": "apps/api/README.en.md",
@@ -2616,13 +2616,13 @@
     },
     {
       "path": "docs/releases/CHANGELOG.en.md",
-      "bytes": 9382,
-      "sha256": "c9c5641da37394da22df87a24193afcfb6a13b4d01ff45255820cf092ccb83dd"
+      "bytes": 9734,
+      "sha256": "f8090cd7e9f0409eb5f3486bdc9239f8b8ba63287f358ad2dd8164caa8b34f09"
     },
     {
       "path": "docs/releases/CHANGELOG.md",
-      "bytes": 8168,
-      "sha256": "4e68e4170b45335f5e0d34dff717adce8d3c75ebadd22d2aef585bf50baefdc2"
+      "bytes": 8457,
+      "sha256": "ee2156918845f208d7a0ceade7a0e5033ea5a033b08f6bc9279f40a389b01b05"
     },
     {
       "path": "docs/releases/manifest.json",
@@ -2641,8 +2641,8 @@
     },
     {
       "path": "docs/releases/publication-readiness.json",
-      "bytes": 575894,
-      "sha256": "527ca81077ac6cd595b7d594e3b9a20765bd6d361fa9946f80150543f5908134"
+      "bytes": 576309,
+      "sha256": "625c37716ff38e3494217695fc6414ab3b45b8f4f6198aee0f917ffbb2f8e1bb"
     },
     {
       "path": "docs/releases/publication.en.md",
@@ -2686,18 +2686,173 @@
     },
     {
       "path": "docs/remediation/bonus-native-2026-12-03/README.en.md",
-      "bytes": 6644,
-      "sha256": "f35a52d044ded34202b079c0a77adebdf935263691848388a43c7b041fae8155"
+      "bytes": 7349,
+      "sha256": "cc76d25a6edb223a32c66addc7d27a019ffa11d1b42f0de82a75500a9e308c48"
     },
     {
       "path": "docs/remediation/bonus-native-2026-12-03/README.md",
-      "bytes": 5991,
-      "sha256": "a91b4932004ed2b2aea4e60bacab41e31a785e93c0322d68dd44f33cdfb0df5f"
+      "bytes": 6651,
+      "sha256": "1bd64e5d5e7afdab4c0e77e9dd0cde18c89980077d5b0a06eadd8457996dd168"
     },
     {
       "path": "docs/remediation/bonus-native-2026-12-03/actual-cli-check.json",
       "bytes": 1374,
       "sha256": "390faad8c262f740880b83a0887c3e79f0788ebe118618965134714b003d8784"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/archive-manifest.json",
+      "bytes": 643261,
+      "sha256": "3df0444fddf52ce7b0dcad33bfdd806d548efe9a2d441b2be4d14dc7b82711a4"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/archive-validation.json",
+      "bytes": 70426,
+      "sha256": "5b06dbd31158896e7a1251c4d5f89dcac749f71f2a2813f96549908fe015ccae"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/clean-rebuild.json",
+      "bytes": 16913,
+      "sha256": "8b7ed077149b9e5d8e731a59110354088778e053611b0b61814451276cdfa558"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/0-extract.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/0-extract.stdout.txt",
+      "bytes": 278,
+      "sha256": "3d7a69402e93e284899ecfea834449e6081c87ef4724f0f5259154b8d8a485ca"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/1-bootstrap.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/1-bootstrap.stdout.txt",
+      "bytes": 298,
+      "sha256": "e7beaa9e3febf3372642cf2d7f70460ce604a8c51790ce088b75db54ef2c8451"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/10-compiled-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/10-compiled-smoke.stdout.txt",
+      "bytes": 1902,
+      "sha256": "7180679888cb471f5f5506ec197036c6a2bbc7116adc349cbd98bce7a8397dff"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/11-bundle-boundary.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/11-bundle-boundary.stdout.txt",
+      "bytes": 7810,
+      "sha256": "26ebde62d7685e1f4854d7bb672629f6f168515d783711a38f02c1cba22546e4"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/12-archive-regressions.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/12-archive-regressions.stdout.txt",
+      "bytes": 1478,
+      "sha256": "549cfe268e25a2d52c1034230df0490e46b78ce0c0cf61168d7b98e0e8fb0bb4"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/2-install.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/2-install.stdout.txt",
+      "bytes": 11795,
+      "sha256": "fb85bb267f659b49b54c1d9df8e449fb566a07a2013dcf081ea5c6560cae7bd6"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/3-locked-source.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/3-locked-source.stdout.txt",
+      "bytes": 1701,
+      "sha256": "ba4accc6d26e09690c3772ac6379eb1180b448b2ae89e7116291664854437b3a"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/4-extracted-verifier.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/4-extracted-verifier.stdout.txt",
+      "bytes": 342,
+      "sha256": "08daaad23cc47f901edcf4a4d924d6e3b8c122d139e9ff51c63bbd2f98b5e7d1"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/5-typecheck.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/5-typecheck.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/6-site-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/6-site-build.stdout.txt",
+      "bytes": 543,
+      "sha256": "dd55b34918978950e6a2b18e1d24e485cf6e3b3afeb833eb0d4464df816c87fd"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/7-app-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "5e793fa4ff7760a9ab63c53f7f169c118521d83aa6ad4acf4f4b3c2af8118a94"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/7-app-build.stdout.txt",
+      "bytes": 3134,
+      "sha256": "d0f976fc6aab04c9360223f9f0a21a109a7b3952e0dd91f9370f4fdf46fa0381"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/8-admin-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/8-admin-build.stdout.txt",
+      "bytes": 3223,
+      "sha256": "f99463e8a03ce360eda9c664a07b500cd4520596662bce8c53136a6f75870ed6"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/9-source-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/logs/9-source-smoke.stdout.txt",
+      "bytes": 1898,
+      "sha256": "615f696136f4905c8747871434f6e657aff1ff1f280cd6661d590fc7b1860ea8"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/preservation.json",
+      "bytes": 4176,
+      "sha256": "530dd9883f7fef5643c537dd556c3b447dfccb5d78d7f44794282f468247de94"
+    },
+    {
+      "path": "docs/remediation/bonus-native-2026-12-03/archive/status.json",
+      "bytes": 2025,
+      "sha256": "42d69aa715181d03d2f3228e0b340d8f7952137cff446bea84cc92c24a5c2aca"
     },
     {
       "path": "docs/remediation/bonus-native-2026-12-03/dispatch-boundary-recheck.json",
@@ -2766,8 +2921,8 @@
     },
     {
       "path": "docs/remediation/bonus-native-2026-12-03/status.json",
-      "bytes": 3016,
-      "sha256": "66142d642269bc765f807e5dd3aaea6c15019f6aa01deb1b2c6bb3b575f97b08"
+      "bytes": 3371,
+      "sha256": "ffc079ba640b7118cb5d812da7a5711dfcea818da1075107e8bb29764a870634"
     },
     {
       "path": "docs/remediation/bonus-native-2026-12-03/strict-source-tests-initial.json",
@@ -9377,7 +9532,7 @@
     {
       "path": "docs/remediation/continue-2026-12-03/final-secret-scan.json",
       "bytes": 52672,
-      "sha256": "01e302cd68f849bae70aab16ff0bcce414379990458e3bc3503e8f3bcb742331"
+      "sha256": "f377675e68eb41ac1e946e69c9ed1ab0fbceca5fadfe4f3dfd978b6ca0dc51e1"
     },
     {
       "path": "docs/remediation/continue-2026-12-03/final-session-policy.md",
@@ -9581,8 +9736,8 @@
     },
     {
       "path": "docs/remediation/current-progress.json",
-      "bytes": 6565,
-      "sha256": "752b78a9305bac5479196fb7eb79bc324bc8e68bd17e834ed75b85e714e35349"
+      "bytes": 6591,
+      "sha256": "70839e1f10a69aa9bdcd4ec3fad5281959ae22bed90c29a862ca9622259dfa22"
     },
     {
       "path": "docs/remediation/delivery.md",

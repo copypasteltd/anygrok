@@ -12,6 +12,8 @@ This record separates current unreleased work from historical archives. package.
 - Native affiliate effects require separate review. Capture-derived references are not upstream transaction IDs. Mixed-balance subtract/conversion remain disabled.
 - Final15files140/140related regressions,full build,161current-source strict test closure and33-file ESLint passed. Real PG/native/commercial acceptance remains outstanding; see [evidence](<../remediation/bonus-native-2026-12-03/README.en.md>).
 
+Final candidate candidate-20261203-720bb37 binds source720bb37a… at26,379,683bytes. [All13independent reconstruction steps and preservation of19older archive/evidence files](<../remediation/bonus-native-2026-12-03/archive/status.json>) passed. The intermediate a17b4f2candidate remains unchanged; later evidence commits never rewrite the fixed ZIP.
+
 ## Native Grok snapshot refresh and authoritative persistence · 2026-12-03
 
 - Added the fixed native account-usage GET behind explicit signed scope/configuration, without changing Sub2API. The GET may probe upstream and is not described as effect-free.
