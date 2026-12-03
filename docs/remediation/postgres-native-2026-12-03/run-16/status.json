@@ -1,0 +1,182 @@
+{
+  "schema_version": "anygrok.native-pg-acceptance.v1",
+  "status": "FAIL",
+  "startedAt": "2026-12-03T05:28:58.952Z",
+  "engine": "postgres (PostgreSQL) 17.12",
+  "toolSha256": "009400781dbc21e147edaaffc0798d1815aa7dcc5ed58e3992bd7e5dc0893a1e",
+  "scope": "Actual disposable native PostgreSQL17 business databases, new task-owned data directory, loopback only; no Windows service, virtualization, native DB or external financial/native call",
+  "migrations": [
+    {
+      "name": "202612010001_runtime_aggregate",
+      "sha256": "d79f345c90c53e7f225b1fd1444518f01c15cdbd2c2291c1dd695339d44c1027",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020002_normalized_core",
+      "sha256": "5cf0b8ad40ac36d29fdc552fd6296e6e5b600ae4e229f97d1e9beb5ae8f76dc8",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020003_storage_guards",
+      "sha256": "46d602b1884bd6e2a6edc1ee08e96f4bc2edad8057e8c3c593d451d8880db3a3",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020004_restricted_builders",
+      "sha256": "5930e0e9496c7f8eb0b5646c2dde942237e1efa0a967d6e97596d4f9e3dc2491",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020005_namespace_and_bridge_guards",
+      "sha256": "60f0e9834a6f1832da907643af91e7a0ee23f3f8e2c4238587715870dfc4a2c9",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020006_financial_source_roles",
+      "sha256": "2d580bdb1899613664635ec9491973feecbd7574a92096d61d072d945421e4e0",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020007_prepared_normalized_units",
+      "sha256": "7592aba891ac899532bffe582c6de65a0dbeee44a08a25579787ba3296119c71",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020008_verifier_command_proposals",
+      "sha256": "c90158c14d53a4fce2bf69114adeb5cdc7683cb191ab1a792eb1083bff380154",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020009_identity_runtime_columns",
+      "sha256": "a744f60bd685ba6be6f9d0bedf7a4ecc75a32b1284462bcf1948ecbc4fa21454",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020010_financial_supplemental_sources",
+      "sha256": "a9f294b5fe9b98efe9d01755734acc2f342361621df305aa940dd27937a0342c",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020011_dispatch_runtime_columns",
+      "sha256": "81aa1487494356f295ae9bdf41676b1212233a9440ed670c3572430db6af85a7",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020012_reconciliation_diagnostic_proposals",
+      "sha256": "92aa3a1a5d32279937680ec36a8e04a288eb594a785c5f25c69e2dd1392707b7",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020013_native_key_pending_binding",
+      "sha256": "d42983069889791af79dd5a261851564102e408cb3d1be96dd3718aa2517809f",
+      "status": "PASS"
+    },
+    {
+      "name": "202612020014_current_owner_dispatch_guard",
+      "sha256": "f2904ab54c98e132cf77895e6f879746936a0b13f13380814dfb3be8bea5fce3",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030001_operational_scan",
+      "sha256": "e242ad225be1c8d26e049b066d38d7a3bd8d4516f469f595a9fc671db980770a",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030002_receipt_namespace",
+      "sha256": "be3c33d00cf2f7d5540aea3d2507b116a2c4de1bfcca53759d830b5a5a45d771",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030003_receipt_inbox",
+      "sha256": "fe11a0b9d0e170c986f264650b9dd0624568443fa6cc514c1a5835c8889384e5",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030004_bonus_subsidy",
+      "sha256": "dc17e859837dbc614e95439484448f5f11770b335c121b1d92d46e414c867645",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030005_bonus_dispatch_admission",
+      "sha256": "a92c6baa5af974451930831e5342203cba2ed8425dce2a7edba416308c0b3a74",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030006_bonus_jsonb_subtraction",
+      "sha256": "2299238e8453fb053e64e56106f6d6356662ccdee89b3aa4e5405a6e59368995",
+      "status": "PASS"
+    },
+    {
+      "name": "202612030007_runtime_journal_mapping",
+      "sha256": "1293c8c81570ae409d71547d7ab95ab75429247d2dcf1bd4eeec6c2494470fe0",
+      "status": "PASS"
+    }
+  ],
+  "checks": [
+    {
+      "name": "initdb-scram-private-native-cluster",
+      "status": "PASS",
+      "durationMs": 7923
+    },
+    {
+      "name": "restricted-token-loopback-server",
+      "status": "PASS",
+      "durationMs": 298
+    },
+    {
+      "name": "business-only-btree-gist-prerequisite",
+      "status": "PASS",
+      "durationMs": 131,
+      "facts": "CREATE EXTENSION\r\n"
+    },
+    {
+      "name": "distinct-low-privilege-test-logins",
+      "status": "PASS",
+      "durationMs": 130,
+      "facts": {
+        "distinctCredentials": true,
+        "runtimeFinancialMembership": false,
+        "sourceReadOnly": true,
+        "publicCreateTempRevoked": true
+      }
+    },
+    {
+      "name": "fresh-business-template-copies",
+      "status": "PASS",
+      "durationMs": 4699,
+      "facts": {
+        "databases": [
+          "anygrok_acceptance_demo",
+          "anygrok_acceptance_production",
+          "anygrok_acceptance_bonus"
+        ],
+        "nativeDatabaseCreated": false
+      }
+    },
+    {
+      "name": "actual-business-repository-acceptance",
+      "status": "FAIL",
+      "durationMs": 2081,
+      "error": {
+        "message": "ACTUAL_POSTGRES_ACCEPTANCE_FAILED",
+        "details": {
+          "exit": 1,
+          "stdout": "{\"name\":\"engine-and-actual-login-identities\",\"status\":\"PASS\"}\n{\"name\":\"runtime-role-guard-low-privilege\",\"status\":\"PASS\"}\n{\"name\":\"runtime-journal-DML\",\"status\":\"PASS\"}\n{\"name\":\"runtime-ledger-DML\",\"status\":\"PASS\"}\n{\"name\":\"runtime-prepared-forgery\",\"status\":\"PASS\"}\n{\"name\":\"runtime-registry-DML\",\"status\":\"PASS\"}\n{\"name\":\"runtime-audit-update\",\"status\":\"PASS\"}\n{\"name\":\"runtime-business-DDL\",\"status\":\"PASS\"}\n{\"name\":\"runtime-database-DDL\",\"status\":\"PASS\"}\n{\"name\":\"runtime-temp-DDL\",\"status\":\"PASS\"}\n{\"name\":\"runtime-protected-ALTER\",\"status\":\"PASS\"}\n{\"name\":\"runtime-role-escalation\",\"status\":\"PASS\"}\n{\"name\":\"runtime-direct-bonus-helper\",\"status\":\"PASS\"}\n{\"name\":\"verifier-cannot-apply-unit\",\"status\":\"PASS\"}\n{\"name\":\"source-cannot-write-runtime\",\"status\":\"PASS\"}\n{\"name\":\"source-role-and-native-identity-isolation\",\"status\":\"PASS\"}\n{\"name\":\"runtime-role-rejects-BYPASSRLS\",\"status\":\"PASS\"}\n{\"name\":\"amount-domain-precision-and-finite\",\"status\":\"PASS\"}\n{\"name\":\"real-FK-unique-and-row-lock\",\"status\":\"PASS\"}\n{\"name\":\"PostgresStore-demo-rollback-concurrency-and-reopen\",\"status\":\"PASS\"}\n{\"name\":\"production-runtime-verifier-prepared-unit-atomic\",\"status\":\"PASS\"}\n{\"name\":\"production-runtime-CAS-conflict-never-retries-callback\",\"status\":\"PASS\"}\n",
+          "stderr": "{\"message\":\"Transform failed with 1 error:\\nD:\\\\dev\\\\copypaste\\\\anygrok\\\\packages\\\\db\\\\tests\\\\native-pg-bonus.ts:31:7: ERROR: The symbol \\\"options\\\" has already been declared\"}\n"
+        }
+      }
+    }
+  ],
+  "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+  "productionAcceptance": "NOT_RUN",
+  "completedAt": "2026-12-03T05:29:18.046Z",
+  "error": {
+    "message": "ACTUAL_POSTGRES_ACCEPTANCE_FAILED",
+    "details": {
+      "exit": 1,
+      "stdout": "{\"name\":\"engine-and-actual-login-identities\",\"status\":\"PASS\"}\n{\"name\":\"runtime-role-guard-low-privilege\",\"status\":\"PASS\"}\n{\"name\":\"runtime-journal-DML\",\"status\":\"PASS\"}\n{\"name\":\"runtime-ledger-DML\",\"status\":\"PASS\"}\n{\"name\":\"runtime-prepared-forgery\",\"status\":\"PASS\"}\n{\"name\":\"runtime-registry-DML\",\"status\":\"PASS\"}\n{\"name\":\"runtime-audit-update\",\"status\":\"PASS\"}\n{\"name\":\"runtime-business-DDL\",\"status\":\"PASS\"}\n{\"name\":\"runtime-database-DDL\",\"status\":\"PASS\"}\n{\"name\":\"runtime-temp-DDL\",\"status\":\"PASS\"}\n{\"name\":\"runtime-protected-ALTER\",\"status\":\"PASS\"}\n{\"name\":\"runtime-role-escalation\",\"status\":\"PASS\"}\n{\"name\":\"runtime-direct-bonus-helper\",\"status\":\"PASS\"}\n{\"name\":\"verifier-cannot-apply-unit\",\"status\":\"PASS\"}\n{\"name\":\"source-cannot-write-runtime\",\"status\":\"PASS\"}\n{\"name\":\"source-role-and-native-identity-isolation\",\"status\":\"PASS\"}\n{\"name\":\"runtime-role-rejects-BYPASSRLS\",\"status\":\"PASS\"}\n{\"name\":\"amount-domain-precision-and-finite\",\"status\":\"PASS\"}\n{\"name\":\"real-FK-unique-and-row-lock\",\"status\":\"PASS\"}\n{\"name\":\"PostgresStore-demo-rollback-concurrency-and-reopen\",\"status\":\"PASS\"}\n{\"name\":\"production-runtime-verifier-prepared-unit-atomic\",\"status\":\"PASS\"}\n{\"name\":\"production-runtime-CAS-conflict-never-retries-callback\",\"status\":\"PASS\"}\n",
+      "stderr": "{\"message\":\"Transform failed with 1 error:\\nD:\\\\dev\\\\copypaste\\\\anygrok\\\\packages\\\\db\\\\tests\\\\native-pg-bonus.ts:31:7: ERROR: The symbol \\\"options\\\" has already been declared\"}\n"
+    }
+  },
+  "privateCredentials": "Random isolated passwords were not published; private connection/password files removed"
+}

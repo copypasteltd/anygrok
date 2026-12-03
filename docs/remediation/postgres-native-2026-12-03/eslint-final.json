@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Actual ESLint of every changed/new JS and TS source/test file",
+  "files": [
+    "packages/db/src/postgres-store.ts",
+    "packages/db/src/receipt-registry.ts",
+    "packages/db/src/relational.ts",
+    "packages/db/tests/relational.test.ts",
+    "packages/domain/src/fixtures/bonus-subsidy.ts",
+    "packages/db/tests/fixtures/pg-bonus-fixture.ts",
+    "packages/db/tests/native-pg-acceptance.ts",
+    "packages/db/tests/native-pg-bonus.ts",
+    "scripts/native-postgres-acceptance.mjs",
+    "scripts/tests/native-postgres-options.test.mjs"
+  ],
+  "exit": 0,
+  "stdout": "",
+  "stderr": ""
+}

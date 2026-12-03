@@ -1,0 +1,1 @@
+{"message":"Transform failed with 1 error:\n<source-checkout>\\packages\\db\\tests\\native-pg-bonus.ts:31:7: ERROR: The symbol \"options\" has already been declared"}

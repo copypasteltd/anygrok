@@ -1,0 +1,126 @@
+{
+  "status": "ALL_TASK_NATIVE_PG_INSTANCES_STOPPED",
+  "checkedAt": "2026-12-03T05:43:59.605Z",
+  "taskEngineProcesses": "NONE",
+  "earlyProbes": [
+    {
+      "attempt": "pg-migration-probe-anygrok-pg17-9WAlwG.json",
+      "pidFilePresent": false,
+      "loopbackListenerPresent": false,
+      "privatePasswordFileRemoved": true
+    },
+    {
+      "attempt": "pg-migration-probe-anygrok-pg17-DSmCgz.json",
+      "pidFilePresent": false,
+      "loopbackListenerPresent": false,
+      "privatePasswordFileRemoved": true
+    },
+    {
+      "attempt": "pg-migration-probe-anygrok-pg17-AzC9o6.json",
+      "pidFilePresent": false,
+      "loopbackListenerPresent": false,
+      "privatePasswordFileRemoved": true
+    },
+    {
+      "attempt": "pg-migration-probe-anygrok-pg17-qhUGe2.json",
+      "pidFilePresent": false,
+      "loopbackListenerPresent": false,
+      "privatePasswordFileRemoved": true
+    },
+    {
+      "attempt": "pg-migration-probe-anygrok-pg17-oQLpGQ.json",
+      "pidFilePresent": false,
+      "loopbackListenerPresent": false,
+      "privatePasswordFileRemoved": true
+    }
+  ],
+  "acceptanceRuns": [
+    {
+      "run": "run-01",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-02",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-03",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-04",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-05",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-06",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-07",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-08",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-09",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-10",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-11",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-12",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-13",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-14",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-15",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-16",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    },
+    {
+      "run": "run-17",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+      "credentials": "Random isolated passwords were not published; private connection/password files removed"
+    }
+  ],
+  "noWindowsServiceRegistered": true,
+  "unrelatedResourcesTouched": false
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "Strict noEmit source closure for all changed native PG TS source and acceptance tests, package exports mapped to sources",
+  "roots": [
+    "packages/db/src/postgres-store.ts",
+    "packages/db/src/receipt-registry.ts",
+    "packages/db/src/relational.ts",
+    "packages/db/tests/relational.test.ts",
+    "packages/domain/src/fixtures/bonus-subsidy.ts",
+    "packages/db/tests/fixtures/pg-bonus-fixture.ts",
+    "packages/db/tests/native-pg-acceptance.ts",
+    "packages/db/tests/native-pg-bonus.ts"
+  ],
+  "sourceFiles": 126,
+  "diagnostics": []
+}

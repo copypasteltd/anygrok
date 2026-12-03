@@ -1,0 +1,18 @@
+{
+  "schema_version": "anygrok.native-pg-tool.v1",
+  "status": "OFFICIAL_ARCHIVE_SHA256_VERIFIED",
+  "retrievedAt": "2026-12-03T04:34:41.355Z",
+  "version": "17.12-2",
+  "platform": "windows-x64",
+  "listing": "https://www.enterprisedb.com/download-postgresql-binaries",
+  "entry": "https://sbp.enterprisedb.com/getfile.jsp?fileid=1260728",
+  "checksumURL": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip.sha256",
+  "archive": "postgresql-17.12-2-windows-x64-binaries.zip",
+  "bytes": 386262342,
+  "sha256": "520c8c6f19abb3b31fa83ec5e486e2f769eedd7593d94e60a7cda8a5bfb4df91",
+  "trust": "Official EDB HTTPS listing and independently fetched same-origin published SHA256; no separate Authenticode/signing verification claimed",
+  "localExecution": "ACTUAL_NATIVE_POSTGRES_17.12_EXECUTED",
+  "sourceCodeExecuted": false,
+  "separateAuthenticodeVerification": "NOT_RUN",
+  "engineAcceptance": "run-17/status.json"
+}
