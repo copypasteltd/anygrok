@@ -26,7 +26,7 @@ export async function createNativeWorkerRuntime(store:PlatformStore,env:NodeJS.P
     if(!['read','provision','supply','credit'].includes(profile))throw new Error('Unknown native worker profile');
     const p=profile as Exclude<RuntimeBinding['profile'],'bff'>,prefix='NATIVE_'+p.toUpperCase(),file=env[prefix+'_CONFIG'];if(!file)return undefined;
     const forbidden=['SUB2API_ADMIN_KEY','SUB2API_BILLING_KEY','SUB2API_READ_KEY',...['READ','PROVISION','SUPPLY','CREDIT'].filter(name=>name!==p.toUpperCase()).flatMap(name=>['KEY','CONFIG','SECRET_ENCRYPTION_KEY','CALLBACK_PRIVATE_KEY'].map(suffix=>'NATIVE_'+name+'_'+suffix))];
-    if(Object.keys(env).some(name=>forbidden.includes(name)))throw new Error('Native worker credential profile crossed');
+    if(Object.keys(env).some(name=>forbidden.includes(name)||/^(?:BONUS_ISSUE_|NATIVE_SOURCE_BONUS_)/.test(name)))throw new Error('Native worker credential profile crossed');
     const now=options.now??(()=>new Date().toISOString()),id=options.id??randomUUID;
     const {policy,capabilities,binding}=await loadNativeRuntimePolicy(file,p,JSON.parse(env['NATIVE_CAPABILITY_PUBLIC_KEYS']??'{}'),{now:now(),allowSynthetic:env['NODE_ENV']!=='production'&&env['ANYGROK_ALLOW_SYNTHETIC_TESTS']==='true'});
     const scope=p==='read'?'native.read':p==='provision'?'native.provision':p==='supply'?'native.supply':'native.credit';

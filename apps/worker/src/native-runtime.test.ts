@@ -7,7 +7,7 @@ import { assertBffCredentialIsolation } from '../../api/src/native-runtime.js';
 const response=(value:unknown)=>new Response(JSON.stringify({code:0,data:value}),{status:200,headers:{'content-type':'application/json'}});
 describe('isolated production factory with injected synthetic HTTP',()=>{
     it('rejects spelling errors before constructing clients or stores',()=>{expect(()=>workerMode({ANYGROK_MODE:'natvie'})).toThrow();expect(workerMode({ANYGROK_MODE:'native'})).toBe('native');});
-    it('BFF rejects privileged env names without reading any secret value',()=>{const env=Object.defineProperty({ANYGROK_MODE:'native'},'SUB2API_ADMIN_KEY',{enumerable:true,get(){throw new Error('SECRET_WAS_READ');}});expect(()=>assertBffCredentialIsolation(env)).toThrow('Privileged');});
+    it('BFF rejects privileged env names without reading any secret value',()=>{for(const name of ['SUB2API_ADMIN_KEY','BONUS_ISSUE_BILLING_KEY','BONUS_ISSUE_CONFIG','NATIVE_SOURCE_BONUS_JOURNAL_HMAC_KEY']){const env=Object.defineProperty({ANYGROK_MODE:'native'},name,{enumerable:true,get(){throw new Error('SECRET_WAS_READ');}});expect(()=>assertBffCredentialIsolation(env)).toThrow('Privileged');}});
     it('does not start a real native runtime without an explicit profile/config',async()=>{const {s}=provisionSeed();expect(await createNativeWorkerRuntime(new SyntheticNativeStore(s),{ANYGROK_MODE:'native'})).toBeUndefined();});
     it('loads actual factory, freezes original plan and applies only independent exact readback',async()=>{
         const fixture=await signedPolicy(),seed=provisionSeed(),store=new SyntheticNativeStore(seed.s),secrets=new MemoryNativeSecretStore();let remote:any;const calls:string[]=[];

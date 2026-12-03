@@ -136,6 +136,10 @@ Captured from the actual local in-memory demo, without real upstream resources o
 
 The integration screenshot shows the actual developer-contract page, **not an unimplemented browser-extension UI**. Unpublished model routes remain closed. Media does not establish real payment, upstream billing, PostgreSQL durability or production security acceptance.
 
+## Single dispatch for newly approved bonus issues
+
+Positive native additions, permanent send journals, independent original acknowledgement signing and authoritative persistence are implemented behind explicit policy;139related regressions passed. Native affiliate side effects require independent review. Historical unknown commands never resend; this entry enables neither subtraction nor conversion. See [deployment](<docs/guides/bonus-issue.en.md>) and [evidence](<docs/remediation/bonus-native-2026-12-03/README.en.md>).
+
 ## Native supply snapshot refresh
 
 Fixed Grok usage GETs, independent attestation and authoritative persistence are implemented;182 related regression tests passed. Snapshot counters do not become verified included capacity. Unknown, stale and revoked states remain explicit. See [deployment](<docs/guides/supply-observation.en.md>) and [executed evidence](<docs/remediation/capacity-refresh-2026-12-03/README.en.md>).

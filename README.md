@@ -136,6 +136,10 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 集成页是实际开发者契约页面，**不是不存在的浏览器扩展UI**。页面未发布的模型路径仍保持关闭，不为宣传补造可用能力。媒体不证明真实付款、上游计费、PG持久性或生产安全通过。
 
+## 新批准赠金的单次原生发放
+
+已补齐显式政策下的新赠金正向加额、永久发送日志、独立原始回执签名和权威持久化，139项相关回归通过。原生加额的推荐返利副作用需独立审查；历史未知命令不补发，扣回／换币本入口保持关闭。见[部署说明](<docs/guides/bonus-issue.md>)与[本轮证据](<docs/remediation/bonus-native-2026-12-03/README.md>)。
+
 ## 原生供给快照刷新
 
 已补齐固定Grok用量GET、独立签名与权威持久化；182项相关回归通过。快照计数不当作已验证可共享额度，未知/超龄/撤权保持明确。详见[部署指南](<docs/guides/supply-observation.md>)与[本轮证据](<docs/remediation/capacity-refresh-2026-12-03/README.md>)。

@@ -25,8 +25,9 @@ export class NativeHttpTransport {
     #generation = 0;
     constructor(config: NativeClientConfig, fetcher: NativeFetch = globalThis.fetch) {
         assertServer();
-        const domains=config.profile==='bff'||config.profile==='read'||config.profile==='source-verifier'?['read']:config.profile==='credit'?['billing']:config.profile==='refund_control'?['admin','read','billing','user']:['admin','read'];
+        const domains=config.profile==='bff'||config.profile==='read'||config.profile==='source-verifier'?['read']:(config.profile==='credit'||config.profile==='bonus_issue')?['billing']:config.profile==='refund_control'?['admin','read','billing','user']:['admin','read'];
         if(config.profile&&Object.keys(config.credentials??{}).some(key=>!domains.includes(key)))throw new Error('Credential profile rejected');
+        if((config.bonusIssueCapture||config.bonusIssueBeforeDispatch)&&config.profile!=='bonus_issue')throw Error('Original bonus capture belongs only to bonus_issue profile');
         this.#base = fixedBaseURL(config.baseURL, config.operatorNetwork);
         this.#timeout = validate(z.number().int().min(1).max(120000), config.timeoutMs ?? 10000);
         this.#maxBytes = validate(z.number().int().min(128).max(16777216), config.maxResponseBytes ?? 1048576);
@@ -45,6 +46,7 @@ export class NativeHttpTransport {
             case 'bff': return domain === 'read' || domain === 'user' && (method==='GET'||(path==='/api/v1/auth/login'||path==='/api/v1/auth/refresh')&&this.#config.capabilityScopes?.includes('native.user.delegate')===true||this.#config.capabilityScopes?.includes('native.key.write')===true&&this.#config.capabilityScopes?.includes('native.user.delegate')===true);
             case 'read': return domain === 'read' && method === 'GET' && !path.includes('/accounts');
             case 'source-verifier':return domain==='read'&&method==='GET'||domain==='user'&&(method==='GET'||path==='/api/v1/auth/login'||path==='/api/v1/auth/refresh');
+            case 'bonus_issue':return domain==='billing'&&method==='POST'&&this.#config.capabilityScopes?.includes('native.bonus.issue')===true&&typeof this.#config.bonusIssueCapture==='function'&&/^[/]api[/]v1[/]admin[/]users[/][1-9][0-9]*[/]balance$/.test(path);
             case 'credit': return domain === 'billing' && method === 'POST' && /^[/]api[/]v1[/]admin[/]users[/][1-9][0-9]*[/]balance$/.test(path);
             case 'refund_control': return domain === 'read' && method === 'GET' && /^[/]api[/]v1[/]admin[/]users(?:[/][1-9][0-9]*)?$/.test(path) || domain === 'admin' && method === 'PUT' && /^[/]api[/]v1[/]admin[/]users[/][1-9][0-9]*$/.test(path) || domain === 'user' && (method === 'GET' && path === '/api/v1/keys' || method === 'PUT' && /^[/]api[/]v1[/]keys[/][1-9][0-9]*$/.test(path) || method === 'POST' && /^[/]api[/]v1[/]auth[/](?:login|refresh)$/.test(path)) || domain === 'billing' && method === 'POST' && /^[/]api[/]v1[/]admin[/]users[/][1-9][0-9]*[/]balance$/.test(path);
             case 'provision': return domain === 'read' && method === 'GET' && /^[/]api[/]v1[/]admin[/]users(?:[/][1-9][0-9]*)?$/.test(path) || domain === 'admin' && method === 'POST' && path === '/api/v1/admin/users';
@@ -53,6 +55,7 @@ export class NativeHttpTransport {
         }
     }
     #refundBodyAllows(domain: Domain, method: string, body: unknown): boolean {
+        if(this.#config.profile==='bonus_issue')return domain==='billing'&&method==='POST'&&z.object({operation:z.literal('add'),balance:z.unknown(),notes:z.string().refine(v=>v.startsWith('bonus-issue:')&&/^[a-f0-9-]{36}$/.test(v.slice(12)))}).strict().safeParse(body).success;
         if (this.#config.profile !== 'refund_control') return true;
         if (method === 'GET') return body === undefined;
         if ((domain === 'admin' || domain === 'user') && method === 'PUT') return z.object({status: z.literal('inactive')}).strict().safeParse(body).success;
@@ -110,6 +113,7 @@ export class NativeHttpTransport {
                 return failure('dispatch_store', 'unknown');
             // The durable reservation remains permanent even if shutdown/expiry cancels this send.
             if (this.#closed || generation !== this.#generation || this.#config.capabilityExpiresAt && Date.parse(this.#config.capabilityExpiresAt) <= (this.#config.now?.()??Date.now())) return failure('disabled');
+            if(this.#config.profile==='bonus_issue'){if(!this.#config.bonusIssueBeforeDispatch)return failure('precondition','unknown');try{await this.#config.bonusIssueBeforeDispatch(operation);}catch{return failure('precondition','unknown');}if(this.#closed||generation!==this.#generation||this.#config.capabilityExpiresAt&&Date.parse(this.#config.capabilityExpiresAt)<=(this.#config.now?.()??Date.now()))return failure('disabled','unknown');}
             return this.#send(url, method, schema, body, credential, options.user?.accessToken, operation);
         })();
         this.#local.set(operation.operationId, fingerprint);
@@ -184,6 +188,7 @@ export class NativeHttpTransport {
             const data = schema.safeParse(envelope.data.data);
             if (!data.success)
                 return failure('invalid_response', uncertain ? 'unknown' : 'none');
+            if(this.#config.profile==='bonus_issue'){if(response.status!==200||!operation||!body||method!=='POST'||!this.#config.bonusIssueCapture)return failure('invalid_response','unknown');await this.#config.bonusIssueCapture(Object.freeze({operation,method:'POST',path:url.pathname,requestBody:body,responseBodyBase64:Buffer.from(joined).toString('base64'),httpStatus:200,sourceRef:evidence(text)}));}
             return { effectState: write ? 'confirmed' : 'none', evidenceRef: evidence(text), data: data.data };
         };
         try {

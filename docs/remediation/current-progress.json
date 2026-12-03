@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T02:45:09.723Z",
-  "latestGoalRound": 3,
-  "latestReport": "docs/remediation/capacity-refresh-2026-12-03/README.md",
+  "updatedAt": "2026-12-03T03:57:22.719Z",
+  "latestGoalRound": 4,
+  "latestReport": "docs/remediation/bonus-native-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -63,7 +63,7 @@
   "next": [
     {
       "priority": 1,
-      "work": "Real target acceptance: native supply snapshot scope, independent included-capacity/entitlement authority, business PG migrations/roles/concurrency/recovery, native/IdP/payment, backup and deployed isolation."
+      "work": "Real target acceptance: native bonus positive addition and affiliate effects,explicit signed production approval/treasury,PG migrations/roles/concurrency,recovery; independent included-capacity/entitlement source,native/IdP/payment/backup/host acceptance."
     },
     {
       "priority": 2,
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "NATIVE_SUPPLY_REFRESH_AND_FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
+  "verificationState": "NEW_NATIVE_BONUS_ISSUE_LOCAL_VERIFIED_TARGET_ACCEPTANCE_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -135,5 +135,16 @@
     "includedCapacity": "unknown",
     "entitlementVerified": false,
     "scope": "Fixed native GET + independent source signer + original receipt replay + normalized persistence; synthetic HTTP/fake SQL/API routes only"
+  },
+  "nativeBonusIssue": {
+    "source": "docs/remediation/bonus-native-2026-12-03/status.json",
+    "testsPassed": 139,
+    "testsFailed": 0,
+    "dispatch": "New explicitly approved positive addition only",
+    "historicalUnknown": "never resend",
+    "expirySubtract": "unsupported",
+    "conversion": "unsupported",
+    "nativeKernelModified": false,
+    "liveAcceptance": "NOT_RUN"
   }
 }

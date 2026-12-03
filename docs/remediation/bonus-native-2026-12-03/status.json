@@ -1,0 +1,66 @@
+{
+  "schema_version": "anygrok.native-bonus-issue.v1",
+  "updatedAt": "2026-12-03T03:57:22.615Z",
+  "sourceStatus": "IMPLEMENTED_EXPLICIT_NEW_ISSUE_ONLY_NOT_TARGET_ACCEPTED",
+  "task": "U-18",
+  "nativeCommit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "scope": "New explicitly approved positive native additions only; permanent exclusive admission/journal; exact private HTTP acknowledgement; independent original source/signature registry; authoritative normalized persistence",
+  "policy": {
+    "protocol": "original_http_single_dispatch_v1",
+    "nativeBalanceBucket": "shared_execution_balance",
+    "platformProvenance": "nonrefundable_non_earning_bonus",
+    "affiliateEffects": "must be independently reviewed and approved",
+    "historicalUnknown": "recovery_only_no_resend"
+  },
+  "validation": {
+    "relatedRegression": {
+      "status": "PASS",
+      "total": 139,
+      "passed": 139,
+      "failed": 0,
+      "files": 15,
+      "path": "final-related-regression.json"
+    },
+    "build": {
+      "status": "PASS",
+      "command": "node node_modules/typescript/bin/tsc -b --force --pretty false",
+      "scope": "all declared package outputs only"
+    },
+    "strictTests": {
+      "status": "PASS",
+      "sourceFiles": 161,
+      "path": "strict-source-tests.json"
+    },
+    "eslint": {
+      "status": "PASS",
+      "files": 33,
+      "path": "eslint-final.json"
+    },
+    "actualFilesystem": "Native Windows HMAC journal,atomic rename,reopen,corruption,readonly and junction tests",
+    "preparedPersistence": "Actual PreparedUnitHttpPort -> authoritative proposal replay -> VerifierPersistencePort over fake SQL only"
+  },
+  "reviewFixes": [
+    "Fresh business/source authorization immediately after durable transport reservation",
+    "Bounded rotation skips permanent uncertain originals without resending",
+    "Exact command-scoped recovery leaves unrelated bonus commands untouched",
+    "Exact mappedId original financial policy match with original approval subject",
+    "Privileged bonus credentials rejected in BFF/ordinary worker/generic source"
+  ],
+  "unsupportedDispatch": [
+    "native bonus expiry subtract from mixed balance",
+    "native currency/bonus conversion",
+    "historical or previously unknown native sends"
+  ],
+  "remaining": [
+    "Actual promotion treasury and independent commercial/financial approval",
+    "Real native positive addition and affiliate effect acceptance with approved signed manifest",
+    "Real business PostgreSQL migration005,roles,concurrency,recovery andhost ACL/fsync acceptance",
+    "Dedicated original subtract/conversion guarantee remains unproven; no send provided"
+  ],
+  "productionRelease": "HOLD",
+  "nativeKernelModified": false,
+  "nativeDatabaseAccess": false,
+  "secondModelDebit": false,
+  "localVirtualization": false,
+  "media": "UI unchanged; no existing screenshot/recording relabeled as live bonus execution"
+}

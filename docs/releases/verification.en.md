@@ -21,6 +21,10 @@
 
 [Evidence](<../remediation/capacity-refresh-2026-12-03/README.en.md>) records15files182/182related regressions, full tsc build,190current-source strict test closure and27-file ESLint passing. Actual API routing captured3unknown/stale/heldcapacity responses over synthetic HTTP/in-memory state, not live upstream/PG acceptance. Fenced holds now persist after mid-read revocation and internal policy fields no longer cause public DTO500. Failed reports remain.
 
+## Newly approved positive bonus issue
+
+[Evidence](<../remediation/bonus-native-2026-12-03/README.en.md>) records15files139/139related regressions,full build,161current-source strict test closure and33-file ESLint passing. It covers original HTTP add ACK,permanent journal,independent signing/original registry,prepared-unit authoritative replay with fake SQL,expiry during journal waits and no resend of historical unknown commands. Actual native affiliate effects,treasury,target PG and commercial/financial approval remain unaccepted. This writer sends neither shared-balance subtract nor conversion.
+
 ## Supply chain and unexecuted acceptance
 
 [Current dependency evidence](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>) verifies494 exact metadata records and OSV queries for494 versions with no returned advisory matches. The old533-package/12-affected-pair snapshot remains. This is neither a vulnerability-free guarantee nor legal approval.

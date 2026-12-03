@@ -16,6 +16,7 @@ export type BonusSubsidyCommand =
  | Base & {kind:'bonus_issue_claim';grantId:string;commandId:string;approvalIds:string[]}
  | Base & {kind:'bonus_expiry_claim';grantId:string;commandId:string;approvalIds:string[];drainEvidenceId:string;unusedAmount:string}
  | Base & {kind:'bonus_conversion_claim';grantId:string;commandId:string;approvalIds:string[];drainEvidenceId:string;destinationPolicyId:string}
+ | Base & {kind:'bonus_dispatch_reserve';commandId:string;writerInstanceId:string;admissionId:string}
  | Base & {kind:'bonus_apply';commandId:string;evidenceId:string}
  | Base & {kind:'bonus_hold';commandId:string;reasonCode:string}
  | Base & {kind:'subsidy_budget_request';budgetId:string;requesterId:string;configId:string;amount:string;sourceEvidenceId:string}
@@ -27,10 +28,13 @@ export type BonusSubsidyCommand =
 export interface BonusSubsidyEvent extends DomainRecord {event_id:string;sequence:string;occurred_at:string;command:JsonValue;command_digest:string;result:JsonValue;}
 export interface BonusNativeIntent extends DomainRecord {
  kind:'native_bonus_issue'|'native_bonus_expire'|'native_bonus_convert';command_id:string;grant_id:string;consumer_id:string;
+ dispatch_protocol?:'original_http_single_dispatch_v1';
  native_instance:string;native_epoch:string;native_user_ref:string;native_actor_ref:string;native_contract_digest:string;credential_version_ref:string;
  policy_id:string;policy_version:string;policy_digest:string;currency_config_id:string;monetary_scale_version_id:string;amount:string;native_amount:string;native_unit:string;idempotency_key:string;
 }
+export const BONUS_ISSUE_DISPATCH_PROTOCOL='original_http_single_dispatch_v1' as const;
 const sha=/^sha256:[a-f0-9]{64}$/;
+const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-[1-8][a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 const nativeKinds = {native_bonus_issue:'native_bonus_credit_receipt',native_bonus_expire:'native_bonus_subtract_receipt',native_bonus_convert:'native_bonus_conversion_receipt'} as const;
 const clone=<T>(value:T):T=>structuredClone(value);
 function dep(state:PlatformState,deps:EngineDependencies):void {assert(deps.environment&&state.demo===deps.demo,'BONUS_SUBSIDY_ENVIRONMENT_REQUIRED',503);utc(deps.now());for(const name of BONUS_SUBSIDY_COLLECTIONS)assert(state[name]&&typeof state[name]==='object','BONUS_SUBSIDY_COLLECTION_REQUIRED',503);}
@@ -48,9 +52,10 @@ function proof(state:PlatformState,deps:EngineDependencies,id:string,kind:string
 }
 /** Static artifact validation is necessary but never sufficient for activation. */
 export function validateBonusSubsidyPolicyPayload(p:DomainRecord):void {
- const allowed=['schema','version','financial_policy_id','issue_enabled','conversion_enabled','subsidy_enabled','expiry_mode','max_grant_amount','native_instance','native_epoch','native_actor_ref','native_contract_digest','credential_version_ref','subsidy_qualification','conversion_pairs','measured_unused_contract_digest','contract_evidence_id'];
+ const allowed=['schema','version','financial_policy_id','issue_enabled','conversion_enabled','subsidy_enabled','expiry_mode','max_grant_amount','native_instance','native_epoch','native_actor_ref','native_contract_digest','credential_version_ref','subsidy_qualification','conversion_pairs','measured_unused_contract_digest','contract_evidence_id','issue_dispatch_protocol'];
  assert(Object.keys(p).every(k=>allowed.includes(k))&&p.schema==='bonus-subsidy/v1'&&typeof p.version==='string'&&/^[1-9][0-9]*$/.test(p.version)&&typeof p.issue_enabled==='boolean'&&typeof p.conversion_enabled==='boolean'&&typeof p.subsidy_enabled==='boolean'&&['native_subtract','measured_unused','disabled'].includes(String(p.expiry_mode)),'BONUS_SUBSIDY_POLICY_INCOMPLETE',422);
  for(const k of ['financial_policy_id','native_instance','native_epoch','native_actor_ref','credential_version_ref'])text(p[k],200);positive(p.max_grant_amount);assert(sha.test(str(p,'native_contract_digest')),'BONUS_SUBSIDY_POLICY_INCOMPLETE',422);
+ if(p.issue_dispatch_protocol!==undefined)assert(p.issue_enabled===true&&p.issue_dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL,'BONUS_ISSUE_DISPATCH_POLICY_REQUIRED',422);
  if(p.expiry_mode==='measured_unused')assert(sha.test(str(p,'measured_unused_contract_digest')),'BONUS_MEASURED_EXPIRY_CONTRACT_REQUIRED',422);
  if(p.subsidy_enabled===true)assert(p.subsidy_qualification==='normal_successful_attempt','SUBSIDY_POLICY_REQUIRED',422);
  assert(Array.isArray(p.conversion_pairs),'BONUS_CONVERSION_POLICY_REQUIRED',422);
@@ -66,6 +71,7 @@ export function bonusSubsidyPolicy(state:PlatformState,deps:EngineDependencies,i
  currentApprovals(state,deps,strings(row.approval_ids),'bonus_subsidy_policy',id,str(row,'payload_digest'),str(row,'created_by'),[]);
  const contract=proof(state,deps,str(row,'evidence_id'),'bonus_subsidy_policy_contract',id,str(row,'payload_digest'));
  assert(contract.config_id===id&&contract.version===row.version&&contract.policy_digest===row.payload_digest,'BONUS_SUBSIDY_POLICY_SOURCE_MISMATCH',403);
+ if(p.issue_dispatch_protocol!==undefined){const bridge=object(contract.native_balance_add_contract);assert(contract.issue_dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL&&bridge.protocol===BONUS_ISSUE_DISPATCH_PROTOCOL&&bridge.classification==='platform_promotion_only'&&bridge.native_bucket==='shared_execution_balance'&&bridge.affiliate_side_effects==='reviewed'&&bridge.original_ack_scope==='transport_response_only'&&digest(bridge)===p.native_contract_digest,'BONUS_ISSUE_DISPATCH_CONTRACT_REQUIRED',403);}
  return {row,payload:p,money:financialPolicy(state,deps,str(p,'financial_policy_id'))};
 }
 function configFor(state:PlatformState,deps:EngineDependencies,row:DomainRecord){const policy=bonusSubsidyPolicy(state,deps,str(row,'config_id'));assert(policy.row.payload_digest===row.config_digest&&policy.row.version===row.config_version,'BONUS_SUBSIDY_POLICY_CHANGED',409);return policy;}
@@ -81,7 +87,7 @@ function nativeIntent(state:PlatformState,deps:EngineDependencies,grant:DomainRe
  const {payload,money}=configFor(state,deps,grant),con=consumer(state,str(grant,'consumer_id'),payload),p=financialPolicy(state,deps,str(grant,'current_policy_id')),n=exactNative(p,amount);
  if(grant.converted!==true)assert(p.id===grant.policy_id&&p.version===grant.policy_version&&p.digest===grant.policy_digest,'BONUS_POLICY_VERSION_CHANGED');
  assert(p.currency===money.currency,'BONUS_CURRENCY_MISMATCH');
- return {kind,command_id:id,grant_id:str(grant,'grant_id'),consumer_id:str(grant,'consumer_id'),native_instance:str(payload,'native_instance'),native_epoch:str(payload,'native_epoch'),native_user_ref:String(con.native_user_id??con.native_user_ref),native_actor_ref:str(payload,'native_actor_ref'),native_contract_digest:str(payload,'native_contract_digest'),credential_version_ref:str(payload,'credential_version_ref'),policy_id:p.id,policy_version:p.version,policy_digest:p.digest,currency_config_id:p.currency,monetary_scale_version_id:p.scaleVersion,amount,native_amount:str(n,'native_amount'),native_unit:p.nativeUnit,idempotency_key:'bonus/'+id,config_id:str(grant,'config_id'),config_digest:str(grant,'config_digest'),config_version:str(grant,'config_version')};
+ return {kind,...(kind==='native_bonus_issue'&&payload.issue_dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL?{dispatch_protocol:BONUS_ISSUE_DISPATCH_PROTOCOL}:{}),command_id:id,grant_id:str(grant,'grant_id'),consumer_id:str(grant,'consumer_id'),native_instance:str(payload,'native_instance'),native_epoch:str(payload,'native_epoch'),native_user_ref:String(con.native_user_id??con.native_user_ref),native_actor_ref:str(payload,'native_actor_ref'),native_contract_digest:str(payload,'native_contract_digest'),credential_version_ref:str(payload,'credential_version_ref'),policy_id:p.id,policy_version:p.version,policy_digest:p.digest,currency_config_id:p.currency,monetary_scale_version_id:p.scaleVersion,amount,native_amount:str(n,'native_amount'),native_unit:p.nativeUnit,idempotency_key:'bonus/'+id,config_id:str(grant,'config_id'),config_digest:str(grant,'config_digest'),config_version:str(grant,'config_version')};
 }
 function grantProofs(state:PlatformState,deps:EngineDependencies,grant:DomainRecord):void {
  const {payload}=configFor(state,deps,grant),ns={instance:str(payload,'native_instance'),epoch:str(payload,'native_epoch')};consumer(state,str(grant,'consumer_id'),payload);
@@ -100,6 +106,7 @@ function emitCommand(state:PlatformState,deps:EngineDependencies,grant:DomainRec
  const kind=intent.kind==='native_bonus_issue'?'bonus_issue':intent.kind==='native_bonus_expire'?'bonus_expiry':'bonus_conversion';
  currentApprovals(state,deps,approvals,kind,intent.command_id,digest(intent),str(grant,'requested_by'),[str(grant,'user_id')]);
  const row:DomainRecord={command_id:intent.command_id,grant_id:grant.grant_id!,kind:intent.kind,intent:json(intent),intent_digest:digest(intent),approval_ids:clone(approvals),evidence_ids:facts,status:'claimed',effect_state:'unknown',remote_effect:'may_have_sent',send_fence:'1',claim_event_id:c.eventId,created_at:deps.now(),updated_at:deps.now(),revision:'1',simulation:state.demo};
+ if(intent.kind==='native_bonus_issue'&&intent.dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL)row.dispatch_admission='available';
  if(intent.kind!=='native_bonus_issue'){const lot=required(state.fundingLots[str(grant,'lot_id')]);lot.state='held';bump(lot);assert(digest(lot)===intent.lot_snapshot_digest,'BONUS_UNUSED_SNAPSHOT_CHANGED');}
  state.bonusCommands[intent.command_id]=row;grant.status=kind==='bonus_issue'?'issuing':kind==='bonus_expiry'?'expiring':'converting';grant.pending_command_id=intent.command_id;bump(grant);return clone(row);
 }
@@ -107,6 +114,31 @@ function currentCommandApprovals(state:PlatformState,deps:EngineDependencies,row
  const grant=required(state.bonusGrants[str(row,'grant_id')]),kind=row.kind==='native_bonus_issue'?'bonus_issue':row.kind==='native_bonus_expire'?'bonus_expiry':'bonus_conversion';
  currentApprovals(state,deps,strings(row.approval_ids),kind,str(row,'command_id'),str(row,'intent_digest'),str(grant,'requested_by'),[str(grant,'user_id')]);
 }
+/** Rebuild current ISSUE authority without changing statuses, lots, approvals or financial state. */
+export function bonusIssueDispatchPlan(state:PlatformState,deps:EngineDependencies,commandId:string,options:{allowReserved?:boolean;admissionId?:string;writerInstanceId?:string}={}):Readonly<BonusNativeIntent> {
+ dep(state,deps);text(commandId,200);
+ const row=required(state.bonusCommands[commandId],'BONUS_ORIGINAL_COMMAND_REQUIRED'),intent=object(row.intent),grant=required(state.bonusGrants[str(row,'grant_id')]);
+ assert(row.command_id===commandId&&row.kind==='native_bonus_issue'&&intent.kind==='native_bonus_issue'&&intent.dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL&&row.status==='claimed'&&row.effect_state==='unknown'&&row.remote_effect==='may_have_sent'&&row.send_fence==='1'&&digest(intent)===row.intent_digest,'BONUS_ISSUE_DISPATCH_NOT_AVAILABLE');
+ if(row.dispatch_admission==='reserved'){
+  assert(options.allowReserved===true&&typeof options.admissionId==='string'&&uuid.test(options.admissionId)&&typeof options.writerInstanceId==='string'&&options.writerInstanceId.length>0&&row.dispatch_admission_id===options.admissionId&&row.writer_instance_id===options.writerInstanceId&&utc(row.reserved_at)<=deps.now(),'BONUS_ISSUE_DISPATCH_RESERVATION_MISMATCH');
+ }else assert(row.dispatch_admission==='available'&&row.dispatch_admission_id===undefined&&row.writer_instance_id===undefined&&row.reserved_at===undefined,'BONUS_ISSUE_DISPATCH_NOT_AVAILABLE');
+ assert(grant.grant_id===row.grant_id&&grant.status==='issuing'&&grant.pending_command_id===commandId&&!grant.lot_id&&grant.converted===false&&grant.current_policy_id===grant.policy_id&&utc(grant.expires_at)>deps.now(),'BONUS_GRANT_NOT_ISSUABLE');
+ currentUser(state,str(grant,'requested_by'));
+ const {payload,money}=configFor(state,deps,grant),con=consumer(state,str(grant,'consumer_id'),payload),owner=required(state.users[str(grant,'user_id')]);
+ assert(payload.issue_enabled===true&&payload.issue_dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL&&new D(positive(grant.amount,money.ledgerScale)).lte(positive(payload.max_grant_amount,money.ledgerScale)),'BONUS_ISSUE_DISPATCH_POLICY_REQUIRED',503);
+ assert(con.environment===deps.environment&&con.user_id===grant.user_id&&con.currency_policy_id===grant.current_policy_id,'BONUS_CONSUMER_OWNER_CHANGED',403);
+ assert(state.financialPolicies[str(grant,'current_policy_id')]?.state==='active','FINANCIAL_POLICY_UNAPPROVED',503);
+ const requester=required(state.users[str(grant,'requested_by')]),targets=[commandId,str(grant,'grant_id'),str(grant,'consumer_id'),str(grant,'user_id'),str(grant,'requested_by')];
+ assert([row,grant,con,owner,requester].map(object).every(r=>r.risk_hold!==true&&r.manual_hold!==true&&r.payout_hold!==true&&r.barrier!==true)&&!Object.values(state.risks).some(r=>targets.includes(String(r.target_id))&&r.status!=='resolved'),'RISK_HOLD',403);
+ assert(!Object.values(state.reconciliationCases).some(r=>targets.includes(String(r.subject_id))&&r.status!=='resolved'),'RECONCILIATION_HOLD',403);
+ grantProofs(state,deps,grant);currentCommandApprovals(state,deps,row);
+ const rebuilt=nativeIntent(state,deps,grant,commandId,'native_bonus_issue',str(grant,'amount'));
+ for(const key of ['native_instance','native_epoch','native_user_ref','native_actor_ref','credential_version_ref','native_unit'])text(rebuilt[key],200);
+ assert(rebuilt.dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL&&digest(rebuilt)===row.intent_digest&&intent.idempotency_key==='bonus/'+commandId&&!state.operations[commandId]&&!Object.entries(state.bonusCommands).some(([id,r])=>id!==commandId&&object(r.intent).idempotency_key===intent.idempotency_key),'BONUS_ISSUE_DISPATCH_INTENT_CHANGED');
+ return Object.freeze(clone(rebuilt));
+}
+/** Only fresh explicit ISSUE commands can acquire the permanent single-send reservation. */
+export function validateBonusIssueDispatch(state:PlatformState,deps:EngineDependencies,commandId:string):Readonly<BonusNativeIntent> {return bonusIssueDispatchPlan(state,deps,commandId);}
 function drainProof(state:PlatformState,deps:EngineDependencies,grant:DomainRecord,id:string):DomainRecord {
  const {payload}=configFor(state,deps,grant),p=proof(state,deps,id,'bonus_stop_drain',str(grant,'grant_id'),undefined,{instance:str(payload,'native_instance'),epoch:str(payload,'native_epoch')});
  const lot=required(state.fundingLots[str(grant,'lot_id')]);
@@ -122,6 +154,7 @@ function applyBonus(state:PlatformState,deps:EngineDependencies,c:Extract<BonusS
  const kind=str(row,'kind') as BonusNativeIntent['kind'],measured=kind==='native_bonus_expire'&&intent.expiry_mode==='measured_unused',fact=proof(state,deps,c.evidenceId,measured?'bonus_measured_unused_expiry':nativeKinds[kind],c.commandId,str(row,'intent_digest'),{instance:str(intent,'native_instance'),epoch:str(intent,'native_epoch')});
  assert(fact.conclusion==='applied'&&fact.proof_scope==='original_operation'&&text(fact.native_operation_ref,300)&&fact.command_id===c.commandId&&digest(object(fact.intent))===row.intent_digest,'BONUS_ORIGINAL_NATIVE_EFFECT_REQUIRED');
  const e=state.evidenceRecords[c.evidenceId]!;assert(e.verification_method==='provider_signature'||e.verification_method==='native_http_verifier','BONUS_ORIGINAL_NATIVE_EFFECT_REQUIRED',403);
+ if(intent.dispatch_protocol===BONUS_ISSUE_DISPATCH_PROTOCOL)assert(kind==='native_bonus_issue'&&row.dispatch_admission==='reserved'&&fact.effect_scope==='balance_add_http_ack'&&fact.native_bonus_bucket===false&&sha.test(str(fact,'request_digest'))&&sha.test(str(fact,'response_digest'))&&fact.admission_id===row.dispatch_admission_id&&fact.writer_instance_id===row.writer_instance_id&&fact.native_operation_ref==='native-http-operation:'+digest({native_actor_ref:intent.native_actor_ref,idempotency_key:intent.idempotency_key,request_digest:fact.request_digest,response_digest:fact.response_digest}).slice(7),'BONUS_ORIGINAL_HTTP_ACK_REQUIRED',403);
  assert(!Object.values(state.bonusCommands).some(x=>x.command_id!==c.commandId&&(x.effect_evidence_id===c.evidenceId||x.native_effect_key===digest({instance:intent.native_instance,epoch:intent.native_epoch,ref:fact.native_operation_ref}))),'BONUS_NATIVE_EFFECT_ALREADY_USED');
  const p=financialPolicy(state,deps,str(intent,'policy_id')),amount=str(intent,'amount'),jd=journalDeps(deps,c.eventId);
  assert(p.digest===intent.policy_digest&&p.version===intent.policy_version,'BONUS_POLICY_VERSION_CHANGED');
@@ -196,6 +229,11 @@ function transition(state:PlatformState,deps:EngineDependencies,c:BonusSubsidyCo
   return emitCommand(state,deps,g,c,nativeIntent(state,deps,g,c.commandId,'native_bonus_issue',str(g,'amount')),c.approvalIds,[str(g,'source_evidence_id'),str(g,'budget_evidence_id')]);
  }
  case 'bonus_expiry_claim':case 'bonus_conversion_claim':{const g=required(state.bonusGrants[c.grantId]),intent=previewBonusNativeIntent(state,deps,c);return emitCommand(state,deps,g,c,intent,c.approvalIds,[c.drainEvidenceId]);}
+ case 'bonus_dispatch_reserve':{
+  assert(Object.keys(c).sort().join(',')==='admissionId,commandId,eventId,kind,writerInstanceId','BONUS_DISPATCH_INTERNAL_COMMAND_REQUIRED',422);text(c.writerInstanceId,200);assert(uuid.test(c.admissionId),'BONUS_DISPATCH_ADMISSION_ID_REQUIRED',422);
+  validateBonusIssueDispatch(state,deps,c.commandId);assert(!Object.values(state.bonusCommands).some(r=>r.dispatch_admission_id===c.admissionId),'BONUS_DISPATCH_ADMISSION_ID_CONFLICT');
+  const r=required(state.bonusCommands[c.commandId]);r.dispatch_admission='reserved';r.dispatch_admission_id=c.admissionId;r.writer_instance_id=c.writerInstanceId;r.reserved_at=utc(deps.now());r.updated_at=deps.now();bump(r);return clone(r);
+ }
  case 'bonus_apply':return applyBonus(state,deps,c);
  case 'bonus_hold':{const r=required(state.bonusCommands[c.commandId]);assert(['claimed','held'].includes(str(r,'status'))&&r.effect_state==='unknown','BONUS_COMMAND_NOT_HOLDABLE');r.status='held';r.reason_code=text(c.reasonCode,100);r.manual_hold=true;r.updated_at=deps.now();bump(r);return clone(r);}
  case 'subsidy_budget_request':{

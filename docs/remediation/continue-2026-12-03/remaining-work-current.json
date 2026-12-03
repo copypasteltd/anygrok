@@ -3309,7 +3309,7 @@
       "types": [
         "开发"
       ],
-      "remaining": "Bonus/subsidy request, approvals, typed persistence and exact-original recovery are implemented locally; native writer and real target effect not configured/accepted.",
+      "remaining": "Explicitly approved NEW positive native bonus issue writer,permanent admission/original capture,independent source signer and authoritative persistence implemented locally;139related tests passed. Existing policies/historical unknown sends remain recovery-only. Actual native/affiliate effect,target PG/ACL and commercial/financial approval unaccepted. Shared-balance expiry subtract and native conversion dispatch remain unsupported.",
       "evidence": [
         {
           "path": "packages/domain/src/financial-jobs.ts",
@@ -3321,9 +3321,10 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "partial_external_native_writer_required",
-      "closureEvidence": "docs/remediation/continue-2026-12-03/final-bonus-recovery.md",
-      "historicalRemaining": "正式bonus发放、到期/转换来源链及独立补贴预算—审批—支出生命周期。"
+      "currentCodeStatus": "implemented_new_native_issue_sender_external_effect_and_other_actions_pending",
+      "closureEvidence": "docs/remediation/bonus-native-2026-12-03/status.json",
+      "historicalRemaining": "正式bonus发放、到期/转换来源链及独立补贴预算—审批—支出生命周期。",
+      "validation": "15files139/139;full tsc build;161current-source strict test closure;33changed source/test files real ESLint"
     },
     {
       "id": "U-19",
@@ -3667,6 +3668,6 @@
     "Do not call observation time a query time; capacityView separates observation/as_of, real source positive path still missing.",
     "Do not say append-only, export download audit, configuration rollback UI or incident ACK API do not exist; remaining gaps are specific fields/call paths/activation."
   ],
-  "updatedAt": "2026-12-03T02:28:46.100Z",
-  "updatedByImplementationBatch": "02+03+publication+immutable-candidate+native-supply-observation"
+  "updatedAt": "2026-12-03T03:57:22.719Z",
+  "updatedByImplementationBatch": "02+03+publication+immutable-candidate+native-supply-observation+native-new-bonus-issue"
 }
