@@ -1,6 +1,6 @@
 import {spawn} from 'node:child_process';
 import {mkdtemp,mkdir,readFile,writeFile,stat,realpath} from 'node:fs/promises';
-import {createHash} from 'node:crypto';
+import {createHash,randomBytes} from 'node:crypto';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -8,7 +8,7 @@ const sha=b=>createHash('sha256').update(b).digest('hex');
 export function isolatedBuildEnvironment(input,runDirectory){
  const allowed=['PATH','Path','SystemRoot','SYSTEMROOT','WINDIR','COMSPEC','ComSpec','PATHEXT','HTTP_PROXY','HTTPS_PROXY','ALL_PROXY','NO_PROXY','http_proxy','https_proxy','all_proxy','no_proxy'];
  const env=Object.fromEntries(allowed.flatMap(k=>input[k]===undefined?[]:[[k,input[k]]]));
- return {...env,HOME:path.join(runDirectory,'home'),USERPROFILE:path.join(runDirectory,'home'),LOCALAPPDATA:path.join(runDirectory,'home/local'),APPDATA:path.join(runDirectory,'home/app'),TEMP:path.join(runDirectory,'temp'),TMP:path.join(runDirectory,'temp'),TMPDIR:path.join(runDirectory,'temp'),npm_config_userconfig:path.join(runDirectory,'empty.npmrc'),npm_config_globalconfig:path.join(runDirectory,'empty-global.npmrc'),CI:'1',COREPACK_ENABLE_NETWORK:'0',npm_config_registry:'https://registry.npmjs.org',npm_config_manage_package_manager_versions:'false',PRISMA_SKIP_POSTINSTALL_GENERATE:'true',npm_config_cache:path.join(runDirectory,'npm-cache'),PNPM_HOME:path.join(runDirectory,'pnpm-home'),PNPM_MAX_WORKERS:'2'};
+ return {...env,HOME:path.join(runDirectory,'home'),USERPROFILE:path.join(runDirectory,'home'),LOCALAPPDATA:path.join(runDirectory,'home/local'),APPDATA:path.join(runDirectory,'home/app'),TEMP:path.join(runDirectory,'temp'),TMP:path.join(runDirectory,'temp'),TMPDIR:path.join(runDirectory,'temp'),npm_config_userconfig:path.join(runDirectory,'empty.npmrc'),npm_config_globalconfig:path.join(runDirectory,'empty-global.npmrc'),CI:'1',COREPACK_ENABLE_NETWORK:'0',npm_config_registry:'https://registry.npmjs.org',npm_config_manage_package_manager_versions:'false',PRISMA_SKIP_POSTINSTALL_GENERATE:'true',ANYGROK_BUNDLE_CANARY:'SYNTHETIC_ONLY_NOT_VALID_BUNDLE_CANARY_'+randomBytes(16).toString('hex').toUpperCase(),npm_config_cache:path.join(runDirectory,'npm-cache'),PNPM_HOME:path.join(runDirectory,'pnpm-home'),PNPM_MAX_WORKERS:'2'};
 }
 export async function cleanRebuild({archive,validation,python,allowInstall=false,reportPath,commandTimeoutMs=600000}){
  if(!allowInstall)throw Error('Clean reconstruction requires explicit --install-dependencies');
@@ -18,7 +18,7 @@ export async function cleanRebuild({archive,validation,python,allowInstall=false
  const repository=path.resolve(fileURLToPath(new URL('../',import.meta.url))),runDirectory=await mkdtemp(path.join(tmpdir(),'anygrok-clean-rebuild-')),root=path.join(runDirectory,'source','anygrok');
  const immutable=JSON.parse(await readFile(validation,'utf8'));
  const report={schema_version:'anygrok.clean-source-rebuild.v1',status:'RUNNING',startedAt:new Date().toISOString(),archive:path.basename(archive),archiveSha256:immutable.sha256,sourceCommit:immutable.sourceCommit??null,candidate:immutable.candidate??null,node:process.version,platform:process.platform,arch:process.arch,root,runDirectory,dependencyStore:'new isolated store in reconstruction directory; no original node_modules or generated artifacts copied',network:'explicit official npm metadata/tarball dependencies; no business/native/IdP/payment endpoints',commands:[],originalSources:'NOT_CHANGED',externalAcceptance:'NOT_RUN'};
- const env=isolatedBuildEnvironment(process.env,runDirectory);await mkdir(path.join(runDirectory,'home/local'),{recursive:true});await mkdir(path.join(runDirectory,'home/app'),{recursive:true});await mkdir(path.join(runDirectory,'temp'));await writeFile(env.npm_config_userconfig,'');await writeFile(env.npm_config_globalconfig,'');let originalHashes;
+ const env=isolatedBuildEnvironment(process.env,runDirectory);report.bundleCanary={sha256:sha(env.ANYGROK_BUNDLE_CANARY),scope:"random synthetic environment-only marker supplied to builds and boundary scan; value not recorded"};await mkdir(path.join(runDirectory,'home/local'),{recursive:true});await mkdir(path.join(runDirectory,'home/app'),{recursive:true});await mkdir(path.join(runDirectory,'temp'));await writeFile(env.npm_config_userconfig,'');await writeFile(env.npm_config_globalconfig,'');let originalHashes;
  async function persist(){await mkdir(path.dirname(reportPath),{recursive:true});await writeFile(reportPath,JSON.stringify(report,null,2)+'\n');}
  async function command(name,args,cwd=root,extra={},executable=process.execPath){
   const started=Date.now(),index=report.commands.length,stdout=path.join(runDirectory,index+'-'+name+'.stdout.txt'),stderr=path.join(runDirectory,index+'-'+name+'.stderr.txt');

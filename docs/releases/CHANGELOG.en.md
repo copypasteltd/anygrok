@@ -9,7 +9,7 @@ This record separates current unreleased work from historical archives. package.
 - Candidate ZIP, manifest and validation files have distinct immutable names and reject replacement. A full Git commit, clean worktree and exact tracked member set are required.
 - Fixed native Windows console output for Unicode source paths. ASCII-escaped terminal JSON round-trips Unicode, with13 archive regressions passing; failed-attempt candidates are not replaced.
 - After external member/CRC/hash checks, run the extracted verifier and report its external parser provenance. Static declaration counting excludes Playwright groups and steps.
-- Added independent extraction, isolated environment/store, ignore-scripts frozen installation, service/site/APP/Admin builds and source/compiled smoke tooling. Actual candidate/reconstruction results are recorded separately, never prefilled as PASS.
+- Added independent extraction, isolated environment/store, ignore-scripts frozen installation, service/site/APP/Admin builds and source/compiled smoke tooling. Builds and bundle scans share a random synthetic environment marker, recorded by hash only; the initial missing-marker failure is retained. Actual candidate/reconstruction results are recorded separately, never prefilled as PASS.
 - See [source reconstruction](<../guides/source-reconstruction.en.md>). Real database/upstream/commercial acceptance remains unexecuted.
 
 ## Source and documentation publication · 2026-12-03
