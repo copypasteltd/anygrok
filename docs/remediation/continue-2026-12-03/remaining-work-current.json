@@ -2,7 +2,7 @@
   "format": "anygrok.current-progress-review.v1",
   "reviewedAt": "2026-12-02T18:18:33.653Z",
   "timezone": "Asia/Taipei",
-  "scope": "All65 historical rows retained; current detailed source tasks updated from concrete batch02/03 implementations and publication preparation. Historical remaining text retained separately where changed; target acceptance is not inferred.",
+  "scope": "All65 historical rows retained; current detailed source tasks include actual local nativePG onboarding,scan and empty-earning weekly prepare/review/publication. Historical baselines remain; production/native/nonzero financial acceptance is not inferred.",
   "productionRelease": "HOLD",
   "goalAchieved": false,
   "workPackageCount": 65,
@@ -260,7 +260,11 @@
         ]
       },
       "acceptanceComplete": false,
-      "latestImplementationProgress": "Approved immutable producer metadata, independent registry, atomicready/typedhold and actualproducer fullunitreplay now pass. RealPG/native acceptance remains."
+      "latestImplementationProgress": "Actual local PG authenticated request→claim→independentoriginal→ready/mapping andunknown hold/reopen/no-resend PASS. Live native,password andfullfault/concurrency remain.",
+      "localCorePostgresAcceptance": {
+        "status": "PASS_SCOPED",
+        "evidence": "docs/remediation/core-pg-2026-12-03/status.json"
+      }
     },
     {
       "id": "W-06",
@@ -996,7 +1000,11 @@
         ]
       },
       "acceptanceComplete": false,
-      "latestImplementationProgress": "Actual typed scan transitions, globalmapping, independentrawGET adapter, startupworker/verifier source config implemented andtested. RealPGmigration/sourceacceptance pending."
+      "latestImplementationProgress": "Actual NativeUsageScanner→PGcheckpoint→formalreopen→nextpage andsource-only exactnormalizedrows PASS. Synthetic client/raw-provider bytes; live nativecoverage/latecleanup/Redis failures remain.",
+      "localCorePostgresAcceptance": {
+        "status": "PASS_SCOPED",
+        "evidence": "docs/remediation/core-pg-2026-12-03/status.json"
+      }
     },
     {
       "id": "W-23",
@@ -1270,7 +1278,11 @@
         ]
       },
       "acceptanceComplete": false,
-      "latestImplementationProgress": "Provision failure/recovery typedhold andscanner/weekly proposal paths now wired. Inbox instance/epoch/conflictquarantine and upstream credit query stillpending."
+      "latestImplementationProgress": "Selected provisioning,scan andweekly actuallowprivilegePGpaths passed; noautomaticresend. Complete external services/fault matrix andall otherproducers remain.",
+      "localCorePostgresAcceptance": {
+        "status": "PASS_SCOPED",
+        "evidence": "docs/remediation/core-pg-2026-12-03/status.json"
+      }
     },
     {
       "id": "W-29",
@@ -1908,7 +1920,11 @@
         ]
       },
       "acceptanceComplete": false,
-      "latestImplementationProgress": "Actual weeklyprepare/publish serviceproposals, currentidentity+independentcoverage, deterministicreplay implemented. No-opstore revisionchurnfixed. Real scheduler/PGrecoverynotrun."
+      "latestImplementationProgress": "Actual empty-earningweeklyprepare→authenticatedindependentreview→originalworkerpublish→formalreopen/dedup→engine restart PASS. Persistentreviewrevocation andSQLrevision/frozenfielddenials PASS. Nonzerofinanciallines,realapprovals andschedulercrash/production remain.",
+      "localCorePostgresAcceptance": {
+        "status": "PASS_SCOPED",
+        "evidence": "docs/remediation/core-pg-2026-12-03/status.json"
+      }
     },
     {
       "id": "W-45",
@@ -2903,7 +2919,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "开户intent补齐native actor、credential版本、原幂等键和contract metadata。",
+      "remaining": "Actual authenticated provisioning request,complete producer metadata,approved claim,independent original receipt and normalizedready mapping passed in local nativePG. Real native create/password and target acceptance remain.",
       "evidence": [
         {
           "path": "packages/domain/src/consumer-provisioning.ts",
@@ -2915,8 +2931,9 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "implemented_local_not_target_accepted",
-      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+      "currentCodeStatus": "implemented_local_core_pg_accepted_target_pending",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json",
+      "localCorePostgresEvidence": "docs/remediation/core-pg-2026-12-03/status.json"
     },
     {
       "id": "U-02",
@@ -2926,7 +2943,7 @@
       "types": [
         "开发"
       ],
-      "remaining": "统一开户冻结namespace与实际claim完整配置namespace的摘要口径。",
+      "remaining": "Full frozen namespace and dispatch binding passed in actual local PG lifecycle. Live native artifact/credential changes and production target acceptance remain.",
       "evidence": [
         {
           "path": "packages/domain/src/consumer-provisioning.ts",
@@ -2938,8 +2955,9 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "implemented_local_not_target_accepted",
-      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+      "currentCodeStatus": "implemented_local_core_pg_accepted_target_pending",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json",
+      "localCorePostgresEvidence": "docs/remediation/core-pg-2026-12-03/status.json"
     },
     {
       "id": "U-03",
@@ -2949,7 +2967,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "Local source and scoped evidence now exist; real target acceptance and applicable external approvals remain required.",
+      "remaining": "Selected original-receipt provisioning ready and unknown-hold/reopen/no-resend passed through actual low-privilege local PG. Live native recovery/concurrency/fault acceptance remains.",
       "evidence": [
         {
           "path": "apps/api/src/native-key-coordinator.ts",
@@ -2961,9 +2979,10 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "implemented_local_not_target_accepted",
+      "currentCodeStatus": "implemented_local_core_pg_accepted_target_pending",
       "closureEvidence": "docs/remediation/continue-2026-12-03/batch02-key-caller.md",
-      "historicalRemaining": "独立原创建响应capture→registry→正式create caller；已有receipt绑定/replay不能替代真实原响应。"
+      "historicalRemaining": "独立原创建响应capture→registry→正式create caller；已有receipt绑定/replay不能替代真实原响应。",
+      "localCorePostgresEvidence": "docs/remediation/core-pg-2026-12-03/status.json"
     },
     {
       "id": "U-04",
@@ -3092,7 +3111,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "NativeRunner失败apply和provision未决恢复hold补typed proposal上下文。",
+      "remaining": "Typed unknown provisioning hold persisted across actual local PG reopen and rejects resend. Full runtime crash/lost-ACK/native fault matrix remains.",
       "evidence": [
         {
           "path": "apps/worker/src/native-runner.ts",
@@ -3104,8 +3123,9 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "implemented_local_not_target_accepted",
-      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+      "currentCodeStatus": "implemented_local_core_pg_accepted_target_pending",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json",
+      "localCorePostgresEvidence": "docs/remediation/core-pg-2026-12-03/status.json"
     },
     {
       "id": "U-10",
@@ -3117,7 +3137,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "scanner按consumer分区、计数、证据、完成状态字段与mapper对齐，并补权威scanner proposal/replay。",
+      "remaining": "Actual scanner page/checkpoint,formal store reopen,nextpage,exactint64/decimals andnormalizedsource-only rows passed in nativePG. Input client/raw provider were synthetic; live source/cleanup/Redis and fault acceptance remain.",
       "evidence": [
         {
           "path": "apps/worker/src/usage-scanner.ts",
@@ -3129,8 +3149,9 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "implemented_local_not_target_accepted",
-      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+      "currentCodeStatus": "implemented_local_core_pg_accepted_target_pending",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json",
+      "localCorePostgresEvidence": "docs/remediation/core-pg-2026-12-03/status.json"
     },
     {
       "id": "U-11",
@@ -3409,7 +3430,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "周结准备/审批后发布补服务权威proposal、确定时点及ID序列；weekly outbox补aggregate_type。",
+      "remaining": "Actual weekly worker prepare,authenticated independent review,originaloperation publication,formal reopen/dedup,persistent source revocation andSQLrevision/frozenfield rejection passed in localPG. Empty-earningbatch only; nonzero statements,reserves,adjustments,realapproval/schedulerfault andproduction target remain.",
       "evidence": [
         {
           "path": "apps/worker/src/local-tasks.ts",
@@ -3421,8 +3442,9 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "implemented_local_not_target_accepted",
-      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json"
+      "currentCodeStatus": "implemented_local_empty_weekly_pg_accepted_nonzero_target_pending",
+      "closureEvidence": "docs/remediation/continue-2026-12-03/batch-01-status.json",
+      "localCorePostgresEvidence": "docs/remediation/core-pg-2026-12-03/status.json"
     },
     {
       "id": "U-23",
@@ -3670,8 +3692,8 @@
     "Do not call observation time a query time; capacityView separates observation/as_of, real source positive path still missing.",
     "Do not say append-only, export download audit, configuration rollback UI or incident ACK API do not exist; remaining gaps are specific fields/call paths/activation."
   ],
-  "updatedAt": "2026-12-03T05:47:51.543Z",
-  "updatedByImplementationBatch": "02+03+publication+native-supply+native-bonus+actual-native-pg",
+  "updatedAt": "2026-12-03T06:58:23.814Z",
+  "updatedByImplementationBatch": "02+03+publication+native-supply+native-bonus+actual-native-pg+core-pg",
   "localNativePostgresAcceptance": {
     "status": "PASS_SELECTED_LOCAL_BUSINESS_PATHS",
     "report": "docs/remediation/postgres-native-2026-12-03/status.json",
@@ -3680,6 +3702,16 @@
     "businessChecks": 23,
     "restart": "PASS",
     "pgDumpRestore": "PASS",
+    "productionTarget": "NOT_RUN"
+  },
+  "localCorePostgresAcceptance": {
+    "status": "PASS_SELECTED_LOCAL_CORE_PATHS",
+    "report": "docs/remediation/core-pg-2026-12-03/status.json",
+    "migrations": 23,
+    "businessChecks": 26,
+    "coreNestedSteps": 21,
+    "engineRestartThreeCoreDatabases": "PASS",
+    "weeklyNonzeroAmounts": "NOT_RUN",
     "productionTarget": "NOT_RUN"
   }
 }

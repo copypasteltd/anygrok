@@ -138,6 +138,8 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 ## 本机真实PostgreSQL验收
 
+最新[开户／扫描／周结PG实证](<docs/remediation/core-pg-2026-12-03/README.md>)已执行23份迁移和26项业务检查：开户ready／未知hold、扫描分页重开、空收益周结认证审核及原操作发布、持久撤销和SQL冻结内容拒绝、引擎重启状态保持。133项相关回归、全仓构建、严格类型与ESLint通过；真实上游／非零结算／生产目标仍需独立验收。
+
 已在原生Windows／PostgreSQL17.12执行21份迁移、23项角色／事务／财务持久化检查，并完成进程重启与pg_dump／pg_restore恢复。发现并修复了实际SQL、驱动和journal映射问题；详见[操作指南](<docs/guides/postgres-native-acceptance.md>)与[真实执行证据](<docs/remediation/postgres-native-2026-12-03/README.md>)。这是隔离本机业务库验收，生产PG／Linux／远端TLS和真实上游资金仍需单独验证。
 
 ## 新批准赠金的单次原生发放

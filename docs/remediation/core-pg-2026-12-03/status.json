@@ -1,0 +1,80 @@
+{
+  "schema_version": "anygrok.core-pg-acceptance-summary.v1",
+  "updatedAt": "2026-12-03T06:53:17.138Z",
+  "status": "ACTUAL_LOCAL_PG_CORE_LIFECYCLES_PASS_TARGET_PRODUCTION_NOT_RUN",
+  "engine": "Native Windows PostgreSQL17.12",
+  "migrations": 23,
+  "businessChecks": 26,
+  "coreSteps": [
+    {
+      "name": "actual-core-scan-authoritative-pg",
+      "status": "PASS",
+      "steps": 5
+    },
+    {
+      "name": "actual-core-weekly-authoritative-pg",
+      "status": "PASS",
+      "steps": 11
+    },
+    {
+      "name": "actual-core-provisioning-authoritative-pg",
+      "status": "PASS",
+      "steps": 5
+    }
+  ],
+  "report": "run-10/status.json",
+  "businessReport": "run-10/acceptance.json",
+  "restart": "PASS_COUNTER_AND_THREE_CORE_BUSINESS_DATABASES",
+  "pgDumpRestore": "PASS_SYNTHETIC_COUNTER_DATABASE_ONLY",
+  "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT",
+  "sourceVerification": {
+    "regression": {
+      "file": "related-regression.json",
+      "passed": 133,
+      "failed": 0,
+      "files": 7
+    },
+    "strictTypes": {
+      "file": "strict-source-types.json",
+      "status": "PASS",
+      "sourceClosure": 148
+    },
+    "eslint": {
+      "file": "eslint-final.json",
+      "status": "PASS",
+      "files": 9
+    },
+    "build": {
+      "status": "PASS",
+      "command": "node node_modules/typescript/bin/tsc -b --force --pretty false"
+    }
+  },
+  "fixes": [
+    {
+      "migration": "202612030008_prepared_scope_collision",
+      "effect": "Rename ordered lock scope variable without changing lock order/range; actual API idempotency SQL scope column works"
+    },
+    {
+      "migration": "202612030009_settlement_review_revision",
+      "effect": "Allow exactly +1 review/publication revision with ready_for_review→validating→closed; freeze period,policy,currency,watermark and coverage"
+    }
+  ],
+  "limits": [
+    "Actual PostgreSQL with synthetic initial business approvals,sessions,stepups and original test Ed25519receipts; no actual native/IdP/payment/human approval",
+    "Scanner native client and independent original-page provider use bounded synthetic bytes; no live native source or complete debit/attempt coverage",
+    "Weekly prepare/review/publish exercises an empty-earning batch with no settlement money or payout; nonzero earnings,reserves,adjustments and corrections remain unaccepted",
+    "Early coverage absent/revoked tests inject lookup responses; separate persistent revocation-table insertion and readonly lookup rejection are actually exercised after publication",
+    "Direct SQL invalid-unit tests use privileged verifier fixture insertion only to exercise guards,not application authorization",
+    "No production TLS/Linux/HA,crash/power-loss or production offsite recovery accepted"
+  ],
+  "all65Complete": false,
+  "productionRelease": "HOLD",
+  "boundedSourceReview": {
+    "status": "NO_CONCRETE_NEW_BYPASS_OR_REGRESSION_FOUND",
+    "scope": "Six files,forward008/009 andcorePGtestboundaries,read-only; noindependentPG rerun/fullaudit",
+    "limitations": [
+      "Empty-earningweeklyonly",
+      "Synthetic initial authoritiessessionsandprivilegedseed"
+    ]
+  }
+}

@@ -138,6 +138,8 @@ The integration screenshot shows the actual developer-contract page, **not an un
 
 ## Actual native PostgreSQL acceptance
 
+Latest [onboarding/scan/weekly PG evidence](<docs/remediation/core-pg-2026-12-03/README.en.md>) covers23migrations and26business checks:ready/unknown-hold onboarding,scan reopen,authenticated empty-batch weekly review/original-operation publication,persistent revocation,frozen-content SQL denial and restart state.133related regressions,full build,strict types and ESLint passed. Actual upstream/nonzero settlement/production remain separate acceptance.
+
 Native Windows/PostgreSQL17.12 executed21migrations and23role/transaction/financial-persistence checks,plus engine restart and pg_dump/pg_restore. Real SQL,driver and journal-mapping failures were fixed. See [operator guide](<docs/guides/postgres-native-acceptance.en.md>) and [execution evidence](<docs/remediation/postgres-native-2026-12-03/README.en.md>). This accepts an isolated local business database; production PG/Linux/remote TLS and actual upstream funds remain separate.
 
 ## Single dispatch for newly approved bonus issues
