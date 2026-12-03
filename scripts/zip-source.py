@@ -166,7 +166,8 @@ def main():
             # Legacy latest pointers are not the immutable candidate's authoritative files.
             (out / 'source-manifest.json').write_bytes(manifest_bytes)
             (out / 'package-validation.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-        print(json.dumps(report, ensure_ascii=False))
+        # ASCII-escaped JSON is locale-independent on native Windows stdout; values round-trip as Unicode.
+        print(json.dumps(report, ensure_ascii=True))
     finally:
         temporary.unlink(missing_ok=True)
         temp_report.unlink(missing_ok=True)

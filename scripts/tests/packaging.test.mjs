@@ -119,6 +119,17 @@ test('Python independently rejects traversal, duplicate/case-colliding paths, di
   }
 });
 
+
+test('native packaging stdout preserves Unicode test paths independent of Windows console encoding', async t => {
+  const root=await fixture(t);
+  await put(root,'tests/integration/凭证.test.ts',"import {it} from 'vitest'; it('中文凭证',()=>{});\n");
+  const report=await packageSource(root,{...process.env,PYTHON_EXECUTABLE:python,PYTHONIOENCODING:'cp1252'},{candidate:'unicode-paths'});
+  assert.equal(report.immutable,true);
+  assert.equal(report.testInventory.fileCount,4);
+  assert.ok(report.testInventory.suites.some(row=>row.path==='tests/integration/凭证.test.ts'));
+  assert.equal(report.cleanExtraction.status,'PASS');
+});
+
 test('the archived verifier entry is executed after exact external member and hash checks', async t => {
   const root=await fixture(t),file=path.join(root,'scripts/package-source.mjs');
   const sentinel="\nif(process.argv.includes('--verify-extracted')){console.error('ARCHIVED_VERIFIER_SENTINEL');process.exit(37);}\n";
