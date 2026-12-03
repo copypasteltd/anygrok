@@ -10,7 +10,7 @@ This record separates current unreleased work from historical archives. package.
 - Dedicated bonus_issue sends positive add only and privately captures original HTTP responses. Independent read-only source/signing verifies current authority/original bytes before authoritative nonrefundable/non-earning provenance application.
 - Fixed authorization expiry during journal waits,uncertain originals starving later commands,unscoped recovery and normalized-policy UUID/original ID mismatch.
 - Native affiliate effects require separate review. Capture-derived references are not upstream transaction IDs. Mixed-balance subtract/conversion remain disabled.
-- Final15files139/139related regressions,full build,161current-source strict test closure and33-file ESLint passed. Real PG/native/commercial acceptance remains outstanding; see [evidence](<../remediation/bonus-native-2026-12-03/README.en.md>).
+- Final15files140/140related regressions,full build,161current-source strict test closure and33-file ESLint passed. Real PG/native/commercial acceptance remains outstanding; see [evidence](<../remediation/bonus-native-2026-12-03/README.en.md>).
 
 ## Native Grok snapshot refresh and authoritative persistence · 2026-12-03
 

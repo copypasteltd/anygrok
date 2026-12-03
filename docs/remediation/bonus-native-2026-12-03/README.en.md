@@ -17,7 +17,7 @@ Only newly approved positive native balance additions are implemented, against S
 
 | Check | Result | Evidence |
 | --- | --- | --- |
-| Final related regressions | 15files,139/139 passed | [Report](<final-related-regression.json>) |
+| Final related regressions | 15files,140/140 passed | [Report](<final-exact-request-regression.json>) |
 | Strict current-source test closure | 161source files,zero diagnostics,noEmit | [Report](<strict-source-tests.json>) |
 | Actual ESLint | 33changed source/test files,no errors/warnings | [Report](<eslint-final.json>) |
 | Full service build | tsc -b --force exit0 | [Status](<status.json>) |
@@ -44,3 +44,5 @@ Journal cases use real native Windows private files,fsync/rename,reopen,corrupti
 U-18 now has issue sender code,deployment entries and independent original-capture verification. Actual treasury budget,two-person review,native addition/affiliate side effects,target migration/roles/concurrency and production deployment are not accepted. Bonus subtraction from mixed balance and native conversion are unproven; this writer sends neither. Existing external original-receipt processing remains. Expired originals do not renew and uncertain commands never resend. Production remains HOLD and the overall goal stays active.
 
 The existing315ed85archive binds the prior round only. A distinct post-verification candidate will bind this source commit without changing older ZIP/manifest/validation bytes. Later evidence documentation does not rewrite immutable archives. UI components did not change and existing media is not relabeled as live bonus execution proof.
+
+Final dispatch admission also checks operation ID,actor/idempotency,actual HTTP method/account path and original request body. A changed target,amount or note rejects before HTTP even with a legitimate operation ID. [Exact-request regressions](<exact-request-boundary.json>) passed9/9 and [final related regressions](<final-exact-request-regression.json>) passed140/140. The intermediate a17b4f2candidate remains unchanged; final delivery binds the subsequent corrected source commit.

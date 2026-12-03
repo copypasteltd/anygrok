@@ -17,7 +17,7 @@
 
 | 检查 | 结果 | 证据 |
 | --- | --- | --- |
-| 最终相关回归 | 15文件，139/139通过 | [报告](<final-related-regression.json>) |
+| 最终相关回归 | 15文件，140/140通过 | [报告](<final-exact-request-regression.json>) |
 | 当前源码闭包严格测试类型 | 161源码文件，零诊断，noEmit | [报告](<strict-source-tests.json>) |
 | 真实ESLint | 33变更源码／测试文件，零错误、零警告 | [报告](<eslint-final.json>) |
 | 全仓服务构建 | tsc -b --force exit0 | [状态](<status.json>) |
@@ -44,3 +44,5 @@
 U-18发放sender代码、部署入口和独立原始回执核验已实现；真实推广预算、两人独立批准、原生加额与推荐返利副作用、目标迁移／权限／并发、生产部署仍未验收。混合余额上的赠金扣回及原生换币能力未证明，本writer不启用subtract或convert，原始外部收据处理仍保留。过期原始回执不续期，未知原单不重发。生产状态HOLD，整体目标继续active。
 
 现有315ed85源码包只绑定前轮提交。本轮验证后将生成独立名称、完整Git提交绑定的新候选，保留旧ZIP／manifest／validation字节。后续证据文档提交不回写固定源码包。界面未变，既有媒体不改称真实赠金运行证明。
+
+最终发送回调同时核验操作ID、actor/idempotency、实际HTTP方法、账户路径与原始请求体。错目标、错金额或换notes即使复用了合法操作ID，也在HTTP前拒绝；[精确请求回归](<exact-request-boundary.json>)9/9通过，[最终相关回归](<final-exact-request-regression.json>)140/140通过。中间a17b4f2候选原样保留，最终交付绑定之后的修正提交，不把中间验证冒称最终源码。

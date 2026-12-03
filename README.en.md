@@ -138,7 +138,7 @@ The integration screenshot shows the actual developer-contract page, **not an un
 
 ## Single dispatch for newly approved bonus issues
 
-Positive native additions, permanent send journals, independent original acknowledgement signing and authoritative persistence are implemented behind explicit policy;139related regressions passed. Native affiliate side effects require independent review. Historical unknown commands never resend; this entry enables neither subtraction nor conversion. See [deployment](<docs/guides/bonus-issue.en.md>) and [evidence](<docs/remediation/bonus-native-2026-12-03/README.en.md>).
+Positive native additions, permanent send journals, independent original acknowledgement signing and authoritative persistence are implemented behind explicit policy;140related regressions passed. Native affiliate side effects require independent review. Historical unknown commands never resend; this entry enables neither subtraction nor conversion. See [deployment](<docs/guides/bonus-issue.en.md>) and [evidence](<docs/remediation/bonus-native-2026-12-03/README.en.md>).
 
 ## Native supply snapshot refresh
 

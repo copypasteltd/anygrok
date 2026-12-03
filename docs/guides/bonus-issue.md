@@ -57,4 +57,4 @@ check-config只解析公开配置，不读签名私钥、打开日志、连接�
 
 ## 仍需验收
 
-[相关139项回归](<../remediation/bonus-native-2026-12-03/final-related-regression.json>)使用合成HTTP、独立测试签名、真实本机日志及fake SQL，不能替代真实PostgreSQL迁移/角色/并发、原生加额与推荐返利副作用、推广预算、商业/财务批准。生产保持HOLD。扣回／换币只保留既有原始凭证处理，本入口没有新的发送能力。界面未变，不使用旧截图冒充真实赠金执行。
+[相关140项回归](<../remediation/bonus-native-2026-12-03/final-exact-request-regression.json>)使用合成HTTP、独立测试签名、真实本机日志及fake SQL，不能替代真实PostgreSQL迁移/角色/并发、原生加额与推荐返利副作用、推广预算、商业/财务批准。生产保持HOLD。扣回／换币只保留既有原始凭证处理，本入口没有新的发送能力。界面未变，不使用旧截图冒充真实赠金执行。

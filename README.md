@@ -138,7 +138,7 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 ## 新批准赠金的单次原生发放
 
-已补齐显式政策下的新赠金正向加额、永久发送日志、独立原始回执签名和权威持久化，139项相关回归通过。原生加额的推荐返利副作用需独立审查；历史未知命令不补发，扣回／换币本入口保持关闭。见[部署说明](<docs/guides/bonus-issue.md>)与[本轮证据](<docs/remediation/bonus-native-2026-12-03/README.md>)。
+已补齐显式政策下的新赠金正向加额、永久发送日志、独立原始回执签名和权威持久化，140项相关回归通过。原生加额的推荐返利副作用需独立审查；历史未知命令不补发，扣回／换币本入口保持关闭。见[部署说明](<docs/guides/bonus-issue.md>)与[本轮证据](<docs/remediation/bonus-native-2026-12-03/README.md>)。
 
 ## 原生供给快照刷新
 

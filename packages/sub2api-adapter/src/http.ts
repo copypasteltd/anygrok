@@ -113,7 +113,7 @@ export class NativeHttpTransport {
                 return failure('dispatch_store', 'unknown');
             // The durable reservation remains permanent even if shutdown/expiry cancels this send.
             if (this.#closed || generation !== this.#generation || this.#config.capabilityExpiresAt && Date.parse(this.#config.capabilityExpiresAt) <= (this.#config.now?.()??Date.now())) return failure('disabled');
-            if(this.#config.profile==='bonus_issue'){if(!this.#config.bonusIssueBeforeDispatch)return failure('precondition','unknown');try{await this.#config.bonusIssueBeforeDispatch(operation);}catch{return failure('precondition','unknown');}if(this.#closed||generation!==this.#generation||this.#config.capabilityExpiresAt&&Date.parse(this.#config.capabilityExpiresAt)<=(this.#config.now?.()??Date.now()))return failure('disabled','unknown');}
+            if(this.#config.profile==='bonus_issue'){if(!this.#config.bonusIssueBeforeDispatch)return failure('precondition','unknown');try{if(method!=='POST'||body===undefined)return failure('precondition','unknown');await this.#config.bonusIssueBeforeDispatch(Object.freeze({operation,method:'POST',path,requestBody:body}));}catch{return failure('precondition','unknown');}if(this.#closed||generation!==this.#generation||this.#config.capabilityExpiresAt&&Date.parse(this.#config.capabilityExpiresAt)<=(this.#config.now?.()??Date.now()))return failure('disabled','unknown');}
             return this.#send(url, method, schema, body, credential, options.user?.accessToken, operation);
         })();
         this.#local.set(operation.operationId, fingerprint);

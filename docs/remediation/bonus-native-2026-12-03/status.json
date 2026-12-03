@@ -1,6 +1,6 @@
 {
   "schema_version": "anygrok.native-bonus-issue.v1",
-  "updatedAt": "2026-12-03T03:57:22.615Z",
+  "updatedAt": "2026-12-03T04:11:04.930Z",
   "sourceStatus": "IMPLEMENTED_EXPLICIT_NEW_ISSUE_ONLY_NOT_TARGET_ACCEPTED",
   "task": "U-18",
   "nativeCommit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
@@ -15,11 +15,11 @@
   "validation": {
     "relatedRegression": {
       "status": "PASS",
-      "total": 139,
-      "passed": 139,
+      "total": 140,
+      "passed": 140,
       "failed": 0,
       "files": 15,
-      "path": "final-related-regression.json"
+      "path": "final-exact-request-regression.json"
     },
     "build": {
       "status": "PASS",
@@ -44,7 +44,8 @@
     "Bounded rotation skips permanent uncertain originals without resending",
     "Exact command-scoped recovery leaves unrelated bonus commands untouched",
     "Exact mappedId original financial policy match with original approval subject",
-    "Privileged bonus credentials rejected in BFF/ordinary worker/generic source"
+    "Privileged bonus credentials rejected in BFF/ordinary worker/generic source",
+    "Exact final native method/account path/body matches original reserved command before HTTP"
   ],
   "unsupportedDispatch": [
     "native bonus expiry subtract from mixed balance",

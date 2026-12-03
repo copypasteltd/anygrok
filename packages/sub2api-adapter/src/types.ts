@@ -80,7 +80,7 @@ export interface NativeClientConfig {
     };
     readonly dispatchStore?: SingleDispatchStore;
     /** Revalidate exact original admission after the permanent transport fence, before HTTP. */
-    readonly bonusIssueBeforeDispatch?: (operation:Readonly<WriteOperation>)=>Promise<void>;
+    readonly bonusIssueBeforeDispatch?: (request:Readonly<{operation:WriteOperation;method:'POST';path:string;requestBody:string}>)=>Promise<void>;
     /** Private original HTTP capture. Only bonus_issue accepts it; never returned in public DTOs. */
     readonly bonusIssueCapture?: (capture:Readonly<{operation:WriteOperation;method:'POST';path:string;requestBody:string;responseBodyBase64:string;httpStatus:200;sourceRef:string}>)=>Promise<void>;
     readonly groups?: NativeGroupsConfig;

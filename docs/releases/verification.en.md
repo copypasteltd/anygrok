@@ -23,7 +23,7 @@
 
 ## Newly approved positive bonus issue
 
-[Evidence](<../remediation/bonus-native-2026-12-03/README.en.md>) records15files139/139related regressions,full build,161current-source strict test closure and33-file ESLint passing. It covers original HTTP add ACK,permanent journal,independent signing/original registry,prepared-unit authoritative replay with fake SQL,expiry during journal waits and no resend of historical unknown commands. Actual native affiliate effects,treasury,target PG and commercial/financial approval remain unaccepted. This writer sends neither shared-balance subtract nor conversion.
+[Evidence](<../remediation/bonus-native-2026-12-03/README.en.md>) records15files140/140related regressions,full build,161current-source strict test closure and33-file ESLint passing. It covers original HTTP add ACK,permanent journal,independent signing/original registry,prepared-unit authoritative replay with fake SQL,expiry during journal waits and no resend of historical unknown commands. Actual native affiliate effects,treasury,target PG and commercial/financial approval remain unaccepted. This writer sends neither shared-balance subtract nor conversion.
 
 ## Supply chain and unexecuted acceptance
 
