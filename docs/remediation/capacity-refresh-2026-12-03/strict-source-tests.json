@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "Strict no-emit TypeScript check of six new test entrypoints and their current source closure; package exports mapped to TS sources, no generated shadows",
+  "files": 190,
+  "roots": [
+    "apps/api/src/supply-capacity-http.test.ts",
+    "apps/worker/src/supply-refresh-integration.test.ts",
+    "apps/worker/src/supply-refresh-source.test.ts",
+    "packages/db/tests/supply-refresh-replay.test.ts",
+    "packages/sub2api-adapter/src/grok-usage.test.ts",
+    "packages/sub2api-adapter/src/supply-observation-config.test.ts"
+  ],
+  "diagnostics": []
+}

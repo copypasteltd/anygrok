@@ -11,6 +11,7 @@ const allowed: Record<Domain, RegExp> = {
     billing: /^POST [/]api[/]v1[/]admin[/]users[/][1-9][0-9]*[/]balance$/,
     user: /^(?:POST [/]api[/]v1[/]auth[/](?:login|refresh)|(?:GET|POST) [/]api[/]v1[/]keys|PUT [/]api[/]v1[/]keys[/][1-9][0-9]*)$/,
 };
+const grokUsagePath = /^[/]api[/]v1[/]admin[/]accounts[/][1-9][0-9]{0,18}[/]usage$/;
 /** Private transport: never exposes arbitrary URL/path/body forwarding. */
 export class NativeHttpTransport {
     #base: URL;
@@ -35,10 +36,11 @@ export class NativeHttpTransport {
             if (credential)
                 this.#credentials[name] = Object.freeze({ apiKey: validate(token, credential.apiKey), actor: validate(operationSchema.shape.actor, credential.actor) });
         }
-        this.#config = { ...config, writeSafety: config.writeSafety ? Object.freeze({ ...config.writeSafety }) : undefined } as NativeClientConfig;
+        this.#config = { ...config, ...(config.grokUsageReadback ? { grokUsageReadback: Object.freeze({ ...config.grokUsageReadback }) } : {}), ...(config.capabilityScopes ? { capabilityScopes: Object.freeze([...config.capabilityScopes]) } : {}), writeSafety: config.writeSafety ? Object.freeze({ ...config.writeSafety }) : undefined } as NativeClientConfig;
         this.#fetch = fetcher;
     }
     #profileAllows(domain: Domain, method: string, path: string): boolean {
+        if (grokUsagePath.test(path)) return method === 'GET' && this.#config.grokUsageReadback?.enabled === true && this.#config.capabilityScopes?.includes('native.supply.observation') === true && (this.#config.profile === 'supply' && domain === 'admin' || this.#config.profile === 'source-verifier' && domain === 'read');
         switch (this.#config.profile) {
             case 'bff': return domain === 'read' || domain === 'user' && (method==='GET'||(path==='/api/v1/auth/login'||path==='/api/v1/auth/refresh')&&this.#config.capabilityScopes?.includes('native.user.delegate')===true||this.#config.capabilityScopes?.includes('native.key.write')===true&&this.#config.capabilityScopes?.includes('native.user.delegate')===true);
             case 'read': return domain === 'read' && method === 'GET' && !path.includes('/accounts');
@@ -70,8 +72,9 @@ export class NativeHttpTransport {
     } = {}): Promise<RemoteOutcome<T>> {
         const generation = this.#generation;
         if (this.#closed || this.#config.capabilityExpiresAt && Date.parse(this.#config.capabilityExpiresAt) <= (this.#config.now?.()??Date.now())) return failure('disabled');
-        if (!this.#profileAllows(domain, method, path) || !allowed[domain].test(method + ' ' + path) || !this.#refundBodyAllows(domain, method, options.body))
+        if (!this.#profileAllows(domain, method, path) || !(allowed[domain].test(method + ' ' + path) || method === 'GET' && (domain === 'admin' || domain === 'read') && grokUsagePath.test(path)) || !this.#refundBodyAllows(domain, method, options.body))
             return failure('precondition');
+        if (grokUsagePath.test(path) && (options.query?.toString() !== 'source=active' || options.body !== undefined || options.operation !== undefined || options.user !== undefined)) return failure('precondition');
         const credential = domain === 'user' ? undefined : this.#credentials[domain];
         if (domain !== 'user' && !credential)
             return failure('disabled');
@@ -114,6 +117,8 @@ export class NativeHttpTransport {
     }
     async #send<T>(url: URL, method: 'GET' | 'POST' | 'PUT', schema: z.ZodType<T>, body: string | undefined, credential: NativeCredential | undefined, accessToken?: string, operation?: WriteOperation): Promise<RemoteOutcome<T>> {
         const write = method !== 'GET';
+        // The approved active Grok GET can probe billing/change stored native state.
+        const uncertain = write || grokUsagePath.test(url.pathname);
         if (this.#closed || this.#config.capabilityExpiresAt && Date.parse(this.#config.capabilityExpiresAt) <= (this.#config.now?.()??Date.now())) return failure('disabled');
         const controller = new AbortController();
         let timer: ReturnType<typeof setTimeout> | undefined;
@@ -132,16 +137,16 @@ export class NativeHttpTransport {
             // Remote statuses/body details may contain arbitrary tokens. None are returned or logged.
             if (response.status < 200 || response.status >= 300) {
                 void response.body?.cancel().catch(() => { });
-                return failure(response.status === 401 ? 'unauthorized' : 'remote_rejected', write ? 'unknown' : 'none');
+                return failure(response.status === 401 ? 'unauthorized' : 'remote_rejected', uncertain ? 'unknown' : 'none');
             }
             const length = response.headers.get('content-length');
             if (length && /^[0-9]+$/.test(length) && BigInt(length) > BigInt(this.#maxBytes)) {
                 controller.abort();
                 void response.body?.cancel().catch(() => { });
-                return failure('response_limit', write ? 'unknown' : 'none');
+                return failure('response_limit', uncertain ? 'unknown' : 'none');
             }
             if (!response.body)
-                return failure('invalid_response', write ? 'unknown' : 'none');
+                return failure('invalid_response', uncertain ? 'unknown' : 'none');
             const reader = response.body.getReader();
             const chunks: Uint8Array[] = [];
             let bytes = 0;
@@ -154,7 +159,7 @@ export class NativeHttpTransport {
                     if (bytes > this.#maxBytes) {
                         controller.abort();
                         void reader.cancel().catch(() => { });
-                        return failure('response_limit', write ? 'unknown' : 'none');
+                        return failure('response_limit', uncertain ? 'unknown' : 'none');
                     }
                     chunks.push(value);
                 }
@@ -171,21 +176,21 @@ export class NativeHttpTransport {
                 parsed = parseNative(text);
             }
             catch {
-                return failure('invalid_response', write ? 'unknown' : 'none');
+                return failure('invalid_response', uncertain ? 'unknown' : 'none');
             }
             const envelope = envelopeSchema.safeParse(parsed);
             if (!envelope.success || envelope.data.code !== '0')
-                return failure('invalid_response', write ? 'unknown' : 'none');
+                return failure('invalid_response', uncertain ? 'unknown' : 'none');
             const data = schema.safeParse(envelope.data.data);
             if (!data.success)
-                return failure('invalid_response', write ? 'unknown' : 'none');
+                return failure('invalid_response', uncertain ? 'unknown' : 'none');
             return { effectState: write ? 'confirmed' : 'none', evidenceRef: evidence(text), data: data.data };
         };
         try {
-            return await Promise.race([attempt(), new Promise<RemoteOutcome<T>>(resolve => { timer = setTimeout(() => { timedOut = true; controller.abort(); resolve(failure('timeout', write ? 'unknown' : 'none')); }, this.#timeout); })]);
+            return await Promise.race([attempt(), new Promise<RemoteOutcome<T>>(resolve => { timer = setTimeout(() => { timedOut = true; controller.abort(); resolve(failure('timeout', uncertain ? 'unknown' : 'none')); }, this.#timeout); })]);
         }
         catch {
-            return failure(timedOut ? 'timeout' : 'transport', write ? 'unknown' : 'none');
+            return failure(timedOut ? 'timeout' : 'transport', uncertain ? 'unknown' : 'none');
         }
         finally {
             if (timer)

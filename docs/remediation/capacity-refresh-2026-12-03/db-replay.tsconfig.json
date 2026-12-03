@@ -1,0 +1,27 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
+    "rootDir": "../../..",
+    "baseUrl": "../../..",
+    "paths": {
+      "@anygrok/domain": [
+        "packages/domain/src/index.ts"
+      ],
+      "@anygrok/db": [
+        "packages/db/src/index.ts"
+      ],
+      "@anygrok/contracts": [
+        "packages/contracts/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "../../../packages/db/src/supply-refresh-replay.ts",
+    "../../../packages/db/src/normalized-verifier-service.ts",
+    "../../../packages/db/tests/supply-refresh-replay.test.ts"
+  ]
+}

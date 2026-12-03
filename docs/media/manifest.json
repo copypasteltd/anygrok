@@ -3,6 +3,7 @@
   "captured_at": "2026-12-03",
   "timezone": "Asia/Taipei",
   "scope": "Actual local in-memory DEMO ONLY; no real funds or upstream resources",
+  "responses": "Original browser HTTP responses plus explicitly marked actual Fastify-inject capacity responses over synthetic source observations",
   "video": "Actual silent BrowserSkill recordings",
   "gif": "Ordered actual PNG screenshots, not continuous video",
   "secrets": "Credentials/headers excluded; no plaintext key created or shown; no raw HAR published",
@@ -31,6 +32,18 @@
     {
       "path": "packages/domain/src/query-projections.ts",
       "sha256": "229e1b249be84cfd39bc2c49f79245d7b81833a3a7b3dd74a450ad80b9b143eb"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.ts",
+      "sha256": "0c97349dbe99a76b7eccb8dc893c3e54661c9170233769fa70fcf3d800842a12"
+    },
+    {
+      "path": "packages/domain/src/context.ts",
+      "sha256": "70b90daa14fc33b9329628e51f008e4515db4835023f6217e2a2c0ca2da9754b"
+    },
+    {
+      "path": "apps/api/src/supply-capacity-http.test.ts",
+      "sha256": "e5bdbeba5cff5ce969544af87864e76b3cd4486046a90d4446a937d71f977bc8"
     },
     {
       "path": "scripts/publication-demo.mjs",
@@ -85,6 +98,24 @@
       "bytes": 1047,
       "sha256": "9e3ec199aac7bf3dfa8e5318f74fe7586d93b7ac2bef09a7fa74e7f2a726bb4d",
       "kind": "redacted_actual_http_response"
+    },
+    {
+      "path": "docs/media/responses/supply-capacity-held-source.json",
+      "bytes": 2155,
+      "sha256": "9ac704778a552d1e80383a519b25616f1282806fc1787445fc5afaae2c4b7a6c",
+      "kind": "redacted_actual_injected_http_response"
+    },
+    {
+      "path": "docs/media/responses/supply-capacity-stale-source.json",
+      "bytes": 2110,
+      "sha256": "90f0fc482c9ed274aebad785e8e9b25d0402196b2863d5c43ae7c656700f5b65",
+      "kind": "redacted_actual_injected_http_response"
+    },
+    {
+      "path": "docs/media/responses/supply-capacity-unknown-entitlement.json",
+      "bytes": 2118,
+      "sha256": "d778fdf970397bc1e32fc83066c7a7198e3413087a12be99b1b432546a2ff61e",
+      "kind": "redacted_actual_injected_http_response"
     },
     {
       "path": "docs/media/screenshots/admin-audit.png",
