@@ -61,5 +61,14 @@
   "nativeKernelModified": false,
   "nativeDatabaseAccess": false,
   "secondModelDebit": false,
-  "localVirtualization": false
+  "localVirtualization": false,
+  "archive": {
+    "path": "archive/status.json",
+    "candidate": "candidate-20261203-315ed85",
+    "sourceCommit": "315ed8597711f1a373dd2cdd3c76474d65fc58ab",
+    "sha256": "6c041e816e25d92612d3ead35a6eae4563fe1477580e6e02f226ab512a8984f6",
+    "bytes": 26062654,
+    "independentRebuild": "PASS_13_EXECUTED_STEPS",
+    "oldArtifactsUnchanged": 13
+  }
 }

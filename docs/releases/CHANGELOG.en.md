@@ -12,6 +12,8 @@ This record separates current unreleased work from historical archives. package.
 - Fixed hold persistence after policy revocation/stopped gates and a strict DTO500 caused by internal Supply policy fields. Failed-run evidence remains.
 - Final related regression:15files,182/182. Full build,190current-source strict test closure and27-file ESLint passed;3actual routed capacity responses captured. No real PG/native/commercial acceptance. See [evidence](<../remediation/capacity-refresh-2026-12-03/README.en.md>).
 
+Candidate candidate-20261203-315ed85 binds source315ed859… at26,062,654bytes. [All13independent reconstruction steps and preservation proof](<../remediation/capacity-refresh-2026-12-03/archive/status.json>) passed. Later evidence commits do not rewrite the archive.
+
 ## Immutable source candidate and reconstruction tooling · 2026-12-03
 
 - Candidate ZIP, manifest and validation files have distinct immutable names and reject replacement. A full Git commit, clean worktree and exact tracked member set are required.

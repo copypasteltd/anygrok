@@ -12,6 +12,8 @@
 - 修复政策撤权/门禁停止时无法持久化hold，以及公开Supply policy透出内部字段导致严格DTO500。原始失败记录保留。
 - 最终相关回归15文件182/182，全仓构建、190当前源码闭包严格测试类型与27文件ESLint通过；捕获3种实际路由容量响应。无真实PG/native/商业验收。详见[本轮证据](<../remediation/capacity-refresh-2026-12-03/README.md>)。
 
+本轮已生成candidate-20261203-315ed85，固定源提交315ed859…，26,062,654字节，[13步独立重建与旧包不变证明](<../remediation/capacity-refresh-2026-12-03/archive/status.json>)通过。后续证据提交不回写源码包。
+
 ## 不可变源码候选与重建工具 · 2026-12-03
 
 - 候选ZIP、manifest和validation使用独立不可变名称，拒绝同名覆盖；候选绑定完整Git提交，要求干净工作树与精确跟踪成员。

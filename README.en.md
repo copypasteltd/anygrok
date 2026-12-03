@@ -142,6 +142,8 @@ Fixed Grok usage GETs, independent attestation and authoritative persistence are
 
 ## Source candidates and reconstruction
 
+Latest verified candidate:`candidate-20261203-315ed85`, containing this round’s Grok supply refresh at source commit`315ed8597711f1a373dd2cdd3c76474d65fc58ab`,26,062,654bytes. All13independent clean reconstruction steps passed. See [candidate hashes and reconstruction proof](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>). The bca938d candidate below is retained historical evidence and excludes this round’s source changes.
+
 [Immutable candidates and independent clean reconstruction](<docs/guides/source-reconstruction.en.md>) covers fixed-commit archives, preservation of old bytes, fresh dependency installation, builds and in-memory smoke. CRC/hashes and AST declarations are not executed tests or production acceptance; actual results are recorded separately.
 
 Verified candidate: `candidate-20261203-bca938d`, source commit`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`,25,729,021 bytes. All13 independent installation/build/smoke/archive-regression steps passed. See [candidate reconstruction evidence](<docs/remediation/source-candidate-2026-12-03/README.en.md>). Later evidence documentation commits do not rewrite the ZIP; old archive hashes remain unchanged.
