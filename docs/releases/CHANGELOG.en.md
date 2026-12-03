@@ -4,6 +4,13 @@
 
 This record separates current unreleased work from historical archives. package.version, Git commit/push, tag/release, external commercial approval and production promotion are different facts. Do not infer release dates or completion for unrecorded versions.
 
+## Actual native PostgreSQL acceptance and SQL compatibility fixes · 2026-12-03
+
+- Official-checksum native PG17.12 ran21migrations,23role/transaction/financial checks,restart and pg_dump/pg_restore in new disposable local instances. No Docker/WSL/VM or native kernel DB access.
+- Fixed pristine PLpgSQL alias/CASE syntax,Prisma void lock returns and missing BYPASSRLS rejection. Forward006/007repair JSONB precedence,unused variable collision and journal/policy/owner mapping.
+- Original test receipts,single bonus reserve/apply/revoked/duplicate rejection,formal store reopen and journal tamper denial passed.92related regressions,full build,strict types and ESLint passed.
+- Earlier failures remain. Owned PG instances stopped; private credentials/dumps are not published. Production migration history requires DBA review,not silent checksum edits. See [evidence](<../remediation/postgres-native-2026-12-03/README.en.md>).
+
 ## New native bonus issue and independent original capture · 2026-12-03
 
 - Added explicit protocol policy,two-person original approval,permanent dispatch admission and prepared-unit events. Historical unknown claims cannot become new sends.

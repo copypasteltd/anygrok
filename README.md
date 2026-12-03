@@ -136,6 +136,10 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 集成页是实际开发者契约页面，**不是不存在的浏览器扩展UI**。页面未发布的模型路径仍保持关闭，不为宣传补造可用能力。媒体不证明真实付款、上游计费、PG持久性或生产安全通过。
 
+## 本机真实PostgreSQL验收
+
+已在原生Windows／PostgreSQL17.12执行21份迁移、23项角色／事务／财务持久化检查，并完成进程重启与pg_dump／pg_restore恢复。发现并修复了实际SQL、驱动和journal映射问题；详见[操作指南](<docs/guides/postgres-native-acceptance.md>)与[真实执行证据](<docs/remediation/postgres-native-2026-12-03/README.md>)。这是隔离本机业务库验收，生产PG／Linux／远端TLS和真实上游资金仍需单独验证。
+
 ## 新批准赠金的单次原生发放
 
 已补齐显式政策下的新赠金正向加额、永久发送日志、独立原始回执签名和权威持久化，140项相关回归通过。原生加额的推荐返利副作用需独立审查；历史未知命令不补发，扣回／换币本入口保持关闭。见[部署说明](<docs/guides/bonus-issue.md>)与[本轮证据](<docs/remediation/bonus-native-2026-12-03/README.md>)。

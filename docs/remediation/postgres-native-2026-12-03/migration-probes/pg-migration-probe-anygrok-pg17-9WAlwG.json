@@ -1,0 +1,26 @@
+{
+  "schema_version": "anygrok.native-pg-migration-probe.v1",
+  "status": "FAIL",
+  "startedAt": "2026-12-03T04:37:14.725Z",
+  "engine": "postgres (PostgreSQL) 17.12",
+  "scope": "New task-owned native PG17 cluster on loopback only, no Windows service/native DB/virtualization",
+  "runtimeFolder": "<private-task-data>",
+  "port": 62079,
+  "steps": [
+    {
+      "name": "initdb",
+      "status": "PASS"
+    }
+  ],
+  "migrations": [],
+  "cleanup": "STOP_UNCONFIRMED",
+  "error": {
+    "message": "PG_EXITED_BEFORE_READY"
+  },
+  "completedAt": "2026-12-03T04:37:26.977Z",
+  "cleanupError": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "pg_ctl: PID file \"C:/Users/carzy/AppData/Local/Temp/anygrok-pg17-9WAlwG/data/postmaster.pid\" does not exist\r\nIs server running?\r\n"
+  }
+}

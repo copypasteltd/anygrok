@@ -136,6 +136,10 @@ Captured from the actual local in-memory demo, without real upstream resources o
 
 The integration screenshot shows the actual developer-contract page, **not an unimplemented browser-extension UI**. Unpublished model routes remain closed. Media does not establish real payment, upstream billing, PostgreSQL durability or production security acceptance.
 
+## Actual native PostgreSQL acceptance
+
+Native Windows/PostgreSQL17.12 executed21migrations and23role/transaction/financial-persistence checks,plus engine restart and pg_dump/pg_restore. Real SQL,driver and journal-mapping failures were fixed. See [operator guide](<docs/guides/postgres-native-acceptance.en.md>) and [execution evidence](<docs/remediation/postgres-native-2026-12-03/README.en.md>). This accepts an isolated local business database; production PG/Linux/remote TLS and actual upstream funds remain separate.
+
 ## Single dispatch for newly approved bonus issues
 
 Positive native additions, permanent send journals, independent original acknowledgement signing and authoritative persistence are implemented behind explicit policy;140related regressions passed. Native affiliate side effects require independent review. Historical unknown commands never resend; this entry enables neither subtraction nor conversion. See [deployment](<docs/guides/bonus-issue.en.md>) and [evidence](<docs/remediation/bonus-native-2026-12-03/README.en.md>).

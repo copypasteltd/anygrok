@@ -65,10 +65,10 @@ export async function persistOriginalReceiptEnvelope(tx:RelationalTransaction,in
  const eventTuple=canonicalJson(['original-receipt-event/v3',e.issuer,e.environment,e.instance,e.epoch,e.eventId!]);
  // Kind is deliberately absent: one full-namespace event cannot change its kind. JSON tuples
  // retain null and prevent delimiter collisions. Hash collisions only over-serialize locks.
- await tx.$queryRaw`SELECT pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(${eventTuple},0))`;
+ await tx.$queryRaw`SELECT pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(${eventTuple},0))::text AS lock_result`;
  // A second lock serializes distinct events claiming the same unique source identity.
  const sourceTuple='original-receipt-source/v3/'+receiptOriginalScopeKey(e.issuer,e.environment,e.instance,e.epoch,e.sourceRef,e.kind);
- await tx.$queryRaw`SELECT pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(${sourceTuple},0))`;
+ await tx.$queryRaw`SELECT pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(${sourceTuple},0))::text AS lock_result`;
 
  const quarantine=async(prior:{id:string;payload_digest:string},reason:ReceiptConflictReason):Promise<OriginalReceiptResult>=>{
   await tx.$executeRaw`INSERT INTO anygrok_business.normalized_receipt_conflicts
