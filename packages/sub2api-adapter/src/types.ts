@@ -70,6 +70,8 @@ export interface NativeClientConfig {
     readonly timeoutMs?: number;
     readonly maxResponseBytes?: number;
     readonly maxAliasPages?: number;
+    /** Explicit opt-in: active native Grok GET may probe upstream billing and reuse old snapshots. */
+    readonly grokUsageReadback?: { readonly enabled: boolean };
     readonly writeSafety?: {
         readonly enabled: boolean;
         readonly observe_only: boolean;
@@ -264,6 +266,7 @@ export interface NativeSub2Api {
     createQuarantinedAccount(input: QuarantinedAccountInput, operation: WriteOperation): Promise<RemoteOutcome<AccountObservation>>;
     setSchedulable(id: NativeId, value: boolean, operation: WriteOperation): Promise<RemoteOutcome<AccountObservation>>;
     configureAccount?(id:NativeId,input:{groupIds:NativeId[];concurrencyLimit:number},operation:WriteOperation):Promise<RemoteOutcome<AccountObservation>>;
+    readGrokUsage?(id: NativeId): Promise<RemoteOutcome<import('./grok-usage.js').NativeGrokUsageObservation>>;
     readAccount(id: NativeId): Promise<RemoteOutcome<AccountObservation>>;
     listAccounts(page?: PageInput): Promise<RemoteOutcome<NativePage<AccountObservation>>>;
     configureUserGroups(input: UserGroupsInput, operation: WriteOperation): Promise<RemoteOutcome<Consumer>>;

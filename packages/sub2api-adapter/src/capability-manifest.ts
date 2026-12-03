@@ -9,7 +9,7 @@ export const runtimeBindingSchema = z.object({
     profile: z.enum(['bff', 'read', 'provision', 'supply', 'credit', 'refund_control'])
 }).strict();
 export type RuntimeBinding = z.infer<typeof runtimeBindingSchema>;
-const scopeSchema = z.enum(['native.read', 'native.user.delegate', 'native.key.write', 'native.key.expiry', 'native.key.ip_allowlist', 'native.key.rotation', 'native.supply.isolation', 'native.provision', 'native.supply', 'native.credit', 'native.refund_control']);
+const scopeSchema = z.enum(['native.read', 'native.user.delegate', 'native.key.write', 'native.key.expiry', 'native.key.ip_allowlist', 'native.key.rotation', 'native.supply.isolation', 'native.provision', 'native.supply', 'native.supply.observation', 'native.credit', 'native.refund_control']);
 export type NativeScope = z.infer<typeof scopeSchema>;
 const manifestSchema = z.object({
     schema_version: z.literal('anygrok.capabilities.v1'), binding: runtimeBindingSchema,
@@ -46,7 +46,7 @@ export function verifyNativeCapabilityManifest(input: unknown, expected: Runtime
         new Set(manifest.executions.map(e => e.scope)).size !== manifest.executions.length) throw new Error('Native capability evidence rejected');
     const signingKey = createPublicKey(key);
     if (signingKey.asymmetricKeyType !== 'ed25519' || !verify(null, Buffer.from(canonicalNativeJSON(payload)), signingKey, Buffer.from(signature, 'base64'))) throw new Error('Native capability signature rejected');
-    const allowed: Record<RuntimeBinding['profile'], NativeScope[]> = { bff: ['native.read', 'native.user.delegate', 'native.key.write', 'native.key.expiry', 'native.key.ip_allowlist', 'native.key.rotation'], read: ['native.read'], provision: ['native.read', 'native.provision'], supply: ['native.read', 'native.supply', 'native.supply.isolation', 'native.user.delegate'], credit: ['native.credit'], refund_control: ['native.refund_control'] };
+    const allowed: Record<RuntimeBinding['profile'], NativeScope[]> = { bff: ['native.read', 'native.user.delegate', 'native.key.write', 'native.key.expiry', 'native.key.ip_allowlist', 'native.key.rotation'], read: ['native.read'], provision: ['native.read', 'native.provision'], supply: ['native.read', 'native.supply', 'native.supply.observation', 'native.supply.isolation', 'native.user.delegate'], credit: ['native.credit'], refund_control: ['native.refund_control'] };
     if (manifest.executions.some(e => !allowed[binding.profile].includes(e.scope))) throw new Error('Native profile scope rejected');
     return Object.freeze({ binding: Object.freeze(binding), scopes: Object.freeze(manifest.executions.map(e => e.scope)), manifestDigest: nativeConfigDigest(manifest), expiresAt: manifest.expires_at });
 }

@@ -9,4 +9,6 @@ These files record responses actually observed in the isolated local in-memory d
 - [Usage](<app-usage.json>): incomplete coverage and absent debit proof remain explicit.
 - [Admin configuration](<admin-config.json>): a synthetic currency version, not formal approval.
 
+Three new responses—[unverified entitlement](<supply-capacity-unknown-entitlement.json>), [stale source](<supply-capacity-stale-source.json>) and [held source](<supply-capacity-held-source.json>)—come from actual Nest/Fastify injection, an authenticated synthetic session and strict response validation. Source observations are in-memory fixtures, with no real native call or browser network capture. Each file declares transport/scope.
+
 All records are DEMO ONLY, without real funds or upstream requests. A completed local HTTP response is not proof of real PostgreSQL, native mutation, commercial permission or production deployment.

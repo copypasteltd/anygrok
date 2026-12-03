@@ -26,6 +26,10 @@ The last two commands are alternatives, not simultaneous services. Start uses co
 
 The [native factory](<src/native-runtime.ts>), [service factory](<src/service-runtime.ts>) and [main entry](<src/main.ts>) are authoritative. Queues are wakeup hints while database polling remains; queue failures never bypass claims or send fences. Ticks avoid reentry, and shutdown awaits in-flight work and resource cleanup.
 
+## Supply snapshots and independent source
+
+[Grok refresh deployment](<../../docs/guides/supply-observation.en.md>) connects fixed native GETs, independent readback/signing, original registry receipts, capacity_observation/native_supply_refresh and authoritative atomic replay. Failures use supply_hold; gate/approval revocation cannot prevent recording a fenced failure. Successful refresh never enables sharing; included capacity stays null without independent entitlement evidence. The isolated source owns its read identity/signing key; the worker does not.
+
 ## Configuration index, without secrets
 
 The [root variable list](<../../.env.example>) must not be loaded as a combined environment. Choose the appropriate per-process template: [read](<../../deploy/env.worker-read.example>), [provision](<../../deploy/env.worker-provision.example>), [supply](<../../deploy/env.worker-supply.example>), [credit](<../../deploy/env.worker-credit.example>), [payment](<../../deploy/env.worker-payment.example>), [notification](<../../deploy/env.worker-notification.example>), [observability](<../../deploy/env.worker-observability.example>), [local](<../../deploy/env.worker-local.example>), [reconciliation](<../../deploy/env.worker-reconciliation.example>).

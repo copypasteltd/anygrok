@@ -1,0 +1,1462 @@
+{
+  "ok": false,
+  "filesScanned": 2525,
+  "findings": [
+    {
+      "path": "apps/worker/src/supply-refresh-source.ts",
+      "line": 116,
+      "rule": "token_assignment",
+      "digest": "sha256:18cff2e36c874777afd0d29c14387a8c4272fbcf3ca3ddeb47ec6824bd9a1d7c"
+    }
+  ],
+  "syntheticFindings": [
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 23,
+      "rule": "token_assignment",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 28,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 29,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 30,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 30,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 31,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/auth-service.test.ts",
+      "line": 32,
+      "rule": "oauth_parameter",
+      "digest": "sha256:cbad9963b9cba617e7a778a960ee2ef5896b3a312614689b477294ef2e8bfd98"
+    },
+    {
+      "path": "apps/api/src/denied-audit-http.test.ts",
+      "line": 13,
+      "rule": "token_assignment",
+      "digest": "sha256:0841784c02ceaa671431b72ac8df77f2da5b084d612860dd93b82e635c5cd561"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 9,
+      "rule": "token_assignment",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 34,
+      "rule": "token_assignment",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 34,
+      "rule": "oauth_parameter",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/denied-audit.test.ts",
+      "line": 34,
+      "rule": "token_assignment",
+      "digest": "sha256:bc77e69069afd05f752acdec867d74589d50d01823dbb6f9192b2be843f8902d"
+    },
+    {
+      "path": "apps/api/src/key-rotation-coordinator.test.ts",
+      "line": 35,
+      "rule": "token_assignment",
+      "digest": "sha256:c7279ef91beed86f7459632e75a7d4d35e2a70bfb185ce1c98f4a52f36ebc686"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 30,
+      "rule": "recognized_token",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 34,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 38,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 38,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 41,
+      "rule": "recognized_token",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 53,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-coordinator.test.ts",
+      "line": 53,
+      "rule": "token_assignment",
+      "digest": "sha256:d422fc10bd28f1b1733e1b6e92469aa6e6b1f341c1686a6f752c56349af697f1"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 81,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 147,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 147,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 148,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-coordinator.test.ts",
+      "line": 148,
+      "rule": "token_assignment",
+      "digest": "sha256:b54dff5bdd63f05af811654c5dc81c218f1759dfb619e1183c959eaab6eb26f5"
+    },
+    {
+      "path": "apps/api/src/native-key-create-runtime.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92"
+    },
+    {
+      "path": "apps/api/src/native-key-create-runtime.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:56438435de6dd61ac108e9c694b20c2de62db7c1f8d3b40aa6e47f01b9464d92"
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.test.ts",
+      "line": 40,
+      "rule": "token_assignment",
+      "digest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5"
+    },
+    {
+      "path": "apps/api/src/native-key-evidence-runtime.test.ts",
+      "line": 40,
+      "rule": "token_assignment",
+      "digest": "sha256:3f295bb4295912888e12b6c50b73e4a8d48be8fb81671b5abb6b2171af0934a5"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 12,
+      "rule": "recognized_token",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 13,
+      "rule": "token_assignment",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 13,
+      "rule": "recognized_token",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 21,
+      "rule": "recognized_token",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 21,
+      "rule": "recognized_token",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 27,
+      "rule": "recognized_token",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-key-saga.test.ts",
+      "line": 27,
+      "rule": "recognized_token",
+      "digest": "sha256:590df2127aba939eed18a054f0b9501f5fa9211c16988de4daf2cb226a4bfe2e"
+    },
+    {
+      "path": "apps/api/src/native-runtime.test.ts",
+      "line": 9,
+      "rule": "oauth_parameter",
+      "digest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54"
+    },
+    {
+      "path": "apps/api/src/native-runtime.test.ts",
+      "line": 11,
+      "rule": "oauth_parameter",
+      "digest": "sha256:15f39e3204b262f26aaa626855c1e41f530238b3a1eabb543615c3645a157b54"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 25,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 25,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 26,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 27,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/ops-auth.test.ts",
+      "line": 28,
+      "rule": "oauth_parameter",
+      "digest": "sha256:b14773d5d5cb9b216ce731c988ee55b039fd2daacb8d5121183699cea5d5b48c"
+    },
+    {
+      "path": "apps/api/src/telemetry.test.ts",
+      "line": 67,
+      "rule": "token_assignment",
+      "digest": "sha256:06bc8763c33a5c26df478e5b55f09de1551b35a9065d9b5aea62bdd2b98e3e98"
+    },
+    {
+      "path": "apps/api/src/telemetry.test.ts",
+      "line": 67,
+      "rule": "oauth_parameter",
+      "digest": "sha256:06bc8763c33a5c26df478e5b55f09de1551b35a9065d9b5aea62bdd2b98e3e98"
+    },
+    {
+      "path": "apps/console/src/supply.tsx",
+      "line": 15,
+      "rule": "oauth_parameter",
+      "digest": "sha256:dce5f41a95abd27ca1a87e624ac3a971d4c868f1a3b426e72ccfe4615032b62b"
+    },
+    {
+      "path": "apps/worker/src/bonus-subsidy-recovery-config.test.ts",
+      "line": 35,
+      "rule": "token_assignment",
+      "digest": "sha256:a6e9abf157f2f12886706888c4c72933d1d325acfe4ddbafad67363267ab9dab"
+    },
+    {
+      "path": "apps/worker/src/fixtures/supply-domain.ts",
+      "line": 67,
+      "rule": "oauth_parameter",
+      "digest": "sha256:c90d1e33dd5fdb93a352983f228db20b78856126b52069b4ca6f49820475aa70"
+    },
+    {
+      "path": "apps/worker/src/native-evidence.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4"
+    },
+    {
+      "path": "apps/worker/src/native-evidence.test.ts",
+      "line": 26,
+      "rule": "token_assignment",
+      "digest": "sha256:7a7ae2157ebd74a4840bb408ba45150cbea29c8c426ef63f185278c3859c03f4"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "line": 37,
+      "rule": "recognized_token",
+      "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "line": 43,
+      "rule": "token_assignment",
+      "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+    },
+    {
+      "path": "apps/worker/src/native-key-attestor.test.ts",
+      "line": 50,
+      "rule": "token_assignment",
+      "digest": "sha256:14f0feac9cdd1e614594d9167f88d060deff342d49c2d5049a555618dca5233f"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "line": 14,
+      "rule": "recognized_token",
+      "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-integration.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:2d56b12acf5237876c00b3ac21d7725750754c3147d77469a802f94672a13088"
+    },
+    {
+      "path": "apps/worker/src/native-key-capture-journal.test.ts",
+      "line": 12,
+      "rule": "recognized_token",
+      "digest": "sha256:8395ea9598124c740b890dc2cc9315b7324e37f7cf4956f880cc5df7db3db3e3"
+    },
+    {
+      "path": "apps/worker/src/native-key-create-executor.test.ts",
+      "line": 65,
+      "rule": "token_assignment",
+      "digest": "sha256:8bd7c600026aad3c783f82d1da3b9ef1e0cb1f551ebd50371d6ab27748fbae56"
+    },
+    {
+      "path": "apps/worker/src/native-key-integration.test.ts",
+      "line": 14,
+      "rule": "token_assignment",
+      "digest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090"
+    },
+    {
+      "path": "apps/worker/src/native-key-integration.test.ts",
+      "line": 16,
+      "rule": "token_assignment",
+      "digest": "sha256:69732b4b994778249138a46a42be212161163cd527522b14ac138b2be4fdb090"
+    },
+    {
+      "path": "apps/worker/src/native-key-original-executor.test.ts",
+      "line": 73,
+      "rule": "token_assignment",
+      "digest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3"
+    },
+    {
+      "path": "apps/worker/src/native-key-original-executor.test.ts",
+      "line": 85,
+      "rule": "token_assignment",
+      "digest": "sha256:56e04d542031321386bffda123f7229d39ce74d56350060fa92d7c18572ce6e3"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 33,
+      "rule": "recognized_token",
+      "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 39,
+      "rule": "token_assignment",
+      "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 46,
+      "rule": "token_assignment",
+      "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 69,
+      "rule": "recognized_token",
+      "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+    },
+    {
+      "path": "apps/worker/src/native-key-source.test.ts",
+      "line": 84,
+      "rule": "recognized_token",
+      "digest": "sha256:ed36be3615c69feb77291f5c574bc0c8e58ef3a0302d5f6d341107ff1ee01d39"
+    },
+    {
+      "path": "apps/worker/src/native-source-attestor.test.ts",
+      "line": 38,
+      "rule": "authorization",
+      "digest": "sha256:a7abb5a9729259a50596cb27b62f0089fe744c02ace121a179fff7a13d1ff349"
+    },
+    {
+      "path": "apps/worker/src/receipt-recovery-composition.test.ts",
+      "line": 22,
+      "rule": "token_assignment",
+      "digest": "sha256:197bd525525beb141da8701d37e70f9134f6809480f6502897575e822bb4634e"
+    },
+    {
+      "path": "apps/worker/src/refund-control-entry.test.ts",
+      "line": 20,
+      "rule": "token_assignment",
+      "digest": "sha256:53147ed725ab65ce19f976783dea8f9d3865aa2bbce06b9ef5b2f06713f0fece"
+    },
+    {
+      "path": "apps/worker/src/refund-control-entry.test.ts",
+      "line": 20,
+      "rule": "token_assignment",
+      "digest": "sha256:53147ed725ab65ce19f976783dea8f9d3865aa2bbce06b9ef5b2f06713f0fece"
+    },
+    {
+      "path": "apps/worker/src/service-runtime.test.ts",
+      "line": 123,
+      "rule": "token_assignment",
+      "digest": "sha256:0687d55fa8bb747270787637f7abd5315ef1127416ceb465f5bfe74a9512b1c2"
+    },
+    {
+      "path": "apps/worker/src/supply-isolation-http.test.ts",
+      "line": 13,
+      "rule": "token_assignment",
+      "digest": "sha256:5046c242de41e0d960ac3002682b0af73ceda6d7e1d0f8beb83e407330d73a56"
+    },
+    {
+      "path": "apps/worker/src/supply-isolation-http.test.ts",
+      "line": 20,
+      "rule": "token_assignment",
+      "digest": "sha256:5046c242de41e0d960ac3002682b0af73ceda6d7e1d0f8beb83e407330d73a56"
+    },
+    {
+      "path": "apps/worker/src/supply-refresh-integration.test.ts",
+      "line": 37,
+      "rule": "token_assignment",
+      "digest": "sha256:6c4b0b4739c043d18c4fcb0410bc02805c154c937acd0290f17b6b3ac7b3bf57"
+    },
+    {
+      "path": "apps/worker/src/supply-refresh-integration.test.ts",
+      "line": 37,
+      "rule": "token_assignment",
+      "digest": "sha256:6c4b0b4739c043d18c4fcb0410bc02805c154c937acd0290f17b6b3ac7b3bf57"
+    },
+    {
+      "path": "apps/worker/src/worker-telemetry-exporter.test.ts",
+      "line": 28,
+      "rule": "token_assignment",
+      "digest": "sha256:778322f7497304ea4b079ae4b9fbfee4d734f1504aa401c03dbc21490efe0151"
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "line": 12,
+      "rule": "token_assignment",
+      "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "line": 47,
+      "rule": "token_assignment",
+      "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+    },
+    {
+      "path": "packages/db/src/denied-audit-replay.test.ts",
+      "line": 47,
+      "rule": "token_assignment",
+      "digest": "sha256:20552e156250bc0d037c4ec1b61b020934844875270f1d9687603a0f4b3dba38"
+    },
+    {
+      "path": "packages/db/src/original-receipt-http.test.ts",
+      "line": 16,
+      "rule": "token_assignment",
+      "digest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428"
+    },
+    {
+      "path": "packages/db/src/original-receipt-http.test.ts",
+      "line": 29,
+      "rule": "authorization",
+      "digest": "sha256:146124b08e10ae3665f93e61c7c9dc2077b081e79865dd5afc43ac69baffd428"
+    },
+    {
+      "path": "packages/db/tests/audit-mapper.test.ts",
+      "line": 16,
+      "rule": "token_assignment",
+      "digest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee"
+    },
+    {
+      "path": "packages/db/tests/audit-mapper.test.ts",
+      "line": 39,
+      "rule": "token_assignment",
+      "digest": "sha256:242eade420df27b7409fa9d7d906e63c4c1aa191f2cf17dba90b2521582ae5ee"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-key-fixture.ts",
+      "line": 6,
+      "rule": "token_assignment",
+      "digest": "sha256:dacf513f3592b1fd3491e4877b1f145f8f16395885ee1f6c8f00ae6d409db4e9"
+    },
+    {
+      "path": "packages/db/tests/native-key-replay.test.ts",
+      "line": 18,
+      "rule": "authorization",
+      "digest": "sha256:a735ece3a2530110292d578482fe1142dbf5b6e27766f20da14899aedb5da37c"
+    },
+    {
+      "path": "packages/db/tests/normalized-mapping.test.ts",
+      "line": 31,
+      "rule": "token_assignment",
+      "digest": "sha256:04032efc742612b61fd2f27a6a96a59f8a36c2c07d2e13f3f515cb5a1d81116c"
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "line": 7,
+      "rule": "token_assignment",
+      "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "line": 10,
+      "rule": "authorization",
+      "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+    },
+    {
+      "path": "packages/db/tests/normalized-session-admission.test.ts",
+      "line": 15,
+      "rule": "token_assignment",
+      "digest": "sha256:a8391604d9cca6998c4b849259e63845a49bba8bd160d944070f12f4192e69de"
+    },
+    {
+      "path": "packages/db/tests/receipt-registry-http.test.ts",
+      "line": 18,
+      "rule": "token_assignment",
+      "digest": "sha256:c8e78db86d2adc7c06198fba3ad371e4d80a1a630a7277eba0b2b0b0cf11705a"
+    },
+    {
+      "path": "packages/domain/src/audit-service.test.ts",
+      "line": 86,
+      "rule": "token_assignment",
+      "digest": "sha256:1262587834e9fdeadd5439616c3f963e522226362c91f15f8dda2f8bc1362c52"
+    },
+    {
+      "path": "packages/domain/src/domain.test.ts",
+      "line": 45,
+      "rule": "oauth_parameter",
+      "digest": "sha256:9478a6f081100ae8d1aeea06d6bd2d746524e9fce0abdd51aa6d6d8bf426f842"
+    },
+    {
+      "path": "packages/domain/src/incident-service.test.ts",
+      "line": 89,
+      "rule": "token_assignment",
+      "digest": "sha256:013bb6512227cde98616df7509a6a9d3385322d55de78b8a1b7b4e3351d4d8ff"
+    },
+    {
+      "path": "packages/domain/src/secret-content.test.ts",
+      "line": 65,
+      "rule": "oauth_parameter",
+      "digest": "sha256:ef5a5dac7f38bc2f1c28b4c62389dfa73dbd50043295a5997319bea0c59d9349"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "line": 66,
+      "rule": "oauth_parameter",
+      "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "line": 124,
+      "rule": "oauth_parameter",
+      "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+    },
+    {
+      "path": "packages/domain/src/supply-lifecycle.test.ts",
+      "line": 136,
+      "rule": "oauth_parameter",
+      "digest": "sha256:26dfc8bb1ebf4e4bf1a822c8615203f0f8ab32d8a07997021d7a455ee8305d00"
+    },
+    {
+      "path": "packages/payment-adapters/src/connector.test.ts",
+      "line": 80,
+      "rule": "token_assignment",
+      "digest": "sha256:0af458aceececce3939a5885b8b2933edf21525fa69872b4aef2c650c420d63d"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/grok-usage.test.ts",
+      "line": 47,
+      "rule": "token_assignment",
+      "digest": "sha256:7b44c8821bb8e7ca3fe0c3a5f5d342c3b0f55c0a4e70b84ef4147ae65d0a04ab"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 7,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 8,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 9,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "packages/sub2api-adapter/src/remediation.test.ts",
+      "line": 9,
+      "rule": "token_assignment",
+      "digest": "sha256:fa2d1ac018bff30932670d85bc50b6c38b2952df21d0027219d0479042f0662f"
+    },
+    {
+      "path": "scripts/seed-demo.ts",
+      "line": 131,
+      "rule": "oauth_parameter",
+      "digest": "sha256:ae1e6a908e8c075ed9ae622c7eceb8e254f461beb08b353d8e7a9529509fa767"
+    },
+    {
+      "path": "scripts/tests/dependency-provenance.test.mjs",
+      "line": 87,
+      "rule": "token_assignment",
+      "digest": "sha256:06228a63fa511650920a0872f98e7cbdbd11683e44bf3b02ac83d7174978f4bb"
+    },
+    {
+      "path": "tests/integration/fixtures/native-key-session-policy.ts",
+      "line": 58,
+      "rule": "token_assignment",
+      "digest": "sha256:d3b799ae6a0aa62af73f25764ac10119ddcab96884e829d3bcc665be558d9e5d"
+    },
+    {
+      "path": "tests/integration/fixtures/native-key-session-policy.ts",
+      "line": 64,
+      "rule": "token_assignment",
+      "digest": "sha256:d3b799ae6a0aa62af73f25764ac10119ddcab96884e829d3bcc665be558d9e5d"
+    },
+    {
+      "path": "tests/integration/fixtures/native-key-session-policy.ts",
+      "line": 65,
+      "rule": "recognized_token",
+      "digest": "sha256:d3b799ae6a0aa62af73f25764ac10119ddcab96884e829d3bcc665be558d9e5d"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 31,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 31,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 135,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 152,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 168,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    },
+    {
+      "path": "tests/integration/key-create-delivery.test.ts",
+      "line": 195,
+      "rule": "token_assignment",
+      "digest": "sha256:e00fe15842c016b4a8fcc3dead348e80a1c7d882875a5e302c628c2cb07dacbf"
+    }
+  ],
+  "nonTextFiles": [
+    {
+      "path": "docs/delivery/browser/dashboard.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e173a3d4e48f83af59491ffecd40d3255c60ade4e942f82a90c7ed13a1f70751"
+    },
+    {
+      "path": "docs/delivery/browser/keys.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9cdfb3113adbe91052cb969ce7258e4c506d49378dab40e25c9a16731fdb7bc5"
+    },
+    {
+      "path": "docs/delivery/browser/login.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:60deb0a030d63ab2120a9ad6178ab3173231e3dcd49eed15d51280c5c53aa43a"
+    },
+    {
+      "path": "docs/delivery/browser/ops-dashboard.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c9145e6bb196909979856ff98c00d72fecc1c77faa00433d14df2be42ad7ec52"
+    },
+    {
+      "path": "docs/delivery/browser/payment-order.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a611f1219a68f5831bf3fac60d9a8509b4c989e19fc2e9a15a5058b79001f2b1"
+    },
+    {
+      "path": "docs/delivery/browser/site-desktop.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:1b393dbbf8fc902170ae48c320c67531cbca9c620de989b2580f13ab7fd03860"
+    },
+    {
+      "path": "docs/delivery/browser/site-mobile.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9025355ac513d531cfba6ed49f0ced0e31522c3f6a5deac8c429dabda696e757"
+    },
+    {
+      "path": "docs/delivery/browser/supplier-resource.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:d66948586d50b71b2dda2d0e9320bc05b1806dc954f97d66674943d2e69e3c3d"
+    },
+    {
+      "path": "docs/diagrams/drawio/01-p01.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:34cbde60b3b56b10ba126524e073d2f621b7a36595ec9ab693c06a25f0607b17"
+    },
+    {
+      "path": "docs/diagrams/drawio/02-p02.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:089c7dc7e99d2d14315f91b34c8237b8539dd7e266f46f190e234e0f9c8d513f"
+    },
+    {
+      "path": "docs/diagrams/drawio/03-p03.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:fbffc6cfd5b7968d75ed2f11226689eb70f6ee371151908946e818915731ab5a"
+    },
+    {
+      "path": "docs/diagrams/drawio/04-p04.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:75dbe2cdaff5337f7af02767aee1af7eff352df650483989cc6e31ef208f7b52"
+    },
+    {
+      "path": "docs/diagrams/drawio/05-p05.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c88aba4cbb56dbdf94a565fbb657650efae99f511551afeba4b244756c03b51b"
+    },
+    {
+      "path": "docs/diagrams/drawio/06-p06.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c38a12527cd52964ceacb5cdd5a5d818f398c2e112b10e94d9f413c630761fc0"
+    },
+    {
+      "path": "docs/diagrams/drawio/07-p07.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:65d9e3b014d8d4cc5644d928c1a1e69ccb32b69ded9590ec3d70940125a7bd75"
+    },
+    {
+      "path": "docs/diagrams/drawio/08-p08.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:5e1ef1665c395050cdd3ace0aa88ce67aa0d840a487215fd234b908dcb301c45"
+    },
+    {
+      "path": "docs/diagrams/drawio/09-p09.draft.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f1071c9b1ccc4ee63ea5b22e6e7c2b35b4e71928664455300be753662d8ae15e"
+    },
+    {
+      "path": "docs/media/gif/admin-flow.gif",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:03979b56cd031b21fad304600c3623d1bbe73ebfebd3398aca096d7ce08c6d09"
+    },
+    {
+      "path": "docs/media/gif/app-flow.gif",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:b12306ee58304c23eaa6fe8420ac756910c49d669d5f6b80a2025364b3b7c4d7"
+    },
+    {
+      "path": "docs/media/gif/integrations-flow.gif",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:410f26fb3a4dd09bc9acffce88c08bb399ea69a8b2a6276822bd25fe495f5587"
+    },
+    {
+      "path": "docs/media/screenshots/admin-audit.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:396031d7c2e80bc68da10506671031e500dcf1fd65488ff3acb3d162289c4669"
+    },
+    {
+      "path": "docs/media/screenshots/admin-config.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:d234454383f58b6d5da4e83de48ded71d2f4faf739c364ad7fd09420071e318a"
+    },
+    {
+      "path": "docs/media/screenshots/admin-overview.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:201b015397f33b2a46d951ded27c6e2391b9d254677f7c9b6f8dd576f00ee4eb"
+    },
+    {
+      "path": "docs/media/screenshots/app-key-policy.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:7c1c5418676db29b3d47b88270d1ef7dfca3edc3c4155b1adfbe425beed0935f"
+    },
+    {
+      "path": "docs/media/screenshots/app-overview.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:cb5389d224f341d0cd063f05a0593d5e0db009d76928c965fa79773b1b1a81a7"
+    },
+    {
+      "path": "docs/media/screenshots/app-usage.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:90069c8da2004c4be6d53d73fbf36993c0f7ba1e87e1df6773dee5ef7866c550"
+    },
+    {
+      "path": "docs/media/screenshots/integrations-copy.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:88abfd7654456ef092e8ed427b5893305bb5892ee6c20cba19a57deb1282f127"
+    },
+    {
+      "path": "docs/media/screenshots/integrations.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0ff5b5843c14d81c98e4d1cb67a4aa8c738eae91e93bd7f7488815ed5487ff1c"
+    },
+    {
+      "path": "docs/media/video/admin-audit-verified.mp4",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:b1d4f666aef161584194e360d307b5607952cc51578b5211397c0288795c1f50"
+    },
+    {
+      "path": "docs/media/video/admin-flow.mp4",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f4415b60de3394c78e6a3350aeae1bb1cea713f91b292d44e589ef7d38a54c00"
+    },
+    {
+      "path": "docs/media/video/admin-login.mp4",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9163b16893bed1a2f3c622ea1d24699c513c905ee3cafd4a39066dc0ef69cda4"
+    },
+    {
+      "path": "docs/media/video/app-flow.mp4",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:103e995b1ad2a8eeab9901a944d50776779867160e78360bee96ab43129700d9"
+    },
+    {
+      "path": "docs/media/video/app-walkthrough-full.mp4",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:03f2d4e0a6de3da7d4109c9532c2282f39b0986ae50fc778c136eff6e7fdef9e"
+    },
+    {
+      "path": "docs/media/video/integrations-flow.mp4",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:5e6c634ac2372f30239847da1135cd270e992db96c78073dd4abef70d48c6c81"
+    },
+    {
+      "path": "docs/qa/archify-browser-fallback/architecture.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:6acd0b3831b34ef68bf9fe454ccaeb8ffc4ad5db55c4d7f9ab79a76403c2dbaa"
+    },
+    {
+      "path": "docs/qa/archify-browser-fallback/funds.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0fc764eadde92406c132cf62f25530893e388df25a854e3d544ba52c71d4ed02"
+    },
+    {
+      "path": "docs/qa/archify-browser-fallback/payout.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:593ecbb0b2244addd955ab621efcccecc184b40d12508a292b3cbb55873338fa"
+    },
+    {
+      "path": "docs/qa/reader/reader-1600.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:d605eaf6770641e66585e7e22e917bbe440414d214b675fe9d1e1d42efcbca66"
+    },
+    {
+      "path": "docs/qa/reader/reader-390.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:6b9c2ae0cbae7b9d2b75d8221b354798c9a2293423899642113655bf73a81788"
+    },
+    {
+      "path": "docs/qa/reader/reader-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:52c70b521ff17d011a610e520520c726c4d5407d09efa3b1bb9d0e031ee48b62"
+    },
+    {
+      "path": "docs/remediation/AnyGrok-v0.5-65项补齐状态.xlsx",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:8fc86dc6519a88803991cabaf63d2ab838b3405c25994b26a30186c0effb1ee7"
+    },
+    {
+      "path": "docs/remediation/browser-v05/01-login-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e3109be43614ee6c46f4030059dfda28e239bd60e0ddbdc896362c8dadee55ce"
+    },
+    {
+      "path": "docs/remediation/browser-v05/02-dashboard-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:637db1b61df4cf3adc0e78a995c1e3c2cc9ea0dfde23bb53b0110b037a3b3606"
+    },
+    {
+      "path": "docs/remediation/browser-v05/03-keys-after-delivery.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:27ce9153a15451a544a5247361f53143e7ed68931fc2be5283e1ba0a29ed4c71"
+    },
+    {
+      "path": "docs/remediation/browser-v05/03-secret-masked.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:d1c744b88883f12ae763b518872d4d222d90f1b423629d2d0d8c3252b8d1affc"
+    },
+    {
+      "path": "docs/remediation/browser-v05/04-payment-order.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c8266fc6efa6998fc8415a09614184579d43bc13712b0c2806313db88cede42a"
+    },
+    {
+      "path": "docs/remediation/browser-v05/05-usage-export.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9caf88af15e5c222469073900d1abbd258ef7d93e5efb60855ea481e8436f93f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/06-ticket.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:51fb330b0a2851b255ea526bcae9662c1407a5b67664c8b80fd5107afa477cd3"
+    },
+    {
+      "path": "docs/remediation/browser-v05/07-supplier-resource.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:64c7189365e946f2ed94b9bf71b6c8dbe84a9c828798fc5a2355f5a3f20985b2"
+    },
+    {
+      "path": "docs/remediation/browser-v05/08-governance.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:ce924197f26869c2b09e83332ebc547cd5897e8fa9b91c6080e5bb583e3a8f0f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/08-ops-identity.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9876d618a47d82f010841b3967e90f71bf9196821e0d2935646be2ec4a8a2601"
+    },
+    {
+      "path": "docs/remediation/browser-v05/09-other-tab-signed-out.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:816a5cdab386da266586250ea659959903adf090ce5914e1142d0ed8e789592f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-01-login-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e3109be43614ee6c46f4030059dfda28e239bd60e0ddbdc896362c8dadee55ce"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-02-dashboard-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:fe3b53920902ca1db08509146fd724b879281eed8780543288994c453fd65ebf"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-07-supplier-resource.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:29ed282d4c5945b9041d0d19f5399dbea13687ba61b875072affa2d8ce3cd1fd"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-08-governance.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:ce924197f26869c2b09e83332ebc547cd5897e8fa9b91c6080e5bb583e3a8f0f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-08-ops-identity.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9876d618a47d82f010841b3967e90f71bf9196821e0d2935646be2ec4a8a2601"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-09-other-tab-signed-out.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:816a5cdab386da266586250ea659959903adf090ce5914e1142d0ed8e789592f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-console-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e7c4698558e26a7db34c2278bb0c87f5fdbc90bf10f8c993626b2fffd12daf56"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-console-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f8f40ebd12216cd11a6973e418364b3ae86e7c2359726fcff2704edb3c3a5806"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-console-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:3a975e63743ec349a6da1aca83033fa01ca167fefb865be8dedc6ad217a70e0f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-failure-3.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a75926e4f1509e4302708b7d94f6a647fe20f91d84d6f4c8965fd6436d3cc1d0"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-failure-4.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:04c58f54f4b7399ee72fb4adba4e5bff802b2ed8124dc32e5703be3471131efc"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-failure-5.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:42813eb44b19bada2b9f31332e65a0bf9c26f7d9704bce1acb0a691fe9c562d8"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-failure-6.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:4eab3c909b6af15ef3b871cf11b140682225d8c75420d55e21545fe77070edc4"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-site-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0106cee0aecb7d0ec66641d57093654f7211fe850e9c5e7ba81e2405ea1feabb"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-site-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f7cff483e9663fd3789b1170fca91f49a2d86e81b52cead946752a4f2446dd9b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt1-site-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:702fed2ada4cf2aec155b550d281cd49dfec9b6f5b658cee5bcd00412ee54a8b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-01-login-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e3109be43614ee6c46f4030059dfda28e239bd60e0ddbdc896362c8dadee55ce"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-02-dashboard-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:208dae7c50fd0f5a62aaa99b50b05e583c1aa4096e94c29ba6f89aeec1420e86"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-03-keys-after-delivery.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:845424d6cb3ee3675fd9b6b6c17f58ca41da561b0a72af2b06ba4eda2e5783c0"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-03-secret-masked.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:758d44724250c6501852fbbb3477e86987ad6af88624a5daf9219fc9c7caac28"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-05-usage-export.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a380e7c360cc86562f6ae0a4b438d2921cb6a0af5bc45b606cf2e1798241e57a"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-06-ticket.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:3edbac89b77790eb58368f11d73b4c14599b263503b78b276c74918521d078e9"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-07-supplier-resource.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:52648bddb6b1083b774590a8b045a9468521d28382a6bf259cf4f43a5dac886a"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-08-governance.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:ce924197f26869c2b09e83332ebc547cd5897e8fa9b91c6080e5bb583e3a8f0f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-08-ops-identity.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9876d618a47d82f010841b3967e90f71bf9196821e0d2935646be2ec4a8a2601"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-09-other-tab-signed-out.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:816a5cdab386da266586250ea659959903adf090ce5914e1142d0ed8e789592f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-console-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9123d1aeb1521f96baa4f995b2a4fc4146491e5c6b6da8e61aea5842440b1ce9"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-console-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:cb08362817b95318ca0c14b3a0dedcb5362d21d2891aac89550ba73d2fdd6e64"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-console-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c1e02037c9327073c54b6fed4ba7fa71d94f6fd38545cf27a05abfccd6a861c2"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-failure-3.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a75926e4f1509e4302708b7d94f6a647fe20f91d84d6f4c8965fd6436d3cc1d0"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-failure-4.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0c699ebe9c211a41d8a966bc04a1121095893c99966c60bb1cb840344bf74324"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-failure-5.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:42813eb44b19bada2b9f31332e65a0bf9c26f7d9704bce1acb0a691fe9c562d8"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-failure-6.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:4eab3c909b6af15ef3b871cf11b140682225d8c75420d55e21545fe77070edc4"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-site-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0106cee0aecb7d0ec66641d57093654f7211fe850e9c5e7ba81e2405ea1feabb"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-site-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f7cff483e9663fd3789b1170fca91f49a2d86e81b52cead946752a4f2446dd9b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt2-site-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:702fed2ada4cf2aec155b550d281cd49dfec9b6f5b658cee5bcd00412ee54a8b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-01-login-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e3109be43614ee6c46f4030059dfda28e239bd60e0ddbdc896362c8dadee55ce"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-02-dashboard-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:b0a434d069b67fc467eeedeeb82a1d1661a552f2f6e7d4c179bed51029e5ad28"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-03-keys-after-delivery.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a8a571fcdd8e7efdc4efb9505abed1f5d39e82a69b561ac61da9b944fed27764"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-03-secret-masked.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:72b449cd35d1c37fab22ae613991bfc94bc66f170d6d458882ef405648ed512f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-04-payment-order.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f313042637ccc6d4f6bbeaccbf82fef753de03ecced1ae568acf1631a92ea423"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-05-usage-export.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:050569a714a0bfb6adc9dbca1a5d3f4d5907eb7cda7cc9992353c11a7040da29"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-06-ticket.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:30edb2a55700ef9125a41a8807dcbef59e0d1503f77b8bf0c5dfe42e83ff973a"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-07-supplier-resource.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:52648bddb6b1083b774590a8b045a9468521d28382a6bf259cf4f43a5dac886a"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-08-governance.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:ce924197f26869c2b09e83332ebc547cd5897e8fa9b91c6080e5bb583e3a8f0f"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-08-ops-identity.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9876d618a47d82f010841b3967e90f71bf9196821e0d2935646be2ec4a8a2601"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-09-other-tab-signed-out.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:7edff02f2862e9bc76a104dab644e5059ff637b0b84a114fa5342d0c06d222c7"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-console-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c238e35ce772e3e6c13df31739be12032a269a3c39f3308a1b34ad4586dc8249"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-console-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:b16cadca6cec3415efa6eb383f321dd61460fa1b4a4068989267c7e576478287"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-console-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:7b407a5cf910c4456ccbbf16357a2bf2dbe27b309af72c6180bbce14002e43cb"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-failure-3.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a75926e4f1509e4302708b7d94f6a647fe20f91d84d6f4c8965fd6436d3cc1d0"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-failure-4.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0c699ebe9c211a41d8a966bc04a1121095893c99966c60bb1cb840344bf74324"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-failure-5.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:42813eb44b19bada2b9f31332e65a0bf9c26f7d9704bce1acb0a691fe9c562d8"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-failure-6.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:4eab3c909b6af15ef3b871cf11b140682225d8c75420d55e21545fe77070edc4"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-failure-7.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:5dd965619b5ce8c4e536021832a8a267685827efb2cbefa7cf593c306059a6bd"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-site-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0106cee0aecb7d0ec66641d57093654f7211fe850e9c5e7ba81e2405ea1feabb"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-site-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f7cff483e9663fd3789b1170fca91f49a2d86e81b52cead946752a4f2446dd9b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/attempt3-site-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:702fed2ada4cf2aec155b550d281cd49dfec9b6f5b658cee5bcd00412ee54a8b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/console-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:9123d1aeb1521f96baa4f995b2a4fc4146491e5c6b6da8e61aea5842440b1ce9"
+    },
+    {
+      "path": "docs/remediation/browser-v05/console-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:cb08362817b95318ca0c14b3a0dedcb5362d21d2891aac89550ba73d2fdd6e64"
+    },
+    {
+      "path": "docs/remediation/browser-v05/console-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c1e02037c9327073c54b6fed4ba7fa71d94f6fd38545cf27a05abfccd6a861c2"
+    },
+    {
+      "path": "docs/remediation/browser-v05/failure-3.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:a75926e4f1509e4302708b7d94f6a647fe20f91d84d6f4c8965fd6436d3cc1d0"
+    },
+    {
+      "path": "docs/remediation/browser-v05/failure-4.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0c699ebe9c211a41d8a966bc04a1121095893c99966c60bb1cb840344bf74324"
+    },
+    {
+      "path": "docs/remediation/browser-v05/failure-5.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:42813eb44b19bada2b9f31332e65a0bf9c26f7d9704bce1acb0a691fe9c562d8"
+    },
+    {
+      "path": "docs/remediation/browser-v05/failure-6.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:4eab3c909b6af15ef3b871cf11b140682225d8c75420d55e21545fe77070edc4"
+    },
+    {
+      "path": "docs/remediation/browser-v05/failure-7.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:5dd965619b5ce8c4e536021832a8a267685827efb2cbefa7cf593c306059a6bd"
+    },
+    {
+      "path": "docs/remediation/browser-v05/site-1440.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:0106cee0aecb7d0ec66641d57093654f7211fe850e9c5e7ba81e2405ea1feabb"
+    },
+    {
+      "path": "docs/remediation/browser-v05/site-320.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f7cff483e9663fd3789b1170fca91f49a2d86e81b52cead946752a4f2446dd9b"
+    },
+    {
+      "path": "docs/remediation/browser-v05/site-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:702fed2ada4cf2aec155b550d281cd49dfec9b6f5b658cee5bcd00412ee54a8b"
+    },
+    {
+      "path": "docs/roadmap/roadmap.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:f95bffc15abee985e3dc0e948957d9d5a2d65e652c2545bcec32c6d91a233d66"
+    },
+    {
+      "path": "docs/technical/qa/reader/technical-1600.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:e8c5d34b8112017ca767bad045aba70af782eb3bed910165abb262480fb33add"
+    },
+    {
+      "path": "docs/technical/qa/reader/technical-390.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:5092cfba715360c96689de76d97a80663e494a03a8678e9c3ca890c9b0cd4cc8"
+    },
+    {
+      "path": "docs/technical/qa/reader/technical-768.png",
+      "line": 1,
+      "rule": "binary_not_scanned",
+      "digest": "sha256:c6380a82d5888c450649e968afba29a0ae4474386e2f80bdddc620615e8ee054"
+    }
+  ]
+}

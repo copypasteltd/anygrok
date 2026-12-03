@@ -1,0 +1,44 @@
+{
+  "schema_version": "anygrok.native-refresh-candidate.v1",
+  "status": "IMMUTABLE_FIXED_SOURCE_AND_INDEPENDENT_REBUILD_PASS",
+  "sourceCommit": "315ed8597711f1a373dd2cdd3c76474d65fc58ab",
+  "candidate": "candidate-20261203-315ed85",
+  "archive": "AnyGrok-source-v0.5.0-candidate-20261203-315ed85.zip",
+  "archiveBytes": 26062654,
+  "archiveSha256": "6c041e816e25d92612d3ead35a6eae4563fe1477580e6e02f226ab512a8984f6",
+  "files": 2526,
+  "archiveEntries": 2527,
+  "staticVerification": {
+    "status": "PASS",
+    "sourceFiles": 2526,
+    "testFiles": 170,
+    "declaredCases": 1870,
+    "testExecution": "NOT_RUN; static inventory only",
+    "verificationScope": "exact selected source set; excluded runtime/dependency/tool directories are not assessed by this command",
+    "parser": {
+      "version": "5.9.3",
+      "source": "explicit_external_parser",
+      "execution": "static_AST_only"
+    }
+  },
+  "independentReconstruction": {
+    "status": "PASS",
+    "steps": 13,
+    "startedAt": "2026-12-03T02:36:31.128Z",
+    "completedAt": "2026-12-03T02:43:00.727Z",
+    "scope": "Fresh source extraction, independently installed frozen dependencies, service/app/admin/site builds, source+compiled synthetic in-memory smoke, archive regressions; no production or database acceptance"
+  },
+  "preservedOldArtifacts": 13,
+  "productionRelease": "HOLD",
+  "limits": [
+    "Later evidence-only documentation commits are outside these fixed source bytes",
+    "No real PG migration/role/concurrency or native/IdP/payment/backup/host acceptance",
+    "Independent included-capacity/entitlement authority and commercial/legal/privacy/financial approvals remain missing"
+  ],
+  "publishedValidation": {
+    "originalFile": "releases/AnyGrok-source-v0.5.0-candidate-20261203-315ed85.validation.json",
+    "originalSha256": "937053df63f73761e864aac55c0fbe2c91670c8bc360625184d426d1898a3e95",
+    "publishedSha256": "347781dd1b8f4c1eb17afed1271d97d69e60dacb18d14127dc5daf63dc81a6e1",
+    "normalization": "JSON values preserved; public copy serialized as UTF-8/LF. Immutable release validation and archive bytes unchanged."
+  }
+}

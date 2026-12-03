@@ -26,6 +26,10 @@ node scripts/pnpm.mjs --filter @anygrok/worker start
 
 以 [native factory](<src/native-runtime.ts>)、[service factory](<src/service-runtime.ts>)、[主入口](<src/main.ts>)为准。队列只是唤醒提示，DB polling 保留；队列故障不允许绕过业务 claim/send fence。主循环按 tick 防重入，关闭时等待在途执行并清理资源。
 
+## 供给快照与独立来源
+
+[Grok刷新部署](<../../docs/guides/supply-observation.md>)接通固定原生GET、独立读取/签名、原始registry、capacity_observation与native_supply_refresh、权威重演及原子应用。失败走supply_hold，门禁/批准撤销不阻止固定失败状态落库；成功刷新也不自动共享。没有独立权益/额度证明时保持null。签名方单独持只读来源身份与私钥，worker不持签名钥。
+
 ## 配置索引（无秘密值）
 
 [根变量表](<../../.env.example>)不是可整体加载的配置。每个进程只选择对应模板：[read](<../../deploy/env.worker-read.example>)、[provision](<../../deploy/env.worker-provision.example>)、[supply](<../../deploy/env.worker-supply.example>)、[credit](<../../deploy/env.worker-credit.example>)、[payment](<../../deploy/env.worker-payment.example>)、[notification](<../../deploy/env.worker-notification.example>)、[observability](<../../deploy/env.worker-observability.example>)、[local](<../../deploy/env.worker-local.example>)、[reconciliation](<../../deploy/env.worker-reconciliation.example>)。

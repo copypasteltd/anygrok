@@ -2,6 +2,8 @@ import { z } from 'zod';
 import {isIP} from 'node:net';
 import type * as T from './types.js';
 import { NativeHttpTransport } from './http.js';
+import { grokUsageObservation, grokUsageSnapshotSchema } from './grok-usage.js';
+import type { NativeGrokUsageObservation } from './grok-usage.js';
 import { NativeBoundaryError, amountSchema, digest, failure, idSchema, nativeNumber, unixSecondsToRFC3339, validate } from './safety.js';
 import { accountSchema, authSchema, capabilitiesSchema, consumerSchema, createdKeySchema, grokAuthSchema, grokTokenSchema, keySchema, pageSchema, usageSchema } from './schemas.js';
 const name = z.string().min(1).max(100).regex(/^[^<>]+$/);
@@ -45,7 +47,7 @@ export class NativeSub2ApiClient implements T.NativeSub2Api {
     #closed=false;
     #delivered = new Set<string>();
     constructor(config: T.NativeClientConfig, fetcher?: T.NativeFetch) {
-        this.#config = { ...config, ...(config.groups ? { groups: Object.freeze({ ...config.groups }) } : {}), ...(config.quarantine ? { quarantine: Object.freeze({ ...config.quarantine }) } : {}), ...(config.grok ? { grok: Object.freeze({ ...config.grok, authorizationOrigins: [...config.grok.authorizationOrigins] }) } : {}) };
+        this.#config = { ...config, ...(config.grokUsageReadback ? { grokUsageReadback: Object.freeze({ ...config.grokUsageReadback }) } : {}), ...(config.capabilityScopes ? { capabilityScopes: Object.freeze([...config.capabilityScopes]) } : {}), ...(config.groups ? { groups: Object.freeze({ ...config.groups }) } : {}), ...(config.quarantine ? { quarantine: Object.freeze({ ...config.quarantine }) } : {}), ...(config.grok ? { grok: Object.freeze({ ...config.grok, authorizationOrigins: [...config.grok.authorizationOrigins] }) } : {}) };
         this.#http = new NativeHttpTransport(config, fetcher);
         const ttl=config.secretTTLms??300000;
         if(!Number.isSafeInteger(ttl)||ttl<1||ttl>3600000) throw new Error('Native secret TTL rejected');
@@ -354,6 +356,15 @@ export class NativeSub2ApiClient implements T.NativeSub2Api {
             if(value.groupIds[0]!==this.#config.groups?.market&&value.groupIds[0]!==this.#config.groups?.quarantine)throw new NativeBoundaryError('precondition');
             const result=await this.#http.request('admin','PUT','/api/v1/admin/accounts/'+id,accountSchema,{operation,body:{group_ids:value.groupIds.map(nativeNumber),concurrency:value.concurrencyLimit}});
             if(result.data&&(result.data.id!==id||!sameSet(result.data.groupIds,value.groupIds)))return failure('invalid_response','unknown');return result;});
+    }
+    readGrokUsage(id: string): Promise<T.RemoteOutcome<NativeGrokUsageObservation>> {
+        return this.#guard(async () => {
+            if (this.#config.grokUsageReadback?.enabled !== true) return failure('disabled');
+            if (!this.#config.capabilityScopes?.includes('native.supply.observation') || (this.#config.profile !== 'supply' && this.#config.profile !== 'source-verifier')) return failure('precondition');
+            validate(idSchema, id);
+            const result = await this.#http.request(this.#config.profile === 'source-verifier' ? 'read' : 'admin', 'GET', '/api/v1/admin/accounts/' + id + '/usage', grokUsageSnapshotSchema, { query: new URLSearchParams({ source: 'active' }) });
+            return result.data ? { ...result, data: grokUsageObservation(id, result.data) } : withoutData<NativeGrokUsageObservation>(result);
+        });
     }
     readAccount(id: string): Promise<T.RemoteOutcome<T.AccountObservation>> { return this.#guard(async () => { validate(idSchema, id); const r = await this.#http.request(this.#config.profile==='source-verifier'?'read':'admin', 'GET', '/api/v1/admin/accounts/' + id, accountSchema); return r.data && r.data.id !== id ? failure('invalid_response') : r; }); }
     listAccounts(page: T.PageInput = {}): Promise<T.RemoteOutcome<T.NativePage<T.AccountObservation>>> { return this.#guard(async () => this.#http.request('admin', 'GET', '/api/v1/admin/accounts', pageSchema(accountSchema), { query: this.#page(page) })); }

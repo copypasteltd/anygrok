@@ -17,6 +17,10 @@
 
 [Candidate evidence](<../remediation/source-candidate-2026-12-03/README.en.md>) binds commit bca938d9d3fff5ab31ed148d5ba65f2a626fe772. ZIP size25,729,021 bytes, SHA-256610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724. Fresh frozen dependency installation, service/site/APP/Admin builds, source/compiled smoke, synthetic-marker bundle checks and13 archive regressions passed across13 exit0 steps. Earlier console-encoding and missing-canary failures remain;10 old ZIP/evidence/pointer hashes are unchanged.
 
+## Native supply snapshot refresh
+
+[Evidence](<../remediation/capacity-refresh-2026-12-03/README.en.md>) records15files182/182related regressions, full tsc build,190current-source strict test closure and27-file ESLint passing. Actual API routing captured3unknown/stale/heldcapacity responses over synthetic HTTP/in-memory state, not live upstream/PG acceptance. Fenced holds now persist after mid-read revocation and internal policy fields no longer cause public DTO500. Failed reports remain.
+
 ## Supply chain and unexecuted acceptance
 
 [Current dependency evidence](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>) verifies494 exact metadata records and OSV queries for494 versions with no returned advisory matches. The old533-package/12-affected-pair snapshot remains. This is neither a vulnerability-free guarantee nor legal approval.
