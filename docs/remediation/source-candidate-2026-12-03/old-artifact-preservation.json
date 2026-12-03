@@ -1,0 +1,66 @@
+{
+  "status": "ALL_PREVIOUS_BYTES_UNCHANGED",
+  "checkedAt": "2026-12-03T01:06:01.794Z",
+  "artifacts": [
+    {
+      "name": "AnyGrok-source-v0.4.0.zip",
+      "bytes": 6460217,
+      "sha256": "4821c3505450a4d006d5c19a2267eab5d220df6bdd8515dfc6277415b841c5ac",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0-candidate-20261203-1f3af5d.manifest.json",
+      "bytes": 610796,
+      "sha256": "b49fefb6bd931143f7cd1c3adaace6b5dbdc53ff5e8750beef741cb1084bd474",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0-candidate-20261203-1f3af5d.validation.json",
+      "bytes": 69514,
+      "sha256": "a24ce93af6e6d67bae6083019023ab14d3fe7a061ab5837057b9fcd76d8197ca",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0-candidate-20261203-1f3af5d.zip",
+      "bytes": 25728674,
+      "sha256": "ff1b621a4158ff0ef5ee87589e8a398576b4b19e80ca53ee86e8d8b316c80676",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0-candidate-20261203-62d1b47.manifest.json",
+      "bytes": 610796,
+      "sha256": "5f1a2495700f8127ac86df41759ea649c713da4f6ffb388052827f365b8834c7",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0-candidate-20261203-62d1b47.validation.json",
+      "bytes": 69514,
+      "sha256": "0b9efa86f853da680ad314baf967458ca188c19b5bd30ad2ed64aafab7b0bbfe",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0-candidate-20261203-62d1b47.zip",
+      "bytes": 25728226,
+      "sha256": "170a75014191033862c05ce6eeb019584653d4887f4ae1c6fdcf3ccbf27905c7",
+      "unchanged": true
+    },
+    {
+      "name": "AnyGrok-source-v0.5.0.zip",
+      "bytes": 16893279,
+      "sha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+      "unchanged": true
+    },
+    {
+      "name": "package-validation.json",
+      "bytes": 18897,
+      "sha256": "6d979e62469123bd49ca2407374c5f4cec3bf9f68172b09e5f13d6557cbf11e6",
+      "unchanged": true
+    },
+    {
+      "name": "source-manifest.json",
+      "bytes": 176629,
+      "sha256": "b6743c6dc86872055d2dd5280647b437f4a78185a927fea01d4983fc9205b7af",
+      "unchanged": true
+    }
+  ]
+}

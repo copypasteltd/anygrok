@@ -38,4 +38,6 @@ Reconstruction success does not imply all tests, platforms or real databases are
 node --test --test-concurrency=1 scripts/tests/packaging.test.mjs scripts/tests/clean-rebuild.test.mjs
 ~~~
 
+Executed result: [candidate-20261203-bca938d evidence](<../remediation/source-candidate-2026-12-03/README.en.md>), all13 steps exited0. Failed attempts and unchanged-old-byte proof remain separate.
+
 Actual candidate hashes, source commit, unchanged-old-archive proof and reconstruction results are recorded separately after execution, never prefilled as PASS. Maintain both guide languages, changelog and publication branches in subsequent requested updates.

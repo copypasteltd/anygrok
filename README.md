@@ -140,6 +140,8 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 [不可变候选与独立干净重建](<docs/guides/source-reconstruction.md>)说明固定提交打包、旧归档不覆盖、独立依赖安装、构建与内存烟测。CRC/哈希和AST声明清单不是已执行测试或生产验收；实际候选结果单独记录。
 
+当前已验证候选：`candidate-20261203-bca938d`，源提交`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`，25,729,021字节；独立目录安装、服务/三端构建、烟测和归档回归13步全部通过。详见[候选与重建实证](<docs/remediation/source-candidate-2026-12-03/README.md>)。后续证据文档提交不回写候选ZIP，旧包哈希保持不变。
+
 ## 生产前必须读
 
 [部署指南](<docs/guides/deployment.md>) 解释 env/凭据分域、X/OIDC/WebAuthn、独立 verifier/registry/attestor、业务 PG 角色、资金门禁、退款控制、固定版本升级与恢复。

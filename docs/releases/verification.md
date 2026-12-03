@@ -13,6 +13,10 @@
 - 固定源码核心回归与两组Windows实盘测试分别留存，结果见[最终核心报告](<../remediation/continue-2026-12-03/publication-core-final.json>)、[秘密存储报告](<../remediation/continue-2026-12-03/publication-secret-store-final.json>)、[Vitest兼容记录](<../remediation/continue-2026-12-03/vitest4-compat.md>)。不得将重叠报告测试数相加为独立需求数。
 - 旧失败报告原样保留，后续定向修复包括：误生成JS掩盖TS源码、旧退款/周结/隔离夹具、Vitest4既有mock再次spy导致递归、实盘测试时长预算及真实审计输出契约。未移除生产证据校验。
 
+## 固定候选独立重建
+
+[源码候选实证](<../remediation/source-candidate-2026-12-03/README.md>)绑定源提交bca938d9d3fff5ab31ed148d5ba65f2a626fe772，ZIP为25,729,021字节，SHA-256为610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724。全新目录独立安装锁定依赖、服务/官网/APP/Admin构建、源码/编译烟测、合成标记包检查及13项归档回归均通过（13步exit0）。此前编码输出失败、缺少合成标记的失败报告保留；10个旧ZIP/证据/指针哈希未变。
+
 ## 供应链与未执行项
 
 [当前依赖复核](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>)核对494个精确依赖元数据，并完成494个版本的OSV查询，未返回公告匹配。原533个依赖、12组受影响关系的历史记录保留。扫描结果不等于无漏洞保证或法律批准。

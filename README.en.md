@@ -140,6 +140,8 @@ The integration screenshot shows the actual developer-contract page, **not an un
 
 [Immutable candidates and independent clean reconstruction](<docs/guides/source-reconstruction.en.md>) covers fixed-commit archives, preservation of old bytes, fresh dependency installation, builds and in-memory smoke. CRC/hashes and AST declarations are not executed tests or production acceptance; actual results are recorded separately.
 
+Verified candidate: `candidate-20261203-bca938d`, source commit`bca938d9d3fff5ab31ed148d5ba65f2a626fe772`,25,729,021 bytes. All13 independent installation/build/smoke/archive-regression steps passed. See [candidate reconstruction evidence](<docs/remediation/source-candidate-2026-12-03/README.en.md>). Later evidence documentation commits do not rewrite the ZIP; old archive hashes remain unchanged.
+
 ## Before production
 
 The [deployment guide](<docs/guides/deployment.en.md>) covers scoped credentials/env, X/OIDC/WebAuthn, verifier/registry/attestor separation, business database roles, financial gates, refund control, pinned upgrades and recovery.

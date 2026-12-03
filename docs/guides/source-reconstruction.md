@@ -38,4 +38,4 @@ node scripts/clean-rebuild.mjs --archive ABSOLUTE_ZIP --validation ABSOLUTE_VALI
 node --test --test-concurrency=1 scripts/tests/packaging.test.mjs scripts/tests/clean-rebuild.test.mjs
 ~~~
 
-候选的实际哈希、源提交、旧包不变证明和干净重建结果在发布记录中另行写入，不提前填写PASS。后续更新同步维护本指南双语、变更记录并推送各发布分支。
+已执行结果：[candidate-20261203-bca938d完整实证](<../remediation/source-candidate-2026-12-03/README.md>)，13步exit0；失败尝试及旧包不变证明分别保留。候选的实际哈希、源提交、旧包不变证明和干净重建结果在发布记录中另行写入，不提前填写PASS。后续更新同步维护本指南双语、变更记录并推送各发布分支。

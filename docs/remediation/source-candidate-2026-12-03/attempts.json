@@ -1,0 +1,118 @@
+{
+  "schema_version": "anygrok.source-reconstruction-attempts.v1",
+  "attempts": [
+    {
+      "sourceCommit": "62d1b470cafb4bf0485d9a990c673c43bf77af71",
+      "status": "COMMAND_FAILED_AFTER_IMMUTABLE_FILES_PUBLISHED",
+      "reason": "Python native stdout encoding rejected Unicode path JSON; bytes kept and not promoted to final accepted candidate",
+      "archive": "AnyGrok-source-v0.5.0-candidate-20261203-62d1b47.zip"
+    },
+    {
+      "sourceCommit": "1f3af5df13b835a5e15f4296b8f9f9726b630e94",
+      "archive": "AnyGrok-source-v0.5.0-candidate-20261203-1f3af5d.zip",
+      "archiveSha256": "ff1b621a4158ff0ef5ee87589e8a398576b4b19e80ca53ee86e8d8b316c80676",
+      "status": "FAIL",
+      "passedSteps": [
+        "extract",
+        "bootstrap",
+        "install",
+        "locked-source",
+        "extracted-verifier",
+        "typecheck",
+        "site-build",
+        "app-build",
+        "admin-build",
+        "source-smoke",
+        "compiled-smoke"
+      ],
+      "failedStep": "bundle-boundary",
+      "reason": "Bundle boundary scan required a synthetic environment canary omitted by first clean runner; checker unchanged; original failure retained"
+    },
+    {
+      "sourceCommit": "bca938d9d3fff5ab31ed148d5ba65f2a626fe772",
+      "archive": "AnyGrok-source-v0.5.0-candidate-20261203-bca938d.zip",
+      "archiveSha256": "610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724",
+      "status": "PASS",
+      "steps": [
+        {
+          "name": "extract",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 41939
+        },
+        {
+          "name": "bootstrap",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 22582
+        },
+        {
+          "name": "install",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 336778
+        },
+        {
+          "name": "locked-source",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 831
+        },
+        {
+          "name": "extracted-verifier",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3811
+        },
+        {
+          "name": "typecheck",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 64187
+        },
+        {
+          "name": "site-build",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 30055
+        },
+        {
+          "name": "app-build",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 5532
+        },
+        {
+          "name": "admin-build",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3202
+        },
+        {
+          "name": "source-smoke",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 40688
+        },
+        {
+          "name": "compiled-smoke",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1615
+        },
+        {
+          "name": "bundle-boundary",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 548
+        },
+        {
+          "name": "archive-regressions",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 7644
+        }
+      ]
+    }
+  ]
+}
