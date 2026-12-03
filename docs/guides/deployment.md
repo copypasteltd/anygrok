@@ -67,6 +67,7 @@ node scripts/pnpm.mjs build
 
 固定 NATIVE_RUNTIME_CONFIG、签名 capability/public authorities 与 exact environment/instance/epoch/commit/artifact/config/profile/scopes/expiry。供给与消费 group（official/market/quarantine）、supplier restriction、Key delegate、所有 entrypoint 隔离必须目标实测。source observation 不证明完整 attempt、逐笔原子 debit、零透支或 hard budget；缺能力就 hold 或正式裁定需求差异，不改核补造。
 
+- **供给刷新**：[Grok观测指南](<supply-observation.md>)要求供给scope与独立签名方显式启用native.supply.observation、固定runtime摘要和快照年龄。原生GET可能探测上游并更新缓存；快照计数不是已验证的可共享额度或权益。
 - **Key**：原始 create capture + 独立 readback，ready/consumption 与当前会话续接严格绑定；120秒秘密 TTL 不重置。非零 overlap 无真实 native expiry 强保证则关闭。receipt 过期不续签原事实。
 - **付款/出款**：[connector](<../../packages/payment-adapters/src/connector.ts>)是通用受控协议，不是命名商户已接入。商户/币种/beneficiary、hosted checkout allowlist、原签名与独立 registry、双人审批/冷却、KYC/银行均需逐项就绪。
 - **退款**：原付款/credit、原 namespace/actor/contract/native IDs 冻结；完整 stop/inactive inventory/cache deadline 与独立 inflight drain；原 subtract capture/query 与现金确认分开。现有 unknown 禁止二次 subtract/refund。

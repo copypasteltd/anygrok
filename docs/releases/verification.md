@@ -17,6 +17,10 @@
 
 [源码候选实证](<../remediation/source-candidate-2026-12-03/README.md>)绑定源提交bca938d9d3fff5ab31ed148d5ba65f2a626fe772，ZIP为25,729,021字节，SHA-256为610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724。全新目录独立安装锁定依赖、服务/官网/APP/Admin构建、源码/编译烟测、合成标记包检查及13项归档回归均通过（13步exit0）。此前编码输出失败、缺少合成标记的失败报告保留；10个旧ZIP/证据/指针哈希未变。
 
+## 原生供给快照刷新
+
+[本轮证据](<../remediation/capacity-refresh-2026-12-03/README.md>)记录15文件182/182相关回归、全仓tsc构建、190当前源码闭包严格测试类型与27源码文件ESLint通过。真实API路由产生3种容量响应，明确保留unknown/stale/held；来源为合成HTTP与内存状态，不是实时上游或PG验收。修复执行中撤权无法持久化hold和内部policy字段引起的公开DTO500；旧失败报告保留。
+
 ## 供应链与未执行项
 
 [当前依赖复核](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>)核对494个精确依赖元数据，并完成494个版本的OSV查询，未返回公告匹配。原533个依赖、12组受影响关系的历史记录保留。扫描结果不等于无漏洞保证或法律批准。

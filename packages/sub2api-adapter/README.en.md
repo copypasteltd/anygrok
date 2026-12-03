@@ -26,6 +26,10 @@ node scripts/pnpm.mjs --filter @anygrok/sub2api-adapter build
 
 [NativeSub2Api](<src/types.ts>) covers consumer create/get/alias lookup, user login/refresh, key list/create/update/revoke, balance add/subtract, usage pages, Grok auth-url/exchange, quarantine creation, account read/list/schedulability, group configuration and capability reads. queryCreditOperation is explicitly unsupported and sends no invented receipt request. Optional configureAccount/stopConsumer follow the actual interface and implementation.
 
+## Grok supply snapshots
+
+Optional readGrokUsage requires explicit grokUsageReadback, native.supply.observation and supply/source-verifier profiles. It GETs a fixed account, preserves int64 strings and filters billing/credentials/raw errors while retaining fixed error markers. The native GET may probe upstream; counters establish neither included allowance nor entitlement. See [observation deployment and evidence](<../../docs/guides/supply-observation.en.md>).
+
 ## Outcomes, numbers and secrets
 
 - NativeId, counts and money lexemes use strings at the boundary; lossless JSON preserves int64/decimal values. Never convert through Number(). Specific native numeric request fields follow the wire contract rather than display-string formatting.

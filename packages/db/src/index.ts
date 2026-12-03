@@ -32,6 +32,7 @@ export * from './receipt-replay.js';
 export * from './original-receipt-http.js';
 export * from './key-delivery-replay.js';
 export * from './key-rotation-replay.js';
+export * from './supply-refresh-replay.js';
 export * from './refund-control-replay.js';
 export * from './bonus-subsidy-replay.js';
 export * from './bonus-subsidy-source-validation.js';

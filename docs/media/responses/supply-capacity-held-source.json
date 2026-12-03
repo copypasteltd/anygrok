@@ -1,0 +1,58 @@
+{
+  "captured_at": "2026-12-03T02:16:43.047Z",
+  "transport": "Actual authenticated Fastify inject through Nest application routing and strict response schema",
+  "scope": "Synthetic in-memory source observations for public response verification; NOT live native/entitlement or production acceptance",
+  "method": "GET",
+  "route": "/api/v1/supply/accounts/{id}/status",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "cache-control": "no-store"
+  },
+  "body": {
+    "resource": {
+      "resource_id": "93f4782f-4adc-470c-9d14-cb74fbb63be4",
+      "binding_epoch": "1",
+      "ownership_version_id": "8f42139e-b5b8-467f-91d9-942c064114bc",
+      "lifecycle": "pending_review",
+      "sharing": "paused",
+      "health": "healthy",
+      "risk_eligibility": "pending",
+      "paid_isolation": "included_only_verified",
+      "effective_schedulability": "blocked",
+      "native_sync": "observed",
+      "policy": {
+        "policy_version_id": "8da0b140-a71f-4b51-bc83-10f46a5aad04",
+        "sharing_enabled": false,
+        "access_profile_id": "49a2d471-e5e0-4233-8e9c-55efcbf7169c",
+        "commercial_permission_version_id": "6b0f002e-43d4-4543-b978-5566022e8544",
+        "paid_boundary": "included_only",
+        "concurrency_limit": 1,
+        "window_policy_version_id": null
+      },
+      "observed_at": "2026-12-02T00:00:00.000Z",
+      "revision": "1",
+      "blocking_reasons": [
+        "OPS_REVIEW_REQUIRED"
+      ],
+      "alias": null,
+      "masked_identity": "••••ct-1",
+      "allowed_capabilities": null,
+      "last_used_at": null,
+      "authorization_updated_at": null
+    },
+    "capacity": {
+      "status": "unknown",
+      "source": "native_grok_usage_snapshot",
+      "observed_at": "2026-12-03T01:00:00.000Z",
+      "included_remaining": null,
+      "unit": null,
+      "hard_self_reservation_supported": false,
+      "as_of": "2026-12-03T01:00:00.000Z",
+      "source_updated_at": "2026-12-03T00:00:00.000Z",
+      "stale": true,
+      "unknown_reason": "SUPPLY_NATIVE_OBSERVATION_UNCONFIRMED"
+    },
+    "last_operation_id": "7a927641-3c3e-42f0-af64-4cce452bcc53"
+  }
+}

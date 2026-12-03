@@ -26,6 +26,10 @@ node scripts/pnpm.mjs --filter @anygrok/sub2api-adapter build
 
 [NativeSub2Api](<src/types.ts>)覆盖 consumer create/get/alias lookup，用户 login/refresh，Key list/create/update/revoke，add/subtract balance，usage page，Grok auth-url/exchange，quarantine create，account read/list/schedulable，group 配置与 capability read。queryCreditOperation 明确 unsupported，不请求虚构收据路径。可选 configureAccount/stopConsumer 以接口和当前实现为准。
 
+## Grok供给快照
+
+可选readGrokUsage只在显式grokUsageReadback与native.supply.observation、supply/source-verifier profile下请求固定账户GET。大整数保留字符串，原始错误和billing/凭据过滤；固定错误标记不会误变健康。原生GET可能触发上游探测，不冒称完全无副作用。快照不证明可共享额度或权益。部署与独立证据见[Grok观测指南](<../../docs/guides/supply-observation.md>)。
+
 ## 结果、数值与 secret 契约
 
 - NativeId、计数、金额词元在边界使用 string，lossless JSON 保护 int64 和小数；不得先 Number() 再格式化。原生请求的指定 numeric 字段按原契约序列化，不把字符串展示格式当作 wire 格式。
