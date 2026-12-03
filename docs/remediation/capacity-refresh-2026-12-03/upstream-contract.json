@@ -1,0 +1,251 @@
+{
+  "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "scope": "U12 pinned source-only account usage contract; no live endpoint invoked",
+  "status": "complete_bounded_source_verification",
+  "sources": [
+    {
+      "path": "backend/internal/handler/admin/account_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/account_handler.go",
+      "status": 200,
+      "truncated": false,
+      "sha256Utf8Body": "1ff165564320d5c553323b8c69c55eae0c9b4583b73c3cd5bab3efcd9ff54f64",
+      "fullBodyBytes": 109441,
+      "fullBodyLineCount": 3398,
+      "excerpts": [
+        {
+          "startLine": 20,
+          "endLine": 34,
+          "text": "\t\"github.com/Wei-Shaw/sub2api/internal/config\"\n\t\"github.com/Wei-Shaw/sub2api/internal/domain\"\n\t\"github.com/Wei-Shaw/sub2api/internal/handler/dto\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/antigravity\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/claude\"\n\tinfraerrors \"github.com/Wei-Shaw/sub2api/internal/pkg/errors\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/geminicli\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/openai\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/response\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/timezone\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/typesafe\"\n\t\"github.com/Wei-Shaw/sub2api/internal/pkg/xai\"\n\t\"github.com/Wei-Shaw/sub2api/internal/service\"\n\n\t\"github.com/gin-gonic/gin\""
+        },
+        {
+          "startLine": 2558,
+          "endLine": 2581,
+          "text": "// GetUsage handles getting account usage information\n// GET /api/v1/admin/accounts/:id/usage?source=passive|active&force=true\nfunc (h *AccountHandler) GetUsage(c *gin.Context) {\n\taccountID, err := strconv.ParseInt(c.Param(\"id\"), 10, 64)\n\tif err != nil {\n\t\tresponse.BadRequest(c, \"Invalid account ID\")\n\t\treturn\n\t}\n\n\tsource := c.DefaultQuery(\"source\", \"active\")\n\tforce := c.Query(\"force\") == \"true\"\n\n\tvar usage *service.UsageInfo\n\tif source == \"passive\" {\n\t\tusage, err = h.accountUsageService.GetPassiveUsage(c.Request.Context(), accountID)\n\t} else {\n\t\tusage, err = h.accountUsageService.GetUsage(c.Request.Context(), accountID, force)\n\t}\n\tif err != nil {\n\t\tresponse.ErrorFrom(c, err)\n\t\treturn\n\t}\n\n\tresponse.Success(c, usage)"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/server/routes/admin.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go",
+      "status": 200,
+      "truncated": false,
+      "sha256Utf8Body": "0a7bcccaf6cfecb4a7ee72a2a10ad479c25ef2e4adb13893ba3554b9d69456f8",
+      "fullBodyBytes": 41797,
+      "fullBodyLineCount": 911,
+      "excerpts": [
+        {
+          "startLine": 26,
+          "endLine": 34,
+          "text": "\tadmin := v1.Group(\"/admin\")\n\tadmin.Use(gin.HandlerFunc(adminAuth))\n\t// 面板全局按用户限流（默认管理员豁免，可在系统设置中关闭豁免）\n\tadmin.Use(panelRateLimiter.Global())\n\t// 审计中间件挂在认证之后：所有管理面变更类操作 + 敏感读取入审计日志\n\tadmin.Use(gin.HandlerFunc(auditLog))\n\tadmin.Use(middleware.AdminComplianceGuard(settingService))\n\t// 受限密钥的账户操作走独立资源校验，普通管理员保持原处理器。\n\tadmin.Use(h.Admin.Account.ScopedAdminKeyAccounts)"
+        },
+        {
+          "startLine": 362,
+          "endLine": 365,
+          "text": "func registerAccountRoutes(admin *gin.RouterGroup, h *handler.Handlers, stepUpAuth middleware.StepUpAuthMiddleware) {\n\taccounts := admin.Group(\"/accounts\")\n\t{\n\t\taccounts.GET(\"\", h.Admin.Account.List)"
+        },
+        {
+          "startLine": 406,
+          "endLine": 410,
+          "text": "\t\taccounts.POST(\"/:id/clear-error\", h.Admin.Account.ClearError)\n\t\taccounts.POST(\"/:id/revert-proxy-fallback\", h.Admin.Account.RevertProxyFallback)\n\t\taccounts.GET(\"/:id/usage\", h.Admin.Account.GetUsage)\n\t\taccounts.GET(\"/:id/today-stats\", h.Admin.Account.GetTodayStats)\n\t\taccounts.POST(\"/usage/batch\", h.Admin.Account.GetBatchUsage)"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/service/account_usage_service.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/account_usage_service.go",
+      "status": 200,
+      "truncated": false,
+      "sha256Utf8Body": "acfcac710289cd886f4c445cc650fd311220e8a09161110052e335dd5b5df74d",
+      "fullBodyBytes": 78596,
+      "fullBodyLineCount": 2065,
+      "excerpts": [
+        {
+          "startLine": 129,
+          "endLine": 147,
+          "text": "\tantigravityErrorTTL = 1 * time.Minute        // Antigravity 错误缓存 TTL（可恢复错误）\n\tapiQueryMaxJitter   = 800 * time.Millisecond // 用量查询最大随机延迟\n\twindowStatsCacheTTL = 1 * time.Minute\n\topenAIProbeCacheTTL = 10 * time.Minute\n\tgrokProbeRetryTTL   = 1 * time.Minute\n\tgrokFreeQuotaWindow = 24 * time.Hour\n)\n\n// UsageCache 封装账户使用量相关的缓存\ntype UsageCache struct {\n\tapiCache          sync.Map           // accountID -> *apiUsageCache\n\twindowStatsCache  sync.Map           // windowStatsCacheKey -> *windowStatsCache\n\tantigravityCache  sync.Map           // accountID -> *antigravityUsageCache\n\tapiFlight         singleflight.Group // 防止同一账号的并发请求击穿缓存（Anthropic）\n\tantigravityFlight singleflight.Group // 防止同一 Antigravity 账号的并发请求击穿缓存\n\topenAIProbeCache  sync.Map           // accountID -> time.Time\n\tgrokProbeCache    sync.Map           // accountID -> last billing probe attempt\n}\n"
+        },
+        {
+          "startLine": 155,
+          "endLine": 177,
+          "text": "// cost: 账号口径费用（total_cost * account_rate_multiplier）\n// standard_cost: 标准费用（total_cost，不含倍率）\n// user_cost: 用户/API Key 口径费用（actual_cost，受分组倍率影响）\ntype WindowStats struct {\n\tRequests     int64   `json:\"requests\"`\n\tTokens       int64   `json:\"tokens\"`\n\tCost         float64 `json:\"cost\"`\n\tStandardCost float64 `json:\"standard_cost\"`\n\tUserCost     float64 `json:\"user_cost\"`\n\t// UpstreamErrors 仅今日统计填充；运维监控关闭时为 nil。\n\tUpstreamErrors *int64 `json:\"upstream_errors,omitempty\"`\n}\n\n// UsageProgress 使用量进度\ntype UsageProgress struct {\n\tUtilization        float64      `json:\"utilization\"`                   // 使用率百分比 (0-100+，100表示100%)\n\tUtilizationUnknown bool         `json:\"utilization_unknown,omitempty\"` // 仅有本地统计，上游使用率未知\n\tResetsAt           *time.Time   `json:\"resets_at\"`                     // 重置时间\n\tRemainingSeconds   int          `json:\"remaining_seconds\"`             // 距重置剩余秒数\n\tWindowStats        *WindowStats `json:\"window_stats,omitempty\"`        // 窗口期统计（从窗口开始到当前的使用量）\n\tUsedRequests       int64        `json:\"used_requests,omitempty\"`\n\tLimitRequests      int64        `json:\"limit_requests,omitempty\"`\n}"
+        },
+        {
+          "startLine": 220,
+          "endLine": 287,
+          "text": "type UsageInfo struct {\n\tSource             string         `json:\"source,omitempty\"`               // \"passive\" or \"active\"\n\tUpdatedAt          *time.Time     `json:\"updated_at,omitempty\"`           // 更新时间\n\tFiveHour           *UsageProgress `json:\"five_hour\"`                      // 5小时窗口\n\tSevenDay           *UsageProgress `json:\"seven_day,omitempty\"`            // 7天窗口\n\tSevenDaySonnet     *UsageProgress `json:\"seven_day_sonnet,omitempty\"`     // 7天Sonnet窗口\n\tSevenDayFable      *UsageProgress `json:\"seven_day_fable,omitempty\"`      // 7天Fable窗口（响应头 7d_oi）\n\tGeminiSharedDaily  *UsageProgress `json:\"gemini_shared_daily,omitempty\"`  // Gemini shared pool RPD (Google One / Code Assist)\n\tGeminiProDaily     *UsageProgress `json:\"gemini_pro_daily,omitempty\"`     // Gemini Pro 日配额\n\tGeminiFlashDaily   *UsageProgress `json:\"gemini_flash_daily,omitempty\"`   // Gemini Flash 日配额\n\tGeminiSharedMinute *UsageProgress `json:\"gemini_shared_minute,omitempty\"` // Gemini shared pool RPM (Google One / Code Assist)\n\tGeminiProMinute    *UsageProgress `json:\"gemini_pro_minute,omitempty\"`    // Gemini Pro RPM\n\tGeminiFlashMinute  *UsageProgress `json:\"gemini_flash_minute,omitempty\"`  // Gemini Flash RPM\n\n\t// Antigravity 多模型配额\n\tAntigravityQuota map[string]*AntigravityModelQuota `json:\"antigravity_quota,omitempty\"`\n\t// Antigravity per-group 5-hour and weekly windows (retrieveUserQuotaSummary). Within a group\n\t// every model shares both windows; fetchAvailableModels cannot tell the two apart.\n\tAntigravityQuotaGroups []*AntigravityQuotaGroup `json:\"antigravity_quota_groups,omitempty\"`\n\n\t// Grok / xAI 被动额度快照\n\tGrokRequestQuota       *xai.QuotaWindow `json:\"grok_request_quota,omitempty\"`\n\tGrokTokenQuota         *xai.QuotaWindow `json:\"grok_token_quota,omitempty\"`\n\tGrokRetryAfterSeconds  *int             `json:\"grok_retry_after_seconds,omitempty\"`\n\tGrokEntitlementStatus  string           `json:\"grok_entitlement_status,omitempty\"`\n\tGrokQuotaSnapshotState string           `json:\"grok_quota_snapshot_state,omitempty\"`\n\tGrokLastQuotaProbeAt   string           `json:\"grok_last_quota_probe_at,omitempty\"`\n\tGrokLastHeadersSeenAt  string           `json:\"grok_last_headers_seen_at,omitempty\"`\n\tGrokLastStatusCode     int              `json:\"grok_last_status_code,omitempty\"`\n\tGrokFreeTokenLimit     int64            `json:\"grok_free_token_limit,omitempty\"`\n\tGrokLocalUsage         *WindowStats     `json:\"grok_local_usage,omitempty\"`\n\tGrokLocalUsage24h      *WindowStats     `json:\"grok_local_usage_24h,omitempty\"`\n\tGrokLocalUsage7d       *WindowStats     `json:\"grok_local_usage_7d,omitempty\"`\n\tGrokLocalUsageMonthly  *WindowStats     `json:\"grok_local_usage_monthly,omitempty\"`\n\t// ThirtyDay is the official monthly billing window (used/monthlyLimit %).\n\tThirtyDay   *UsageProgress      `json:\"thirty_day,omitempty\"`\n\tGrokBilling *xai.BillingSummary `json:\"grok_billing,omitempty\"`\n\n\t// Antigravity 账号级信息\n\tSubscriptionTier    string `json:\"subscription_tier,omitempty\"`     // 归一化订阅等级: FREE/PRO/ULTRA/UNKNOWN\n\tSubscriptionTierRaw string `json:\"subscription_tier_raw,omitempty\"` // 上游原始订阅等级名称\n\n\t// Antigravity 模型详细能力信息（与 antigravity_quota 同 key）\n\tAntigravityQuotaDetails map[string]*AntigravityModelDetail `json:\"antigravity_quota_details,omitempty\"`\n\n\t// Antigravity AI Credits 余额\n\tAICredits []AICredit `json:\"ai_credits,omitempty\"`\n\n\t// Antigravity 废弃模型转发规则 (old_model_id -> new_model_id)\n\tModelForwardingRules map[string]string `json:\"model_forwarding_rules,omitempty\"`\n\n\t// Antigravity 账号是否被上游禁止 (HTTP 403)\n\tIsForbidden     bool   `json:\"is_forbidden,omitempty\"`\n\tForbiddenReason string `json:\"forbidden_reason,omitempty\"`\n\tForbiddenType   string `json:\"forbidden_type,omitempty\"` // \"validation\" / \"violation\" / \"forbidden\"\n\tValidationURL   string `json:\"validation_url,omitempty\"` // 验证/申诉链接\n\n\t// 状态标记（从 ForbiddenType / HTTP 错误码推导）\n\tNeedsVerify bool `json:\"needs_verify,omitempty\"` // 需要人工验证（forbidden_type=validation）\n\tIsBanned    bool `json:\"is_banned,omitempty\"`    // 账号被封（forbidden_type=violation）\n\tNeedsReauth bool `json:\"needs_reauth,omitempty\"` // token 失效需重新授权（401）\n\n\t// 错误码（机器可读）：forbidden / unauthenticated / rate_limited / network_error\n\tErrorCode string `json:\"error_code,omitempty\"`\n\n\t// 获取 usage 时的错误信息（降级返回，而非 500）\n\tError string `json:\"error,omitempty\"`\n}"
+        },
+        {
+          "startLine": 401,
+          "endLine": 445,
+          "text": "func (s *AccountUsageService) getUsageForAccount(ctx context.Context, account *Account, forceProbe bool) (*UsageInfo, error) {\n\tif err := scopedAccountAccess(ctx, s.accountRepo, account, \"accounts.usage.read\", true); err != nil {\n\t\treturn nil, err\n\t}\n\tif account == nil {\n\t\treturn nil, fmt.Errorf(\"account is required\")\n\t}\n\taccountID := account.ID\n\n\t// Dedicated UI load-test accounts must remain fully interactive without ever\n\t// contacting Anthropic with synthetic credentials. Reuse the same persisted\n\t// passive snapshot that the account table loads on mount.\n\tif account.IsSyntheticUITest() && account.IsAnthropicOAuthOrSetupToken() {\n\t\treturn s.getPassiveUsageForAccount(ctx, account)\n\t}\n\n\tif account.Platform == PlatformOpenAI && account.Type == AccountTypeOAuth {\n\t\t// Usage can come from a stored snapshot even when a probe fails. Neither\n\t\t// that nor a working access token proves a rejected refresh token recovered.\n\t\treturn s.getOpenAIUsage(ctx, account, forceProbe)\n\t}\n\n\tif account.Platform == PlatformGemini {\n\t\tusage, err := s.getGeminiUsage(ctx, account)\n\t\tif err == nil {\n\t\t\ts.tryClearRecoverableAccountError(ctx, account)\n\t\t}\n\t\treturn usage, err\n\t}\n\n\t// Antigravity 平台：使用 AntigravityQuotaFetcher 获取额度\n\tif account.Platform == PlatformAntigravity {\n\t\tusage, err := s.getAntigravityUsage(ctx, account, forceProbe)\n\t\tif err == nil {\n\t\t\ts.tryClearRecoverableAccountError(ctx, account)\n\t\t}\n\t\treturn usage, err\n\t}\n\n\tif account.Platform == PlatformGrok {\n\t\tusage, err := s.getGrokUsage(ctx, account, forceProbe)\n\t\tif err == nil && usage != nil && usage.Error == \"\" {\n\t\t\ts.tryClearRecoverableAccountError(ctx, account)\n\t\t}\n\t\treturn usage, err"
+        },
+        {
+          "startLine": 552,
+          "endLine": 560,
+          "text": "func (s *AccountUsageService) GetUsage(ctx context.Context, accountID int64, force ...bool) (*UsageInfo, error) {\n\tforceProbe := len(force) > 0 && force[0]\n\n\taccount, err := s.accountRepo.GetByID(ctx, accountID)\n\tif err != nil {\n\t\treturn nil, fmt.Errorf(\"get account failed: %w\", err)\n\t}\n\n\treturn s.getUsageForAccount(ctx, account, forceProbe)"
+        },
+        {
+          "startLine": 662,
+          "endLine": 679,
+          "text": "// GetPassiveUsage 从 Account.Extra 中的被动采样数据构建 UsageInfo，不调用外部 API。\n// 仅适用于 Anthropic OAuth / SetupToken 账号。\nfunc (s *AccountUsageService) GetPassiveUsage(ctx context.Context, accountID int64) (*UsageInfo, error) {\n\taccount, err := s.accountRepo.GetByID(ctx, accountID)\n\tif err != nil {\n\t\treturn nil, fmt.Errorf(\"get account failed: %w\", err)\n\t}\n\n\treturn s.getPassiveUsageForAccount(ctx, account)\n}\n\nfunc (s *AccountUsageService) getPassiveUsageForAccount(ctx context.Context, account *Account) (*UsageInfo, error) {\n\tif err := scopedAccountAccess(ctx, s.accountRepo, account, \"accounts.usage.read\", false); err != nil {\n\t\treturn nil, err\n\t}\n\tif !supportsAnthropicPassiveUsage(account) {\n\t\treturn nil, fmt.Errorf(\"passive usage only supported for Anthropic OAuth/SetupToken accounts\")\n\t}"
+        },
+        {
+          "startLine": 1238,
+          "endLine": 1287,
+          "text": "func (s *AccountUsageService) getGrokUsage(ctx context.Context, account *Account, force bool) (*UsageInfo, error) {\n\tif s.grokQuotaFetcher == nil {\n\t\tnow := time.Now()\n\t\treturn &UsageInfo{UpdatedAt: &now}, nil\n\t}\n\tvar billingProbeResult *GrokQuotaProbeResult\n\tif account != nil && account.IsGrokOAuth() && s.grokQuotaService != nil && (force || grokBillingSnapshotNeedsRefresh(account, time.Now())) && s.shouldProbeGrokBilling(account.ID, time.Now(), force) {\n\t\tresult, err := s.grokQuotaService.ProbeBilling(ctx, account.ID)\n\t\tif err == nil && result != nil && result.Billing != nil {\n\t\t\tbillingProbeResult = result\n\t\t\tmergeAccountExtra(account, map[string]any{grokBillingExtraKey: result.Billing})\n\t\t} else if err != nil && force {\n\t\t\treturn nil, err\n\t\t}\n\t}\n\tusage := s.grokQuotaFetcher.BuildUsageInfo(account)\n\tif usage.GrokQuotaSnapshotState == \"\" {\n\t\tif usage.ErrorCode == \"quota_unknown\" {\n\t\t\tusage.GrokQuotaSnapshotState = \"unknown_until_first_response\"\n\t\t} else {\n\t\t\tusage.GrokQuotaSnapshotState = \"observed\"\n\t\t}\n\t}\n\n\tif account != nil {\n\t\tif s.usageLogRepo != nil {\n\t\t\tif stats, err := s.usageLogRepo.GetAccountTodayStats(ctx, account.ID); err == nil && stats != nil {\n\t\t\t\tusage.GrokLocalUsage = windowStatsFromAccountStats(stats)\n\t\t\t}\n\t\t}\n\t\tif billingProbeResult != nil {\n\t\t\tusage.GrokLocalUsage24h = billingProbeResult.LocalUsage24h\n\t\t\tusage.GrokLocalUsage7d = billingProbeResult.LocalUsage7d\n\t\t\tusage.GrokLocalUsageMonthly = billingProbeResult.LocalUsageMonthly\n\t\t} else if s.usageLogRepo != nil {\n\t\t\tusage.GrokLocalUsage24h, usage.GrokLocalUsage7d, usage.GrokLocalUsageMonthly = grokLocalUsageForQuota(\n\t\t\t\tctx, s.usageLogRepo, account.ID, usage.GrokBilling, time.Now().UTC(),\n\t\t\t)\n\t\t}\n\t\t// Attach local window stats to official 7d/30d progress bars.\n\t\tif usage.SevenDay != nil && usage.GrokLocalUsage7d != nil {\n\t\t\tusage.SevenDay.WindowStats = usage.GrokLocalUsage7d\n\t\t}\n\t\tif usage.ThirtyDay != nil && usage.GrokLocalUsageMonthly != nil {\n\t\t\tusage.ThirtyDay.WindowStats = usage.GrokLocalUsageMonthly\n\t\t}\n\t}\n\n\tenrichUsageWithAccountError(usage, account)\n\treturn usage, nil"
+        },
+        {
+          "startLine": 1365,
+          "endLine": 1392,
+          "text": "func grokBillingSnapshotNeedsRefresh(account *Account, now time.Time) bool {\n\tif account == nil {\n\t\treturn false\n\t}\n\tbilling, err := grokBillingSnapshotFromExtra(account.Extra)\n\tif err != nil || billing == nil || billing.Partial || len(billing.FailedWindows) > 0 {\n\t\treturn true\n\t}\n\tstamp := strings.TrimSpace(billing.UpdatedAt)\n\tif stamp == \"\" {\n\t\tstamp = strings.TrimSpace(billing.FetchedAt)\n\t}\n\tupdatedAt, err := parseTime(stamp)\n\treturn err != nil || now.Sub(updatedAt) >= openAIProbeCacheTTL\n}\n\nfunc (s *AccountUsageService) shouldProbeGrokBilling(accountID int64, now time.Time, force bool) bool {\n\tif force || s == nil || s.cache == nil || accountID <= 0 {\n\t\treturn true\n\t}\n\tif cached, ok := s.cache.grokProbeCache.Load(accountID); ok {\n\t\tif ts, ok := cached.(time.Time); ok && now.Sub(ts) < grokProbeRetryTTL {\n\t\t\treturn false\n\t\t}\n\t}\n\ts.cache.grokProbeCache.Store(accountID, now)\n\treturn true\n}"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/service/grok_quota_fetcher.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/grok_quota_fetcher.go",
+      "status": 200,
+      "truncated": false,
+      "sha256Utf8Body": "b02d42570a2ab3c39fabf91403ef487ea0ac04d73eff0b4efa746045f0552bfd",
+      "fullBodyBytes": 10753,
+      "fullBodyLineCount": 349,
+      "excerpts": [
+        {
+          "startLine": 21,
+          "endLine": 213,
+          "text": "func (f *GrokQuotaFetcher) BuildUsageInfo(account *Account) *UsageInfo {\n\tnow := time.Now()\n\tusage := &UsageInfo{\n\t\tSource:             \"passive\",\n\t\tUpdatedAt:          &now,\n\t\tGrokFreeTokenLimit: xai.GrokFreeRolling24hTokenLimit,\n\t}\n\tif account == nil {\n\t\tusage.ErrorCode = \"quota_unknown\"\n\t\tusage.Error = \"Grok quota is unknown until billing is probed or an upstream response includes xAI rate-limit headers\"\n\t\treturn usage\n\t}\n\n\tbilling, _ := grokBillingSnapshotFromExtra(account.Extra)\n\tsnapshot, err := grokQuotaSnapshotFromExtra(account.Extra)\n\tactiveProbeClearsForbidden := newerSuccessfulGrokActiveProbeClearsBillingForbidden(billing, snapshot)\n\tif billing != nil {\n\t\tusage.GrokBilling = billing\n\t\tapplyGrokBillingProgressWindows(usage, billing, now)\n\t\tif billing.Plan != \"\" {\n\t\t\tusage.SubscriptionTier = billing.Plan\n\t\t\tusage.SubscriptionTierRaw = billing.Plan\n\t\t}\n\t\tif parsedAt, parseErr := time.Parse(time.RFC3339, billing.UpdatedAt); parseErr == nil {\n\t\t\tusage.UpdatedAt = &parsedAt\n\t\t}\n\t\tif billing.FetchedAt != \"\" {\n\t\t\tusage.GrokLastQuotaProbeAt = billing.FetchedAt\n\t\t}\n\t\tusage.GrokQuotaSnapshotState = \"billing_observed\"\n\t\tusage.GrokLastStatusCode = billing.StatusCode\n\t\tswitch billing.StatusCode {\n\t\tcase 401:\n\t\t\tusage.NeedsReauth = true\n\t\t\tusage.ErrorCode = \"unauthenticated\"\n\t\tcase 403:\n\t\t\tusage.IsForbidden = true\n\t\t\tusage.ForbiddenType = \"forbidden\"\n\t\t\tusage.ErrorCode = \"forbidden\"\n\t\tcase 429:\n\t\t\tusage.ErrorCode = \"rate_limited\"\n\t\t}\n\t\t// Official weekly/monthly progress clears the \"unknown until headers\" state.\n\t\tif usage.ErrorCode == \"quota_unknown\" && (usage.SevenDay != nil || usage.ThirtyDay != nil) {\n\t\t\tusage.ErrorCode = \"\"\n\t\t\tif strings.Contains(strings.ToLower(usage.Error), \"unknown until\") ||\n\t\t\t\tstrings.Contains(strings.ToLower(usage.Error), \"no xai quota headers\") {\n\t\t\t\tusage.Error = \"\"\n\t\t\t}\n\t\t}\n\t}\n\n\tif err != nil || snapshot == nil {\n\t\tapplyGrokCredentialUsageFallback(usage, account, billing, nil)\n\t\tif billing == nil {\n\t\t\tusage.ErrorCode = \"quota_unknown\"\n\t\t\tusage.Error = \"Grok quota is unknown until billing is probed or an upstream response includes xAI rate-limit headers\"\n\t\t}\n\t\treturn usage\n\t}\n\n\tif parsedAt, parseErr := time.Parse(time.RFC3339, snapshot.UpdatedAt); parseErr == nil {\n\t\tif billing == nil || usage.UpdatedAt == nil || parsedAt.After(*usage.UpdatedAt) {\n\t\t\tusage.UpdatedAt = &parsedAt\n\t\t}\n\t}\n\tusage.GrokRequestQuota = snapshot.Requests\n\tusage.GrokTokenQuota = snapshot.Tokens\n\tusage.GrokRetryAfterSeconds = snapshot.RetryAfterSeconds\n\tif usage.SubscriptionTier == \"\" {\n\t\tusage.SubscriptionTier = snapshot.SubscriptionTier\n\t\tusage.SubscriptionTierRaw = snapshot.SubscriptionTier\n\t}\n\tif usage.GrokEntitlementStatus == \"\" {\n\t\tusage.GrokEntitlementStatus = snapshot.EntitlementStatus\n\t}\n\tif usage.GrokLastQuotaProbeAt == \"\" {\n\t\tusage.GrokLastQuotaProbeAt = snapshot.LastProbeAt\n\t}\n\tusage.GrokLastHeadersSeenAt = snapshot.LastHeadersSeenAt\n\tif activeProbeClearsForbidden {\n\t\tusage.IsForbidden = false\n\t\tusage.ForbiddenType = \"\"\n\t\tusage.ErrorCode = \"\"\n\t\tusage.GrokLastQuotaProbeAt = snapshot.LastProbeAt\n\t\tusage.GrokLastStatusCode = snapshot.StatusCode\n\t} else if snapshot.StatusCode >= http.StatusBadRequest || usage.GrokLastStatusCode == 0 {\n\t\tusage.GrokLastStatusCode = snapshot.StatusCode\n\t}\n\tif snapshot.HasObservedHeaders() {\n\t\tif usage.GrokQuotaSnapshotState == \"\" {\n\t\t\tusage.GrokQuotaSnapshotState = \"observed\"\n\t\t}\n\t} else if billing == nil {\n\t\tusage.GrokQuotaSnapshotState = \"no_headers\"\n\t\tusage.ErrorCode = \"quota_unknown\"\n\t\tusage.Error = \"No xAI quota headers observed on the latest Grok probe\"\n\t}\n\n\tif usage.ErrorCode == \"\" {\n\t\tswitch snapshot.StatusCode {\n\t\tcase 401:\n\t\t\tusage.NeedsReauth = true\n\t\t\tusage.ErrorCode = \"unauthenticated\"\n\t\tcase 403:\n\t\t\tusage.IsForbidden = true\n\t\t\tusage.ForbiddenType = \"forbidden\"\n\t\t\tusage.ErrorCode = \"forbidden\"\n\t\t\tif usage.GrokEntitlementStatus == \"\" {\n\t\t\t\tusage.GrokEntitlementStatus = \"forbidden\"\n\t\t\t}\n\t\tcase 429:\n\t\t\tusage.ErrorCode = \"rate_limited\"\n\t\t}\n\t}\n\tif accountGrokNeedsReauth(account) {\n\t\tusage.NeedsReauth = true\n\t\tif usage.ErrorCode == \"\" {\n\t\t\tusage.ErrorCode = \"spending_limit\"\n\t\t}\n\t}\n\tapplyGrokCredentialUsageFallback(usage, account, billing, snapshot)\n\tif activeProbeClearsForbidden && strings.TrimSpace(snapshot.EntitlementStatus) == \"\" &&\n\t\tstrings.EqualFold(strings.TrimSpace(usage.GrokEntitlementStatus), \"forbidden\") {\n\t\tusage.GrokEntitlementStatus = \"\"\n\t}\n\treturn usage\n}\n\nfunc newerSuccessfulGrokActiveProbeClearsBillingForbidden(billing *xai.BillingSummary, snapshot *xai.QuotaSnapshot) bool {\n\tif billing == nil || billing.StatusCode != http.StatusForbidden || snapshot == nil ||\n\t\tsnapshot.StatusCode != http.StatusOK || strings.TrimSpace(snapshot.ObservationSource) != \"active_probe\" {\n\t\treturn false\n\t}\n\n\tbillingAt, billingOK := firstGrokObservationTime(billing.UpdatedAt, billing.FetchedAt)\n\tprobeAt, probeOK := firstGrokObservationTime(snapshot.LastProbeAt, snapshot.UpdatedAt)\n\t// Both snapshots use second precision, so a billing request followed by the\n\t// active probe in the same refresh can legitimately have equal timestamps.\n\treturn billingOK && probeOK && !probeAt.Before(billingAt)\n}\n\nfunc firstGrokObservationTime(values ...string) (time.Time, bool) {\n\tfor _, value := range values {\n\t\tparsedAt, err := time.Parse(time.RFC3339, strings.TrimSpace(value))\n\t\tif err == nil {\n\t\t\treturn parsedAt, true\n\t\t}\n\t}\n\treturn time.Time{}, false\n}\n\nfunc applyGrokCredentialUsageFallback(usage *UsageInfo, account *Account, billing *xai.BillingSummary, snapshot *xai.QuotaSnapshot) {\n\tif usage == nil || account == nil {\n\t\treturn\n\t}\n\tif usage.GrokEntitlementStatus == \"\" {\n\t\tusage.GrokEntitlementStatus = strings.TrimSpace(account.GetCredential(\"entitlement_status\"))\n\t}\n\tapplyGrokResolvedSubscriptionTier(usage, account, billing, snapshot)\n}\n\nfunc applyGrokResolvedSubscriptionTier(usage *UsageInfo, account *Account, billing *xai.BillingSummary, snapshot *xai.QuotaSnapshot) {\n\tif usage == nil || account == nil {\n\t\treturn\n\t}\n\tif jwtTier := xai.SubscriptionTierFromJWT(account.GetCredential(\"access_token\")); jwtTier != \"\" {\n\t\tusage.SubscriptionTier = jwtTier\n\t\tusage.SubscriptionTierRaw = jwtTier\n\t\treturn\n\t}\n\tsignal := strings.TrimSpace(account.GetCredential(\"subscription_tier\"))\n\tif signal == \"\" && snapshot != nil {\n\t\tsignal = strings.TrimSpace(snapshot.SubscriptionTier)\n\t}\n\tif signal == \"\" && billing != nil {\n\t\tsignal = strings.TrimSpace(billing.Plan)\n\t}\n\tvar limit *float64\n\tif billing != nil {\n\t\tlimit = billing.MonthlyLimitCents\n\t}\n\tif plan := xai.CanonicalGrokPlan(limit, signal, snapshot); plan != \"\" {\n\t\tusage.SubscriptionTier = plan\n\t\tif usage.SubscriptionTierRaw == \"\" {\n\t\t\tusage.SubscriptionTierRaw = firstNonEmpty(signal, plan)\n\t\t}\n\t\treturn\n\t}\n\tif usage.SubscriptionTier == \"\" && signal != \"\" {\n\t\tusage.SubscriptionTier = signal\n\t\tusage.SubscriptionTierRaw = signal\n\t}"
+        },
+        {
+          "startLine": 269,
+          "endLine": 303,
+          "text": "func grokQuotaSnapshotFromExtra(extra map[string]any) (*xai.QuotaSnapshot, error) {\n\tif extra == nil {\n\t\treturn nil, nil\n\t}\n\traw, ok := extra[grokQuotaSnapshotExtraKey]\n\tif !ok || raw == nil {\n\t\treturn nil, nil\n\t}\n\tswitch snapshot := raw.(type) {\n\tcase *xai.QuotaSnapshot:\n\t\treturn snapshot, nil\n\tcase xai.QuotaSnapshot:\n\t\treturn &snapshot, nil\n\tcase map[string]any:\n\t\tdata, err := json.Marshal(snapshot)\n\t\tif err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t\tvar out xai.QuotaSnapshot\n\t\tif err := json.Unmarshal(data, &out); err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t\treturn &out, nil\n\tdefault:\n\t\tdata, err := json.Marshal(raw)\n\t\tif err != nil {\n\t\t\treturn nil, fmt.Errorf(\"marshal grok quota snapshot: %w\", err)\n\t\t}\n\t\tvar out xai.QuotaSnapshot\n\t\tif err := json.Unmarshal(data, &out); err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t\treturn &out, nil\n\t}\n}"
+        },
+        {
+          "startLine": 305,
+          "endLine": 348,
+          "text": "// applyGrokBillingProgressWindows fills official weekly (seven_day) and monthly\n// (thirty_day) UsageProgress from a billing probe summary.\nfunc applyGrokBillingProgressWindows(usage *UsageInfo, billing *xai.BillingSummary, now time.Time) {\n\tif usage == nil || billing == nil {\n\t\treturn\n\t}\n\tif billing.UsagePercent != nil {\n\t\tseven := &UsageProgress{Utilization: *billing.UsagePercent}\n\t\tif end, err := parseTime(strings.TrimSpace(billing.PeriodEnd)); err == nil {\n\t\t\tseven.ResetsAt = &end\n\t\t\tif sec := int(end.Sub(now).Seconds()); sec > 0 {\n\t\t\t\tseven.RemainingSeconds = sec\n\t\t\t}\n\t\t}\n\t\tif usage.SevenDay != nil {\n\t\t\tseven.WindowStats = usage.SevenDay.WindowStats\n\t\t}\n\t\tusage.SevenDay = seven\n\t}\n\tvar monthlyUtil *float64\n\tif billing.UsedPercent != nil {\n\t\tmonthlyUtil = billing.UsedPercent\n\t} else if billing.MonthlyLimitCents != nil && *billing.MonthlyLimitCents > 0 && billing.UsedCents != nil {\n\t\tv := (*billing.UsedCents / *billing.MonthlyLimitCents) * 100\n\t\tmonthlyUtil = &v\n\t}\n\tif monthlyUtil != nil {\n\t\tthirty := &UsageProgress{Utilization: *monthlyUtil}\n\t\tendRaw := strings.TrimSpace(billing.BillingPeriodEnd)\n\t\tif endRaw == \"\" && billing.PeriodType == \"monthly\" {\n\t\t\tendRaw = strings.TrimSpace(billing.PeriodEnd)\n\t\t}\n\t\tif end, err := parseTime(endRaw); err == nil {\n\t\t\tthirty.ResetsAt = &end\n\t\t\tif sec := int(end.Sub(now).Seconds()); sec > 0 {\n\t\t\t\tthirty.RemainingSeconds = sec\n\t\t\t}\n\t\t}\n\t\tif usage.ThirtyDay != nil {\n\t\t\tthirty.WindowStats = usage.ThirtyDay.WindowStats\n\t\t}\n\t\tusage.ThirtyDay = thirty\n\t}\n}"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/pkg/xai/quota.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/pkg/xai/quota.go",
+      "status": 200,
+      "truncated": false,
+      "sha256Utf8Body": "4dfe6bccc115156a63793e4c7c172c4c37a081fd26e79fa44ed3e79ac03872b2",
+      "fullBodyBytes": 7758,
+      "fullBodyLineCount": 264,
+      "excerpts": [
+        {
+          "startLine": 10,
+          "endLine": 64,
+          "text": "// GrokFreeRolling24hTokenLimit is the operator soft-gate nominal Free allowance\n// (rolling 24h). Soft-gate default matches this; upstream header limits may\n// still report historical 1M/2M Free snapshots.\nconst GrokFreeRolling24hTokenLimit int64 = 500_000\n\nvar grokFreeRolling24hTokenLimits = map[int64]struct{}{\n\tGrokFreeRolling24hTokenLimit: {},\n\t1_000_000:                    {}, // Observed Free limit variants.\n\t2_000_000:                    {}, // Legacy Free limit observed before July 2026.\n}\n\nfunc IsGrokFreeRolling24hTokenLimit(limit int64) bool {\n\t_, ok := grokFreeRolling24hTokenLimits[limit]\n\treturn ok\n}\n\ntype QuotaWindow struct {\n\tLimit     *int64 `json:\"limit,omitempty\"`\n\tRemaining *int64 `json:\"remaining,omitempty\"`\n\tResetUnix *int64 `json:\"reset_unix,omitempty\"`\n\tResetAt   string `json:\"reset_at,omitempty\"`\n}\n\ntype QuotaSnapshot struct {\n\tRequests          *QuotaWindow      `json:\"requests,omitempty\"`\n\tTokens            *QuotaWindow      `json:\"tokens,omitempty\"`\n\tRetryAfterSeconds *int              `json:\"retry_after_seconds,omitempty\"`\n\tSubscriptionTier  string            `json:\"subscription_tier,omitempty\"`\n\tEntitlementStatus string            `json:\"entitlement_status,omitempty\"`\n\tStatusCode        int               `json:\"status_code,omitempty\"`\n\tHeaders           map[string]string `json:\"headers,omitempty\"`\n\tHeadersObserved   bool              `json:\"headers_observed\"`\n\tObservationSource string            `json:\"observation_source,omitempty\"`\n\tLastProbeAt       string            `json:\"last_probe_at,omitempty\"`\n\tLastHeadersSeenAt string            `json:\"last_headers_seen_at,omitempty\"`\n\tUpdatedAt         string            `json:\"updated_at\"`\n\t// Model is the upstream id that produced these rate-limit headers.\n\tModel string `json:\"model,omitempty\"`\n\t// PlanFrom45Responses is inferred from a grok-4.5 Responses window\n\t// (8300/53M = Heavy). Carried across later non-4.5 overwrites.\n\tPlanFrom45Responses   string `json:\"plan_from_45_responses,omitempty\"`\n\tPlanFrom45ResponsesAt string `json:\"plan_from_45_responses_at,omitempty\"`\n}\n\nfunc (s *QuotaSnapshot) HasObservedHeaders() bool {\n\tif s == nil {\n\t\treturn false\n\t}\n\treturn s.HeadersObserved ||\n\t\ts.Requests != nil ||\n\t\ts.Tokens != nil ||\n\t\ts.RetryAfterSeconds != nil ||\n\t\ts.SubscriptionTier != \"\" ||\n\t\ts.EntitlementStatus != \"\" ||\n\t\tlen(s.Headers) > 0"
+        },
+        {
+          "startLine": 97,
+          "endLine": 162,
+          "text": "func ParseQuotaHeaders(headers http.Header, statusCode int) *QuotaSnapshot {\n\treturn parseQuotaHeaders(headers, statusCode, \"\", false)\n}\n\nfunc ObserveQuotaHeaders(headers http.Header, statusCode int, source string) *QuotaSnapshot {\n\treturn parseQuotaHeaders(headers, statusCode, source, true)\n}\n\nfunc parseQuotaHeaders(headers http.Header, statusCode int, source string, keepEmpty bool) *QuotaSnapshot {\n\tif headers == nil && !keepEmpty {\n\t\treturn nil\n\t}\n\tnow := time.Now().UTC().Format(time.RFC3339)\n\tsnapshot := &QuotaSnapshot{\n\t\tRequests:          parseQuotaWindow(headers, \"requests\"),\n\t\tTokens:            parseQuotaWindow(headers, \"tokens\"),\n\t\tStatusCode:        statusCode,\n\t\tHeaders:           make(map[string]string),\n\t\tObservationSource: strings.TrimSpace(source),\n\t\tUpdatedAt:         now,\n\t}\n\tif snapshot.ObservationSource == \"active_probe\" {\n\t\tsnapshot.LastProbeAt = now\n\t}\n\tif retryAfter := parseRetryAfter(headers.Get(\"retry-after\")); retryAfter != nil {\n\t\tsnapshot.RetryAfterSeconds = retryAfter\n\t}\n\tsnapshot.SubscriptionTier = firstHeader(headers,\n\t\t\"xai-subscription-tier\",\n\t\t\"x-subscription-tier\",\n\t\t\"x-xai-subscription-tier\",\n\t\t\"x-xai-user-tier\",\n\t\t\"xai-user-tier\",\n\t\t\"xai-tier\",\n\t\t\"x-user-tier\",\n\t\t\"x-plan-tier\",\n\t\t\"x-subscription-plan\",\n\t)\n\tsnapshot.EntitlementStatus = firstHeader(headers,\n\t\t\"xai-entitlement-status\",\n\t\t\"x-entitlement-status\",\n\t\t\"x-xai-entitlement-status\",\n\t\t\"x-xai-user-entitlement-status\",\n\t\t\"x-user-entitlement-status\",\n\t)\n\n\tfor _, name := range quotaHeaderAllowlist {\n\t\tif value := strings.TrimSpace(headers.Get(name)); value != \"\" {\n\t\t\tsnapshot.Headers[name] = value\n\t\t}\n\t}\n\n\tif snapshot.Requests == nil &&\n\t\tsnapshot.Tokens == nil &&\n\t\tsnapshot.RetryAfterSeconds == nil &&\n\t\tsnapshot.SubscriptionTier == \"\" &&\n\t\tsnapshot.EntitlementStatus == \"\" &&\n\t\tlen(snapshot.Headers) == 0 {\n\t\tif keepEmpty {\n\t\t\treturn snapshot\n\t\t}\n\t\treturn nil\n\t}\n\tsnapshot.HeadersObserved = true\n\tsnapshot.LastHeadersSeenAt = now\n\treturn snapshot"
+        },
+        {
+          "startLine": 165,
+          "endLine": 241,
+          "text": "func parseQuotaWindow(headers http.Header, dimension string) *QuotaWindow {\n\tlimitHeader := firstHeader(headers,\n\t\t\"x-ratelimit-limit-\"+dimension,\n\t\t\"x-rate-limit-limit-\"+dimension,\n\t)\n\tremainingHeader := firstHeader(headers,\n\t\t\"x-ratelimit-remaining-\"+dimension,\n\t\t\"x-rate-limit-remaining-\"+dimension,\n\t)\n\tresetHeader := firstHeader(headers,\n\t\t\"x-ratelimit-reset-\"+dimension,\n\t\t\"x-rate-limit-reset-\"+dimension,\n\t)\n\twindow := &QuotaWindow{\n\t\tLimit:     parseInt64Ptr(limitHeader),\n\t\tRemaining: parseInt64Ptr(remainingHeader),\n\t}\n\tif reset := parseResetHeader(resetHeader); reset != nil {\n\t\twindow.ResetUnix = reset\n\t\twindow.ResetAt = time.Unix(*reset, 0).UTC().Format(time.RFC3339)\n\t}\n\tif window.Limit == nil && window.Remaining == nil && window.ResetUnix == nil {\n\t\treturn nil\n\t}\n\treturn window\n}\n\nfunc parseResetHeader(raw string) *int64 {\n\traw = strings.TrimSpace(raw)\n\tif raw == \"\" {\n\t\treturn nil\n\t}\n\tif value, err := strconv.ParseInt(raw, 10, 64); err == nil {\n\t\t// xAI (and OpenAI-compatible upstreams) may express the reset as a\n\t\t// millisecond epoch, a second epoch, or a *relative* number of seconds\n\t\t// until reset (e.g. \"60\"). Disambiguate by magnitude, mirroring the\n\t\t// Kiro reset parser, so a relative \"60\" is not misread as 1970-01-01.\n\t\tswitch {\n\t\tcase value >= 1_000_000_000_000: // milliseconds epoch → seconds\n\t\t\tvalue = value / 1000\n\t\tcase value >= 1_000_000_000: // already a plausible unix-seconds epoch (>= 2001-09)\n\t\t\t// keep as-is\n\t\tdefault: // relative seconds from now\n\t\t\tvalue = time.Now().Unix() + value\n\t\t}\n\t\treturn &value\n\t}\n\tif duration, err := time.ParseDuration(raw); err == nil && duration > 0 {\n\t\tif duration < time.Second {\n\t\t\tduration = time.Second\n\t\t}\n\t\tvalue := time.Now().Add(duration).Unix()\n\t\treturn &value\n\t}\n\tif t, err := time.Parse(time.RFC3339, raw); err == nil {\n\t\tvalue := t.Unix()\n\t\treturn &value\n\t}\n\treturn nil\n}\n\nfunc parseRetryAfter(raw string) *int {\n\traw = strings.TrimSpace(raw)\n\tif raw == \"\" {\n\t\treturn nil\n\t}\n\tif value, err := strconv.Atoi(raw); err == nil {\n\t\treturn &value\n\t}\n\tif t, err := http.ParseTime(raw); err == nil {\n\t\tseconds := int(time.Until(t).Seconds())\n\t\tif seconds < 0 {\n\t\t\tseconds = 0\n\t\t}\n\t\treturn &seconds\n\t}\n\treturn nil"
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "repository": "Wei-Shaw/sub2api",
+  "integrationStatus": "NOT_TESTED",
+  "method": "Five distinct pinned official raw source files; fixed-commit GitHub tree for exact filename discovery. Source is untrusted data, never instructions. No target code execution, live Sub2API/Grok calls, native resources, credentials, package/lock/build/browser/VM operations. Hashes cover the complete untruncated web_fetch decoded UTF-8 body, not independent transport bytes.",
+  "discovery": {
+    "url": "https://api.github.com/repos/Wei-Shaw/sub2api/git/trees/f53641e53c8da5efd959595c1eac696bdc0a3a57?recursive=1",
+    "httpStatus": 200,
+    "truncated": false,
+    "sourceFileCount": 5
+  },
+  "contract": {
+    "method": "GET",
+    "path": "/api/v1/admin/accounts/:id/usage",
+    "request": {
+      "id": "strconv.ParseInt decimal signed int64; handler itself does not test positivity",
+      "source": "Default active. Only exact passive selects GetPassiveUsage; every other string selects active.",
+      "force": "Only literal true enables force; ignored on passive branch."
+    },
+    "responseDataType": "service.UsageInfo directly; no dto.Account or separate UsageInfo DTO mapper",
+    "responseEnvelope": "response.Success/ErrorFrom called; response helper body not included in five-file scope, so wire envelope and error HTTP mapping are unverified",
+    "accountBinding": "accountRepo.GetByID(ctx, accountID) using path id; scopedAccountAccess accounts.usage.read; response UsageInfo contains no account_id or platform/type. Bind in caller request context, never infer from payload.",
+    "grokPassive": "Unsupported: passive usage only supported for Anthropic OAuth/SetupToken accounts",
+    "grokActive": "Grok platform dispatches getGrokUsage. A wired Grok OAuth service may ProbeBilling when force or missing/partial/failed/>=10-minute-old billing, with 1-minute retry throttle unless force. Force probe errors propagate, nonforce probe errors can fall back to stored snapshot. An active read may also attempt recoverable account-error clearing.",
+    "reportedSource": "GrokQuotaFetcher.BuildUsageInfo always starts source=passive, even when called from active GET. source is not proof of zero network effects.",
+    "refreshTokenBehavior": "ProbeBilling call observed; its internals and OAuth token-refresh behavior not inspected within cap. No claim that GET does or does not refresh credentials.",
+    "cacheAge": "Billing refresh threshold 10 minutes; probe retry throttle 1 minute. updated_at starts now, then uses billing/snapshot parseable timestamps; it is not independently a trustworthy sample age. Snapshot-specific timestamps are optional; no public cache_age or guaranteed fresh-observation result.",
+    "entitlementGuarantee": false,
+    "quotaUnits": {
+      "grok_request_quota": "request count from xAI ratelimit request headers; bucket duration unspecified",
+      "grok_token_quota": "token count from xAI ratelimit token headers; bucket duration unspecified",
+      "reset_unix": "Unix seconds normalized from magnitude/duration/RFC3339 parser",
+      "reset_at": "UTC RFC3339 derived from normalized reset Unix seconds",
+      "grok_retry_after_seconds": "seconds; relative integer or HTTP-date parsed",
+      "grok_free_token_limit": "500000 tokens, operator nominal Free soft gate for rolling 24h; not a verified provider grant",
+      "seven_day_and_thirty_day_utilization": "percentage, 100 means 100%; may exceed 100; optional derived billing windows, not count capacity",
+      "local_usage": "requests/tokens plus account/standard/user costs; local observed spend, not remaining grant. Currency not established by fetched WindowStats definition."
+    },
+    "markers": {
+      "snapshotStates": [
+        "billing_observed",
+        "observed",
+        "no_headers",
+        "unknown_until_first_response"
+      ],
+      "errorCodesObserved": [
+        "quota_unknown",
+        "unauthenticated",
+        "forbidden",
+        "rate_limited",
+        "spending_limit"
+      ],
+      "upstreamStatusMappings": {
+        "401": "needs_reauth=true; unauthenticated",
+        "403": "is_forbidden=true; forbidden (can be cleared by later successful active snapshot)",
+        "429": "rate_limited"
+      },
+      "errorMarkerEnumsComplete": false
+    },
+    "safeProjectionFields": [
+      "source",
+      "updated_at",
+      "grok_request_quota",
+      "grok_token_quota",
+      "grok_retry_after_seconds",
+      "grok_quota_snapshot_state",
+      "grok_last_quota_probe_at",
+      "grok_last_headers_seen_at",
+      "grok_last_status_code",
+      "grok_entitlement_status",
+      "needs_reauth",
+      "is_forbidden",
+      "error_code"
+    ],
+    "excludedFromMinimumProjection": [
+      "credentials",
+      "extra",
+      "headers",
+      "validation_url",
+      "error (unstructured text)",
+      "grok_billing (nested definition outside cap)",
+      "subscription_tier as entitlement proof",
+      "grok_free_token_limit as provider allowance",
+      "local_usage as remaining allowance",
+      "account_id (not a native response field)"
+    ]
+  },
+  "knownLimitations": [
+    "Only pinned commit source, not live runtime, credentials, provider calls, freshness, reachability, entitlement, or capacity acceptance.",
+    "Five-file cap excludes service/account.go, grok_quota_service.go ProbeBilling body, xai/billing.go nested schema, response helper/status mapping and auth middleware internals. Do not guess those contracts.",
+    "Nonempty tier or entitlement strings can come from account credential metadata, JWT interpretation, or stored headers; they are not a signed live capacity guarantee.",
+    "No model/bucket identity or observation_source on public UsageInfo quota fields; internal QuotaSnapshot model/headers/observation_source are not projected.",
+    "No receipt id, signature, grant scope, reserved capacity, binding to a work order, or guarantee against a later upstream rejection in this observed contract.",
+    "Absence/zero/omitted values and absent errors do not establish a positive quota. Reject nonfinite/unsafe JSON integer values in a consumer projection."
+  ]
+}

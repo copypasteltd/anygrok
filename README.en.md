@@ -136,6 +136,10 @@ Captured from the actual local in-memory demo, without real upstream resources o
 
 The integration screenshot shows the actual developer-contract page, **not an unimplemented browser-extension UI**. Unpublished model routes remain closed. Media does not establish real payment, upstream billing, PostgreSQL durability or production security acceptance.
 
+## Native supply snapshot refresh
+
+Fixed Grok usage GETs, independent attestation and authoritative persistence are implemented;182 related regression tests passed. Snapshot counters do not become verified included capacity. Unknown, stale and revoked states remain explicit. See [deployment](<docs/guides/supply-observation.en.md>) and [executed evidence](<docs/remediation/capacity-refresh-2026-12-03/README.en.md>).
+
 ## Source candidates and reconstruction
 
 [Immutable candidates and independent clean reconstruction](<docs/guides/source-reconstruction.en.md>) covers fixed-commit archives, preservation of old bytes, fresh dependency installation, builds and in-memory smoke. CRC/hashes and AST declarations are not executed tests or production acceptance; actual results are recorded separately.

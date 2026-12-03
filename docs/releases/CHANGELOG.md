@@ -4,6 +4,14 @@
 
 本记录区分当前未发布工作与历史归档。package.version、Git commit/push、tag/release、外部商业批准和生产 promote 是不同事实。未记录的版本不推测其发布日期或完成度。
 
+## 原生Grok快照刷新与权威持久化 · 2026-12-03
+
+- 接入固定原生账户用量GET及显式签名scope/配置，不修改Sub2API；接口可能探测上游，不能称完全无副作用。
+- 增加独立readback/signing、原始容量/刷新凭证、当前before-state与原始registry重演、规范化持久化。原生计数仍不证明included额度或权益。
+- 未知错误、旧header/新probe、过期、错namespace/owner/binding、原始凭证撤销与数值越权均拒绝或保持unknown；健康刷新不恢复共享或人工暂停。
+- 修复政策撤权/门禁停止时无法持久化hold，以及公开Supply policy透出内部字段导致严格DTO500。原始失败记录保留。
+- 最终相关回归15文件182/182，全仓构建、190当前源码闭包严格测试类型与27文件ESLint通过；捕获3种实际路由容量响应。无真实PG/native/商业验收。详见[本轮证据](<../remediation/capacity-refresh-2026-12-03/README.md>)。
+
 ## 不可变源码候选与重建工具 · 2026-12-03
 
 - 候选ZIP、manifest和validation使用独立不可变名称，拒绝同名覆盖；候选绑定完整Git提交，要求干净工作树与精确跟踪成员。

@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T01:08:13.598Z",
-  "latestGoalRound": 4,
-  "latestReport": "docs/remediation/source-candidate-2026-12-03/README.md",
+  "updatedAt": "2026-12-03T02:28:46.100Z",
+  "latestGoalRound": 3,
+  "latestReport": "docs/remediation/capacity-refresh-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -63,7 +63,7 @@
   "next": [
     {
       "priority": 1,
-      "work": "Real target acceptance: business PG migrations/roles/concurrency/recovery, native source/IdP/payment, backup and deployed process isolation."
+      "work": "Real target acceptance: native supply snapshot scope, independent included-capacity/entitlement authority, business PG migrations/roles/concurrency/recovery, native/IdP/payment, backup and deployed isolation."
     },
     {
       "priority": 2,
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
+  "verificationState": "NATIVE_SUPPLY_OBSERVATION_LOCAL_VERIFIED_TARGET_ACCEPTANCE_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -126,5 +126,14 @@
     "independentRebuild": "PASS_13_EXECUTED_STEPS",
     "result": "docs/remediation/source-candidate-2026-12-03/status.json",
     "oldArtifactsUnchanged": 10
+  },
+  "nativeSupplyObservation": {
+    "source": "docs/remediation/capacity-refresh-2026-12-03/status.json",
+    "testsPassed": 182,
+    "testsFailed": 0,
+    "nativeCommit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+    "includedCapacity": "unknown",
+    "entitlementVerified": false,
+    "scope": "Fixed native GET + independent source signer + original receipt replay + normalized persistence; synthetic HTTP/fake SQL/API routes only"
   }
 }

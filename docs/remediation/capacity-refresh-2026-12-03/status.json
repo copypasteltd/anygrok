@@ -1,0 +1,65 @@
+{
+  "schema_version": "anygrok.native-supply-observation.v1",
+  "checkedAt": "2026-12-03T02:26:09.432Z",
+  "sourceStatus": "IMPLEMENTED_LOCAL_NOT_TARGET_ACCEPTED",
+  "task": "U-12",
+  "nativeCommit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "scope": "Fixed Grok account usage snapshot GET, explicit signed capability/freshness policy, independent current-state readback/source signing, exact original receipt replay, capacity/operation normalized persistence, owner public status projection",
+  "quantities": {
+    "classification": "upstream_snapshot_only",
+    "includedRemaining": null,
+    "entitlementVerified": false
+  },
+  "validation": {
+    "relatedRegression": {
+      "total": 182,
+      "passed": 182,
+      "failed": 0,
+      "files": 15,
+      "path": "final-related-regression.json"
+    },
+    "build": {
+      "status": "PASS",
+      "command": "node node_modules/typescript/bin/tsc -b --force --pretty false",
+      "scope": "all declared service package outputs; no generated JS/declarations beside TS"
+    },
+    "strictTests": {
+      "status": "PASS",
+      "sourceClosure": 190,
+      "path": "strict-source-tests.json"
+    },
+    "eslint": {
+      "status": "PASS",
+      "files": 27,
+      "path": "eslint-final.json"
+    },
+    "actualHttpCapture": {
+      "status": "PASS",
+      "source": "Actual authenticated Fastify inject through Nest; no listener/native endpoint",
+      "scenarios": [
+        "unknown-entitlement",
+        "stale-source",
+        "held-source"
+      ],
+      "path": "capacity-response-capture.json"
+    }
+  },
+  "review": {
+    "policyRevocationHold": "fixed and verified in actual worker/source chain + authoritative replay",
+    "publicPolicyContract": "internal fields filtered without deleting source state; API strict contract passed",
+    "unknownErrors": "fixed markers retained; raw error text excluded",
+    "newProbeOldHeaders": "cannot renew healthy source using recent probe alone"
+  },
+  "failedAttempts": "Initial credential/profile, ACK digest and fixture UUID/import/type issues and discovered production gaps retained in reports; no failed report rewritten as PASS",
+  "remaining": [
+    "Independent actual included-capacity/entitlement source and commercial authorization",
+    "Native target capability execution and signed production manifest",
+    "Real business PostgreSQL migration/role/concurrency/recovery validation",
+    "Source reconstruction evidence applies to its fixed source commit; new archive must bind this round separately"
+  ],
+  "productionRelease": "HOLD",
+  "nativeKernelModified": false,
+  "nativeDatabaseAccess": false,
+  "secondModelDebit": false,
+  "localVirtualization": false
+}

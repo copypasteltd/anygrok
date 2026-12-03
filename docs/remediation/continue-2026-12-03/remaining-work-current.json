@@ -3164,7 +3164,7 @@
       "types": [
         "接线"
       ],
-      "remaining": "真实capacity/entitlement adapter及独立健康/权益来源正向接入；当前refresh直接hold。",
+      "remaining": "Fixed native Grok snapshot GET, explicit signed scope/config, independent source readback/signing, raw registry receipts, normalized authoritative persistence and typed revoked-policy holds implemented;182 related tests passed. Real included allowance/entitlement source, target native capability execution and PG acceptance remain unavailable/unexecuted. Native counts remain unknown included capacity.",
       "evidence": [
         {
           "path": "apps/worker/src/supply-executor.ts",
@@ -3176,7 +3176,10 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "open"
+      "currentCodeStatus": "implemented_native_snapshot_independent_refresh_external_entitlement_pending",
+      "historicalRemaining": "真实capacity/entitlement adapter及独立健康/权益来源正向接入；当前refresh直接hold。",
+      "closureEvidence": "docs/remediation/capacity-refresh-2026-12-03/status.json",
+      "validation": "15 files182/182; full tsc build; strict current-source test closure190files;27changed source/test ESLint;3 actual authenticated injected HTTP response captures."
     },
     {
       "id": "U-13",
@@ -3664,6 +3667,6 @@
     "Do not call observation time a query time; capacityView separates observation/as_of, real source positive path still missing.",
     "Do not say append-only, export download audit, configuration rollback UI or incident ACK API do not exist; remaining gaps are specific fields/call paths/activation."
   ],
-  "updatedAt": "2026-12-03T01:08:13.598Z",
-  "updatedByImplementationBatch": "02+03+publication+immutable-candidate"
+  "updatedAt": "2026-12-03T02:28:46.100Z",
+  "updatedByImplementationBatch": "02+03+publication+immutable-candidate+native-supply-observation"
 }

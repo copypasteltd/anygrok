@@ -1,4 +1,5 @@
 import { Context } from './context.js';
+import {assertSupplyRefreshFacts} from './supply-refresh.js';
 import type { Actor, DomainRecord, EngineDependencies, PlatformState } from './types.js';
 import { assert, bump, digest, object, required, str, strings, text, utc } from './utils.js';
 import { assertApprovalRecords, assertEvidenceRecords } from './evidence-registry.js';
@@ -34,7 +35,7 @@ export type SupplyProofFacts =
     | (ProofScope & { stage: 'supply_abort_resolve'; authorizationId: string; originalDispatchId: string | null; disposition: 'account_found' | 'no_account_created'; nativeAccountId: string | null; credentialHandleRef: string | null; resolutionEvidenceIds: string[] })
     | (ProofScope & { stage: 'supply_abort_stop'; authorizationId: string; nativeAccountId: string; schedulable: false; groupIds: string[] })
     | (ProofScope & { stage: 'supply_abort_credentials'; authorizationId: string; credentialHandleRef: string; nativeAccountId: string | null; disposition: 'local_destroyed' | 'account_deleted'; destructionEvidenceIds: string[] })
-    | (ProofScope & { stage: 'supply_refresh'; nativeAccountId: string; health: 'healthy' | 'rate_limited' | 'exhausted' | 'reauth_required' | 'unknown'; observedAt: string; sourceUpdatedAt: string | null; includedRemaining: string | null; unit: string | null; source: string });
+    | (ProofScope & { stage: 'supply_refresh'; nativeAccountId: string; health: 'healthy' | 'rate_limited' | 'exhausted' | 'reauth_required' | 'unknown'; observedAt: string; sourceUpdatedAt: string | null; includedRemaining: string | null; unit: string | null; source: string; upstreamObservation?:DomainRecord; capacityEvidenceIds?:string[] });
 export interface SupplyJobProof { evidenceIds: string[]; observedAt: string; facts: SupplyProofFacts; }
 export type SupplyJobOutcome = { kind: 'confirmed'; proof: SupplyJobProof } | { kind: 'unknown' | 'unsupported' | 'not_applied'; reason: string; evidenceIds?: string[] };
 const sha = /^sha256:[0-9a-f]{64}$/;
@@ -172,7 +173,7 @@ export function claimSupplyJob(state: PlatformState, deps: EngineDependencies, o
 }
 function hold(c: Context, op: DomainRecord, reason: string): void {
     op.status = 'result_unknown'; op.stage_status = 'held'; op.effect_state = 'unknown'; op.manual_hold = true; op.processing_disposition = 'manual_hold'; op.error = { code: reason }; op.updated_at = c.now; bump(op); c.finishOutbox(op);
-    if (typeof op.resource_id === 'string' && c.state.supplies[op.resource_id]) { const r = c.state.supplies[op.resource_id]!; r.control_barrier = true; r.native_sync = 'unknown'; if (r.effective_schedulability !== 'blocked') r.effective_schedulability = 'disabling'; bump(r); }
+    if (typeof op.resource_id === 'string' && c.state.supplies[op.resource_id]) { const r = c.state.supplies[op.resource_id]!;if(op.kind==='supply_refresh'){r.capacity_refresh_failed=true;r.last_operation_id=op.operation_id!;} r.control_barrier = true; r.native_sync = 'unknown'; if (r.effective_schedulability !== 'blocked') r.effective_schedulability = 'disabling'; bump(r); }
     if (!op.handling_case_id) { const id = c.id(); op.handling_case_id = id; c.state.reconciliationCases[id] = { case_id: id, status: 'open', subject_type: op.subject_type!, subject_id: op.subject_id!, reason_codes: [reason], evidence_refs: [], manual_hold: true, revision: '1' }; }
 }
 function complete(c: Context, op: DomainRecord): void {
@@ -222,7 +223,6 @@ export function applySupplyJobOutcome(state: PlatformState, deps: EngineDependen
     assert(op.stage_lease_token === command.leaseToken && op.stage_fence === command.sendFence && op.stage_dispatch_id === command.dispatchId && op.supply_stage === command.stage, 'STALE_SUPPLY_WORKER');
     assert(digest(object(op.stage_command)) === digest(command), 'SUPPLY_COMMAND_MISMATCH');
     const stopping = ['supply_stop', 'supply_credentials_destroy', 'supply_upstream_revoke', 'supply_abort_resolve', 'supply_abort_stop', 'supply_abort_credentials', ...isolationStages].includes(command.stage);
-    const config = stopping ? shutdownSupplyPolicy(c, str(object(op.intent), 'policy_config_id')) : approvedSupplyPolicy(c, str(object(op.intent), 'policy_config_id')), p = object(config.payload), n = supplyNamespace(p);
     const resource = command.resourceId ? required(state.supplies[command.resourceId]) : null;
     if (resource) assert(resource.user_id === command.userId && resource.binding_epoch === command.bindingEpoch && resource.native_account_id === command.nativeAccountId && digest(resource.native_namespace) === digest(namespaceRecord(command.namespace)), 'NATIVE_MAPPING_CHANGED');
     if (resource && op.kind === 'supply_consumer_isolation') assertIsolationPlan(c, resource, op);
@@ -237,6 +237,7 @@ export function applySupplyJobOutcome(state: PlatformState, deps: EngineDependen
         }
         hold(c, op, outcome.kind === 'unsupported' ? 'SUPPLY_CAPABILITY_UNSUPPORTED' : outcome.reason); return op;
     }
+    const config = stopping ? shutdownSupplyPolicy(c, str(object(op.intent), 'policy_config_id')) : approvedSupplyPolicy(c, str(object(op.intent), 'policy_config_id')), p = object(config.payload), n = supplyNamespace(p);
     const proof = outcome.proof, facts = proof.facts;
     assert(facts.stage === command.stage && facts.userId === command.userId && utc(proof.observedAt) <= c.now && utc(proof.observedAt) >= utc(op.stage_sent_at), 'SUPPLY_PROOF_SCOPE_MISMATCH');
     const records = assertEvidenceRecords(state, { ids: proof.evidenceIds, kind: 'native_' + command.stage, subjectId: command.operationId, targetDigest: command.commandDigest, environment: n.environment, instance: n.instanceId, epoch: n.instanceEpoch, now: c.now, methods: ['native_http_verifier', 'independent_reconciliation'] });
@@ -360,7 +361,8 @@ export function applySupplyJobOutcome(state: PlatformState, deps: EngineDependen
         case 'supply_refresh': {
             assert(resource && facts.nativeAccountId === command.nativeAccountId && utc(facts.observedAt) === utc(proof.observedAt) && (facts.sourceUpdatedAt === null || utc(facts.sourceUpdatedAt) <= utc(facts.observedAt)), 'SUPPLY_OBSERVATION_MISMATCH');
             assert(facts.includedRemaining === null || /^(0|[1-9][0-9]*)([.][0-9]+)?$/.test(facts.includedRemaining), 'INVALID_CAPACITY_QUANTITY');
-            resource.health = facts.health; resource.capacity_observation = { status: facts.includedRemaining === null ? 'unknown' : 'observed', source: text(facts.source), observed_at: utc(facts.observedAt), source_updated_at: facts.sourceUpdatedAt === null ? null : utc(facts.sourceUpdatedAt), included_remaining: facts.includedRemaining, unit: facts.unit }; resource.capacity_refresh_failed = false;
+            assertSupplyRefreshFacts(state,deps,command,facts);
+            resource.health = facts.health;resource.last_operation_id=command.operationId; resource.capacity_observation = { evidence_refs:facts.capacityEvidenceIds??[],...(facts.upstreamObservation?{upstream_observation:facts.upstreamObservation}:{}), status: facts.includedRemaining === null ? 'unknown' : 'observed', source: text(facts.source), observed_at: utc(facts.observedAt), source_updated_at: facts.sourceUpdatedAt === null ? null : utc(facts.sourceUpdatedAt), included_remaining: facts.includedRemaining, unit: facts.unit }; resource.capacity_refresh_failed = false;
             if (facts.health === 'reauth_required') { resource.authorization_status = 'reauth_required'; resource.control_barrier = true; resource.effective_schedulability = 'blocked'; }
             // Health refresh NEVER re-enables a user pause/risk barrier or changes policy.
             bump(resource); complete(c, op); break;

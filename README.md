@@ -136,6 +136,10 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 集成页是实际开发者契约页面，**不是不存在的浏览器扩展UI**。页面未发布的模型路径仍保持关闭，不为宣传补造可用能力。媒体不证明真实付款、上游计费、PG持久性或生产安全通过。
 
+## 原生供给快照刷新
+
+已补齐固定Grok用量GET、独立签名与权威持久化；182项相关回归通过。快照计数不当作已验证可共享额度，未知/超龄/撤权保持明确。详见[部署指南](<docs/guides/supply-observation.md>)与[本轮证据](<docs/remediation/capacity-refresh-2026-12-03/README.md>)。
+
 ## 源码候选与重建
 
 [不可变候选与独立干净重建](<docs/guides/source-reconstruction.md>)说明固定提交打包、旧归档不覆盖、独立依赖安装、构建与内存烟测。CRC/哈希和AST声明清单不是已执行测试或生产验收；实际候选结果单独记录。

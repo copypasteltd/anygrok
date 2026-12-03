@@ -4,6 +4,14 @@
 
 This record separates current unreleased work from historical archives. package.version, Git commit/push, tag/release, external commercial approval and production promotion are different facts. Do not infer release dates or completion for unrecorded versions.
 
+## Native Grok snapshot refresh and authoritative persistence · 2026-12-03
+
+- Added the fixed native account-usage GET behind explicit signed scope/configuration, without changing Sub2API. The GET may probe upstream and is not described as effect-free.
+- Added independent readback/signing, original capacity/refresh receipts, current before-state/original-registry replay and normalized persistence. Native counters still establish neither included allowance nor entitlement.
+- Unknown errors, old headers/new probes, expiry, namespace/owner/binding mismatch, original-proof revocation and quantity escalation reject or remain unknown. Health refresh never restores sharing or a manual pause.
+- Fixed hold persistence after policy revocation/stopped gates and a strict DTO500 caused by internal Supply policy fields. Failed-run evidence remains.
+- Final related regression:15files,182/182. Full build,190current-source strict test closure and27-file ESLint passed;3actual routed capacity responses captured. No real PG/native/commercial acceptance. See [evidence](<../remediation/capacity-refresh-2026-12-03/README.en.md>).
+
 ## Immutable source candidate and reconstruction tooling · 2026-12-03
 
 - Candidate ZIP, manifest and validation files have distinct immutable names and reject replacement. A full Git commit, clean worktree and exact tracked member set are required.

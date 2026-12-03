@@ -26,7 +26,7 @@ export class Context {
             u.roles.push('supplier');
     } assert(u.supplierId && (!this.actor?.supplierId || this.actor.supplierId === u.supplierId), 'SUPPLIER_REQUIRED', 403); const supplier = required(this.state.suppliers[u.supplierId]); assert(supplier.user_id === u.id, 'SUPPLIER_REQUIRED', 403); return supplier; }
     owned(table: Record<string, DomainRecord>, id = this.input.params.id ?? '', allowOps = false): DomainRecord { const row = required(table[id]); assert(row.user_id === this.user.id || allowOps && this.actor?.audience === 'ops', 'NOT_FOUND', 404); return row; }
-    project(schema: string, row: DomainRecord): DomainRecord { const projected = fields(schema==='Supply'?{...row,...supplyDisplayFields(this.state,row,this.now)}:row, publicFields[schema] ?? []); if (schema === 'Operation' && projected.error !== null && projected.error !== undefined) {
+    project(schema: string, row: DomainRecord): DomainRecord { const projected = fields(schema==='Supply'?{...row,...supplyDisplayFields(this.state,row,this.now)}:row, publicFields[schema] ?? []);if(schema==='Supply'&&projected.policy)projected.policy=fields(object(projected.policy),publicFields.SupplyPolicy??[]); if (schema === 'Operation' && projected.error !== null && projected.error !== undefined) {
         const error = object(projected.error);
         if (!error.error)
             projected.error = { error: { code: String(error.code ?? 'OPERATION_HELD'), message: 'Operation requires evidence review', request_id: String(row.operation_id), operation_id: row.operation_id ?? null, effect_state: row.effect_state ?? 'unknown', retry: 'query_original_operation', details: [] } };
