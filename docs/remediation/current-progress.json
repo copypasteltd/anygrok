@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T02:45:09.723Z",
-  "latestGoalRound": 3,
-  "latestReport": "docs/remediation/capacity-refresh-2026-12-03/README.md",
+  "updatedAt": "2026-12-03T04:22:17.862Z",
+  "latestGoalRound": 4,
+  "latestReport": "docs/remediation/bonus-native-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -58,12 +58,12 @@
       "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
     }
   ],
-  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-315ed85.zip",
+  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-720bb37.zip",
   "archiveIncludesLatest": false,
   "next": [
     {
       "priority": 1,
-      "work": "Real target acceptance: native supply snapshot scope, independent included-capacity/entitlement authority, business PG migrations/roles/concurrency/recovery, native/IdP/payment, backup and deployed isolation."
+      "work": "Real target acceptance: native bonus positive addition and affiliate effects,explicit signed production approval/treasury,PG migrations/roles/concurrency,recovery; independent included-capacity/entitlement source,native/IdP/payment/backup/host acceptance."
     },
     {
       "priority": 2,
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "NATIVE_SUPPLY_REFRESH_AND_FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
+  "verificationState": "NEW_NATIVE_BONUS_ISSUE_AND_FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -116,16 +116,16 @@
     "sourceDelivery": "Bilingual README/guide system, actual media, redacted responses and synchronization tooling committed and pushed"
   },
   "sourceArchive": {
-    "candidate": "candidate-20261203-315ed85",
-    "sourceCommit": "315ed8597711f1a373dd2cdd3c76474d65fc58ab",
-    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-315ed85.zip",
-    "bytes": 26062654,
-    "sha256": "6c041e816e25d92612d3ead35a6eae4563fe1477580e6e02f226ab512a8984f6",
-    "scope": "Fixed native supply refresh source commit; subsequent evidence-only documentation excluded",
+    "candidate": "candidate-20261203-720bb37",
+    "sourceCommit": "720bb37aa93b6b548b8b6cc6eaf02d2088237441",
+    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-720bb37.zip",
+    "bytes": 26379683,
+    "sha256": "123953a1fdaa9b215bfb9eb3494c84359cef0368f5117fda37a5a76c123d9b13",
+    "scope": "Fixed exact-request native bonus source commit; later evidence-only documentation excluded",
     "staticVerification": "PASS",
     "independentRebuild": "PASS_13_EXECUTED_STEPS",
-    "result": "docs/remediation/capacity-refresh-2026-12-03/archive/status.json",
-    "oldArtifactsUnchanged": 13
+    "result": "docs/remediation/bonus-native-2026-12-03/archive/status.json",
+    "oldArtifactsUnchanged": 19
   },
   "nativeSupplyObservation": {
     "source": "docs/remediation/capacity-refresh-2026-12-03/status.json",
@@ -135,5 +135,16 @@
     "includedCapacity": "unknown",
     "entitlementVerified": false,
     "scope": "Fixed native GET + independent source signer + original receipt replay + normalized persistence; synthetic HTTP/fake SQL/API routes only"
+  },
+  "nativeBonusIssue": {
+    "source": "docs/remediation/bonus-native-2026-12-03/status.json",
+    "testsPassed": 140,
+    "testsFailed": 0,
+    "dispatch": "New explicitly approved positive addition only",
+    "historicalUnknown": "never resend",
+    "expirySubtract": "unsupported",
+    "conversion": "unsupported",
+    "nativeKernelModified": false,
+    "liveAcceptance": "NOT_RUN"
   }
 }

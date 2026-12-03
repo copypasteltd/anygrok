@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-03",
+  "commit": "f53641e53c8da5efd959595c1eac696bdc0a3a57",
+  "mode": "bounded_static_source_review",
+  "integrationStatus": "NOT_TESTED",
+  "sourceChanges": false,
+  "nativeAPICalls": 0,
+  "network": {
+    "distinctOfficialURLsRequested": 3,
+    "totalFetchAttempts": 4,
+    "additionalNetworkForNote": false
+  },
+  "sources": [
+    {
+      "path": "backend/internal/service/admin_user.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go",
+      "status": "fresh_fetch_200",
+      "fetchTruncated": false,
+      "sourceLineCount": 1344,
+      "archivedFullSourceSha256": "628128a1bee5114403ca653c3536c077d8b7c198020add75f373c405fefd15ac",
+      "archivedIdentitySource": "docs/technical/evidence/native-billing-source-excerpts.json:145-156",
+      "freshFullSourceSha256": null,
+      "freshFullSourceHashStatus": "not_recomputed_do_not_treat_archive_metadata_as_fresh_hash",
+      "selectedSnippets": [
+        {
+          "startLine": 531,
+          "endLine": 563,
+          "url": "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L531-L563",
+          "text": "func (s *adminServiceImpl) UpdateUserBalance(ctx context.Context, userID int64, balance float64, operation string, notes string) (*User, error) {\n\t// 余额调整必须走原子接口：先读后整行写回会把并发的计费扣款覆盖掉。\n\tvar (\n\t\tchange BalanceChange\n\t\terr    error\n\t)\n\tswitch operation {\n\tcase \"set\":\n\t\tchange, err = s.userRepo.SetBalance(ctx, userID, balance)\n\tcase \"add\":\n\t\tchange, err = s.userRepo.AdjustBalance(ctx, userID, balance)\n\tcase \"subtract\":\n\t\tchange, err = s.userRepo.AdjustBalance(ctx, userID, -balance)\n\tdefault:\n\t\treturn nil, fmt.Errorf(\"unsupported balance operation: %q\", operation)\n\t}\n\tif errors.Is(err, ErrBalanceNegative) {\n\t\treturn nil, fmt.Errorf(\"balance cannot be negative, current balance: %.2f, requested operation would result in: %.2f\", change.Old, change.New)\n\t}\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\tuser, err := s.userRepo.GetByID(ctx, userID)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\tbalanceDiff := change.New - change.Old\n\tif s.authCacheInvalidator != nil && balanceDiff != 0 {\n\t\ts.authCacheInvalidator.InvalidateAuthCacheByUserID(ctx, userID)\n\t}\n\ts.tryAccrueAffiliateRebateForAdminRecharge(ctx, userID, operation, balance)",
+          "sha256": "5c23101b924cc46ce99667bf0b8399d72ce4e26bcddaa9bc19b7e70bab9ae4c6",
+          "hashEncoding": "UTF-8; LF; no trailing LF",
+          "coverage": "exact_selected_text_already_fetched_not_complete_source"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/server/routes/admin.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go",
+      "status": "fresh_fetch_200",
+      "fetchTruncated": false,
+      "sourceLineCount": 911,
+      "freshFullSourceSha256": null,
+      "coverage": "one_route_registration_file_not_global_endpoint_inventory",
+      "selectedSnippets": [
+        {
+          "startLine": 311,
+          "endLine": 314,
+          "url": "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go#L311-L314",
+          "text": "\t\tusers.POST(\"/:id/balance\", h.Admin.User.UpdateBalance)\n\t\tusers.GET(\"/:id/api-keys\", h.Admin.User.GetUserAPIKeys)\n\t\tusers.GET(\"/:id/usage\", h.Admin.User.GetUserUsage)\n\t\tusers.GET(\"/:id/balance-history\", h.Admin.User.GetBalanceHistory)"
+        }
+      ]
+    },
+    {
+      "path": "backend/internal/handler/admin/user_handler.go",
+      "url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/user_handler.go",
+      "status": "fresh_fetch_failed_twice",
+      "error": "ECONNRESET; fetch fallback returned no output",
+      "archivedFullSourceSha256": "58b6c8590c30136842501d89c40db3907a4ba44dd7fe15d49f76fc82b5ad6b9c",
+      "archivedSelectedRanges": [
+        [
+          61,
+          92
+        ],
+        [
+          117,
+          160
+        ],
+        [
+          287,
+          321
+        ]
+      ],
+      "archivedIdentitySource": "docs/technical/evidence/native-contracts-source-excerpts.json:14-49",
+      "freshFullSourceSha256": null,
+      "exactBalanceHandlerHTTPResponse": "NOT_FRESHLY_VERIFIED",
+      "previousAuditCitation": "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/user_handler.go#L403-L430"
+    }
+  ],
+  "facts": [
+    {
+      "id": "response_boundary",
+      "status": "PARTIALLY_ESTABLISHED",
+      "statement": "Observed adapter expects Consumer/user balance and exposes no operation receipt identity; native service returns *User. Exact balance HTTP handler body/headers remain unverified in this review.",
+      "localEvidence": [
+        {
+          "path": "packages/sub2api-adapter/src/client.ts",
+          "startLine": 238,
+          "endLine": 251
+        },
+        {
+          "path": "packages/sub2api-adapter/src/schemas.ts",
+          "startLine": 6,
+          "endLine": 7
+        }
+      ],
+      "nativeEvidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L531-L599"
+      ],
+      "limits": [
+        "Adapter strips/ignores unknown fields, so lack of an adapter field does not alone prove lack of every native response field.",
+        "No invented native operation_id or receipt field.",
+        "HTTP acknowledgement/effectState/evidence hash does not independently prove exclusive dispatch or original receipt authority."
+      ]
+    },
+    {
+      "id": "idempotency",
+      "status": "ARCHIVED_REVIEW_NOT_REFETCHED",
+      "scope": "admin.users.balance.update",
+      "payloadBinding": "target UserID plus original body",
+      "identityBinding": [
+        "actor",
+        "HTTP method",
+        "route",
+        "payload"
+      ],
+      "defaultTTLHours": 24,
+      "TTLConfigurable": true,
+      "expiredRecordCanReexecute": true,
+      "coordinatorNilCanBypass": true,
+      "localEvidence": [
+        {
+          "path": "docs/technical/evidence/native-billing-audit.md",
+          "startLine": 87,
+          "endLine": 103
+        },
+        {
+          "path": "packages/sub2api-adapter/src/http.ts",
+          "startLine": 131,
+          "endLine": 140
+        }
+      ],
+      "nativeEvidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/handler/admin/idempotency_helper.go#L46-L85",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/idempotency.go#L299-L353"
+      ],
+      "limits": [
+        "No runtime configuration verified.",
+        "A fixed Idempotency-Key alone does not authorize unknown retry."
+      ]
+    },
+    {
+      "id": "notes_history_and_affiliate",
+      "status": "SOURCE_ONLY",
+      "statement": "Atomic balance change precedes user reload, affiliate recharge hook and best-effort generated admin_balance history. Notes classify provenance but do not deduplicate or establish typed native bonus.",
+      "affiliateHook": {
+        "name": "tryAccrueAffiliateRebateForAdminRecharge",
+        "sourceLine": 563,
+        "internalsReviewed": false,
+        "eligibilityOrDeploymentSettingsReviewed": false,
+        "requiresExternalSideEffectReview": true
+      },
+      "nativeEvidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L531-L599",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L575-L595"
+      ],
+      "limits": [
+        "History missing does not prove no balance effect.",
+        "Matching notes does not prove unique execution.",
+        "Bonus labelling cannot be claimed to suppress native affiliate/recharge effects."
+      ]
+    },
+    {
+      "id": "bonus_currency_classification",
+      "status": "BOUNDED_GAP",
+      "statement": "Inspected balance mutation path accepts only scalar balance, operation and notes; no typed bonus/cash bucket or currency selector is exposed by this path.",
+      "nativeBonusBucket": "NOT_ESTABLISHED_BY_INSPECTED_CONTRACT",
+      "nativeCurrencyConversion": "NOT_PROVEN",
+      "nativeFXEndpoint": "NOT_PROVEN",
+      "globalFeatureAbsenceClaim": false,
+      "nativeEvidence": [
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/service/admin_user.go#L531-L588",
+        "https://github.com/Wei-Shaw/sub2api/blob/f53641e53c8da5efd959595c1eac696bdc0a3a57/backend/internal/server/routes/admin.go#L302-L328"
+      ],
+      "localEvidence": [
+        {
+          "path": "docs/technical/00-stack-and-architecture.md",
+          "startLine": 91,
+          "endLine": 91
+        }
+      ]
+    },
+    {
+      "id": "minimal_candidate",
+      "status": "CONDITIONAL_PROTOCOL_REQUIRED",
+      "action": "One approved positive native balance ADD with immutable typed platform bonus provenance and trusted original HTTP acknowledgement.",
+      "platformProvenanceIsProviderTruth": false,
+      "nonrefundablePolicyIsNativeBucket": false,
+      "nativeOperationIdentityInvented": false,
+      "requirements": [
+        "Explicit independently reviewed exclusive-dispatch protocol.",
+        "Admission binds environment, instance, native user, economic intent, amount/native unit, exact payload digest, original notes/key, writer authority/version, admission identity and durable send fence.",
+        "Trusted admission independently establishes no earlier send for a truly new intent and excludes competing alternate writers.",
+        "Admission consumed before dispatch; timeout/crash remains unknown and never automatically resends.",
+        "Historical may_have_sent is held; a new self-issued claim cannot prove prior nonexecution.",
+        "Original authenticated native HTTP response is acknowledgement evidence only under a separately established source/transport authority protocol.",
+        "Affiliate side effects and external acceptance remain blocked pending review."
+      ],
+      "notFeasibleOnThisEvidence": [
+        "Expire/reclaim bonus through SUBTRACT of a balance shared with cash.",
+        "Native bonus/currency conversion.",
+        "Recover historical unknown through an invented original-operation query.",
+        "Treat platform typed bonus provenance as native or provider cash/bonus truth."
+      ],
+      "nativeQueryFallback": "NOT_ESTABLISHED_ADAPTER_EXPLICITLY_UNSUPPORTED",
+      "kernelChanges": false,
+      "nativeDBChanges": false,
+      "secondDebit": false
+    }
+  ],
+  "gaps": [
+    "Fresh exact balance handler HTTP return fields and headers.",
+    "Native original-operation receipt query contract.",
+    "Native dedicated bonus bucket.",
+    "Native currency conversion endpoint contract.",
+    "Affiliate hook effect and eligibility details.",
+    "Existing trusted exclusive dispatch/admission authority and original receipt proof protocol."
+  ],
+  "safetyDisposition": "No production/native action authorized or performed; proposal remains gated."
+}

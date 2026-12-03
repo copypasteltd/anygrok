@@ -1,0 +1,40 @@
+{
+  "status": "FAIL",
+  "scope": "Strict noEmit current-source closure for new and changed bonus test entrypoints; package exports mapped to sources",
+  "roots": [
+    "packages/db/src/bonus-subsidy.test.ts",
+    "apps/worker/src/bonus-issue-config.test.ts",
+    "apps/worker/src/bonus-issue-integration.test.ts",
+    "apps/worker/src/bonus-issue-journal.test.ts",
+    "apps/worker/src/bonus-issue-source-config.test.ts",
+    "apps/worker/src/bonus-issue-source.test.ts",
+    "packages/domain/src/bonus-subsidy-dispatch.test.ts"
+  ],
+  "sourceFiles": 161,
+  "diagnostics": [
+    {
+      "file": "apps/worker/src/bonus-issue-config.test.ts",
+      "line": 40,
+      "code": 2322,
+      "message": "Type 'EventEmitter<DefaultEventMap>' is not assignable to type 'Pick<Process, \"once\" | \"off\">'.   The types returned by 'once(...)' are incompatible between these types.     Type 'EventEmitter<DefaultEventMap>' is missing the following properties from type 'Process': stdout, stderr, stdin, argv, and 51 more."
+    },
+    {
+      "file": "apps/worker/src/bonus-issue-source-config.test.ts",
+      "line": 67,
+      "code": 2352,
+      "message": "Conversion of type '{ binding: { environment: string; instance: string; epoch: string; native_commit: string; native_artifact_sha256: string; config_sha256: string; adapter_version: \"anygrok-sub2api-v0.5\"; schema_version: \"native-http-v1\"; profile: \"bonus_issue\"; }; policy: { ...; }; capabilities: { ...; }; }' to type '{ policy: { schema_version: \"anygrok.native-runtime.v2\"; profile: \"supply\" | \"credit\" | \"refund_control\" | \"provision\" | \"bonus_issue\" | \"bff\" | \"read\"; base_url: string; environment: string; ... 13 more ...; scan?: { ...; } | undefined; }; capabilities: VerifiedNativeCapabilities; binding: { ...; }; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.   Types of property 'policy' are incompatible.     Type '{ base_url: string; credential_version_ref: string; }' is missing the following properties from type '{ schema_version: \"anygrok.native-runtime.v2\"; profile: \"supply\" | \"credit\" | \"refund_control\" | \"provision\" | \"bonus_issue\" | \"bff\" | \"read\"; base_url: string; environment: string; ... 13 more ...; scan?: { ...; } | undefined; }': schema_version, profile, environment, instance, and 7 more."
+    },
+    {
+      "file": "packages/db/src/bonus-subsidy.test.ts",
+      "line": 22,
+      "code": 2339,
+      "message": "Property 'payload' does not exist on type 'SignedReceiptInboxRow | { id: string; payload: DomainRecord; revision: string; source_evidence_refs: string[]; } | { id: string; economic_key: string; ... 8 more ...; created_at: string; } | { ...; } | { ...; } | { ...; }'.   Property 'payload' does not exist on type 'SignedReceiptInboxRow'."
+    },
+    {
+      "file": "packages/db/src/bonus-subsidy.test.ts",
+      "line": 22,
+      "code": 2339,
+      "message": "Property 'payload' does not exist on type 'SignedReceiptInboxRow | { id: string; payload: DomainRecord; revision: string; source_evidence_refs: string[]; } | { id: string; economic_key: string; ... 8 more ...; created_at: string; } | { ...; } | { ...; } | { ...; }'.   Property 'payload' does not exist on type 'SignedReceiptInboxRow'."
+    }
+  ]
+}

@@ -13,7 +13,7 @@ import {nativeKeyDispatchPlan} from '@anygrok/domain';
 
 /** Ordinary BFF never reads an administrative/billing value. A mis-injected privileged name is a startup error. */
 export function assertBffCredentialIsolation(env:NodeJS.ProcessEnv):void {
-    if(Object.keys(env).some(name=>/^(?:SUB2API_(?:ADMIN|BILLING)_KEY|NATIVE_(?:PROVISION|SUPPLY|CREDIT)_(?:KEY|CONFIG|SECRET_ENCRYPTION_KEY|CALLBACK_PRIVATE_KEY))$/.test(name)))throw new Error('Privileged native credentials do not belong in BFF');
+    if(Object.keys(env).some(name=>/^(?:BONUS_ISSUE_|NATIVE_SOURCE_BONUS_)/.test(name)||/^(?:SUB2API_(?:ADMIN|BILLING)_KEY|NATIVE_(?:PROVISION|SUPPLY|CREDIT)_(?:KEY|CONFIG|SECRET_ENCRYPTION_KEY|CALLBACK_PRIVATE_KEY))$/.test(name)))throw new Error('Privileged native credentials do not belong in BFF');
 }
 export async function createNativeRuntime(store:PlatformStore,env:NodeJS.ProcessEnv=process.env,options:{fetcher?:NativeFetch;now?:()=>string;cursorKey?:string;preparedUnitAvailable?:boolean;sessionIdleTtlMs?:number}={}){
     assertBffCredentialIsolation(env);
