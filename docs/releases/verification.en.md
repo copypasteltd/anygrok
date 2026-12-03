@@ -13,6 +13,10 @@
 - Fixed-source core regression and two Windows disk suites are recorded separately: [core](<../remediation/continue-2026-12-03/publication-core-final.json>), [secret store](<../remediation/continue-2026-12-03/publication-secret-store-final.json>), [Vitest compatibility](<../remediation/continue-2026-12-03/vitest4-compat.md>). Do not add overlapping run counts as unique requirements.
 - Earlier failures remain archived. Narrow fixes cover accidentally emitted JS shadowing TS, stale refund/weekly/isolation fixtures, a recursive Vitest4 spy on an existing mock, measured disk-test time budgets and the actual audit output contract. No production evidence guard was removed.
 
+## Fixed-candidate independent reconstruction
+
+[Candidate evidence](<../remediation/source-candidate-2026-12-03/README.en.md>) binds commit bca938d9d3fff5ab31ed148d5ba65f2a626fe772. ZIP size25,729,021 bytes, SHA-256610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724. Fresh frozen dependency installation, service/site/APP/Admin builds, source/compiled smoke, synthetic-marker bundle checks and13 archive regressions passed across13 exit0 steps. Earlier console-encoding and missing-canary failures remain;10 old ZIP/evidence/pointer hashes are unchanged.
+
 ## Supply chain and unexecuted acceptance
 
 [Current dependency evidence](<../remediation/continue-2026-12-03/dependency-remediation/provenance/status.json>) verifies494 exact metadata records and OSV queries for494 versions with no returned advisory matches. The old533-package/12-affected-pair snapshot remains. This is neither a vulnerability-free guarantee nor legal approval.

@@ -3622,7 +3622,7 @@
         "交付",
         "验收"
       ],
-      "remaining": "Bilingual docs, actual media, sync tooling, source selection and local checks prepared; final commit/remote refs must be verified.",
+      "remaining": "Five Git branches were actually pushed and clean worktrees verified. Immutable fixed-source candidate and13-step independent reconstruction passed; subsequent evidence updates are synchronized separately. Real target acceptance remains unexecuted.",
       "evidence": [
         {
           "path": "docs/remediation/goal-round4-source-manifest.json",
@@ -3634,9 +3634,10 @@
         }
       ],
       "verification": "Bounded static source/caller/callee review; no new test execution or deployed failure claim.",
-      "currentCodeStatus": "publication_prepared_remote_verification_pending",
+      "currentCodeStatus": "published_source_and_independent_candidate_rebuild_verified",
       "latestProgress": "Currentsource drift resolved by new full regression+manifest and frontend builds; new source package not yet produced.",
-      "historicalRemaining": "冻结当前源码并重验新original-create机制；更新测试与source manifest，再打包新版并独立干净解压/重建。"
+      "historicalRemaining": "冻结当前源码并重验新original-create机制；更新测试与source manifest，再打包新版并独立干净解压/重建。",
+      "closureEvidence": "docs/remediation/source-candidate-2026-12-03/status.json"
     }
   ],
   "refutation": {
@@ -3663,6 +3664,6 @@
     "Do not call observation time a query time; capacityView separates observation/as_of, real source positive path still missing.",
     "Do not say append-only, export download audit, configuration rollback UI or incident ACK API do not exist; remaining gaps are specific fields/call paths/activation."
   ],
-  "updatedAt": "2026-12-02T23:31:39.673Z",
-  "updatedByImplementationBatch": "02+03+publication"
+  "updatedAt": "2026-12-03T01:08:13.598Z",
+  "updatedByImplementationBatch": "02+03+publication+immutable-candidate"
 }
