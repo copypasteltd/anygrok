@@ -4,6 +4,13 @@
 
 This record separates current unreleased work from historical archives. package.version, Git commit/push, tag/release, external commercial approval and production promotion are different facts. Do not infer release dates or completion for unrecorded versions.
 
+## Immutable source candidate and reconstruction tooling · 2026-12-03
+
+- Candidate ZIP, manifest and validation files have distinct immutable names and reject replacement. A full Git commit, clean worktree and exact tracked member set are required.
+- After external member/CRC/hash checks, run the extracted verifier and report its external parser provenance. Static declaration counting excludes Playwright groups and steps.
+- Added independent extraction, isolated environment/store, ignore-scripts frozen installation, service/site/APP/Admin builds and source/compiled smoke tooling. Actual candidate/reconstruction results are recorded separately, never prefilled as PASS.
+- See [source reconstruction](<../guides/source-reconstruction.en.md>). Real database/upstream/commercial acceptance remains unexecuted.
+
 ## Source and documentation publication · 2026-12-03
 
 All five branches were actually pushed and their remote commit IDs verified. See the [publication receipt](<publication.en.md>) and [initial atomic-push record](<publication-initial.json>). This is not production approval or a formal tag/release.

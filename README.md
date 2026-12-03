@@ -136,6 +136,10 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 集成页是实际开发者契约页面，**不是不存在的浏览器扩展UI**。页面未发布的模型路径仍保持关闭，不为宣传补造可用能力。媒体不证明真实付款、上游计费、PG持久性或生产安全通过。
 
+## 源码候选与重建
+
+[不可变候选与独立干净重建](<docs/guides/source-reconstruction.md>)说明固定提交打包、旧归档不覆盖、独立依赖安装、构建与内存烟测。CRC/哈希和AST声明清单不是已执行测试或生产验收；实际候选结果单独记录。
+
 ## 生产前必须读
 
 [部署指南](<docs/guides/deployment.md>) 解释 env/凭据分域、X/OIDC/WebAuthn、独立 verifier/registry/attestor、业务 PG 角色、资金门禁、退款控制、固定版本升级与恢复。

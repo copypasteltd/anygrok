@@ -136,6 +136,10 @@ Captured from the actual local in-memory demo, without real upstream resources o
 
 The integration screenshot shows the actual developer-contract page, **not an unimplemented browser-extension UI**. Unpublished model routes remain closed. Media does not establish real payment, upstream billing, PostgreSQL durability or production security acceptance.
 
+## Source candidates and reconstruction
+
+[Immutable candidates and independent clean reconstruction](<docs/guides/source-reconstruction.en.md>) covers fixed-commit archives, preservation of old bytes, fresh dependency installation, builds and in-memory smoke. CRC/hashes and AST declarations are not executed tests or production acceptance; actual results are recorded separately.
+
 ## Before production
 
 The [deployment guide](<docs/guides/deployment.en.md>) covers scoped credentials/env, X/OIDC/WebAuthn, verifier/registry/attestor separation, business database roles, financial gates, refund control, pinned upgrades and recovery.

@@ -4,6 +4,13 @@
 
 本记录区分当前未发布工作与历史归档。package.version、Git commit/push、tag/release、外部商业批准和生产 promote 是不同事实。未记录的版本不推测其发布日期或完成度。
 
+## 不可变源码候选与重建工具 · 2026-12-03
+
+- 候选ZIP、manifest和validation使用独立不可变名称，拒绝同名覆盖；候选绑定完整Git提交，要求干净工作树与精确跟踪成员。
+- 在外部校验成员/CRC/哈希后执行解包后的检查入口，明确记录外部解析器来源；静态声明计数排除Playwright分组和step。
+- 新增独立解包、隔离环境与依赖store、ignore-scripts锁定安装、服务/三端构建、源码与编译烟测工具。实际候选和重建结果另行记录，不预先声明PASS。
+- 指南与测试见[源码重建](<../guides/source-reconstruction.md>)。真实数据库/上游/商业批准仍未验收。
+
 ## 源码文档发布 · 2026-12-03
 
 五个分支已实际推送并逐一核对远端哈希，见[发布回执](<publication.md>)及[初次原子推送记录](<publication-initial.json>)。这不是生产放行或正式tag/release。

@@ -36,6 +36,16 @@ def validate_manifest(manifest):
     version = manifest.get('version', '')
     if not re.fullmatch(r'\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?', version):
         raise ValueError('Invalid version')
+    candidate = manifest.get('candidate')
+    if candidate is not None and (not isinstance(candidate, str) or not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,63}', candidate)):
+        raise ValueError('Invalid candidate label')
+    source_commit = manifest.get('sourceCommit')
+    if source_commit is not None and (not isinstance(source_commit, str) or not re.fullmatch(r'[a-f0-9]{40}', source_commit)):
+        raise ValueError('Invalid source commit')
+    stem = 'AnyGrok-source-v' + version + ('-' + candidate if candidate else '')
+    identity = {'archive': stem + '.zip', 'validation': stem + '.validation.json', 'manifest': stem + '.manifest.json'}
+    if manifest.get('archiveIdentity', identity) != identity:
+        raise ValueError('Archive identity mismatch')
     seen = set()
     folded = set()
     for item in manifest['files']:
@@ -71,19 +81,28 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('manifest')
     parser.add_argument('--node', required=True)
+    parser.add_argument('--typescript', required=True)
     args = parser.parse_args()
     root = Path.cwd().resolve()
     out = root / 'releases'
     out.mkdir(exist_ok=True)
-    validation = out / 'package-validation.json'
-    validation.unlink(missing_ok=True)
+    if out.is_symlink() or (hasattr(out, 'is_junction') and out.is_junction()):
+        raise ValueError('Archive output must not be a link')
     manifest_bytes = Path(args.manifest).resolve().read_bytes()
     manifest = json.loads(manifest_bytes)
+    if manifest.get('candidate') is None:
+        (out / 'package-validation.json').unlink(missing_ok=True)
     seen = validate_manifest(manifest)
     package = json.loads(regular_bytes(root, 'package.json'))
     if package['version'] != manifest['version']:
         raise ValueError('Package/manifest version mismatch')
-    archive = out / ('AnyGrok-source-v' + manifest['version'] + '.zip')
+    stem = 'AnyGrok-source-v' + manifest['version'] + ('-' + manifest['candidate'] if manifest.get('candidate') else '')
+    archive = out / (stem + '.zip')
+    validation = out / (stem + '.validation.json')
+    manifest_output = out / (stem + '.manifest.json')
+    for target in (archive, validation, manifest_output):
+        if target.exists() or target.is_symlink():
+            raise ValueError('Immutable archive destination already exists: ' + target.name)
     temporary = archive.with_name(archive.name + '.' + str(uuid.uuid4()) + '.partial')
     manifest_member = 'anygrok/releases/source-manifest.json'
     expected = {'anygrok/' + name for name in seen} | {manifest_member}
@@ -96,7 +115,7 @@ def main():
                     raise ValueError('Source changed during packaging: ' + item['path'])
                 entry('anygrok/' + item['path'], data, output)
             entry(manifest_member, manifest_bytes, output)
-        with tempfile.TemporaryDirectory(prefix='clean-source-', dir=out) as sandbox:
+        with tempfile.TemporaryDirectory(prefix='anygrok-clean-source-') as sandbox:
             destination = Path(sandbox)
             with zipfile.ZipFile(temporary) as source:
                 names = source.namelist()
@@ -121,22 +140,32 @@ def main():
                 data = regular_bytes(extracted, item['path'])
                 if len(data) != item['bytes'] or hashlib.sha256(data).hexdigest() != item['sha256']:
                     raise ValueError('Extracted hash/size mismatch')
-            checked = subprocess.run([args.node, str(root / 'scripts/package-source.mjs'), '--verify-extracted', str(extracted)], cwd=extracted, text=True, encoding='utf-8', capture_output=True, timeout=120, check=False)
+            # Reviewed archive bytes were externally checked above, before executing its entrypoint.
+            parser_path = Path(args.typescript).resolve(strict=True)
+            if not parser_path.is_file():
+                raise ValueError('Explicit host parser is not a file')
+            child_env = {k: v for k, v in os.environ.items() if k not in ('NODE_OPTIONS', 'NODE_PATH', 'ANYGROK_ARCHIVE_TYPESCRIPT_PATH')}
+            child_env['ANYGROK_ARCHIVE_TYPESCRIPT_PATH'] = str(parser_path)
+            checked = subprocess.run([args.node, str(extracted / 'scripts/package-source.mjs'), '--verify-extracted', str(extracted)], cwd=extracted, env=child_env, text=True, encoding='utf-8', capture_output=True, timeout=120, check=False)
             if checked.returncode != 0:
                 raise ValueError('Clean extracted AST/source validation failed: ' + checked.stderr)
             sandbox_result = json.loads(checked.stdout)
         # Publication is last: no failed candidate replaces an earlier archive or leaves a stale PASS.
-        os.replace(temporary, archive)
-        manifest_output = out / 'source-manifest.json'
+        # Same-filesystem hard-link publication is exclusive: it never replaces an existing archive.
+        os.link(temporary, archive)
         manifest_temp = manifest_output.with_name(manifest_output.name + '.' + str(uuid.uuid4()) + '.partial')
         try:
             manifest_temp.write_bytes(manifest_bytes)
-            os.replace(manifest_temp, manifest_output)
+            os.link(manifest_temp, manifest_output)
         finally:
             manifest_temp.unlink(missing_ok=True)
-        report = {'schemaVersion': 'anygrok.source-validation.v2', 'version': manifest['version'], 'archive': archive.name, 'files': len(seen), 'archiveEntries': len(expected), 'bytes': archive.stat().st_size, 'sha256': hashlib.sha256(archive.read_bytes()).hexdigest(), 'crc': 'PASS', 'memberSet': 'exact_unique_safe', 'entryHashes': 'all_match', 'entryBytes': 'all_match', 'embeddedManifest': 'exact_match', 'cleanExtraction': sandbox_result, 'testInventory': manifest['testInventory'], 'sourceSelectionPolicy': manifest['validation'], 'limitations': ['Static AST declaration counts are not executed test results.', 'Verifier uses the host-installed TypeScript parser; sandbox contains source only and no dependencies.', 'Pattern scan is not a complete secret audit.', 'External production integrations were not tested.']}
+        report = {'schemaVersion': 'anygrok.source-validation.v2', 'version': manifest['version'], 'candidate': manifest.get('candidate'), 'sourceCommit': manifest.get('sourceCommit'), 'archive': archive.name, 'validationFile': validation.name, 'manifestFile': manifest_output.name, 'immutable': True, 'files': len(seen), 'archiveEntries': len(expected), 'bytes': archive.stat().st_size, 'sha256': hashlib.sha256(archive.read_bytes()).hexdigest(), 'crc': 'PASS', 'memberSet': 'exact_unique_safe', 'entryHashes': 'all_match', 'entryBytes': 'all_match', 'embeddedManifest': 'exact_match', 'cleanExtraction': sandbox_result, 'testInventory': manifest['testInventory'], 'sourceSelectionPolicy': manifest['validation'], 'limitations': ['Static AST declaration counts are not executed test results.', 'Extracted entrypoint executes with an explicit external TypeScript5.9.3 parser; dependency install/build is NOT_RUN by packaging.', 'Pattern scan is not a complete secret audit.', 'External production integrations were not tested.']}
         temp_report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-        os.replace(temp_report, validation)
+        os.link(temp_report, validation)
+        if manifest.get('candidate') is None:
+            # Legacy latest pointers are not the immutable candidate's authoritative files.
+            (out / 'source-manifest.json').write_bytes(manifest_bytes)
+            (out / 'package-validation.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         print(json.dumps(report, ensure_ascii=False))
     finally:
         temporary.unlink(missing_ok=True)
