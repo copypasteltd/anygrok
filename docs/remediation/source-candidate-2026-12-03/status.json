@@ -1,0 +1,30 @@
+{
+  "schema_version": "anygrok.immutable-source-candidate.v1",
+  "status": "IMMUTABLE_ARCHIVE_AND_INDEPENDENT_REBUILD_PASS",
+  "candidate": "candidate-20261203-bca938d",
+  "sourceCommit": "bca938d9d3fff5ab31ed148d5ba65f2a626fe772",
+  "archive": "AnyGrok-source-v0.5.0-candidate-20261203-bca938d.zip",
+  "archiveBytes": 25729021,
+  "archiveSha256": "610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724",
+  "sourceFiles": 2449,
+  "archiveEntries": 2450,
+  "testDeclarations": 1830,
+  "testFiles": 164,
+  "staticDeclarationCaveat": "Declarations are not executed cases; helper/group calls excluded; generated/parameterized expansions are not claimed",
+  "independentSteps": 13,
+  "cleanRebuild": {
+    "status": "PASS",
+    "startedAt": "2026-12-03T00:55:08.132Z",
+    "completedAt": "2026-12-03T01:04:28.456Z",
+    "network": "Explicit official frozen dependency install; no DB/native/payment/IdP use",
+    "scope": "Fresh source extraction, independently installed frozen dependencies, service/app/admin/site builds, source+compiled synthetic in-memory smoke, archive regressions; no production or database acceptance"
+  },
+  "previousArtifactsUnchanged": 10,
+  "oldArchiveSha256": "1a39be6abfa821bd2321f570a1b83704c1b5a7ad8461cb8ca95661462af34986",
+  "limitations": [
+    "Source reconstruction only, not all tests or real PG/native/IdP/payment/backup/host acceptance",
+    "Prisma migration/generation and production role/concurrency not executed",
+    "Commercial/legal/privacy/financial approvals not inferred",
+    "Candidate source commit is fixed; subsequent documentation-only evidence commits are not included in these archive bytes"
+  ]
+}

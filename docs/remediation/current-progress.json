@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T00:07:12.655Z",
+  "updatedAt": "2026-12-03T01:08:13.598Z",
   "latestGoalRound": 4,
-  "latestReport": "docs/releases/publication.md",
+  "latestReport": "docs/remediation/source-candidate-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "SOURCE_PUBLISHED_TARGET_ACCEPTANCE_NOT_RUN",
+  "verificationState": "FIXED_CANDIDATE_INDEPENDENT_REBUILD_PASS_TARGET_ACCEPTANCE_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -114,5 +114,17 @@
     "main": "372061a5ef4345c2fad1f504b404b9dc64fea1c3",
     "worktrees": "All four separate checkouts verified clean; shared Git object database",
     "sourceDelivery": "Bilingual README/guide system, actual media, redacted responses and synchronization tooling committed and pushed"
+  },
+  "sourceArchive": {
+    "candidate": "candidate-20261203-bca938d",
+    "sourceCommit": "bca938d9d3fff5ab31ed148d5ba65f2a626fe772",
+    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-bca938d.zip",
+    "bytes": 25729021,
+    "sha256": "610afd2730cf1273592a786a8592d1bc55becb273a28e02a9fc057b8de82d724",
+    "scope": "Fixed source commit; later evidence-only documentation not included",
+    "staticVerification": "PASS",
+    "independentRebuild": "PASS_13_EXECUTED_STEPS",
+    "result": "docs/remediation/source-candidate-2026-12-03/status.json",
+    "oldArtifactsUnchanged": 10
   }
 }
