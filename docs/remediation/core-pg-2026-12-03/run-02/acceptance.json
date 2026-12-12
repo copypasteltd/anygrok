@@ -1,0 +1,340 @@
+{
+  "status": "FAIL",
+  "startedAt": "2026-12-03T06:30:04.887Z",
+  "scope": "Actual native PostgreSQL17 with generated Prisma and distinct login roles; no fake SQL/native DB/native HTTP",
+  "checks": [
+    {
+      "name": "engine-and-actual-login-identities",
+      "status": "PASS",
+      "durationMs": 256,
+      "facts": {
+        "version": "170012",
+        "roles": [
+          "anygrok_fixture_runtime",
+          "anygrok_fixture_verifier",
+          "anygrok_fixture_source"
+        ]
+      }
+    },
+    {
+      "name": "runtime-role-guard-low-privilege",
+      "status": "PASS",
+      "durationMs": 28
+    },
+    {
+      "name": "runtime-journal-DML",
+      "status": "PASS",
+      "durationMs": 14,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table journals",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table journals`"
+      }
+    },
+    {
+      "name": "runtime-ledger-DML",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table ledger_balances",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table ledger_balances`"
+      }
+    },
+    {
+      "name": "runtime-prepared-forgery",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table normalized_prepared_units",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table normalized_prepared_units`"
+      }
+    },
+    {
+      "name": "runtime-registry-DML",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table normalized_evidence_registry",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table normalized_evidence_registry`"
+      }
+    },
+    {
+      "name": "runtime-audit-update",
+      "status": "PASS",
+      "durationMs": 7,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table audit_events",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table audit_events`"
+      }
+    },
+    {
+      "name": "runtime-business-DDL",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for schema anygrok_business",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for schema anygrok_business`"
+      }
+    },
+    {
+      "name": "runtime-database-DDL",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for database anygrok_acceptance_production",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for database anygrok_acceptance_production`"
+      }
+    },
+    {
+      "name": "runtime-temp-DDL",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied to create temporary tables in database \"anygrok_acceptance_production\"",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied to create temporary tables in database \"anygrok_acceptance_production\"`"
+      }
+    },
+    {
+      "name": "runtime-protected-ALTER",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: must be owner of table journals",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: must be owner of table journals`"
+      }
+    },
+    {
+      "name": "runtime-role-escalation",
+      "status": "PASS",
+      "durationMs": 2,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied to set role \"anygrok_owner\"",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied to set role \"anygrok_owner\"`"
+      }
+    },
+    {
+      "name": "runtime-direct-bonus-helper",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for function apply_prepared_bonus_subsidy",
+        "message": "\nInvalid `prisma.$queryRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for function apply_prepared_bonus_subsidy`"
+      }
+    },
+    {
+      "name": "verifier-cannot-apply-unit",
+      "status": "PASS",
+      "durationMs": 5,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for function apply_prepared_unit_root",
+        "message": "\nInvalid `prisma.$queryRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for function apply_prepared_unit_root`"
+      }
+    },
+    {
+      "name": "source-cannot-write-runtime",
+      "status": "PASS",
+      "durationMs": 10,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table runtime_state",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table runtime_state`"
+      }
+    },
+    {
+      "name": "source-role-and-native-identity-isolation",
+      "status": "PASS",
+      "durationMs": 72
+    },
+    {
+      "name": "runtime-role-rejects-BYPASSRLS",
+      "status": "PASS",
+      "durationMs": 136
+    },
+    {
+      "name": "amount-domain-precision-and-finite",
+      "status": "PASS",
+      "durationMs": 4
+    },
+    {
+      "name": "real-FK-unique-and-row-lock",
+      "status": "PASS",
+      "durationMs": 141
+    },
+    {
+      "name": "PostgresStore-demo-rollback-concurrency-and-reopen",
+      "status": "PASS",
+      "durationMs": 367
+    },
+    {
+      "name": "production-runtime-verifier-prepared-unit-atomic",
+      "status": "PASS",
+      "durationMs": 310,
+      "facts": {
+        "prepared": 1,
+        "actualRuntimeLogin": true,
+        "actualVerifierLogin": true
+      }
+    },
+    {
+      "name": "production-runtime-CAS-conflict-never-retries-callback",
+      "status": "PASS",
+      "durationMs": 113,
+      "facts": {
+        "callbacksA": 1,
+        "callbacksB": 1,
+        "staleWriteRejected": true
+      }
+    },
+    {
+      "name": "actual-bonus-originals-and-prepared-admission",
+      "status": "PASS",
+      "durationMs": 1396,
+      "facts": [
+        {
+          "step": "persist-original-prerequisites",
+          "status": "passed",
+          "originalCount": 21
+        },
+        {
+          "step": "owner-normalized-fixture-seed",
+          "status": "passed"
+        },
+        {
+          "step": "sql005-bonus-dispatch-reserve",
+          "status": "passed",
+          "commandId": "8eb33595-7f7e-4639-b64a-d0cee89b9799"
+        },
+        {
+          "step": "duplicate-reservation-rejected",
+          "status": "passed",
+          "error": "BONUS_ISSUE_DISPATCH_RESERVATION_MISMATCH"
+        },
+        {
+          "step": "original-http-ack-bonus-apply",
+          "status": "passed",
+          "evidenceId": "2379c7a1-6e8b-5e6c-afbf-2e01bd2d2736",
+          "lotId": "bonus-lot/760af455-239f-4775-8d24-05316ffe5830"
+        },
+        {
+          "step": "production-store-reopen-validates-posted-journal",
+          "status": "passed"
+        },
+        {
+          "step": "direct-runtime-aggregate-tamper-rejected",
+          "status": "passed",
+          "attacks": [
+            "changed-line",
+            "duplicate-mapped-alias",
+            "invented-journal"
+          ]
+        },
+        {
+          "step": "revoked-original-source-rejected",
+          "status": "passed",
+          "error": "BONUS_SUBSIDY_INDEPENDENT_SOURCE_REQUIRED:0def76b4-c017-5e78-ab1d-66939f13c5a1"
+        }
+      ]
+    },
+    {
+      "name": "actual-core-scan-authoritative-pg",
+      "status": "FAIL",
+      "durationMs": 591,
+      "error": {
+        "stage": "actual-scanner-first-page-commit",
+        "completedBonusSteps": [
+          {
+            "step": "seed-scan-prerequisites",
+            "status": "PASS",
+            "syntheticApprovedPrerequisites": true
+          }
+        ],
+        "code": "DATABASE_ERROR",
+        "message": "Business database transaction failed or its commit acknowledgement is unknown; read and reconcile before retrying external effects."
+      }
+    },
+    {
+      "name": "actual-core-weekly-authoritative-pg",
+      "status": "PASS",
+      "durationMs": 618,
+      "facts": {
+        "steps": [
+          {
+            "step": "owner_seed_and_originals",
+            "status": "PASS",
+            "originalSource": "persistOriginalReceiptEnvelope/Ed25519",
+            "coverageEvidenceId": "2ae69379-72d7-561f-a80a-34e201ed9c60"
+          },
+          {
+            "step": "independent_coverage_absent_rejects_positive_commit",
+            "status": "PASS",
+            "aggregateRevision": "1",
+            "settlements": 0
+          },
+          {
+            "step": "independent_coverage_revoked_rejects_positive_commit",
+            "status": "PASS",
+            "aggregateRevision": "1",
+            "settlements": 0
+          },
+          {
+            "step": "actual_weekly_worker_prepare",
+            "status": "PASS",
+            "settlementId": "5d511b24-b734-4098-a163-fa3c9ecb2970",
+            "period": {
+              "start": "2026-11-22T16:00:00.000Z",
+              "end": "2026-11-29T16:00:00.000Z"
+            },
+            "operations": 1,
+            "outbox": 2,
+            "generatedIds": 4,
+            "normalizedRows": 1
+          },
+          {
+            "step": "formal_reopen_same_period_dedup",
+            "status": "PASS",
+            "aggregateRevision": "2",
+            "newProposals": 0,
+            "newSettlements": 0,
+            "newOutbox": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual-core-provisioning-authoritative-pg",
+      "status": "FAIL",
+      "durationMs": 520,
+      "error": {
+        "code": "DATABASE_ERROR",
+        "message": "Business database transaction failed or its commit acknowledgement is unknown; read and reconcile before retrying external effects."
+      }
+    }
+  ],
+  "error": {
+    "message": "ACTUAL_CORE_POSTGRES_ACCEPTANCE_FAILED:scan,provisioning"
+  }
+}

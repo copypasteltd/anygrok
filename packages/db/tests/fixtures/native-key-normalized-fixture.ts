@@ -9,11 +9,16 @@ import {canonicalJson} from '../../src/json.js';
 import {createNormalizedStoreUnit} from '../../src/normalized-plan.js';
 import type {TrustedNormalizedEvidence} from '../../src/normalized-source-validation.js';
 import {normalizedDigest} from '../../src/normalized-validation.js';
+import type {createPgOriginalSource, OriginalFixture} from './native-pg-support.js';
+
+export interface NativeKeyNormalizedFixtureOptions {
+  contractDigest?: string;
+  now?: () => string;
+  originalSigner?: ReturnType<typeof createPgOriginalSource>;
+}
 
 /** Only synthetic original receipts: no HTTP, native connector, SQL, or test registration on import. */
 export const NATIVE_KEY_NORMALIZED_START = '2026-12-02T12:00:00.000Z';
-const approvedAt = '2026-12-02T11:59:55.000Z';
-const expiresAt = '2026-12-02T12:20:00.000Z';
 export const nativeRecord = (value: unknown): DomainRecord => value as DomainRecord;
 export interface NativeKeyProducerTransition {
   before: PlatformState;
@@ -29,8 +34,11 @@ export interface SignedNativeKeyFixtureSource {
   originalReceipt: DomainRecord;
   signature: string;
 }
-export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = {}) {
-  let clock = NATIVE_KEY_NORMALIZED_START;
+export function nativeKeyNormalizedFixture(options: NativeKeyNormalizedFixtureOptions = {}) {
+  let clock = options.now?.() ?? NATIVE_KEY_NORMALIZED_START;
+  const approvedAt = options.now ? new Date(Date.parse(clock) - 5000).toISOString() : '2026-12-02T11:59:55.000Z';
+  const expiresAt = options.now ? new Date(Date.parse(clock) + 1200000).toISOString() : '2026-12-02T12:20:00.000Z';
+  const now = () => options.now?.() ?? clock;
   const state = createInitialState({demo: false, now: approvedAt});
   const ids = {
     user: randomUUID(), consumer: randomUUID(), session: randomUUID(), authenticator: randomUUID(),
@@ -47,7 +55,7 @@ export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = 
     status: 'active', roles: [...a.roles], consumerId: a.consumerId ?? null, supplierId: null,
     createdAt: approvedAt, revision: '1', locale: 'en', timezone: 'UTC',
   };
-  const deps = {now: () => clock, environment, sessionIdleTtlMs: 1800000};
+  const deps = {now, environment, sessionIdleTtlMs: 1800000};
   // A separate in-memory original-source authority holds the signing key, never the aggregate.
   const originalSourceKey = randomBytes(32), rows = new Map<string, TrustedNormalizedEvidence>();
   const originals = new Map<string, SignedNativeKeyFixtureSource>();
@@ -55,6 +63,16 @@ export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = 
     .update(canonicalJson({evidence_id: id, original_receipt: receipt})).digest('hex');
   function signSource(kind: string, subjectId: string, targetDigest: string, payload: DomainRecord,
     method: TrustedNormalizedEvidence['method'] = 'native_http_verifier', id: string = randomUUID()): SignedNativeKeyFixtureSource {
+    if (options.originalSigner) {
+      const original = options.originalSigner.issue({kind, subjectId, targetDigest, payload, method});
+      const e = original.evidence;
+      const source = {...original, originalReceipt: {kind, subject_id: subjectId, target_digest: targetDigest,
+        payload: structuredClone(payload), payload_digest: e.payloadDigest, environment: e.environment,
+        instance: e.instance!, epoch: e.epoch!, issued_at: e.issuedAt, expires_at: e.expiresAt,
+        source_ref: e.sourceRef, simulation: false}};
+      originals.set(e.id, source);
+      return source;
+    }
     const originalReceipt: DomainRecord = {
       kind, subject_id: subjectId, target_digest: targetDigest, payload: structuredClone(payload),
       payload_digest: normalizedDigest(payload), environment, instance, epoch, issued_at: clock,
@@ -73,6 +91,13 @@ export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = 
   }
   function register(source: SignedNativeKeyFixtureSource, into: PlatformState = state): DomainRecord {
     const e = source.evidence;
+    if (options.originalSigner) {
+      const original = options.originalSigner.originals.get(e.id);
+      if (!original) throw Error('ORIGINAL_ED25519_RECEIPT_REQUIRED');
+      options.originalSigner.register(into, original as OriginalFixture, now());
+      rows.set(e.id, structuredClone(e));
+      return into.evidenceRecords[e.id]!;
+    }
     const signature = /^[a-f0-9]{64}$/.test(source.signature) ? Buffer.from(source.signature, 'hex') : Buffer.alloc(0);
     const expected = Buffer.from(mac(e.id, source.originalReceipt), 'hex');
     const immutableOriginal = originals.get(e.id);
@@ -153,7 +178,7 @@ export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = 
     credential_id: ids.authenticator, user_id: ids.user, audience: 'app', status: 'active',
     created_at: approvedAt, revoked_at: null, simulation: false,
   };
-  const policy: NativeKeyPolicy = {
+  let policy: NativeKeyPolicy = {
     writeIdentity: {environment, instance, epoch, credentialVersionRef: ids.credentialVersion, contractDigest, approvedAt},
     evidenceRef: ids.nativePolicy, groups: {official: '101', market: '201'},
     accessProfiles: {[ids.officialProfile]: {group: 'official'}, [ids.marketProfile]: {group: 'market'}},
@@ -165,6 +190,10 @@ export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = 
   };
   const policySource = signSource('native_key_policy', instance, normalizedDigest(policySnapshot), policySnapshot,
     'native_http_verifier', ids.nativePolicy);
+  if (options.originalSigner) {
+    ids.nativePolicy = policySource.evidence.id as typeof ids.nativePolicy;
+    policy = {...policy, evidenceRef: ids.nativePolicy};
+  }
   register(policySource);
   function advance(seconds = 1): void {clock = new Date(Date.parse(clock) + seconds * 1000).toISOString();}
   function requestedPolicy(group: 'official' | 'market' = 'official'): DomainRecord {
@@ -229,6 +258,6 @@ export function nativeKeyNormalizedFixture(options: {contractDigest?: string} = 
   }
   return {state, ids, actor, reviewer, preparer, deps, environment, instance, epoch, rows, originals,
     nativeNamespace, policy, policySnapshot, policySource, currencyApproval, integrationApproval,
-    now: () => clock, advance, requestedPolicy, request, claim, hold, readback, signSource, register, apply, createBound, unit};
+    now, advance, requestedPolicy, request, claim, hold, readback, signSource, register, apply, createBound, unit};
 }
 export type NativeKeyNormalizedFixture = ReturnType<typeof nativeKeyNormalizedFixture>;

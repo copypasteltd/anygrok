@@ -28,6 +28,8 @@ node scripts/pnpm.mjs --filter @anygrok/worker start
 
 ## 真实业务PG验收
 
+最新[核心PG验收](<../../docs/remediation/core-pg-2026-12-03/README.md>)已运行开户请求／claim／ready／未知hold、实际scanner分页重开、local worker周结准备／审核后原操作发布／重开去重，23迁移和26项实际检查通过。扫描原文和批准为合成来源，周结为空收益批次，不等于真实上游、非零分润或出款验收。
+
 [原生PG指南](<../../docs/guides/postgres-native-acceptance.md>)记录低权runtime、独立verifier与只读source的真实数据库验收，含单次赠金准入／入账与重开。21迁移、23项实际检查、重启和dump恢复通过；不代表所有worker状态、生产目标或真实上游资金通过。
 
 ## 新赠金发放与原始回执

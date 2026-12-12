@@ -12,7 +12,7 @@ import {
   replayAuthoritativeProposal, type VerifiedCommandProposal, type VerifierServiceOptions,
 } from '../../src/normalized-verifier-service.js';
 import {
-  nativeKeyNormalizedFixture, nativeRecord, type SignedNativeKeyFixtureSource,
+  nativeKeyNormalizedFixture, nativeRecord, type SignedNativeKeyFixtureSource, type NativeKeyNormalizedFixtureOptions,
 } from './native-key-normalized-fixture.js';
 
 export interface ProvisioningProducerTransition {
@@ -27,8 +27,8 @@ export interface ProvisioningProducerTransition {
 }
 
 /** Test-only source foundation: real approval transitions and an independent signed-original Map. */
-export function provisioningProducerFixture() {
-  const f = nativeKeyNormalizedFixture();
+export function provisioningProducerFixture(options: NativeKeyNormalizedFixtureOptions = {}) {
+  const f = nativeKeyNormalizedFixture(options);
   const state = f.state, approvedAt = String(state.configs[f.ids.integrationPolicy]!.approved_at);
   const expiresAt = String(state.configs[f.ids.integrationPolicy]!.expires_at);
   // Remove the old ready consumer: the tested producer, not the fixture, must create this mapping.

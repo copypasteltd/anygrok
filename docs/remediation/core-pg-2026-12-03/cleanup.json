@@ -1,0 +1,60 @@
+{
+  "status": "ALL_TASK_CORE_PG_INSTANCES_STOPPED",
+  "checkedAt": "2026-12-03T06:53:15.328Z",
+  "runs": [
+    {
+      "run": "run-01",
+      "status": "FAIL",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-02",
+      "status": "FAIL",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-03",
+      "status": "FAIL",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-04",
+      "status": "FAIL",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-05",
+      "status": "NATIVE_POSTGRES_ACCEPTANCE_PASS",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-06",
+      "status": "FAIL",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-07",
+      "status": "NATIVE_POSTGRES_ACCEPTANCE_PASS",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-08",
+      "status": "FAIL",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-09",
+      "status": "NATIVE_POSTGRES_ACCEPTANCE_PASS",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    },
+    {
+      "run": "run-10",
+      "status": "NATIVE_POSTGRES_ACCEPTANCE_PASS",
+      "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+    }
+  ],
+  "ownedEngineProcesses": "NONE",
+  "privateConnectionsAndPasswords": "REMOVED_BY_RUNNER",
+  "windowsServiceRegistered": false,
+  "virtualizationUsed": false
+}

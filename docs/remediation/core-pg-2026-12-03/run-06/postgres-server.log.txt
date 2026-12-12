@@ -1,0 +1,62 @@
+2026-12-03 06:45:25.180 GMT [40988] LOG:  starting PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit
+2026-12-03 06:45:25.180 GMT [40988] LOG:  listening on IPv4 address "127.0.0.1", port 53056
+2026-12-03 06:45:25.222 GMT [43060] LOG:  database system was shut down at 2026-12-03 06:45:22 GMT
+2026-12-03 06:45:25.248 GMT [40988] LOG:  database system is ready to accept connections
+2026-12-03 06:45:37.690 GMT [23780] ERROR:  permission denied for table journals
+2026-12-03 06:45:37.690 GMT [23780] STATEMENT:  UPDATE anygrok_business.journals SET state=state WHERE false
+2026-12-03 06:45:37.714 GMT [23780] ERROR:  permission denied for table ledger_balances
+2026-12-03 06:45:37.714 GMT [23780] STATEMENT:  DELETE FROM anygrok_business.ledger_balances WHERE false
+2026-12-03 06:45:37.767 GMT [23780] ERROR:  permission denied for table normalized_prepared_units
+2026-12-03 06:45:37.767 GMT [23780] STATEMENT:  DELETE FROM anygrok_business.normalized_prepared_units WHERE false
+2026-12-03 06:45:37.780 GMT [23780] ERROR:  permission denied for table normalized_evidence_registry
+2026-12-03 06:45:37.780 GMT [23780] STATEMENT:  DELETE FROM anygrok_business.normalized_evidence_registry WHERE false
+2026-12-03 06:45:37.790 GMT [23780] ERROR:  permission denied for table audit_events
+2026-12-03 06:45:37.790 GMT [23780] STATEMENT:  UPDATE anygrok_business.audit_events SET action=action WHERE false
+2026-12-03 06:45:37.801 GMT [23780] ERROR:  permission denied for schema anygrok_business at character 14
+2026-12-03 06:45:37.801 GMT [23780] STATEMENT:  CREATE TABLE anygrok_business.unapproved_runtime_table(id integer)
+2026-12-03 06:45:37.808 GMT [23780] ERROR:  permission denied for database anygrok_acceptance_production
+2026-12-03 06:45:37.808 GMT [23780] STATEMENT:  CREATE SCHEMA unapproved_runtime_schema
+2026-12-03 06:45:37.809 GMT [23780] ERROR:  permission denied to create temporary tables in database "anygrok_acceptance_production" at character 19
+2026-12-03 06:45:37.809 GMT [23780] STATEMENT:  CREATE TEMP TABLE unapproved_runtime_temp(id integer)
+2026-12-03 06:45:37.820 GMT [23780] ERROR:  must be owner of table journals
+2026-12-03 06:45:37.820 GMT [23780] STATEMENT:  ALTER TABLE anygrok_business.journals ADD COLUMN unapproved_runtime_column integer
+2026-12-03 06:45:37.827 GMT [23780] ERROR:  permission denied to set role "anygrok_owner"
+2026-12-03 06:45:37.827 GMT [23780] STATEMENT:  SET ROLE anygrok_owner
+2026-12-03 06:45:37.841 GMT [23780] ERROR:  permission denied for function apply_prepared_bonus_subsidy
+2026-12-03 06:45:37.841 GMT [23780] STATEMENT:  SELECT anygrok_business.apply_prepared_bonus_subsidy($1::uuid,$2::anygrok_business.digest256,'bonus_commands','{}'::jsonb)
+2026-12-03 06:45:37.851 GMT [29380] ERROR:  permission denied for function apply_prepared_unit_root
+2026-12-03 06:45:37.851 GMT [29380] STATEMENT:  SELECT anygrok_business.apply_prepared_unit_root($1::uuid,$2::anygrok_business.digest256,0,'synthetic-pg')
+2026-12-03 06:45:37.865 GMT [9892] ERROR:  permission denied for table runtime_state
+2026-12-03 06:45:37.865 GMT [9892] STATEMENT:  UPDATE anygrok_business.runtime_state SET revision=revision WHERE false
+2026-12-03 06:45:38.005 GMT [18192] ERROR:  value for domain amount violates check constraint "amount_check"
+2026-12-03 06:45:38.005 GMT [18192] STATEMENT:  SELECT $1::anygrok_business.amount
+2026-12-03 06:45:38.006 GMT [18192] ERROR:  value for domain amount violates check constraint "amount_check"
+2026-12-03 06:45:38.006 GMT [18192] STATEMENT:  SELECT $1::anygrok_business.amount
+2026-12-03 06:45:38.006 GMT [18192] ERROR:  value for domain amount violates check constraint "amount_check"
+2026-12-03 06:45:38.006 GMT [18192] STATEMENT:  SELECT $1::anygrok_business.amount
+2026-12-03 06:45:38.007 GMT [18192] ERROR:  value for domain amount violates check constraint "amount_check"
+2026-12-03 06:45:38.007 GMT [18192] STATEMENT:  SELECT $1::anygrok_business.amount
+2026-12-03 06:45:38.031 GMT [18192] ERROR:  duplicate key value violates unique constraint "external_identities_environment_provider_stable_subject_key"
+2026-12-03 06:45:38.031 GMT [18192] DETAIL:  Key (environment, provider, stable_subject)=(synthetic-pg, fixture, same-subject) already exists.
+2026-12-03 06:45:38.031 GMT [18192] STATEMENT:  INSERT INTO anygrok_business.external_identities(id,user_id,environment,provider,stable_subject,verified_at) VALUES($1::uuid,$2::uuid,'synthetic-pg','fixture','same-subject',CURRENT_TIMESTAMP)
+2026-12-03 06:45:38.032 GMT [18192] ERROR:  insert or update on table "external_identities" violates foreign key constraint "external_identities_user_id_fkey"
+2026-12-03 06:45:38.032 GMT [18192] DETAIL:  Key (user_id)=(350880ca-60a1-45a2-a687-0bab8e262d04) is not present in table "platform_users".
+2026-12-03 06:45:38.145 GMT [23780] ERROR:  canceling statement due to lock timeout
+2026-12-03 06:45:38.145 GMT [23780] CONTEXT:  while updating tuple (0,1) in relation "platform_users"
+2026-12-03 06:45:38.145 GMT [23780] STATEMENT:  UPDATE anygrok_business.platform_users SET revision=revision+1 WHERE id=$1::uuid
+2026-12-03 06:45:39.793 GMT [40272] ERROR:  IMMUTABLE_ECONOMIC_HISTORY
+2026-12-03 06:45:39.793 GMT [40272] CONTEXT:  PL/pgSQL function guard_runtime_history() line 14 at RAISE
+2026-12-03 06:45:39.793 GMT [40272] STATEMENT:  UPDATE anygrok_business.runtime_state SET revision=revision+1,digest=$1,payload=$2::jsonb WHERE id='platform'
+2026-12-03 06:45:39.804 GMT [40272] ERROR:  NORMALIZED_JOURNAL_IDENTITY_ALIAS
+2026-12-03 06:45:39.804 GMT [40272] CONTEXT:  PL/pgSQL function guard_runtime_normalized_journals() line 5 at RAISE
+2026-12-03 06:45:39.804 GMT [40272] STATEMENT:  UPDATE anygrok_business.runtime_state SET revision=revision+1,digest=$1,payload=$2::jsonb WHERE id='platform'
+2026-12-03 06:45:39.817 GMT [40272] ERROR:  NORMALIZED_FINANCIAL_PROOF_REQUIRED
+2026-12-03 06:45:39.817 GMT [40272] CONTEXT:  PL/pgSQL function guard_runtime_normalized_journals() line 12 at RAISE
+2026-12-03 06:45:39.817 GMT [40272] STATEMENT:  UPDATE anygrok_business.runtime_state SET revision=revision+1,digest=$1,payload=$2::jsonb WHERE id='platform'
+2026-12-03 06:45:43.207 GMT [40988] LOG:  received fast shutdown request
+2026-12-03 06:45:43.216 GMT [40988] LOG:  aborting any active transactions
+2026-12-03 06:45:43.224 GMT [40988] LOG:  background worker "logical replication launcher" (PID 32200) exited with exit code 1
+2026-12-03 06:45:44.363 GMT [7012] LOG:  shutting down
+2026-12-03 06:45:44.365 GMT [7012] LOG:  checkpoint starting: shutdown immediate
+2026-12-03 06:45:48.539 GMT [7012] LOG:  checkpoint complete: wrote 1575 buffers (38.5%); 0 WAL file(s) added, 0 removed, 3 recycled; write=0.458 s, sync=3.700 s, total=4.176 s; sync files=5353, longest=0.033 s, average=0.001 s; distance=50207 kB, estimate=50207 kB; lsn=0/468EC00, redo lsn=0/468EC00
+2026-12-03 06:45:49.079 GMT [40988] LOG:  database system is shut down
