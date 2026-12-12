@@ -1,8 +1,8 @@
 {
   "schema_version": "anygrok.publication-readiness.v1",
-  "created_at": "2026-12-03T06:59:36.598Z",
-  "sourceFiles": 2811,
-  "totalBytes": 76385359,
+  "created_at": "2026-12-12T19:27:37.373Z",
+  "sourceFiles": 2842,
+  "totalBytes": 77220923,
   "largest": [
     {
       "path": "docs/media/video/app-walkthrough-full.mp4",
@@ -66,7 +66,7 @@
     }
   ],
   "readmes": 48,
-  "linksChecked": 814,
+  "linksChecked": 812,
   "missingLinks": [],
   "files": [
     {
@@ -96,13 +96,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 15610,
-      "sha256": "d9c5bf91408b1023218ecb1ff4f87a1a372f8f8359a574568365fec1e805e1d0"
+      "bytes": 15448,
+      "sha256": "4d02b33406e093d0d959a983e2e71e89ea2590b8694bcc35ec272db4d040c512"
     },
     {
       "path": "README.md",
-      "bytes": 14197,
-      "sha256": "17a412b896dfc06b713dd8f3ce0689e56b3435c81202233c7c64897e62d21706"
+      "bytes": 14050,
+      "sha256": "ae66aa89009cb592179790bd09af7137f3d7514929cacf7c47f1ed6cc108b136"
     },
     {
       "path": "apps/api/README.en.md",
@@ -2626,13 +2626,13 @@
     },
     {
       "path": "docs/releases/CHANGELOG.en.md",
-      "bytes": 11793,
-      "sha256": "90f6ea5dce04fa743751e4deb66f577907028e12accd398ee37b2b4e501a0017"
+      "bytes": 11967,
+      "sha256": "4734779d441397926d290ba0794718cacdb094e378e804538573fa4e5e16730f"
     },
     {
       "path": "docs/releases/CHANGELOG.md",
-      "bytes": 10359,
-      "sha256": "01e59dd461d630f7b15e3cd1bd71f61397f85de80459c809917a35f4aef5d4cd"
+      "bytes": 10516,
+      "sha256": "0181fbce910ccbbc03c6e2e0a800e3978c3c5bd1f8f8dc93459c07357d292530"
     },
     {
       "path": "docs/releases/manifest.json",
@@ -2651,8 +2651,8 @@
     },
     {
       "path": "docs/releases/publication-readiness.json",
-      "bytes": 608409,
-      "sha256": "bb35d82b71c342eb72544a2069fa06de4ab65fd4592d4f5354469bbb1fbd26ec"
+      "bytes": 619635,
+      "sha256": "e6a533f82f19556b13c19b76a14a1715ca566ecefd69f31ae0822e688ee69af6"
     },
     {
       "path": "docs/releases/publication.en.md",
@@ -9542,7 +9542,7 @@
     {
       "path": "docs/remediation/continue-2026-12-03/final-secret-scan.json",
       "bytes": 52672,
-      "sha256": "726ab1eea919847c0c210df9890b25f01e2e59c9a2299ac4379292a38c5e8897"
+      "sha256": "9ffc734f3da831008d90fae116bb893ddecbda5f5bedeec6aebac339a444c685"
     },
     {
       "path": "docs/remediation/continue-2026-12-03/final-session-policy.md",
@@ -9746,13 +9746,168 @@
     },
     {
       "path": "docs/remediation/core-pg-2026-12-03/README.en.md",
-      "bytes": 6589,
-      "sha256": "7fc8d88bb5f4cc328f24bd5eaf69e143dd59ab101fcbe459409f53d950e1d545"
+      "bytes": 7421,
+      "sha256": "35c81a012aaf83785d8fa5841cec1c3010f2cc5eb593661fcfa6c85a4f86162d"
     },
     {
       "path": "docs/remediation/core-pg-2026-12-03/README.md",
-      "bytes": 6115,
-      "sha256": "cd38454b620825027623504ff74fdf9a3933805defd110f1ce1778cd1c1a809c"
+      "bytes": 6900,
+      "sha256": "36f244112f9d8163822bbc6965076612a9ff976aaf1319c07a1bb616a673a802"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/archive-manifest.json",
+      "bytes": 686814,
+      "sha256": "2362435c58d4d694b5a60d883937aa68205d22a81fa8c4300882b3b26fa23d1f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/archive-validation.json",
+      "bytes": 70653,
+      "sha256": "b274f26dcf2f82a439ff64ba061a74a1e4c65bdabcfcefc7395b68c1725a37cc"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/clean-rebuild.json",
+      "bytes": 16913,
+      "sha256": "5fb4355e7af0bb0057587e7b8af62c7314f2aea34011e7a7aaeffc1a4acc8aa1"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/0-extract.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/0-extract.stdout.txt",
+      "bytes": 278,
+      "sha256": "3821a8bc286ec24feda31040a9fbf5c8b8c63e0a5b1a14ee89fda00b33f9084f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/1-bootstrap.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/1-bootstrap.stdout.txt",
+      "bytes": 298,
+      "sha256": "e7beaa9e3febf3372642cf2d7f70460ce604a8c51790ce088b75db54ef2c8451"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/10-compiled-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/10-compiled-smoke.stdout.txt",
+      "bytes": 1902,
+      "sha256": "b018040785bd07aa0bda3e4f32fba5251d88c27e1da099198dfb7ccf8de31146"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/11-bundle-boundary.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/11-bundle-boundary.stdout.txt",
+      "bytes": 7810,
+      "sha256": "65de73a258d37ab1deaa953fec4e6fce6c210c38b595a490abe3484893de7b38"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/12-archive-regressions.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/12-archive-regressions.stdout.txt",
+      "bytes": 1479,
+      "sha256": "6836297a3b85d0fc3dba1faff465a44821e15967295e7c8ea3bc73be2dbb78bb"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/2-install.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/2-install.stdout.txt",
+      "bytes": 15585,
+      "sha256": "d7a481b942d9d71ee1e6aea23d4f984661581681c9ec0d139131cb912271b01b"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/3-locked-source.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/3-locked-source.stdout.txt",
+      "bytes": 1701,
+      "sha256": "ba4accc6d26e09690c3772ac6379eb1180b448b2ae89e7116291664854437b3a"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/4-extracted-verifier.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/4-extracted-verifier.stdout.txt",
+      "bytes": 342,
+      "sha256": "338ef15cd7bbffea30a11d8330c31b1d3b4652353d346931a18b108dfdc85e80"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/5-typecheck.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/5-typecheck.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/6-site-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/6-site-build.stdout.txt",
+      "bytes": 543,
+      "sha256": "269609194c8a5dee85b716c12030879df218dfafa7ffa8fdd1a8d06f71d64e54"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/7-app-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/7-app-build.stdout.txt",
+      "bytes": 3134,
+      "sha256": "f030a6608c87b8cc0a0ee5a258815a326e474a5e9958ee016c9ca3ca99b4c09f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/8-admin-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/8-admin-build.stdout.txt",
+      "bytes": 3223,
+      "sha256": "250e84beca687bcdb85894309420d0ed9760793cde68c51fc4ed4d1b0c7f20a4"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/9-source-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/9-source-smoke.stdout.txt",
+      "bytes": 1896,
+      "sha256": "79fa0f63a3cc13abef20b612850187d3c6ca7e824181afb86d4aacb3bc2309d9"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/preservation.json",
+      "bytes": 5506,
+      "sha256": "6c37250d9fe8b6907953f2fec3bbc3fa361d6eed3afa717a3d941376fa395cf2"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/status.json",
+      "bytes": 2122,
+      "sha256": "fa6c4ebb1b47ae0faa3e146076549a85e3bb56cc27f57ac21a3a41a8712b34f0"
     },
     {
       "path": "docs/remediation/core-pg-2026-12-03/cleanup.json",
@@ -9991,8 +10146,8 @@
     },
     {
       "path": "docs/remediation/core-pg-2026-12-03/status.json",
-      "bytes": 3154,
-      "sha256": "13e9a250a68255cdef5761b15d68b48e371c5e117025948dd2f58df85288e7a5"
+      "bytes": 3509,
+      "sha256": "e7b210e31e499098182d657b63fa452c08f57b495cff8086f09da546404ad54c"
     },
     {
       "path": "docs/remediation/core-pg-2026-12-03/strict-source-types.json",
@@ -10001,8 +10156,8 @@
     },
     {
       "path": "docs/remediation/current-progress.json",
-      "bytes": 7663,
-      "sha256": "f9f2086734f78ec00e9feabd0fa0aecc2fcd508d826b75e3b477d57753ec670d"
+      "bytes": 7646,
+      "sha256": "d5039f8a639cb9b5759abd1b551460622cf75978ebc49a14b220d38983fa0b6e"
     },
     {
       "path": "docs/remediation/delivery.md",

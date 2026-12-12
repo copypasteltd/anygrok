@@ -44,6 +44,12 @@ Earlier migrations are unchanged;no db push or Prisma-history edits. Production 
 
 [Cleanup](<cleanup.json>) confirms all10task instances stopped,listeners/postmaster.pid absent,no remaining owned PG process,and deleted private connection/password files. Redacted task SQL logs show errors/parameter placeholders,not dumps,secrets or local credentials. Failures remain scoped to their snapshots.
 
+## Source delivery
+
+The [candidate](<archive/status.json>) contains 2,811 source files from commit `c4630e6a99d901379e1c01b82f099a5aac7732c5`. The ZIP is 27,103,034 bytes. SHA-256 is `ed5eb8b88ff9f8d009ff520d1c5724863b2d92c684833f0c3904c46f165594d9`.
+
+All [13 reconstruction steps](<archive/clean-rebuild.json>) passed in a clean directory. They cover a frozen install, the service and web builds, in-memory smoke checks and archive tests. [Run 10](<run-10/status.json>) records PostgreSQL separately. The [manifest](<archive/archive-manifest.json>) and [archive verification](<archive/archive-validation.json>) list 1,910 static test declarations. Execution counts come from the test reports. [25 previous artifacts](<archive/preservation.json>) retained their original hashes. Later evidence commits leave the archive unchanged.
+
 ## Remaining work
 
 Nonzero weekly/reserve/adjustment/refund paths,Key create/delivery PG transitions,supply-refresh-specific PG,real upstream/IdP/payment/treasury/human approval,production TLS/Linux/HA,power-loss recovery and encrypted offsite backup remain separate acceptance. All65packages are not complete;production remains HOLD. No UI/browser flow changed this round;existing media is not relabeled as PG execution proof.

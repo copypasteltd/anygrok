@@ -152,7 +152,7 @@ docs/        guides、requirements、technical、development、review/remediatio
 
 ## 源码候选与重建
 
-最新已验证候选为`candidate-20261203-b528c64`，包含真实原生PG验收及SQL／持久化修复，绑定源提交`b528c6488bc182346622f79281b4e239d72fb9df`，26,738,971字节，13步独立干净重建通过。见[候选哈希与重建证明](<docs/remediation/postgres-native-2026-12-03/archive/status.json>)。前轮[720bb37赠金候选](<docs/remediation/bonus-native-2026-12-03/archive/status.json>)、[315ed85供给刷新候选](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>)和bca938d均保持原样，只绑定各自源提交。
+已验证的最新候选 `candidate-20261203-c4630e6` 覆盖 PostgreSQL 开户、用量扫描和空收益周结发布。源码提交 `c4630e6a99d901379e1c01b82f099a5aac7732c5` 对应 27,103,034 字节的 ZIP，[13 步独立重建](<docs/remediation/core-pg-2026-12-03/archive/status.json>)全部通过。[上轮 PostgreSQL 归档证据](<docs/remediation/postgres-native-2026-12-03/archive/status.json>)仍可查阅。
 
 [不可变候选与独立干净重建](<docs/guides/source-reconstruction.md>)说明固定提交打包、旧归档不覆盖、独立依赖安装、构建与内存烟测。CRC/哈希和AST声明清单不是已执行测试或生产验收；实际候选结果单独记录。
 

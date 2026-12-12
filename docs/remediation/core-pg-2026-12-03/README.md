@@ -44,6 +44,12 @@
 
 [清理记录](<cleanup.json>)确认10个任务PG实例均停止，监听／postmaster.pid消失，当前无任务PG进程；私有连接与随机口令文件已删除。脱敏SQL日志只含任务业务库错误和参数占位，不发布数据库dump、原文秘密或本机凭据。所有失败结果按各自快照保留。
 
+## 源码交付
+
+[本轮候选包](<archive/status.json>)绑定提交 `c4630e6a99d901379e1c01b82f099a5aac7732c5`，收录 2,811 个源码文件，共 27,103,034 字节。SHA-256 为 `ed5eb8b88ff9f8d009ff520d1c5724863b2d92c684833f0c3904c46f165594d9`。
+
+[13 步独立重建](<archive/clean-rebuild.json>)全部通过，涵盖全新目录锁定安装、服务端与三端构建、内存烟测和归档回归。真实 PostgreSQL 验收另见[第 10 次运行](<run-10/status.json>)。[文件清单](<archive/archive-manifest.json>)和[归档验证](<archive/archive-validation.json>)记录 1,910 个静态测试声明，实际通过数以各测试报告为准。[25 个旧归档及验证文件](<archive/preservation.json>)的哈希保持不变。后续证据提交不回写候选包。
+
 ## 后续工作
 
 未覆盖的非零周结／储备／调整／退款、Key创建／交付PG状态、供给刷新专用PG路径，真实upstream／IdP／payment／预算与人工批准，生产TLS／Linux／HA／断电故障恢复和异地加密备份仍需独立验收。总65工作包未全部完成，生产HOLD。UI与浏览器流程本轮未变，已有媒体不改称真实PG执行证明。

@@ -152,7 +152,7 @@ Fixed Grok usage GETs, independent attestation and authoritative persistence are
 
 ## Source candidates and reconstruction
 
-Latest verified candidate:`candidate-20261203-b528c64`, containing actual native PG acceptance and SQL/persistence repairs at source commit`b528c6488bc182346622f79281b4e239d72fb9df`,26,738,971bytes. All13independent clean reconstruction steps passed. See [candidate hashes and reconstruction proof](<docs/remediation/postgres-native-2026-12-03/archive/status.json>). Earlier [720bb37bonus](<docs/remediation/bonus-native-2026-12-03/archive/status.json>),[315ed85supply](<docs/remediation/capacity-refresh-2026-12-03/archive/status.json>) and bca938d candidates remain unchanged for their fixed source commits.
+The latest verified candidate, `candidate-20261203-c4630e6`, includes PostgreSQL onboarding, usage scanning and weekly publication for an empty batch. The [rebuild report](<docs/remediation/core-pg-2026-12-03/archive/status.json>) binds all 13 steps to commit `c4630e6a99d901379e1c01b82f099a5aac7732c5` and the 27,103,034-byte ZIP. [Earlier PostgreSQL evidence](<docs/remediation/postgres-native-2026-12-03/archive/status.json>) remains available.
 
 [Immutable candidates and independent clean reconstruction](<docs/guides/source-reconstruction.en.md>) covers fixed-commit archives, preservation of old bytes, fresh dependency installation, builds and in-memory smoke. CRC/hashes and AST declarations are not executed tests or production acceptance; actual results are recorded separately.
 

@@ -1,0 +1,43 @@
+{
+  "schema_version": "anygrok.core-pg-candidate.v1",
+  "status": "IMMUTABLE_FIXED_SOURCE_AND_INDEPENDENT_REBUILD_PASS",
+  "sourceCommit": "c4630e6a99d901379e1c01b82f099a5aac7732c5",
+  "candidate": "candidate-20261203-c4630e6",
+  "archive": "AnyGrok-source-v0.5.0-candidate-20261203-c4630e6.zip",
+  "archiveBytes": 27103034,
+  "archiveSha256": "ed5eb8b88ff9f8d009ff520d1c5724863b2d92c684833f0c3904c46f165594d9",
+  "files": 2811,
+  "archiveEntries": 2812,
+  "staticVerification": {
+    "status": "PASS",
+    "sourceFiles": 2811,
+    "testFiles": 177,
+    "declaredCases": 1910,
+    "testExecution": "NOT_RUN; static inventory only",
+    "verificationScope": "exact selected source set; excluded runtime/dependency/tool directories are not assessed by this command",
+    "parser": {
+      "version": "5.9.3",
+      "source": "explicit_external_parser",
+      "execution": "static_AST_only"
+    }
+  },
+  "independentReconstruction": {
+    "status": "PASS",
+    "steps": 13,
+    "startedAt": "2026-12-03T07:02:28.044Z",
+    "completedAt": "2026-12-03T07:09:21.719Z",
+    "scope": "Fresh source extraction, independently installed frozen dependencies, service/app/admin/site builds, source+compiled synthetic in-memory smoke, archive regressions; no production or database acceptance"
+  },
+  "preservedOldArtifacts": 25,
+  "publishedValidation": {
+    "originalSha256": "341eb217d11c6e65193c44ee67eff81e2a9fcc0d3461ca20dcbbae22fa34b555",
+    "publishedSha256": "b274f26dcf2f82a439ff64ba061a74a1e4c65bdabcfcefc7395b68c1725a37cc",
+    "normalization": "Public copy UTF8/LF serialized with unchanged JSON values; immutable release original unchanged"
+  },
+  "productionRelease": "HOLD",
+  "limits": [
+    "Later evidence-only documentation commits are outside these fixed source bytes",
+    "Selected real local PG onboarding,scan and empty-earning weekly prepare/review/publish,restart and persistent revocation passed separately; nonzero settlement,production TLS/HA and unexercised paths remain unaccepted",
+    "Actual native/IdP/payment/treasury effects and commercial/legal/privacy/financial approvals remain missing"
+  ]
+}

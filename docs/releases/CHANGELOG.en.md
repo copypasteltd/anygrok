@@ -10,6 +10,8 @@ This record separates current unreleased work from historical archives. package.
 - Forward008renames scope lock variable exactly;009adds guarded batchrevision＋1 while preserving original-source,ordered-lock and frozen-content checks. Persistent revocation/SQL rewind/tamper negatives actually passed.
 - 133related tests/7files,148source strict types,9-file ESLint and full build passed. Synthetic sources,empty-batch limits and failures remain explicit;production/actual upstream/nonzero settlement remain unaccepted. [Evidence](<../remediation/core-pg-2026-12-03/README.en.md>).
 
+The [c4630e6 candidate](<../remediation/core-pg-2026-12-03/archive/status.json>) passed 13 independent reconstruction steps. All 25 earlier artifacts retained their hashes.
+
 ## Actual native PostgreSQL acceptance and SQL compatibility fixes · 2026-12-03
 
 - Official-checksum native PG17.12 ran21migrations,23role/transaction/financial checks,restart and pg_dump/pg_restore in new disposable local instances. No Docker/WSL/VM or native kernel DB access.

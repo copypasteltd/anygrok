@@ -76,5 +76,14 @@
       "Empty-earningweeklyonly",
       "Synthetic initial authoritiessessionsandprivilegedseed"
     ]
+  },
+  "archive": {
+    "path": "archive/status.json",
+    "candidate": "candidate-20261203-c4630e6",
+    "sourceCommit": "c4630e6a99d901379e1c01b82f099a5aac7732c5",
+    "sha256": "ed5eb8b88ff9f8d009ff520d1c5724863b2d92c684833f0c3904c46f165594d9",
+    "bytes": 27103034,
+    "independentRebuild": "PASS_13_EXECUTED_STEPS",
+    "oldArtifactsUnchanged": 25
   }
 }
