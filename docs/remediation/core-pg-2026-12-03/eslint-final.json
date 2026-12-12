@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Actual ESLint of every changed/new JS and TS source/test file",
+  "files": [
+    "packages/db/tests/fixtures/native-key-normalized-fixture.ts",
+    "packages/db/tests/fixtures/provisioning-producer.ts",
+    "packages/db/tests/native-pg-acceptance.ts",
+    "scripts/native-postgres-acceptance.mjs",
+    "packages/db/tests/fixtures/native-pg-support.ts",
+    "packages/db/tests/fixtures/pg-weekly.ts",
+    "packages/db/tests/native-pg-provisioning.ts",
+    "packages/db/tests/native-pg-scan.ts",
+    "packages/db/tests/native-pg-weekly.ts"
+  ],
+  "exit": 0,
+  "stdout": "",
+  "stderr": ""
+}

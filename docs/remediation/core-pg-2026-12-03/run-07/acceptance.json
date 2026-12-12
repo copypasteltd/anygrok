@@ -1,0 +1,412 @@
+{
+  "status": "PASS",
+  "startedAt": "2026-12-03T06:46:48.169Z",
+  "scope": "Actual native PostgreSQL17 with generated Prisma and distinct login roles; no fake SQL/native DB/native HTTP",
+  "checks": [
+    {
+      "name": "engine-and-actual-login-identities",
+      "status": "PASS",
+      "durationMs": 289,
+      "facts": {
+        "version": "170012",
+        "roles": [
+          "anygrok_fixture_runtime",
+          "anygrok_fixture_verifier",
+          "anygrok_fixture_source"
+        ]
+      }
+    },
+    {
+      "name": "runtime-role-guard-low-privilege",
+      "status": "PASS",
+      "durationMs": 70
+    },
+    {
+      "name": "runtime-journal-DML",
+      "status": "PASS",
+      "durationMs": 18,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table journals",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table journals`"
+      }
+    },
+    {
+      "name": "runtime-ledger-DML",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table ledger_balances",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table ledger_balances`"
+      }
+    },
+    {
+      "name": "runtime-prepared-forgery",
+      "status": "PASS",
+      "durationMs": 3,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table normalized_prepared_units",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table normalized_prepared_units`"
+      }
+    },
+    {
+      "name": "runtime-registry-DML",
+      "status": "PASS",
+      "durationMs": 6,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table normalized_evidence_registry",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table normalized_evidence_registry`"
+      }
+    },
+    {
+      "name": "runtime-audit-update",
+      "status": "PASS",
+      "durationMs": 6,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table audit_events",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table audit_events`"
+      }
+    },
+    {
+      "name": "runtime-business-DDL",
+      "status": "PASS",
+      "durationMs": 2,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for schema anygrok_business",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for schema anygrok_business`"
+      }
+    },
+    {
+      "name": "runtime-database-DDL",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for database anygrok_acceptance_production",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for database anygrok_acceptance_production`"
+      }
+    },
+    {
+      "name": "runtime-temp-DDL",
+      "status": "PASS",
+      "durationMs": 0,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied to create temporary tables in database \"anygrok_acceptance_production\"",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied to create temporary tables in database \"anygrok_acceptance_production\"`"
+      }
+    },
+    {
+      "name": "runtime-protected-ALTER",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: must be owner of table journals",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: must be owner of table journals`"
+      }
+    },
+    {
+      "name": "runtime-role-escalation",
+      "status": "PASS",
+      "durationMs": 1,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied to set role \"anygrok_owner\"",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied to set role \"anygrok_owner\"`"
+      }
+    },
+    {
+      "name": "runtime-direct-bonus-helper",
+      "status": "PASS",
+      "durationMs": 7,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for function apply_prepared_bonus_subsidy",
+        "message": "\nInvalid `prisma.$queryRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for function apply_prepared_bonus_subsidy`"
+      }
+    },
+    {
+      "name": "verifier-cannot-apply-unit",
+      "status": "PASS",
+      "durationMs": 7,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for function apply_prepared_unit_root",
+        "message": "\nInvalid `prisma.$queryRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for function apply_prepared_unit_root`"
+      }
+    },
+    {
+      "name": "source-cannot-write-runtime",
+      "status": "PASS",
+      "durationMs": 16,
+      "facts": {
+        "code": "P2010",
+        "sqlState": "42501",
+        "detail": "ERROR: permission denied for table runtime_state",
+        "message": "\nInvalid `prisma.$executeRawUnsafe()` invocation:\n\n\nRaw query failed. Code: `42501`. Message: `ERROR: permission denied for table runtime_state`"
+      }
+    },
+    {
+      "name": "source-role-and-native-identity-isolation",
+      "status": "PASS",
+      "durationMs": 167
+    },
+    {
+      "name": "runtime-role-rejects-BYPASSRLS",
+      "status": "PASS",
+      "durationMs": 37
+    },
+    {
+      "name": "amount-domain-precision-and-finite",
+      "status": "PASS",
+      "durationMs": 3
+    },
+    {
+      "name": "real-FK-unique-and-row-lock",
+      "status": "PASS",
+      "durationMs": 122
+    },
+    {
+      "name": "PostgresStore-demo-rollback-concurrency-and-reopen",
+      "status": "PASS",
+      "durationMs": 302
+    },
+    {
+      "name": "production-runtime-verifier-prepared-unit-atomic",
+      "status": "PASS",
+      "durationMs": 315,
+      "facts": {
+        "prepared": 1,
+        "actualRuntimeLogin": true,
+        "actualVerifierLogin": true
+      }
+    },
+    {
+      "name": "production-runtime-CAS-conflict-never-retries-callback",
+      "status": "PASS",
+      "durationMs": 322,
+      "facts": {
+        "callbacksA": 1,
+        "callbacksB": 1,
+        "staleWriteRejected": true
+      }
+    },
+    {
+      "name": "actual-bonus-originals-and-prepared-admission",
+      "status": "PASS",
+      "durationMs": 1418,
+      "facts": [
+        {
+          "step": "persist-original-prerequisites",
+          "status": "passed",
+          "originalCount": 21
+        },
+        {
+          "step": "owner-normalized-fixture-seed",
+          "status": "passed"
+        },
+        {
+          "step": "sql005-bonus-dispatch-reserve",
+          "status": "passed",
+          "commandId": "93f6f0a6-ffb6-47af-b7ea-8c8067c8ebe3"
+        },
+        {
+          "step": "duplicate-reservation-rejected",
+          "status": "passed",
+          "error": "BONUS_ISSUE_DISPATCH_RESERVATION_MISMATCH"
+        },
+        {
+          "step": "original-http-ack-bonus-apply",
+          "status": "passed",
+          "evidenceId": "5c1822ff-2e86-54cd-a052-2db49323280f",
+          "lotId": "bonus-lot/f82790c8-57ac-43c0-819b-e069c89b6525"
+        },
+        {
+          "step": "production-store-reopen-validates-posted-journal",
+          "status": "passed"
+        },
+        {
+          "step": "direct-runtime-aggregate-tamper-rejected",
+          "status": "passed",
+          "attacks": [
+            "changed-line",
+            "duplicate-mapped-alias",
+            "invented-journal"
+          ]
+        },
+        {
+          "step": "revoked-original-source-rejected",
+          "status": "passed",
+          "error": "BONUS_SUBSIDY_INDEPENDENT_SOURCE_REQUIRED:06102900-84bf-5ccb-a3df-88b2e2d435bf"
+        }
+      ]
+    },
+    {
+      "name": "actual-core-scan-authoritative-pg",
+      "status": "PASS",
+      "durationMs": 905,
+      "facts": [
+        {
+          "step": "seed-scan-prerequisites",
+          "status": "PASS",
+          "syntheticApprovedPrerequisites": true
+        },
+        {
+          "step": "actual-scanner-first-page-commit",
+          "status": "PASS"
+        },
+        {
+          "step": "formal-store-reopen-and-next-page",
+          "status": "PASS",
+          "originalIndependentReads": 4
+        },
+        {
+          "step": "real-normalized-observation-without-financial-authority",
+          "status": "PASS",
+          "exactInt64": true,
+          "exactDecimal": true,
+          "noFinancialPosting": true
+        },
+        {
+          "step": "same-period-no-new-request-or-revision",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "actual-core-weekly-authoritative-pg",
+      "status": "PASS",
+      "durationMs": 1353,
+      "facts": {
+        "steps": [
+          {
+            "step": "owner_seed_and_originals",
+            "status": "PASS",
+            "originalSource": "persistOriginalReceiptEnvelope/Ed25519",
+            "coverageEvidenceId": "b86483ac-773c-5884-aa79-a58d2491cd75"
+          },
+          {
+            "step": "independent_coverage_absent_rejects_positive_commit",
+            "status": "PASS",
+            "aggregateRevision": "1",
+            "settlements": 0
+          },
+          {
+            "step": "independent_coverage_revoked_rejects_positive_commit",
+            "status": "PASS",
+            "aggregateRevision": "1",
+            "settlements": 0
+          },
+          {
+            "step": "actual_weekly_worker_prepare",
+            "status": "PASS",
+            "settlementId": "adad6875-bf2c-427b-b3dc-7a6a94455180",
+            "period": {
+              "start": "2026-11-22T16:00:00.000Z",
+              "end": "2026-11-29T16:00:00.000Z"
+            },
+            "operations": 1,
+            "outbox": 2,
+            "generatedIds": 4,
+            "normalizedRows": 1
+          },
+          {
+            "step": "formal_reopen_same_period_dedup",
+            "status": "PASS",
+            "aggregateRevision": "2",
+            "newProposals": 0,
+            "newSettlements": 0,
+            "newOutbox": 0
+          },
+          {
+            "step": "authenticated_independent_publication_review",
+            "status": "PASS",
+            "approvalId": "053a00f8-db4d-4166-be77-dc3e54cd1c93",
+            "operationId": "c046cb98-77b8-4a10-ba99-0195fb55f295",
+            "engineCommands": 3,
+            "independentReviewEvidenceId": "61d64398-9c43-52e3-a401-bed47d380810"
+          },
+          {
+            "step": "independent_publication_review_source_required",
+            "status": "PASS",
+            "operationId": "c046cb98-77b8-4a10-ba99-0195fb55f295",
+            "aggregateRevision": "5"
+          },
+          {
+            "step": "actual_weekly_worker_publish_atomic",
+            "status": "PASS",
+            "settlementId": "adad6875-bf2c-427b-b3dc-7a6a94455180",
+            "operationId": "c046cb98-77b8-4a10-ba99-0195fb55f295",
+            "normalizedState": "closed",
+            "payouts": 0,
+            "journals": 0
+          },
+          {
+            "step": "formal_reopen_published_same_period_dedup",
+            "status": "PASS",
+            "aggregateRevision": "6",
+            "newOperations": 0,
+            "newSettlements": 0,
+            "newOutbox": 0
+          },
+          {
+            "step": "persisted-review-revocation-rejects-original-publish-replay",
+            "status": "PASS",
+            "actualRevocationTable": true,
+            "readOnlyDatabaseLookup": true,
+            "scope": "Original captured before-state replay after current persistent revocation; no historical facts renewed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual-core-provisioning-authoritative-pg",
+      "status": "PASS",
+      "durationMs": 1009,
+      "facts": {
+        "steps": [
+          {
+            "step": "production_postgres_store_open_and_ed25519_original_seed",
+            "status": "PASS"
+          },
+          {
+            "step": "authenticated_engine_requests_committed_through_actual_replay",
+            "status": "PASS",
+            "consumers": 2
+          },
+          {
+            "step": "approved_claim_once_and_frozen_original_dispatch_plan",
+            "status": "PASS"
+          },
+          {
+            "step": "original_native_user_receipt_ready_mapping_and_sql_operation",
+            "status": "PASS",
+            "evidenceId": "bd26d54e-3e4b-5b43-ab61-daf0d7d2e1be"
+          },
+          {
+            "step": "unknown_hold_survives_reopen_and_rejects_resend",
+            "status": "PASS"
+          }
+        ]
+      }
+    }
+  ]
+}
