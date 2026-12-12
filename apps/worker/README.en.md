@@ -28,6 +28,8 @@ The [native factory](<src/native-runtime.ts>), [service factory](<src/service-ru
 
 ## Actual business PostgreSQL acceptance
 
+Latest [core PG evidence](<../../docs/remediation/core-pg-2026-12-03/README.en.md>) exercises onboarding request/claim/ready/unknown hold,actual scanner page reopen,and local worker weekly prepare/review/original publication/reopen dedup.23migrations/26checks passed. Scan bytes/approvals are synthetic;weekly is an empty-earning batch,not actual upstream/nonzero revenue/payout acceptance.
+
 [Native PG guide](<../../docs/guides/postgres-native-acceptance.en.md>) records actual low-privilege runtime,independent verifier and read-only source execution,including bonus reserve/apply/reopen.21migrations,23checks,restart and dump/restore passed; not every worker transition,production target or actual upstream effect is accepted.
 
 ## New bonus issues and original acknowledgements

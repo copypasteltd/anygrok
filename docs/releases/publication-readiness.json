@@ -1,8 +1,8 @@
 {
   "schema_version": "anygrok.publication-readiness.v1",
-  "created_at": "2026-12-03T06:06:00.161Z",
-  "sourceFiles": 2753,
-  "totalBytes": 75587177,
+  "created_at": "2026-12-12T19:27:37.373Z",
+  "sourceFiles": 2842,
+  "totalBytes": 77220923,
   "largest": [
     {
       "path": "docs/media/video/app-walkthrough-full.mp4",
@@ -66,7 +66,7 @@
     }
   ],
   "readmes": 48,
-  "linksChecked": 804,
+  "linksChecked": 812,
   "missingLinks": [],
   "files": [
     {
@@ -96,13 +96,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 15154,
-      "sha256": "ca052f495b14d77ef5b3bb66f48d3da6f87671bd0df5a0d77a97e2f0e6a57ee8"
+      "bytes": 15448,
+      "sha256": "4d02b33406e093d0d959a983e2e71e89ea2590b8694bcc35ec272db4d040c512"
     },
     {
       "path": "README.md",
-      "bytes": 13772,
-      "sha256": "e7bbf77b354936380ebc07d2442de785c0df2add7ccc7f1e2035b761faf50554"
+      "bytes": 14050,
+      "sha256": "ae66aa89009cb592179790bd09af7137f3d7514929cacf7c47f1ed6cc108b136"
     },
     {
       "path": "apps/api/README.en.md",
@@ -626,13 +626,13 @@
     },
     {
       "path": "apps/worker/README.en.md",
-      "bytes": 10275,
-      "sha256": "1558d1a65588eae9b1fc1222305b2831ccf7d3e96ff4ec8c81964ad4bdc1b387"
+      "bytes": 10667,
+      "sha256": "998ab4e5ca9ed8ff9292ebfa614b0fc80ae600b8dcd1f03b1a5913e3bd8cef27"
     },
     {
       "path": "apps/worker/README.md",
-      "bytes": 9365,
-      "sha256": "507bbc3f1a39d1c296d266a5dd87238f884da370decc77fc8f5748a0b0209746"
+      "bytes": 9751,
+      "sha256": "e2ada15a0231b000a487ee3ee9272676a8a5590e6e7a36fd24b312cc6e35c4f8"
     },
     {
       "path": "apps/worker/package.json",
@@ -1986,13 +1986,13 @@
     },
     {
       "path": "docs/guides/postgres-native-acceptance.en.md",
-      "bytes": 5565,
-      "sha256": "e55fef90f8ec0c285ae3b51250f2b234dc61cdabe15d72eabbbbeec58b692563"
+      "bytes": 6922,
+      "sha256": "099f4fd3cb3ae5dd73b84a6ac2c44c90d48e5af82861a9fe367df45f264734ef"
     },
     {
       "path": "docs/guides/postgres-native-acceptance.md",
-      "bytes": 5260,
-      "sha256": "abb9b2eec25337b039f2bef5c25d116088d478fab3bf1a52a712c0990847cec6"
+      "bytes": 6506,
+      "sha256": "e24d9c71dee27c6345dee7da1edde7d4b233f9f7b8234f846ac298ad6eee9871"
     },
     {
       "path": "docs/guides/source-reconstruction.en.md",
@@ -2626,13 +2626,13 @@
     },
     {
       "path": "docs/releases/CHANGELOG.en.md",
-      "bytes": 10998,
-      "sha256": "2f538b6c1be41eee57303460c0e37b6531e459dcf2fd3dea8a9701962f32ddf9"
+      "bytes": 11967,
+      "sha256": "4734779d441397926d290ba0794718cacdb094e378e804538573fa4e5e16730f"
     },
     {
       "path": "docs/releases/CHANGELOG.md",
-      "bytes": 9641,
-      "sha256": "4c011f93caa276bf5a6f4356193505622ab598a94e2cb27b112cab2d59f4a751"
+      "bytes": 10516,
+      "sha256": "0181fbce910ccbbc03c6e2e0a800e3978c3c5bd1f8f8dc93459c07357d292530"
     },
     {
       "path": "docs/releases/manifest.json",
@@ -2651,8 +2651,8 @@
     },
     {
       "path": "docs/releases/publication-readiness.json",
-      "bytes": 601777,
-      "sha256": "88525ca71f4fea1c9a22b87d1888a31b911665c711de2b9781915adaa1b583c0"
+      "bytes": 619635,
+      "sha256": "e6a533f82f19556b13c19b76a14a1715ca566ecefd69f31ae0822e688ee69af6"
     },
     {
       "path": "docs/releases/publication.en.md",
@@ -9542,7 +9542,7 @@
     {
       "path": "docs/remediation/continue-2026-12-03/final-secret-scan.json",
       "bytes": 52672,
-      "sha256": "c1bc48d9176459d02ecee6932a8bfc7bcd3a6c4d7080c4822ee6283038711a67"
+      "sha256": "9ffc734f3da831008d90fae116bb893ddecbda5f5bedeec6aebac339a444c685"
     },
     {
       "path": "docs/remediation/continue-2026-12-03/final-session-policy.md",
@@ -9641,8 +9641,8 @@
     },
     {
       "path": "docs/remediation/continue-2026-12-03/remaining-work-current.json",
-      "bytes": 142096,
-      "sha256": "672f924e1dbfc67b1f2cb74e02633afe6fde2c0626056f26c8191bf39039cb9c"
+      "bytes": 144476,
+      "sha256": "e27f612e418d802ee2e043f932cc9a0f724b0b9d4ea48527a59df3b0244d6dca"
     },
     {
       "path": "docs/remediation/continue-2026-12-03/revenue-outcome.md",
@@ -9745,9 +9745,419 @@
       "sha256": "6a47002dcd2ea53eeec62f5b6c86777ecc969c648aa4c0ba50a18aa93e403154"
     },
     {
+      "path": "docs/remediation/core-pg-2026-12-03/README.en.md",
+      "bytes": 7421,
+      "sha256": "35c81a012aaf83785d8fa5841cec1c3010f2cc5eb593661fcfa6c85a4f86162d"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/README.md",
+      "bytes": 6900,
+      "sha256": "36f244112f9d8163822bbc6965076612a9ff976aaf1319c07a1bb616a673a802"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/archive-manifest.json",
+      "bytes": 686814,
+      "sha256": "2362435c58d4d694b5a60d883937aa68205d22a81fa8c4300882b3b26fa23d1f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/archive-validation.json",
+      "bytes": 70653,
+      "sha256": "b274f26dcf2f82a439ff64ba061a74a1e4c65bdabcfcefc7395b68c1725a37cc"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/clean-rebuild.json",
+      "bytes": 16913,
+      "sha256": "5fb4355e7af0bb0057587e7b8af62c7314f2aea34011e7a7aaeffc1a4acc8aa1"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/0-extract.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/0-extract.stdout.txt",
+      "bytes": 278,
+      "sha256": "3821a8bc286ec24feda31040a9fbf5c8b8c63e0a5b1a14ee89fda00b33f9084f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/1-bootstrap.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/1-bootstrap.stdout.txt",
+      "bytes": 298,
+      "sha256": "e7beaa9e3febf3372642cf2d7f70460ce604a8c51790ce088b75db54ef2c8451"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/10-compiled-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/10-compiled-smoke.stdout.txt",
+      "bytes": 1902,
+      "sha256": "b018040785bd07aa0bda3e4f32fba5251d88c27e1da099198dfb7ccf8de31146"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/11-bundle-boundary.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/11-bundle-boundary.stdout.txt",
+      "bytes": 7810,
+      "sha256": "65de73a258d37ab1deaa953fec4e6fce6c210c38b595a490abe3484893de7b38"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/12-archive-regressions.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/12-archive-regressions.stdout.txt",
+      "bytes": 1479,
+      "sha256": "6836297a3b85d0fc3dba1faff465a44821e15967295e7c8ea3bc73be2dbb78bb"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/2-install.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/2-install.stdout.txt",
+      "bytes": 15585,
+      "sha256": "d7a481b942d9d71ee1e6aea23d4f984661581681c9ec0d139131cb912271b01b"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/3-locked-source.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/3-locked-source.stdout.txt",
+      "bytes": 1701,
+      "sha256": "ba4accc6d26e09690c3772ac6379eb1180b448b2ae89e7116291664854437b3a"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/4-extracted-verifier.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/4-extracted-verifier.stdout.txt",
+      "bytes": 342,
+      "sha256": "338ef15cd7bbffea30a11d8330c31b1d3b4652353d346931a18b108dfdc85e80"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/5-typecheck.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/5-typecheck.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/6-site-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/6-site-build.stdout.txt",
+      "bytes": 543,
+      "sha256": "269609194c8a5dee85b716c12030879df218dfafa7ffa8fdd1a8d06f71d64e54"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/7-app-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/7-app-build.stdout.txt",
+      "bytes": 3134,
+      "sha256": "f030a6608c87b8cc0a0ee5a258815a326e474a5e9958ee016c9ca3ca99b4c09f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/8-admin-build.stderr.txt",
+      "bytes": 1081,
+      "sha256": "f45c112d4eae7988d254e69655fe117c0258b6382ff7c386ac397bcec2d779d6"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/8-admin-build.stdout.txt",
+      "bytes": 3223,
+      "sha256": "250e84beca687bcdb85894309420d0ed9760793cde68c51fc4ed4d1b0c7f20a4"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/9-source-smoke.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/logs/9-source-smoke.stdout.txt",
+      "bytes": 1896,
+      "sha256": "79fa0f63a3cc13abef20b612850187d3c6ca7e824181afb86d4aacb3bc2309d9"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/preservation.json",
+      "bytes": 5506,
+      "sha256": "6c37250d9fe8b6907953f2fec3bbc3fa361d6eed3afa717a3d941376fa395cf2"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/archive/status.json",
+      "bytes": 2122,
+      "sha256": "fa6c4ebb1b47ae0faa3e146076549a85e3bb56cc27f57ac21a3a41a8712b34f0"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/cleanup.json",
+      "bytes": 1649,
+      "sha256": "6925c84f2a8304930fa8883b9165f71e488f4e806682de101bfa0b39e6ae07c0"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/eslint-final.json",
+      "bytes": 623,
+      "sha256": "f47b49a04449f6c8180974b49fd7d41b749b0aadfee4f5e34b9fc109ecd961b9"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/related-regression.json",
+      "bytes": 50169,
+      "sha256": "31047ed2123f830cada3c414e4a26fde42ae088160e23a1158528d6d1618fb1b"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-01/acceptance.json",
+      "bytes": 10817,
+      "sha256": "283349248ac85ba49ee3d9fee40f0936e2ee61f204a4a83f415b2d0e61f71863"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-01/acceptance.stderr.txt",
+      "bytes": 58,
+      "sha256": "0e22d31efb2df259e7877995e49defeec1b3961efb429ced1b75f98beda8aefb"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-01/acceptance.stdout.txt",
+      "bytes": 1454,
+      "sha256": "24013186af0cde84d5a49fc58bccaacb0f77d9a263402b665db243119930a7ab"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-01/status.json",
+      "bytes": 9432,
+      "sha256": "29fa990dc18d8e3b4477fde099e0c6175067146787e6de915cd9cb841c0d1223"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-02/acceptance.json",
+      "bytes": 11375,
+      "sha256": "8bb33e1a7199d7c68095baf46d54253ae24f1761325813e5bd3dcba9bfb4a113"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-02/acceptance.stderr.txt",
+      "bytes": 71,
+      "sha256": "51b99a1e0b0d06ea9a14f440de1d714cf5ef74cbb0d294a9677307d18384baa6"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-02/acceptance.stdout.txt",
+      "bytes": 1385,
+      "sha256": "120ae795db114554620f8e2316088f2e1a2113399fc15232d175eff8f3af7357"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-02/status.json",
+      "bytes": 9300,
+      "sha256": "9c577cdb4dfa667af337930244ef623cf66a3ddb4a77c241602c794cbd5f4bfb"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-03/status.json",
+      "bytes": 321853,
+      "sha256": "ad1ba04558151e2490a57c9620ce2f79c287828fa5d014fc010802cb7dd6bd9e"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-04/acceptance.json",
+      "bytes": 12519,
+      "sha256": "ca3148817124ee64bd84e1b3344036776de626cce472abd7758cc714c3292b41"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-04/acceptance.stderr.txt",
+      "bytes": 60,
+      "sha256": "905bd1e49cbe9033f1b135a1bce356da8f492e80809a5c3d19e5750cf69d4ba2"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-04/acceptance.stdout.txt",
+      "bytes": 1452,
+      "sha256": "3744175f6af790de8998bec64a0b6c8b61683733ae9ebcebd3fdf0e24d764af7"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-04/postgres-server.log.txt",
+      "bytes": 7285,
+      "sha256": "404bdb44da690ac611bfb9a8fe7177953ff46dec1290f75c7c9613a688f6a667"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-04/status.json",
+      "bytes": 9604,
+      "sha256": "6a2f6c10fc02c769d61f82efeecdab48c05ba6cdb4cdfe7102af521afe7240b7"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-05/acceptance.json",
+      "bytes": 13364,
+      "sha256": "2df86767cd7f924d869cf4a63a35de8f5014174fdf3749f3dae89da6632c8a3b"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-05/acceptance.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-05/acceptance.stdout.txt",
+      "bytes": 1515,
+      "sha256": "63264f5429908a6b286e0556b7844f22c41a038f7790f4e277e6e255b7c65481"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-05/postgres-server.log.txt",
+      "bytes": 8120,
+      "sha256": "cfc60008f506a924e4239b5497431d1f59ba64bf3389273adda6f3940ec275ae"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-05/status.json",
+      "bytes": 22332,
+      "sha256": "009e715409f56dcda1dae33dd8f6415382cbd21268e800e9a75e14f4c8bf3329"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-06/acceptance.json",
+      "bytes": 13681,
+      "sha256": "ac7373837da24ea11d3e91a3a43c9dd169fc9520863aca04f07353d545972a7c"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-06/acceptance.stderr.txt",
+      "bytes": 60,
+      "sha256": "905bd1e49cbe9033f1b135a1bce356da8f492e80809a5c3d19e5750cf69d4ba2"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-06/acceptance.stdout.txt",
+      "bytes": 1452,
+      "sha256": "3744175f6af790de8998bec64a0b6c8b61683733ae9ebcebd3fdf0e24d764af7"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-06/postgres-server.log.txt",
+      "bytes": 6929,
+      "sha256": "9b64e471be4721b123b48e300a9e2af14ff21d31e2a8ae88e3eb94f25bef6964"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-06/status.json",
+      "bytes": 9781,
+      "sha256": "b61a92fde3e05c21099c1e4499721d3596f26cd98a0955f1dac83a56b1366762"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-07/acceptance.json",
+      "bytes": 13715,
+      "sha256": "7b2edb8ff769c1787a1133301083b49cabc7de523141ccefb8e4d449c73200bc"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-07/acceptance.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-07/acceptance.stdout.txt",
+      "bytes": 1515,
+      "sha256": "63264f5429908a6b286e0556b7844f22c41a038f7790f4e277e6e255b7c65481"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-07/postgres-server.log.txt",
+      "bytes": 8121,
+      "sha256": "0c78727723617c6f90405e97a03fa5c3fd2fc6487f7b8c53b199f5e95a40e492"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-07/status.json",
+      "bytes": 22726,
+      "sha256": "ce5106c81b04a9a0b8d59e970918c2191f4eed9e5ef6eb420de5d932d0410213"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-08/acceptance.json",
+      "bytes": 14276,
+      "sha256": "62e97956972998bdb37beb9ffda75db139ebf3b7b34da685f06f98baa7cd88b9"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-08/acceptance.stderr.txt",
+      "bytes": 60,
+      "sha256": "905bd1e49cbe9033f1b135a1bce356da8f492e80809a5c3d19e5750cf69d4ba2"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-08/acceptance.stdout.txt",
+      "bytes": 1452,
+      "sha256": "3744175f6af790de8998bec64a0b6c8b61683733ae9ebcebd3fdf0e24d764af7"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-08/postgres-server.log.txt",
+      "bytes": 8046,
+      "sha256": "e28f451ea7c0ad63a54bb5c33f2a0a42162afa0ce60752d42ed9e3fef7e03787"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-08/status.json",
+      "bytes": 9781,
+      "sha256": "1e6a43bec61f4f81afd05bd5766ce3f1849c77384779bbcbf5d93c0017c03eae"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-09/acceptance.json",
+      "bytes": 14167,
+      "sha256": "3e9b20bb5b0e28e19e70a835d4c320ce29e41ea4b5bd5cebd2874b65dcb7cf2c"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-09/acceptance.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-09/acceptance.stdout.txt",
+      "bytes": 1515,
+      "sha256": "63264f5429908a6b286e0556b7844f22c41a038f7790f4e277e6e255b7c65481"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-09/postgres-server.log.txt",
+      "bytes": 9641,
+      "sha256": "65426d2d663515ffae07b0694a202451bc91e2388d7fc9a0602dc626c8902d2f"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-09/status.json",
+      "bytes": 23244,
+      "sha256": "3574b43e0db04c9915550bc3f0ef09915484388dc7879513f822cb39195bf971"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-10/acceptance.json",
+      "bytes": 14168,
+      "sha256": "361668dc58113c0a3178d2727072eb82905a9e463f22fb4e30b11c6b5fe97a2a"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-10/acceptance.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-10/acceptance.stdout.txt",
+      "bytes": 1515,
+      "sha256": "63264f5429908a6b286e0556b7844f22c41a038f7790f4e277e6e255b7c65481"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-10/postgres-server.log.txt",
+      "bytes": 9641,
+      "sha256": "337bdb573e3bc00f642fd1fd215b479e736dd9d95cf040b13c3698fb34ddc551"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/run-10/status.json",
+      "bytes": 23244,
+      "sha256": "d661c5a01d1260a7a617e379081189f4117e78c6ad93005a59f2db95a3dd492a"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/status.json",
+      "bytes": 3509,
+      "sha256": "e7b210e31e499098182d657b63fa452c08f57b495cff8086f09da546404ad54c"
+    },
+    {
+      "path": "docs/remediation/core-pg-2026-12-03/strict-source-types.json",
+      "bytes": 634,
+      "sha256": "cfd3c6acbac80c4ba29be893acf346f8c925080c98729038ebbf718398895f1e"
+    },
+    {
       "path": "docs/remediation/current-progress.json",
-      "bytes": 7135,
-      "sha256": "e11e3ed5bc0c933fdb3f1d54fd346f5be4a1329c6b01c769ed69159eed3d1076"
+      "bytes": 7646,
+      "sha256": "d5039f8a639cb9b5759abd1b551460622cf75978ebc49a14b220d38983fa0b6e"
     },
     {
       "path": "docs/remediation/delivery.md",
@@ -11961,13 +12371,13 @@
     },
     {
       "path": "packages/db/README.en.md",
-      "bytes": 2264,
-      "sha256": "12c6843b778be9ec0f62bf808a4f5450767642f77db9a9944b55d1ef15277b5d"
+      "bytes": 2782,
+      "sha256": "050c4959eb7663466cb23b19ee8e5426d7753e73ee14ed198a2138dde19b4270"
     },
     {
       "path": "packages/db/README.md",
-      "bytes": 2115,
-      "sha256": "eccfc0d25dcb6fd3fdf2f4efcb03ba5d0eb921d50c208dfcd8390e3f84858323"
+      "bytes": 2547,
+      "sha256": "2403ec18baaa894f82835e670e4562efdf288f3b90f75afd8b9b6fb50ac90f68"
     },
     {
       "path": "packages/db/package.json",
@@ -12078,6 +12488,16 @@
       "path": "packages/db/prisma/migrations/202612030007_runtime_journal_mapping/migration.sql",
       "bytes": 3121,
       "sha256": "1293c8c81570ae409d71547d7ab95ab75429247d2dcf1bd4eeec6c2494470fe0"
+    },
+    {
+      "path": "packages/db/prisma/migrations/202612030008_prepared_scope_collision/migration.sql",
+      "bytes": 1815,
+      "sha256": "be4c29572164e305d17fcfc035d57dcd8e39fc881b83442937ea965979af1b82"
+    },
+    {
+      "path": "packages/db/prisma/migrations/202612030009_settlement_review_revision/migration.sql",
+      "bytes": 2377,
+      "sha256": "f00a53c25a5cba21cb086e45de4070016d3b67bfb4c66c4fd32e519f0d407add"
     },
     {
       "path": "packages/db/prisma/migrations/migration_lock.toml",
@@ -12486,8 +12906,13 @@
     },
     {
       "path": "packages/db/tests/fixtures/native-key-normalized-fixture.ts",
-      "bytes": 15679,
-      "sha256": "ced3048dff4d80add3dbca9679e16670e3cfc67f49b7d33a3e0f32c4f61eebac"
+      "bytes": 17224,
+      "sha256": "b90c811b904e611adb30e9997f595de2393340540fca23f288410f6210559fbe"
+    },
+    {
+      "path": "packages/db/tests/fixtures/native-pg-support.ts",
+      "bytes": 8838,
+      "sha256": "6bf875f0a3b8336eaa54c9269633dcef93f89a69ace1bc0678cb353fa7c282b0"
     },
     {
       "path": "packages/db/tests/fixtures/pg-bonus-fixture.ts",
@@ -12495,9 +12920,14 @@
       "sha256": "b0a34954b57d5c32a6da82c261f41f598aa33a9c80132d757c4dbe59513ca93a"
     },
     {
+      "path": "packages/db/tests/fixtures/pg-weekly.ts",
+      "bytes": 9387,
+      "sha256": "7325034ceaf0e2af55311fedb4cd344602b22bf1d77b1a74535881013f812198"
+    },
+    {
       "path": "packages/db/tests/fixtures/provisioning-producer.ts",
-      "bytes": 14985,
-      "sha256": "30ad2058a24b206084fee344374f8b7329d2de12f31c5c7107a7dd02d3917d02"
+      "bytes": 15079,
+      "sha256": "2b0731ae3093edd79bd33b5744afca7bbe292b1c494509500006c4ba622d11ed"
     },
     {
       "path": "packages/db/tests/fixtures/receipt-registry-http.ts",
@@ -12571,13 +13001,28 @@
     },
     {
       "path": "packages/db/tests/native-pg-acceptance.ts",
-      "bytes": 14344,
-      "sha256": "409301f71a4a518ab691c08e67f2d0770bd5f350ed1f5239f27dd80fe8c0d2e4"
+      "bytes": 16526,
+      "sha256": "50db529cd2a13ee953f4ade1875a0663d0adeacdc2391ef55564e076be71dead"
     },
     {
       "path": "packages/db/tests/native-pg-bonus.ts",
       "bytes": 13861,
       "sha256": "f40c52afe081de5c4df90fde4d20f9589023be8ce276a7f6ae94deebecdca5a6"
+    },
+    {
+      "path": "packages/db/tests/native-pg-provisioning.ts",
+      "bytes": 12867,
+      "sha256": "4df401225794323667149cba8a453c741084e40c8410d7b9906f8f60071c5f01"
+    },
+    {
+      "path": "packages/db/tests/native-pg-scan.ts",
+      "bytes": 8575,
+      "sha256": "27ba478d7b510e11f2a9f8933e87bb091f2e091c1d293e7d659a1c489055868f"
+    },
+    {
+      "path": "packages/db/tests/native-pg-weekly.ts",
+      "bytes": 14273,
+      "sha256": "28a845b3bcae2fb0e76763fc1b0439197c923ec85bc4b76a7429490118de4604"
     },
     {
       "path": "packages/db/tests/native-runner.mjs",
@@ -13566,8 +14011,8 @@
     },
     {
       "path": "scripts/native-postgres-acceptance.mjs",
-      "bytes": 13034,
-      "sha256": "a6b6c4f55e64d938ba5cdefdeaba6f403eecbd9c2ebbcb02449cc8fc4840679c"
+      "bytes": 13339,
+      "sha256": "a2a370b9bc9ca3942c587d7003bb8dec6b53172da6519e1bfbb8a1631294f8eb"
     },
     {
       "path": "scripts/normalized-verifier.mjs",

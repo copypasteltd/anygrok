@@ -1,8 +1,8 @@
 {
   "format": "anygrok.current-progress.v1",
-  "updatedAt": "2026-12-03T06:05:12.378Z",
-  "latestGoalRound": 5,
-  "latestReport": "docs/remediation/postgres-native-2026-12-03/README.md",
+  "updatedAt": "2026-12-12T19:22:17.911Z",
+  "latestGoalRound": 6,
+  "latestReport": "docs/remediation/core-pg-2026-12-03/README.md",
   "goalAchieved": false,
   "productionRelease": "HOLD",
   "historical65Status": "docs/remediation/final-status.json",
@@ -58,12 +58,12 @@
       "progress": "See updated detailed source task ledger and docs/releases/verification.md; prior batch01 remaining text is historical."
     }
   ],
-  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-b528c64.zip",
+  "releaseArchive": "releases/AnyGrok-source-v0.5.0-candidate-20261203-c4630e6.zip",
   "archiveIncludesLatest": false,
   "next": [
     {
       "priority": 1,
-      "work": "Production target acceptance remains: remote PostgreSQL/TLS/roles/concurrency/backup and unexercised financial transitions; actual native bonus/affiliate/treasury,identity/payment,independent included-capacity/entitlement and legal/commercial approvals. Selected local nativePG migrations,roles,bonus paths,restart and restore now passed."
+      "work": "Extend actual PG to nonzero weekly earnings/statements/reserves/adjustments,Key create/delivery/refund/supply-specific paths. Production PG/TLS/Linux/HA,real native/IdP/payment/treasury effects and human/legal/financial acceptance remain. Selected local onboarding/scan/empty-weekly core paths now passed."
     },
     {
       "priority": 2,
@@ -74,7 +74,7 @@
       "work": "Maintain paired READMEs/changelog and actual media for subsequent requested updates; use safe publication synchronization with ordinary atomic push."
     }
   ],
-  "verificationState": "ACTUAL_LOCAL_PG_ACCEPTANCE_AND_FIXED_SOURCE_REBUILD_PASS_PRODUCTION_TARGET_NOT_RUN",
+  "verificationState": "CORE_PG_AND_INDEPENDENT_REBUILD_PASS_PRODUCTION_NOT_RUN",
   "priorVerifiedFullRegression": {
     "passed": 1459,
     "failed": 0,
@@ -95,7 +95,7 @@
     "nativeCreateDelivery": "50 combined case coverage:48 passes before600s process limit plus2 separate passes; not a single full-file pass"
   },
   "activeGoalId": "goal-92d973d5-4820-45d4-a609-317f351bf55c",
-  "latestImplementationBatch": "02+03+publication",
+  "latestImplementationBatch": "02+03+publication+native-supply+native-bonus+actual-native-pg+core-pg",
   "latestRemainingWork": "docs/remediation/continue-2026-12-03/remaining-work-current.json",
   "publication": {
     "repository": "git@github.com:copypasteltd/anygrok.git",
@@ -116,16 +116,16 @@
     "sourceDelivery": "Bilingual README/guide system, actual media, redacted responses and synchronization tooling committed and pushed"
   },
   "sourceArchive": {
-    "candidate": "candidate-20261203-b528c64",
-    "sourceCommit": "b528c6488bc182346622f79281b4e239d72fb9df",
-    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-b528c64.zip",
-    "bytes": 26738971,
-    "sha256": "2304ceafb94ac6209503e20687a0e46232673aa106f36997b49fef6b190590e3",
-    "scope": "Fixed actual-native-PG repair source; later evidence-only documentation excluded",
+    "candidate": "candidate-20261203-c4630e6",
+    "sourceCommit": "c4630e6a99d901379e1c01b82f099a5aac7732c5",
+    "filename": "AnyGrok-source-v0.5.0-candidate-20261203-c4630e6.zip",
+    "bytes": 27103034,
+    "sha256": "ed5eb8b88ff9f8d009ff520d1c5724863b2d92c684833f0c3904c46f165594d9",
+    "scope": "Onboarding, scan and empty-batch weekly PG source. Subsequent evidence is recorded separately.",
     "staticVerification": "PASS",
     "independentRebuild": "PASS_13_EXECUTED_STEPS",
-    "result": "docs/remediation/postgres-native-2026-12-03/archive/status.json",
-    "oldArtifactsUnchanged": 22
+    "result": "docs/remediation/core-pg-2026-12-03/archive/status.json",
+    "oldArtifactsUnchanged": 25
   },
   "nativeSupplyObservation": {
     "source": "docs/remediation/capacity-refresh-2026-12-03/status.json",
@@ -159,5 +159,20 @@
     "sourceRegressionPassed": 92,
     "productionTarget": "NOT_RUN",
     "cleanup": "OWNED_NATIVE_SERVER_STOPPED_AND_LISTENER_ABSENT"
+  },
+  "corePostgresAcceptance": {
+    "report": "docs/remediation/core-pg-2026-12-03/status.json",
+    "migrations": 23,
+    "businessChecks": 26,
+    "coreNestedSteps": 21,
+    "onboarding": "PASS_READY_AND_UNKNOWN_HOLD",
+    "scan": "PASS_SYNTHETIC_PAGE_PROVIDER",
+    "weekly": "PASS_EMPTY_EARNING_BATCH_ONLY",
+    "persistentReviewRevocation": "PASS",
+    "engineRestartThreeCoreDatabases": "PASS",
+    "relatedTestsPassed": 133,
+    "strictSourceFiles": 148,
+    "eslintFiles": 9,
+    "productionTarget": "NOT_RUN"
   }
 }

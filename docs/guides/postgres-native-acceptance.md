@@ -53,3 +53,11 @@ runtime不直接写journal／balance／原始registry，不直接调用高权hel
 每个阶段记录真实退出码、迁移SHA-256与脱敏结果；私有数据目录与连接口令不公开。失败时finally停止本次PG，检查监听与postmaster.pid均消失；私有连接和口令文件删除。转储文件只在任务临时目录恢复到新库后删除，不作为公开附件。原始临时数据目录可能保留合成数据库以便诊断，但没有运行服务。
 
 本次最终[run-17](<../remediation/postgres-native-2026-12-03/run-17/status.json>)的状态为NATIVE_POSTGRES_ACCEPTANCE_PASS，23项检查、重启、恢复均通过，cleanup确认停止且监听消失。之前失败与中间通过报告按各自快照保留。完整生产备份仍需独立加密、异地存储、密钥保管与目标恢复演练；本机pg_dump恢复不替代它们。
+
+## 开户、扫描与周结扩展
+
+最新[核心PG运行](<../remediation/core-pg-2026-12-03/run-10/status.json>)执行23份迁移、26项业务检查。开户5步、扫描5步、周结11步均属于新增的3项检查内，不独立相加。正式认证请求、独立原始registry、当前DB重演、prepared-unit和正式store重开均在低权登录下运行；引擎重启后三库状态一致。
+
+向前008保留原rootKey锁次序，仅重命名变量消除API幂等scope字段冲突；009允许两步周结原审核／发布各revision＋1，其周期、政策、币种、覆盖和水位仍不可变。实际SQL负测拒绝版本回退、closed重开和覆盖／水位替换。生产目标不能静默修改Prisma历史。
+
+测试初始权限／会话／step-up和独立签名为合成前提；scanner client与raw原文provider也为合成来源。周结只验空收益批次，不涵盖非零statement、储备、调整或支付。前置覆盖缺失／撤销通过lookup响应注入负测；另有真实数据库revocation表写入，旧发布提案在只读原始查询不可用后重演被拒。转储恢复仍仅针对合成计数库。详情及失败记录见[本轮双语报告](<../remediation/core-pg-2026-12-03/README.md>)。

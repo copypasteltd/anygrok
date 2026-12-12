@@ -1,0 +1,1 @@
+{"status": "EXACT_BYTES_EXTRACTED", "sourceCommit": "c4630e6a99d901379e1c01b82f099a5aac7732c5", "candidate": "candidate-20261203-c4630e6", "files": 2811, "archiveEntries": 2812, "root": "<isolated-rebuild>\\source\\anygrok", "dependencies": "NOT_INSTALLED", "build": "NOT_RUN"}
