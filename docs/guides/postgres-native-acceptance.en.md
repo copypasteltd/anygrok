@@ -53,3 +53,11 @@ Runtime cannot directly write journals/balances/original registry or call privil
 Stages retain real exits,migration hashes and redacted facts. Private paths/passwords are excluded. Finally stops the task-owned PG and verifies listener/postmaster.pid absence; private connection/password files are removed. Dumps remain private,restore into a new database and are deleted after verification. Temporary data may retain synthetic diagnostics,but no service remains running.
 
 Final [run-17](<../remediation/postgres-native-2026-12-03/run-17/status.json>) records NATIVE_POSTGRES_ACCEPTANCE_PASS:23checks,restart and restore passed,with stopped-server/listener-absence confirmation. Earlier failures/intermediate passes remain scoped to their own snapshots. Production backup still requires independent encryption,offsite storage,key custody and target recovery drills; local dump/restore does not replace them.
+
+## Onboarding,scan and weekly extension
+
+Latest [core run](<../remediation/core-pg-2026-12-03/run-10/status.json>) executes23migrations/26business checks. Five onboarding,five scan and11weekly substeps belong to three new checks;do not sum them independently. Formal authenticated requests,original registry,current DB replay,prepared units and formal store reopen use actual low-privilege logins. Engine restart retains all three core databases.
+
+Forward008preserves ordered rootKey locks while renaming the scope loop variable;009permits the original weekly review/publication steps at exactlyrevision＋1. Period,policy,currency,coverage/watermark remain immutable. Actual SQL negatives reject rewind,closed reopen and coverage/watermark substitution. Production Prisma history is never silently rewritten.
+
+Initial identity/stepup/approval/test-signature prerequisites are synthetic. Scanner client/raw provider are synthetic. Weekly exercises an empty-earning batch,not nonzero statements,reserves,adjustments or payouts. Early missing/revoked coverage negatives inject lookup responses;separate actual revocation-table insertion makes original readonly evidence unavailable and rejects captured old publish replay. Dump/restore still covers only the synthetic counter database. See [scope/failures](<../remediation/core-pg-2026-12-03/README.en.md>).
